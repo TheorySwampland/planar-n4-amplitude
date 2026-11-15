@@ -1,6 +1,6 @@
 # Three-loop face exploration
 
-Status: the full mixed-derivative theorem for $-\mathcal E^{(3)}(u,v,1)$ remains unresolved. An exact bivariate representation and a new all-order boundary-strip theorem are available. No counterexample to the face claim or to the original amplitude conjecture was obtained. The new derivations await independent review.
+Status: the full mixed-derivative theorem for $-\mathcal E^{(3)}(u,v,1)$ remains unresolved. An exact bivariate representation and proofs for the first and second normal derivative families are available, each at every tangential derivative order. No counterexample to the face claim or to the original amplitude conjecture was obtained. The new derivations await independent review.
 
 ## Target and representation
 
@@ -56,6 +56,15 @@ $$
 $$
 
 The proof extracts $[y]F=C(x)/x+B(x)$ exactly and bounds its few negative HPL terms by convergent endpoint values. It supplies a finite analytic certificate for every derivative order, extending the previously proved pure-line information. It controls the first normal derivative only, not the whole face.
+
+The [second-normal-derivative proof](three-loop-face/normal-family.md) now also establishes
+
+\[
+(-1)^{i+2}\partial_u^i\partial_v^2[-\mathcal E^{(3)}](u,1,1)>0
+\qquad(i\ge0,\ 0<u<1).
+\]
+
+It uses an exact polynomial-times-HPL restriction, positive coefficient inequalities, and a finite initial certificate followed by an analytic infinite-tail bound. The same calculation derives a recurrence valid at every normal order. Its principal generating function reduces to 53 tensor products of ordinary HPLs, but positivity of that expression and uniform control of the lower-polynomial remainder remain open. This reduction avoids treating individual normal orders as a proof of the full face.
 
 ## Exact finite diagnostic
 
@@ -113,4 +122,6 @@ $$
 +\zeta_2-\frac12\bigl(H_{i-1}^{(2)}+H_{j-1}^{(2)}\bigr)\ge0.
 $$
 
-Even this larger finite cone did not close the full face calculation. The missing result is a coefficientwise domination involving the actual combination of two-color iterated integrals, or an alternative positive kernel for $\partial_u\partial_v[-\mathcal E^{(3)}](u,v,1)$. The exact radial representation and first-normal strip isolate that remaining requirement without substituting a finite scan for the theorem.
+Even this larger finite cone did not close the full face calculation. The missing result is a coefficientwise domination involving the actual combination of two-color iterated integrals, or an alternative positive kernel for $\partial_u\partial_v[-\mathcal E^{(3)}](u,v,1)$. The exact radial representation, first two normal families, and uniform principal-part reduction isolate that remaining requirement without substituting a finite scan for the theorem.
+
+If this entire face theorem and the bulk cube theorem for $\mathcal E^{(3)}_{uvw}$ are established, the [conditional value argument](three-loop-value.md) completes three-loop CM on the simplex: boundary transport gives every nonzero sign, and a cubic Taylor bound gives $-\mathcal E^{(3)}>779/1000$. Neither open mixed-derivative premise is assumed as an existing result.

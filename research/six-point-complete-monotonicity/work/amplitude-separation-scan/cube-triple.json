@@ -1,0 +1,18 @@
+{
+  "point": [
+    "0.9",
+    "0.9",
+    "0.9"
+  ],
+  "scope": "Outside P and S; diagnostic of a cube-wide triple-derivative hypothesis",
+  "working_digits": 90,
+  "transport_order": 80,
+  "transport_segments": 1,
+  "jet_order": 3,
+  "seconds": 1.5457628341391683,
+  "E3": "17.213495577902266030028754213973699513010711234269",
+  "E3_uvw": "4.5605203270939456139365597096257694191935189454072",
+  "E3_uvw_imaginary": "1.88780609374e-88",
+  "last_transport_term_norm": "3.4219103075e-96",
+  "limitation": "Arbitrary-precision numerical diagnostic, not a rigorous enclosure"
+}

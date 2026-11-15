@@ -1,0 +1,16 @@
+{
+  "quantity": "e[1,4,4]-e[0,4,4]",
+  "basis": [
+    "zeta(4)",
+    "zeta(2)",
+    "1"
+  ],
+  "exact_coefficients": [
+    "175/4",
+    "-9229/576",
+    "-4365977/207360"
+  ],
+  "certified_upper_bound": "-19116076821962483/324000000000000000",
+  "pi_bound_method": "Machin identity and six alternating arctan terms",
+  "scope": "Excludes coordinatewise nondecreasing coefficient induction; not positivity of e itself."
+}

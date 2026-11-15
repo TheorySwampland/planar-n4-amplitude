@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15. This note derives an exact common-parameter representation for the full even-ladder combination in [the cancellation analysis](three-loop-cancellation.md). It keeps all lower-weight counterterms and does not replace the amplitude by a positive component.
 
-The resulting representation is a concrete reduction of the remaining sign problem, but is not yet a positivity certificate. Its raw cyclic density is negative near one parameter boundary. Integrating its rational part exactly produces a more informative regrouping: several leading logarithmic counterterms cancel, and the remaining effective counterterm has a negative leading sign on every fixed anisotropic origin ray. Neither the raw density's negative corner nor this improved asymptotic sign decides the global amplitude question. The new derivations remain pending independent review.
+The resulting representation is a concrete reduction of the remaining sign problem, but is not yet an amplitude positivity certificate. Its raw cyclic density is negative near one parameter boundary. Integrating its rational part exactly produces a more informative regrouping: several leading logarithmic counterterms cancel. The entire remaining integral $\mathcal I_\eta$ is now proved CM on the unit cube by combining the physical-weight argument with a positive Laplace representation of the complete Mellin contribution. The effective counterterm still requires control. The new derivations remain pending independent review.
 
 ## Full-function derivative target
 
@@ -415,7 +415,7 @@ The boundary term \(C_{\rm b}\), multiplied by \(uvw\), is power suppressed at t
 \quad}
 \]
 
-In particular, the sign-adjusted effective counterterm \(-C_{\rm eff}\) has the correct positive leading term on every fixed anisotropic origin ray \((u,v,w)=(x^a,x^b,x^c)\) with positive \(a,b,c\). This statement retains the compensation lost by a constant comparison of separate ladders. It does not establish a global sign or complete monotonicity for \(-C_{\rm eff}\), nor for the remaining integral.
+In particular, the sign-adjusted effective counterterm \(-C_{\rm eff}\) has the correct positive leading term on every fixed anisotropic origin ray \((u,v,w)=(x^a,x^b,x^c)\) with positive \(a,b,c\). This statement retains the compensation lost by a constant comparison of separate ladders. These asymptotics alone do not establish either part's global CM signs. The integral has since acquired the separate proof below; the effective counterterm remains open.
 
 As a bounded diagnostic of the new full-function organization, a two-parameter quadrature at \((0.1,0.1,0.1)\) gives
 
@@ -459,7 +459,7 @@ Yk_{qq}=\frac{\partial_X^2k(XY,w)}Y,\qquad
 Xk_{qq}=\frac{\partial_Y^2k(XY,w)}X.
 \]
 
-Each right side is CM. The affine substitutions \(X=1+ua,Y=1+vb\), the positive parameter factors, and the CM factors \(1-u,1-v\) on the cube preserve the property. Integration against \(W/S\) therefore proves CM of this physical contribution. The remaining \(m\) part is not covered by that pointwise argument.
+Each right side is CM. The affine substitutions \(X=1+ua,Y=1+vb\), the positive parameter factors, and the CM factors \(1-u,1-v\) on the cube preserve the property. Integration against \(W/S\) therefore proves CM of this physical contribution. The \(m\) part requires the combined Mellin proof below.
 
 Second, \(G=I_W+3I_m\) is CM on the positive \((u,v)\) quadrant. This is immediate for \(I_W\) from its positive rational kernel. For \(I_m\), retain its Mellin generating integral and reciprocate the two parameters:
 
@@ -497,9 +497,43 @@ is CM on the cube. The original \(C\) is CM on the simplex by [the counterterm a
 
 whose Taylor coefficients at \(1-w=0\) are nonnegative. The remaining cross-ratio factor is the positive Laplace kernel \([\tfrac12\log^2(u/v)+\zeta_2]/(uv)\).
 
-These facts isolate the compensation problem; they do not assert that a difference of the resulting CM functions is CM. In particular, a proof still has to control the signed Mellin contribution and the effective counterterm together.
+These facts alone do not assert that a difference of the resulting CM functions is CM. The next result handles the complete Mellin contribution without separating its compensating terms. The effective counterterm is still not controlled by CM of its separate summands.
 
 An additional [parameter integration-by-parts organization](amplitude-kernel/parameter-ibp.md) moves all \(u,v\) derivatives onto the shared weights. It cancels the explicit mixed second derivative of the Mellin weight and leaves elementary weights multiplying \(k\) and \(k_w\). Its boundary terms are controlled, but positivity of the resulting full cyclic density remains open.
+
+## Complete Mellin contribution
+
+The [combined second-moment proof](amplitude-kernel/mellin-log.md) now establishes CM of the entire integrated $m$ contribution on the positive octant. Define normalized Mellin integrals $U_s,V_s$ with weights $a(-k_q)$ and $b(-k_q)$, respectively, and put
+
+\[
+M_s=-\partial_u[(1-u)V_s]-\partial_v[(1-v)U_s].
+\]
+
+The contribution in one orientation is exactly $3[s^2]M_s/16$. Integration by parts and a change to the external Laplace rates give
+
+\[
+[s^2]M_s=\int_{R,T,Z>0}e^{-uR-vT-wZ}\,\mathcal L_2(R,T,Z)\,dR\,dT\,dZ,
+\qquad \mathcal L_2\ge0.
+\]
+
+The density proof uses the normalized bilinear moment
+
+\[
+N_s(a,b,h)=\frac1{\Gamma(1+s)\Gamma(1-s)}
+\int_{x,y>0}(x/y)^s e^{-ax-by-hxy}\,dx\,dy.
+\]
+
+Positive mixtures of gamma distributions give the exact inequalities $N_2\ge0$, $\partial_hN_2\le N_0/(ab)$, and $(\partial_b-\partial_a)N_1\ge(a^{-1}+b^{-1})N_0$. They make the full Laplace density nonnegative after the compensating terms have been combined. The [separate auxiliary moments](amplitude-kernel/mellin-auxiliary-obstruction.md) do fail CM, so that cancellation is essential.
+
+Together with the physical-weight argument, this proves
+
+\[
+\boxed{\mathcal I_\eta\text{ is CM on }(0,1)^3.}
+\]
+
+The independent [Mellin line theorem](amplitude-kernel/mellin-line.md) covers every even Mellin moment on $(1,1,w)$; the global density theorem above proves the particular second moment needed for this three-loop integral. Neither statement is an all-loop amplitude theorem.
+
+The [effective-counterterm reduction](amplitude-kernel/effective-counterterm.md) now supplies an explicit exact all-index Taylor inequality for the remaining sufficient claim that $-C_{\rm eff}$ is CM on the cube. Its numerator without the $(uvw)^{-1}$ prefactor fails CM, so that factor is retained. The effective counterterm also becomes negative on the large diagonal outside the cube, excluding a bare positive Laplace measure even when initially asserted locally; a bounded-domain proof needs to encode its domain. Simple monotone-index induction of its Taylor coefficients is also excluded. The [targeted separation test](amplitude-separation-scan.md) found 120 positive finite coefficients of the two pieces at three interior points, with uncertified quadrature errors; the integral's theorem rests on its positive representation, not those tests.
 
 ## Scope and continuation
 
@@ -507,7 +541,7 @@ The new full indexed homogeneous identity and the mixed-numerator reduction remo
 
 Derivative interchange in the shared measure follows from the existing Mellin and rung convergence bounds: on a compact positive kinematic set, absolute logarithmic moments are finite and derivatives of the positive Laplace kernel are dominated by the same kernel at a smaller positive point. Rational prefactors in \(\mathscr R\) are bounded on such compact sets. This justifies the fixed finite differentiations used here.
 
-No claim of three-loop complete monotonicity follows yet. The remaining problem is now an explicit compensation inequality for the integrated logarithmic density and the effective counterterm. A further integration-by-parts rearrangement or the common projective hexagon measure in [hexagon-weight.md](hexagon-weight.md) may expose stronger cancellation. The sign-adjusted effective counterterm and the remaining integral should be tested or proved with their full parameter and kinematic dependence; their positive diagnostic values at one symmetric point are not sufficient.
+No claim of three-loop complete monotonicity follows yet. The remaining sufficient bulk problem is CM of $-C_{\rm eff}$; a direct compensation inequality with the now-proved positive $\mathcal I_\eta$ remains possible if that separation fails. The exact coefficient formulation keeps its full dependence on every derivative index. The common projective measure in [hexagon-weight.md](hexagon-weight.md) also remains available, but its direct cyclic density has an interior negative region and needs a further integration or rearrangement. The full face mixed theorem is a separate missing premise of the cube-to-simplex transport strategy.
 
 One exact next substitution keeps only an integrated scalar hexagon and explicit bivariate functions in \(G\):
 
