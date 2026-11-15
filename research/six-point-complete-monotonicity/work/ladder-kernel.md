@@ -12,7 +12,7 @@ H_P=-\frac{P}{\sqrt\Delta}
 
 has a positive integral representation that proves complete monotonicity in all three variables throughout the positive Euclidean octant. The corresponding cyclic statements hold for \(P_2,P_3\). An intermediate representation also shows the stronger Stieltjes property in its third argument \(w\) for fixed positive \(u,v\).
 
-No positive representation for the physical weight-five ladder \(-\mathcal O^{(2)}/\sqrt\Delta\) has yet been obtained. This distinction matters because the full three-loop derivative includes combinations with a negative even contribution; positivity of separate odd terms alone does not finish the amplitude argument.
+Subsequent work [proved complete monotonicity of every physical scalar odd ladder](physical-ladder.md), including the weight-five ladder \(-\mathcal O^{(2)}/\sqrt\Delta\). The full three-loop derivative still includes a negative even contribution; positivity of separate odd terms alone does not finish the amplitude argument.
 
 The new identities below are pending independent review. Their physical input is the exact ladder-space differential system of [arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361v2), preserved with provenance in [the two-loop source archive](two-loop/source/README.md), and the scalar hexagon kernel already derived in [the two-loop note](two-loop.md).
 
@@ -301,6 +301,8 @@ The same positive density proves an infinite mathematical family:
 is CM on the positive octant for every \(m\ge0\). This statement concerns the explicitly defined Mellin family. Only the identifications at \(m=0\) with \(\Phi_6\) and at \(m=1\) with \(-P/(4\sqrt\Delta)\) are used here; no higher physical-ladder identification or all-loop amplitude conclusion is assumed.
 
 ## Physical odd ladder
+
+The direct characteristic approach below is retained as an explored route with its original endpoint and source-sign gaps. The separate [positive Wilson-loop recursion](physical-ladder.md) now proves the physical kernel theorem without relying on those missing steps.
 
 An alternative [face kernel](ladder-kernel/face-moment.md) gives a simple product of affine denominators for $J_s(u,v,1)$. It is retained as a reusable boundary mechanism; the preceding density argument already proves the stronger result for arbitrary positive $w$.
 

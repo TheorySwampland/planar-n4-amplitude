@@ -262,6 +262,8 @@ which are nonpositive, and mixed-derivative coefficient
 
 on the simplex. The other two operators have the analogous signs. For the scalar triple derivative, symmetry permits choosing the smallest coordinate as \(u\), hence \(u<1/3\). This is a conditional statement about this derivative's value, not a proof of all further derivatives.
 
+The [physical kernel theorem](physical-ladder.md) subsequently establishes the remaining kernel hypothesis. The [cancellation continuation](three-loop-cancellation.md) strengthens the operator analysis to all further derivatives on overlapping simplex patches. The full amplitude still includes \(B_u\), whose compensation remains unresolved.
+
 ## Negative even contribution
 
 Direct differentiation of the exact coproduct data reduces \(B_u\) to the 13 weight-three functions and the two odd weight-four functions \(G_{4,26},G_{4,27}\). The latter vanish on \(u=v=w=x\): their derivatives along that line vanish by the coproduct formulas and symmetry, and their boundary values at \((1,1,1)\) are zero.

@@ -1,0 +1,36 @@
+{
+	"log_convention":"tu=-log(u), tv=-log(v), tw=-log(w)",
+	"phi_top":"tu*tv*tw",
+	"HP_top":[
+		"(2*tu^3*tv*tw)\/3 - tu^2*tv^2*tw + (2*tu*tv^3*tw)\/3",
+		"(2*tu*tv^3*tw)\/3 - tu*tv^2*tw^2 + (2*tu*tv*tw^3)\/3",
+		"(2*tu^3*tv*tw)\/3 - tu^2*tv*tw^2 + (2*tu*tv*tw^3)\/3"
+	],
+	"HO_top":[
+		"(tu^2*tv^2*tw)\/4",
+		"(tu*tv^2*tw^2)\/4",
+		"(tu^2*tv*tw^2)\/4"
+	],
+	"HO_minus_HP_quarter_top":[
+		"-1\/6*(tu*tv*(tu^2 - 3*tu*tv + tv^2)*tw)",
+		"-1\/6*(tu*tv*tw*(tv^2 - 3*tv*tw + tw^2))",
+		"-1\/6*(tu*tv*tw*(tu^2 - 3*tu*tw + tw^2))"
+	],
+	"comparison_path_x4_x_x_top":"(-10*t^5)\/3",
+	"P_sector_top_times_uvw":"tu^3\/16 - (3*tu^2*tv)\/32 + (3*tu*tv^2)\/16 - (3*tu^2*tw)\/32 - (3*tu*tv*tw)\/16 + (3*tu*tw^2)\/16",
+	"P_diagonal_top_times_x3":"t^3\/16",
+	"B_diagonal_top_times_x3":"-1\/8*t^3",
+	"combined_diagonal_top_times_x3":"-1\/16*t^3",
+	"quarter_reduced_top_times_uvw":"(tu*(4*tu^2 - 12*tu*tv + 9*tv^2 - 12*tu*tw + 9*tw^2))\/96",
+	"quarter_reduced_diagonal_top_times_x3":"-1\/48*t^3",
+	"first_moment_source_residual":"0",
+	"cone_generator_functional":[
+		"0",
+		"1\/8",
+		"1\/2",
+		"0",
+		"0",
+		"1"
+	],
+	"cone_target_functional":"-1\/64"
+}

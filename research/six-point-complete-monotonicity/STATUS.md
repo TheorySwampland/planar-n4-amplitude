@@ -1,6 +1,6 @@
 # Research status
 
-Updated 2026-11-15. **The all-loop amplitude proposition remains unresolved.** The exploration has a complete two-loop argument, new three-loop kernel and boundary results, and an analytic refutation of the stronger logarithmic-CM route. That auxiliary refutation is not a counterexample to the specified amplitude. The new derivations have not been independently reviewed.
+Updated 2026-11-15. **The all-loop amplitude proposition remains unresolved.** The exploration has a complete two-loop argument, complete monotonicity of the physical scalar odd-ladder family at every fixed order, three-loop boundary and component results, and analytic obstructions to stronger logarithmic and uniform-comparison strategies. Those auxiliary refutations are not counterexamples to the specified amplitude. The new derivations have not been independently reviewed.
 
 ## Target
 
@@ -16,10 +16,13 @@ Use exactly the BDS-like ratio, coupling $a$, Euclidean branch, and positive-twi
 | Three-loop logarithm | $h_3=-[a^3]\log\mathcal E$ fails the CM mixed-derivative signs on $P$ | [Analytic origin counterexample](work/three-loop-mixed.md) |
 | Three-loop boundary line | Every nonzero pure derivative sign of $-\mathcal E^{(3)}(u,1,1)$ for $0<u<1$ | [Exact HPL restriction and infinite-tail certificate](work/three-loop-line.md) |
 | Three-loop enveloping kernel | Each $-P_i/\sqrt\Delta$ is CM on the entire positive octant | [Centered Mellin and positive-density proof](work/ladder-kernel.md) |
+| Physical odd-ladder family | $-\mathcal O^{(L)}/\sqrt\Delta=-\partial_w\Omega^{(L+1)}$ is CM on the positive octant for every fixed $L\ge1$ | [Full integral recursion and positive Laplace kernel](work/physical-ladder.md) |
 | Double-scaling model through five loops | Every derivative sign of the leading-power model as $v,w\to0$ at fixed $u$ | [Lower-loop HPL proof](work/higher-loop.md) and [exact four- and five-loop certificate](work/hpl-certificate.md) |
 | All-loop origin model | Conditional CM mechanism, exact octagon coefficient signs, and scalar-sign evidence through 25 loops of a conjectural model | [Origin note](work/origin.md) |
 | Full three-loop amplitude | 740 sampled signed Taylor coefficients positive; orders through ten at two points and through six at two origin diagnostics | [Full-function evaluator and run record](work/three-loop-scan.md); numerical evidence only |
 | Full four-loop amplitude | All 165 sampled coefficients through total derivative order eight positive at $(0.1,0.1,0.1)$ | [Four-loop run record](work/four-loop-scan.md); numerical evidence only |
+| Full five-loop amplitude | All 84 sampled coefficients through total derivative order six positive at $(0.1,0.1,0.1)$ | [Five-loop run record](work/five-loop-scan.md); numerical evidence only |
+| Asymmetric full-amplitude test | All 84 three-loop coefficients through total derivative order six positive at $(0.8,0.1,0.005)$ | [Coordinatewise continuation](work/asymmetric-scan.md); numerical evidence only |
 | Full amplitude at $L\ge3$ | No general proof or counterexample obtained | Open research target |
 
 ## Two-loop mechanism
@@ -80,24 +83,39 @@ The [three-loop evaluator](work/three-loop-scan.md) transports the exact weight-
 
 The [four-loop extension](work/four-loop-scan.md) uses the genuine multiple-zeta boundary value $\zeta(5,3)$, with a separate certified enclosure. Its 165 sampled coefficients comprise the value and 164 nonzero derivatives. A scientific-number parsing error was isolated to highest-weight constants and corrected by an exact constant-shift repair; the nonzero derivatives were unaffected. The corrected amplitude value is approximately $1359.9212196594201$ at $(0.1,0.1,0.1)$. Neither transport nor derivative arithmetic has a rigorous enclosure, so the amplitude signs remain numerical evidence.
 
+The [five-loop extension](work/five-loop-scan.md) additionally uses a certified genuine $\zeta(7,3)$ boundary value. The amplitude and its sampled derivatives are still numerical, with $\mathcal E^{(5)}(0.1,0.1,0.1)\approx-9489.4371611953352$. The [asymmetric three-loop calculation](work/asymmetric-scan.md) transports the full functions along a coordinatewise path inside $P$ and evaluates the jet at $(0.8,0.1,0.005)$. Its positive signs cannot be inferred from the earlier diagonal samples.
+
 ## Obstacle
 
 At higher loops, positivity of separate finite scalar integrals does not by itself survive the amplitude's linear combinations and infrared normalization. The task requires a positive representation or sign-preserving recursion for the actual normalized amplitude coefficients.
 
-[The three-loop calculation](work/three-loop.md) identifies an exact odd coproduct sector that cannot be expressed as products of the scalar hexagon and weight-two hexagon functions. It does lie in the larger cyclic double-pentaladder function space, and an explicit finite decomposition is available. The enveloping kernels $-P_i/\sqrt\Delta$ are now proved CM by a positive Mellin density; the physical odd kernels $-\mathcal O_i^{(2)}/\sqrt\Delta$ remain unresolved.
+[The three-loop calculation](work/three-loop.md) identifies an exact odd coproduct sector that cannot be expressed as products of the scalar hexagon and weight-two hexagon functions. It does lie in the larger cyclic double-pentaladder function space, and an explicit finite decomposition is available. Both its enveloping and physical scalar kernels now have full CM proofs. The physical proof uses an exact, convention-controlled Wilson-loop recursion and a positive Laplace representation for $k(XY,w)=\log(XY/w)/(XY-w)$.
 
-Even resolving those physical kernels would not immediately prove the amplitude signs term by term. In the [exact triple-derivative reduction](work/three-loop-mixed.md), the even contribution is strictly negative on the whole positive diagonal. The proof must combine it with, or bound it against, the ladder terms. The boundary-line pure derivative theorem supplies a separate part of the two-loop-style strategy, but transporting it into $P$ requires the missing interior mixed inequalities.
+The remaining issue is quantitative compensation. In the [exact triple-derivative reduction](work/three-loop-mixed.md), the even contribution is strictly negative on the whole positive diagonal. The [cancellation analysis](work/three-loop-cancellation.md) proves that the enveloping contribution is CM on the simplex, but is too small to absorb that negative term near the origin. The physical contribution cannot simply be replaced by a fixed positive multiple of the enveloping one: every such uniform comparison fails along anisotropic origin paths. The full amplitude's independent-variable derivatives must be combined before asserting their signs.
+
+The [ordered rung representation](work/ladder-comparison/proof.md) expresses the physical and enveloping terms with the same two-parameter kinematic kernel and explicit parameter weights. It is a concrete basis for a more faithful regrouping. The boundary-line pure derivative theorem supplies another part of the two-loop-style strategy, but transporting it into $P$ still requires the missing full-amplitude mixed inequalities.
+
+A new exact primitive reconstruction in [the cancellation note](work/three-loop-cancellation.md) simplifies the remaining counterterm: after subtracting a specified cyclic even-ladder combination $\mathcal L$,
+
+\[
+\partial_{uvw}(\mathcal E^{(3)}-\mathcal L)
+=-\frac1{16uvw}\left[\sum_{\rm cyc}\frac{K_u}{1-u}+(1-u-v-w)\Phi_6\right].
+\]
+
+Here $K_u$ is an explicit positive logarithmic polynomial plus univariate HPLs. The bracket is positive on the simplex, but its complete monotonicity is not asserted. This version eliminates all discriminant denominators and odd weight-four functions from the counterterm. It is the current concrete expression to combine with the rung measure.
 
 [The all-loop representation route](work/all-loop-representation.md) fixes the OPE normalization and gives an explicit standard OPE kernel with a wrong second derivative. It also exhibits a positive-log helicity resummation, while showing that the unresummed tower fails to converge absolutely on part of $P$. A viable OPE or insertion argument needs the full normalized sum and its product terms.
+
+[The $\bar Q$ route](work/qbar-representation.md) gives an exact amplitude-preserving recurrence with the BDS-like transition factor and cusp terms retained. A positive twistor insertion does not generically preserve CM after the cross-ratio substitution, and the fermionic residue has kernels of both signs. Equal-weight parity pairing produces a positive Stieltjes kernel in one coordinate, but the actual subtracted heptagon combination and all mixed derivatives remain uncontrolled.
 
 Boundary limits leave a concrete gap: the two-loop leading-power origin model has identically zero $\partial_u\partial_v\partial_w$, although the full amplitude has a nonzero derivative. Power corrections therefore contain entire derivative sectors. No step in this exploration treats small errors in amplitude values as bounds on arbitrary derivatives.
 
 ## Next direction
 
-1. Obtain a positive representation for the physical scalar odd ladder $-\mathcal O^{(2)}/\sqrt\Delta$, or directly for its combination with the known negative even contribution. The characteristic integral identity has explicit boundary and source-sign gaps; the new Mellin density resolves only the enveloping part.
-2. Use the exact three-loop reduction to seek a derivative-stable domination inequality. The pure boundary derivative signs are available, and the full-function evaluator can test proposed identities or necessary signs at interior points.
-3. Use targeted high-order derivative tests to challenge the next analytic hypothesis or next known amplitude coefficient. The full three- and four-loop evaluators are available; preserve the finite normalization and genuine multiple-zeta boundary constants, and keep numerical evidence distinct from proof.
-4. For all-loop representations, retain cancellations in the normalized amplitude. A proof requiring CM of every connected logarithmic coefficient is now excluded. Boundary recurrences and the origin model remain useful subsidiary problems, with their limited scope retained.
+1. Combine the cyclic even-ladder primitive and the explicit lower-weight counterterm displayed above using the common ordered-parameter kernel. Preserve parameter dependence; the constant-comparison shortcut and a specified positive coefficient cone are analytically excluded.
+2. Seek a derivative-stable bound for the full combination. Before proposing one from symmetric data, test its exact leading logarithmic polynomial on anisotropic origin paths. The pure boundary derivative signs are already available.
+3. Use the full-function evaluators to challenge specific amplitude or kernel hypotheses at interior asymmetric points. Results through five loops and the coordinatewise transport are available; preserve the normalization, genuine multiple-zeta constants, and numerical/proof distinction.
+4. In the exact $\bar Q$, OPE, or insertion representations, retain the normalized subtracted combination and product terms. A proof requiring CM of every connected logarithmic coefficient, or generic preservation under the insertion map, is excluded. Boundary recurrences and the origin model remain subsidiary problems with limited scope.
 
 [The structural note](work/cm-structure.md) supplies the downward-domain geometry, a sufficient formal logarithm-to-amplitude closure criterion, and a certified finite-difference route to counterexamples. It also records why global Laplace and moment-positivity arguments do not follow from CM on this bounded domain.
 

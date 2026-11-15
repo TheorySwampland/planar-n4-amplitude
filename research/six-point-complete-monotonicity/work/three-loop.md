@@ -51,7 +51,7 @@ The final-entry identity \(C_{1-u}\mathcal E^{(3)}=-C_u\mathcal E^{(3)}\) holds 
 }
 \]
 
-The full exact coefficient vector for \(C_u\mathcal E^{(3)}\), which uses both signs in the published basis, is retained in [coproduct.json](three-loop/coproduct.json). The three odd weight-five functions have not been shown positive or completely monotone here.
+The full exact coefficient vector for \(C_u\mathcal E^{(3)}\), which uses both signs in the published basis, is retained in [coproduct.json](three-loop/coproduct.json). Subsequent [enveloping](ladder-kernel.md) and [physical](physical-ladder.md) kernel proofs establish CM of the scalar combinations \(F_i/\sqrt\Delta\). The algebraic factors and the other amplitude terms must still be combined before this can imply the requested signs.
 
 Even the algebraic factors require care. For example, on the target region \(P\),
 
@@ -140,7 +140,7 @@ C_{y_w}C_{y_w}Q_1=0.
 
 These are consequences of the relations labeled `Omega space` and `Omega space remaining`: the extra \(\kappa\) functions have no \(y\) coproducts, and \(\mathcal O_0^{(1)}=-\widetilde\Phi_6\). Independently, the physical ladder satisfies \(C_{y_w}O_1=\Omega^{(2)}=G_{4,23}/2\), from `OLcsummary`. Each set of constraints determines a unique coefficient vector within the six-dimensional odd weight-five space. Cyclic constraints give the other four vectors. Finally `IntegralsInBasis`, the Catalan-weighted relation between physical ladders and the enveloping basis, gives \(P_i=4(Q_i-O_i)\).
 
-The exact script solves these linear systems for all three orientations and returns zero for the displayed amplitude decomposition residual. This replaces the failed product-only ansatz by a concrete finite sum of ladder-space functions. A sign-preserving integral representation for the scalar combinations obtained after dividing the odd functions by \(\sqrt\Delta\) is still needed. Neither the negative coefficients in this representation nor membership in the ladder span alone establishes a sign. In particular, the source convention includes \(\mathcal O^{(1)}=-\widetilde\Phi_6\).
+The exact script solves these linear systems for all three orientations and returns zero for the displayed amplitude decomposition residual. This replaces the failed product-only ansatz by a concrete finite sum of ladder-space functions. The later [positive kernel proofs](physical-ladder.md) now establish the signs of the scalar combinations obtained after dividing by \(\sqrt\Delta\); this conclusion uses their integral representations, not membership in the linear span alone. In particular, the source convention includes \(\mathcal O^{(1)}=-\widetilde\Phi_6\).
 
 ## Signed logarithm coefficient
 
