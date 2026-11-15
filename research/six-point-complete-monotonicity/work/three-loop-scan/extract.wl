@@ -1,0 +1,77 @@
+(* Sparse coproduct system through weight six, from the unchanged source. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"..","three-loop","hexagon_coproducts_5loops.m"}]];
+heads={MGu,MGv,MGw,MGomu,MGomv,MGomw,MGyu,MGyv,MGyw};
+labels={"u","v","w","1-u","1-v","1-w","yu","yv","yw"};
+dimensions=Prepend[
+    Table[Max[Cases[Map[#[weight]&,heads],g[n_]:>n,Infinity]],{weight,1,6}],
+    1
+];
+offsets=Prepend[Accumulate[Most[dimensions]],0];
+inputString[expr_]:=ToString[expr,InputForm];
+triples[head_,weight_]:=Module[{terms},
+    terms=Apply[List,Expand[head[weight]]];
+    If[Head[Expand[head[weight]]]=!=Plus,terms={Expand[head[weight]]}];
+    DeleteCases[
+        Map[
+            Function[term,
+                If[term===0,Nothing,
+                    With[{
+                        row=First[Cases[term,g[n_]:>n,{0,Infinity}]],
+                        column=First[Cases[term,G[w_,n_]:>n,{0,Infinity}]]
+                    },
+                        {
+                            offsets[[weight+1]]+row-1,
+                            offsets[[weight]]+column-1,
+                            inputString[term/(g[row]*G[weight-1,column])]
+                        }
+                    ]
+                ]
+            ],
+            terms
+        ],
+        Nothing
+    ]
+];
+matrices=AssociationThread[
+    labels,
+    Table[Flatten[Table[triples[head,weight],{weight,1,6}],1],{head,heads}]
+];
+boundary=Flatten[Table[
+    Table[
+        With[{value=Coefficient[G111[weight],g[n]]},
+            <|
+                "weight"->weight,"index"->n,
+                "exact"->inputString[value],
+                "numeric"->inputString[N[ReplaceAll[value,Z[k_]:>Zeta[k]],160]]
+            |>
+        ],
+        {n,dimensions[[weight+1]]}
+    ],
+    {weight,0,6}
+],1];
+amplitude=AssociationThread[
+    {"1","2","3"},
+    Table[
+        DeleteCases[
+            Table[
+                With[{coefficient=Coefficient[euvw[loop]/2^loop,G[2*loop,n]]},
+                    If[coefficient===0,Nothing,
+                        {offsets[[2*loop+1]]+n-1,inputString[coefficient]}
+                    ]
+                ],
+                {n,dimensions[[2*loop+1]]}
+            ],
+            Nothing
+        ],
+        {loop,1,3}
+    ]
+];
+Export[
+    FileNameJoin[{base,"system.json"}],
+    <|"dimension"->dimensions,"offset"->offsets,
+        "matrix"->matrices,"boundary"->boundary,"amplitude"->amplitude|>,
+    "RawJSON"
+];
+Print["Dimensions: ",dimensions,"; total ",Total[dimensions]];
+Print["Matrix entries: ",Map[Length,matrices]];

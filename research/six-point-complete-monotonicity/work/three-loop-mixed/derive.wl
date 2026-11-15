@@ -1,0 +1,130 @@
+(* Exact mixed derivatives; r is the positive square root of Delta on P. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"..","three-loop","hexagon_coproducts_5loops.m"}]];
+heads={MGu,MGv,MGw,MGomu,MGomv,MGomw,MGyu,MGyv,MGyw};
+coords={u,v,w};
+epsilon=1-u-v-w;
+delta=epsilon^2-4*u*v*w;
+dlog={
+    {1/u,0,0,-1/(1-u),0,0,epsilon/(u*r),(1-u-v+w)/((1-u)*r),(1-u+v-w)/((1-u)*r)},
+    {0,1/v,0,0,-1/(1-v),0,(1-v-u+w)/((1-v)*r),epsilon/(v*r),(1-v+u-w)/((1-v)*r)},
+    {0,0,1/w,0,0,-1/(1-w),(1-w-u+v)/((1-w)*r),(1-w+u-v)/((1-w)*r),epsilon/(w*r)}
+};
+oddQ[weight_,index_]:=Switch[weight,5,index>=49,4,index>=26,3,index==13,_,False];
+basisDerivative[weight_,index_,direction_]:=basisDerivative[weight,index,direction]=Sum[
+    Coefficient[heads[[letter]][weight],g[index]]*dlog[[direction,letter]],
+    {letter,1,9}
+]//Expand;
+reduceCoefficient[coeff_,odd_]:=Module[{e},
+    e=Expand[coeff*If[odd,r,1]];
+    e=ReplaceAll[e,Power[r,n_Integer]/;EvenQ[n]:>delta^(n/2)];
+    If[!FreeQ[e,r],Print["ROOT REDUCTION FAILURE ",InputForm[e]];Abort[]];
+    Together[e]/If[odd,r,1]
+];
+canonical[expr_]:=Module[{expanded,basis,rows},
+    expanded=Expand[expr];
+    basis=Cases[expanded,G[_,_],{0,Infinity}]//DeleteDuplicates//Sort;
+    rows=Map[
+        Function[fun,fun*reduceCoefficient[Coefficient[expanded,fun],oddQ[fun[[1]],fun[[2]]]]],
+        basis
+    ];
+    Total[rows]
+];
+partial[expr_,direction_]:=Module[{variable,basis,lower},
+    variable=coords[[direction]];
+    basis=Cases[expr,G[_,_],{0,Infinity}]//DeleteDuplicates;
+    lower=Map[
+        Function[fun,Coefficient[expr,fun]*basisDerivative[fun[[1]],fun[[2]],direction]],
+        basis
+    ]//Total;
+    canonical[D[expr,variable]+D[delta,variable]*D[expr,r]/(2*r)+lower]
+];
+expr=euvw[3]/8;
+Do[
+    elapsed=AbsoluteTiming[expr=partial[expr,direction];][[1]];
+    basis=Cases[expr,G[_,_],{0,Infinity}]//DeleteDuplicates//Sort;
+    Print["DIRECTION ",direction," seconds ",elapsed," basis ",basis];
+    Put[expr,FileNameJoin[{base,"derivative-"<>ToString[direction]<>".wl"}]],
+    {direction,1,3}
+];
+fullMixed=expr;
+extract[head_]:=Sum[
+    Coefficient[euvw[3]/8,G[6,n]]*Coefficient[head[6],g[n]],
+    {n,1,150}
+]//Expand;
+cu=extract[MGu];
+evenMixed=partial[partial[cu,2],3]/(u*(1-u));
+Put[evenMixed,FileNameJoin[{base,"even-mixed.wl"}]];
+normalizedOdd=Map[extract[#]/r&,{MGyu,MGyv,MGyw}];
+oddMixed=Table[
+    function=normalizedOdd[[i]];
+    dv=partial[function,2];
+    dw=partial[function,3];
+    dvw=partial[dv,3];
+    Switch[i,
+        1,(epsilon*dvw-dv-dw)/u,
+        2,((epsilon+2*w)*dvw+dv-dw)/(1-u),
+        3,((epsilon+2*v)*dvw-dv+dw)/(1-u)
+    ],
+    {i,1,3}
+]//Total;
+operatorResidual=canonical[fullMixed-evenMixed-oddMixed];
+
+diagonalRules={
+    G[3,1]->k3,G[3,5]->k3,G[3,9]->k3,
+    G[3,2]->0,G[3,6]->0,G[3,10]->0,
+    G[3,3]->k21,G[3,7]->k21,G[3,11]->k21,
+    G[3,4]->k111,G[3,8]->k111,G[3,12]->k111,
+    G[3,13]->r*phi,G[4,26]->0,G[4,27]->0,
+    u->x,v->x,w->x
+};
+odd4DiagonalSlope=Table[
+    ReplaceAll[
+        Sum[basisDerivative[4,index,direction],{direction,1,3}],
+        diagonalRules
+    ]//Together,
+    {index,26,27}
+];
+odd4DiagonalBoundary=Table[Coefficient[G111[4],g[index]],{index,26,27}];
+evenDiagonal=ReplaceAll[evenMixed,diagonalRules]//Together;
+evenDiagonalHPL=ReplaceAll[
+    evenDiagonal,
+    {
+        k3->h111+2*Zeta[2]*h1,
+        k21->-h101-h111,
+        k111->h001+h011+h101+h111
+    }
+]//Together;
+evenDiagonalExpected=(
+    -2*(1-2*x)*(1-x)*(h001+h011)-(1-2*x)*h101-
+    6*(1-x)^2*h111-2*(5-10*x+6*x^2)*Zeta[2]*h1-
+    (1-2*x)*(1-x)*phi
+)/(16*x^3*(1-x)^3);
+diagonalResidual=Together[evenDiagonalHPL-evenDiagonalExpected];
+
+encode[expression_]:=Module[{functions},
+    functions=Cases[expression,G[_,_],{0,Infinity}]//DeleteDuplicates//Sort;
+    Map[
+        Function[fun,<|
+            "weight"->fun[[1]],"index"->fun[[2]],
+            "coefficient"->ToString[Coefficient[expression,fun],InputForm]
+        |>],
+        functions
+    ]
+];
+result=<|
+    "convention"->"E3=euvw[3]/8; r=sqrt(Delta)>0",
+    "triple_derivative"->encode[fullMixed],
+    "even_contribution"->encode[evenMixed],
+    "normalized_operator_residual"->ToString[operatorResidual,InputForm],
+    "odd4_diagonal_slope"->Map[ToString[#,InputForm]&,odd4DiagonalSlope],
+    "odd4_diagonal_boundary"->Map[ToString[#,InputForm]&,odd4DiagonalBoundary],
+    "even_diagonal"->ToString[evenDiagonalExpected,InputForm],
+    "even_diagonal_identity_residual"->ToString[diagonalResidual,InputForm]
+|>;
+Export[FileNameJoin[{base,"mixed.json"}],result,"RawJSON"];
+Print["Normalized operator residual: ",operatorResidual];
+Print["Odd weight-four diagonal slopes and boundary values: ",
+    {odd4DiagonalSlope,odd4DiagonalBoundary}];
+Print["Negative even diagonal identity residual: ",diagonalResidual];
+Print["DONE"];

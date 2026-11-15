@@ -108,6 +108,8 @@ Every coefficient is a finite polynomial with nonnegative rational coefficients 
 
 This implication is an algebraic conditional proof. The numerical scalar-sign evidence and the conjectural identification with the all-loop amplitude remain separate qualifications.
 
+Subsequent work provides a concrete limitation: [the full three-loop signed logarithmic coefficient fails CM](three-loop-mixed.md), although its leading-power origin model satisfies the scalar-sign criterion above. The omitted first-power corrections determine the failing full-support derivative sector. Thus the positive model cannot establish complete monotonicity of the full logarithm.
+
 ## Missing sector
 
 Discarding power corrections does not preserve all the information needed for the task. A particularly sharp example is two loops:

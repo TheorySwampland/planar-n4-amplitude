@@ -1,0 +1,11 @@
+{
+	"log_convention":"t=-log(x); h3=-[a^3]log(E)",
+	"r21_first_power":"(u*(1 - Pi^2\/6 - Log[u] + Log[u]^2\/2))\/16",
+	"r11_first_power":"-1\/4*(u*(3 + Pi^2\/6 - (2 + Pi^2\/3)*Log[u] + Log[u]^2\/2 + Zeta[3]))",
+	"triple_diagonal":"(3*(-2 + Pi^2\/3 - (2 + Pi^2)*t - t^2 + t^3 - 2*Zeta[3]))\/(8*x^2)",
+	"sixth_diagonal":"(3*(1 + Pi^2\/3 - t^2))\/(4*x^5)",
+	"identity_residual":[
+		"0",
+		"0"
+	]
+}

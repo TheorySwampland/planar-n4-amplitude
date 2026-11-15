@@ -1,0 +1,157 @@
+{
+  "cause": "Splitting at the Mathematica precision backtick discarded the following *^ exponent",
+  "affected_source_rows": [
+    {
+      "flat_index": 447,
+      "weight": 8,
+      "index": 7
+    },
+    {
+      "flat_index": 448,
+      "weight": 8,
+      "index": 8
+    },
+    {
+      "flat_index": 449,
+      "weight": 8,
+      "index": 9
+    },
+    {
+      "flat_index": 450,
+      "weight": 8,
+      "index": 10
+    },
+    {
+      "flat_index": 451,
+      "weight": 8,
+      "index": 11
+    },
+    {
+      "flat_index": 452,
+      "weight": 8,
+      "index": 12
+    },
+    {
+      "flat_index": 453,
+      "weight": 8,
+      "index": 13
+    },
+    {
+      "flat_index": 454,
+      "weight": 8,
+      "index": 14
+    },
+    {
+      "flat_index": 455,
+      "weight": 8,
+      "index": 15
+    },
+    {
+      "flat_index": 456,
+      "weight": 8,
+      "index": 16
+    },
+    {
+      "flat_index": 457,
+      "weight": 8,
+      "index": 17
+    },
+    {
+      "flat_index": 458,
+      "weight": 8,
+      "index": 18
+    },
+    {
+      "flat_index": 459,
+      "weight": 8,
+      "index": 19
+    },
+    {
+      "flat_index": 460,
+      "weight": 8,
+      "index": 20
+    },
+    {
+      "flat_index": 461,
+      "weight": 8,
+      "index": 21
+    },
+    {
+      "flat_index": 468,
+      "weight": 8,
+      "index": 28
+    },
+    {
+      "flat_index": 469,
+      "weight": 8,
+      "index": 29
+    },
+    {
+      "flat_index": 470,
+      "weight": 8,
+      "index": 30
+    },
+    {
+      "flat_index": 471,
+      "weight": 8,
+      "index": 31
+    },
+    {
+      "flat_index": 472,
+      "weight": 8,
+      "index": 32
+    },
+    {
+      "flat_index": 473,
+      "weight": 8,
+      "index": 33
+    },
+    {
+      "flat_index": 474,
+      "weight": 8,
+      "index": 34
+    },
+    {
+      "flat_index": 475,
+      "weight": 8,
+      "index": 35
+    },
+    {
+      "flat_index": 476,
+      "weight": 8,
+      "index": 36
+    },
+    {
+      "flat_index": 477,
+      "weight": 8,
+      "index": 37
+    },
+    {
+      "flat_index": 478,
+      "weight": 8,
+      "index": 38
+    },
+    {
+      "flat_index": 479,
+      "weight": 8,
+      "index": 39
+    },
+    {
+      "flat_index": 480,
+      "weight": 8,
+      "index": 40
+    }
+  ],
+  "three_loop_affected_rows": [],
+  "lower_weight_boundary_unchanged": true,
+  "differential_matrix_unchanged": true,
+  "top_state_has_no_outgoing_dependency": true,
+  "old_E4_boundary": "0.05644025870334222652770530240842746032880650118021737555767612100664471792123077136352090595298386723",
+  "correct_E4_boundary": "-121.1942124196122179358540748889714152232440407197875450054767316049843456219252127246614444732228722",
+  "exact_E4_boundary": "-5477*zeta(2)^4/350-3*zeta(2)*zeta(3)^2/2-5*zeta(3)*zeta(5)/2+3*zeta(5,3)/2",
+  "constant_shift": "-121.2506526783155601623817801913798426835728472209677623810344077259909903398464434960249653791758561",
+  "old_E4_point_value": "1481.17187233773566996107714559068560199612310497397839412536307291302410802105573049362102",
+  "correct_E4_point_value": "1359.92121965942010979869536539930575931255025775301063174432866518703311768120928699759605",
+  "positive_degree_jet_coefficients_preserved": 164,
+  "negative_E4_count_after_correction": 0
+}

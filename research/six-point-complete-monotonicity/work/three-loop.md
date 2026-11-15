@@ -144,6 +144,8 @@ The exact script solves these linear systems for all three orientations and retu
 
 ## Signed logarithm coefficient
 
+Subsequent exploration [analytically refuted CM of $h_3$](three-loop-mixed.md) near the origin. The identities and representation obstruction below remain valid, but they no longer describe a candidate proof that this logarithmic coefficient is CM. The requested amplitude proposition is still open.
+
 Define the signed logarithm coefficient
 
 \[

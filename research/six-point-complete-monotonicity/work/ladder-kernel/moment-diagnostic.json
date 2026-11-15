@@ -1,0 +1,60 @@
+{
+  "status": "Exploratory floating-point quadrature; finite parameter cutoff; not rigorous",
+  "definition": "4[s^2] (u/v)^s I_s/[Gamma(1+s) Gamma(1-s)]",
+  "rows": [
+    {
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes_per_direction": 160,
+      "log_parameter_cutoff": 40.0,
+      "candidate_value": 25.975757608811634,
+      "candidate_scaled_uv": 2.9387617340451837
+    },
+    {
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes_per_direction": 320,
+      "log_parameter_cutoff": 40.0,
+      "candidate_value": 25.975757609063567,
+      "candidate_scaled_uv": 2.9387616914268753
+    },
+    {
+      "point": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "nodes_per_direction": 160,
+      "log_parameter_cutoff": 40.0,
+      "candidate_value": 267.93499681105993,
+      "candidate_scaled_uv": 13.021751165167357
+    },
+    {
+      "point": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "nodes_per_direction": 320,
+      "log_parameter_cutoff": 40.0,
+      "candidate_value": 267.93499682881236,
+      "candidate_scaled_uv": 13.021751286484744
+    }
+  ],
+  "comparison": {
+    "source": "../three-loop-scan/kernel-diagnostic.json, author-basis continuation",
+    "point": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "g549_over_sqrt_delta": "267.934996828848140922147172081381839009821486",
+    "scaled_uv": "13.0217512864865713671313324983941656023745319"
+  }
+}

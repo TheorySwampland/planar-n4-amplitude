@@ -1,0 +1,82 @@
+(* Sparse coproduct system through weight eight; genuine MZV kept separate. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"..","three-loop","hexagon_coproducts_5loops.m"}]];
+heads={MGu,MGv,MGw,MGomu,MGomv,MGomw,MGyu,MGyv,MGyw};
+labels={"u","v","w","1-u","1-v","1-w","yu","yv","yw"};
+dimensions=Prepend[
+    Table[Max[Cases[Map[#[weight]&,heads],g[n_]:>n,Infinity]],{weight,1,8}],
+    1
+];
+offsets=Prepend[Accumulate[Most[dimensions]],0];
+inputString[expr_]:=ToString[expr,InputForm];
+triples[head_,weight_]:=Module[{terms},
+    terms=Apply[List,Expand[head[weight]]];
+    If[Head[Expand[head[weight]]]=!=Plus,terms={Expand[head[weight]]}];
+    DeleteCases[
+        Map[
+            Function[term,
+                If[term===0,Nothing,
+                    With[{
+                        row=First[Cases[term,g[n_]:>n,{0,Infinity}]],
+                        column=First[Cases[term,G[w_,n_]:>n,{0,Infinity}]]
+                    },
+                        {
+                            offsets[[weight+1]]+row-1,
+                            offsets[[weight]]+column-1,
+                            inputString[term/(g[row]*G[weight-1,column])]
+                        }
+                    ]
+                ]
+            ],
+            terms
+        ],
+        Nothing
+    ]
+];
+matrices=AssociationThread[
+    labels,
+    Table[Flatten[Table[triples[head,weight],{weight,1,8}],1],{head,heads}]
+];
+mzvList=Cases[Table[G111[weight],{weight,0,8}],Z[a_,b__],Infinity]//DeleteDuplicates;
+If[mzvList=!={Z[5,3]},Print["Unexpected multiple zeta value: ",mzvList];Abort[]];
+boundary=Flatten[Table[
+    Table[
+        With[{value=Coefficient[G111[weight],g[n]]},
+            <|
+                "weight"->weight,"index"->n,
+                "exact"->inputString[value],
+                "numeric_without_z53"->inputString[N[
+                    ReplaceAll[value,{Z[5,3]->0,Z[k_]:>Zeta[k]}],160
+                ]],
+                "z53_coefficient"->inputString[Coefficient[value,Z[5,3]]]
+            |>
+        ],
+        {n,dimensions[[weight+1]]}
+    ],
+    {weight,0,8}
+],1];
+amplitude=AssociationThread[
+    {"1","2","3","4"},
+    Table[
+        DeleteCases[
+            Table[
+                With[{coefficient=Coefficient[euvw[loop]/2^loop,G[2*loop,n]]},
+                    If[coefficient===0,Nothing,
+                        {offsets[[2*loop+1]]+n-1,inputString[coefficient]}
+                    ]
+                ],
+                {n,dimensions[[2*loop+1]]}
+            ],
+            Nothing
+        ],
+        {loop,1,4}
+    ]
+];
+Export[
+    FileNameJoin[{base,"system-exact.json"}],
+    <|"dimension"->dimensions,"offset"->offsets,
+        "matrix"->matrices,"boundary"->boundary,"amplitude"->amplitude|>,
+    "RawJSON"
+];
+Print["Dimensions: ",dimensions,"; total ",Total[dimensions]];
+Print["Matrix entries: ",Map[Length,matrices]];

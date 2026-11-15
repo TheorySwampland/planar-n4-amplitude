@@ -1,0 +1,545 @@
+
+\documentclass[reprint, amsmath, amssymb, aps]{revtex4-1}
+
+\usepackage[pdftex]{graphicx}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{ifsym}
+\usepackage{ulem}
+\newcommand{\cancel}{\sout}
+
+
+
+\newcommand{\minput}[1]{\input{#1}}
+
+
+
+
+\newcommand{\nn}{\nonumber}
+\newcommand{\comm}[1]{\color{blue}($\star${\textbf{#1}}) \color{black}}
+\newcommand{\starcj}[1]{\overline{#1^\star}}
+\newcommand{\COMMENT}[1]{}
+\newcommand{\diag}[1]{{\rm diag}(#1)}
+\newcommand{\neqa}{\nonumber\end{eqnarray}}
+\newcommand{\la}[1]{\label{#1}}
+\newcommand{\vrho}{\varrho}
+\newcommand{\vro}{\varrho}
+\renewcommand{\P}{{\cal P}}
+\newcommand{\p}{\partial}
+\newcommand{\pp}{{\rm p}}
+\newcommand{\noi}{\noindent}
+\newcommand{\eq}[1]{(\ref{#1})}
+\newcommand{\rf}[1]{(\ref{#1})}
+\newcommand{\eqs}[2]{eqs.(\ref{#1},\ref{#2})}
+\newcommand{\Eq}[1]{Eq.(\ref{#1})}
+\newcommand{\Eqs}[2]{Eqs.(\ref{#1},\ref{#2})}
+\newcommand{\ur}[1]{(\ref{#1})}
+\newcommand{\urs}[2]{(\ref{#1},\ref{#2})}
+
+\def\tr{{\rm tr~}}
+\newcommand{\Det}{{\rm Det}}
+\newcommand{\half}{\frac{1}{2}}
+\newcommand{\hf}{\frac{1}{2}}
+\newcommand{\hs}{\frac{\sqrt{3}}{2}}
+\renewcommand{\d}{\partial}
+\newcommand{\Mfunction}[1]{#1}
+\newcommand{\<}{{\langle}}
+\renewcommand{\>}{{\rangle}}
+\newcommand{\imag}{{i}}
+\newcommand{\cA}{{\cal A}}
+\newcommand{\cB}{{\cal B}}
+\newcommand{\cL}{{\cal L}}
+\newcommand{\bv}{\overline{{\rm v}}}
+\renewcommand{\v}{{\rm v}}
+
+\newcommand{\re}{\relax{\rm I\kern-.18em R}}
+\newcommand{\qu}{{\rm I \! H}}
+\newcommand{\sh}{{\rm sh_{\half}}}
+\newcommand{\ch}{{\rm ch_{\half}}}
+\newcommand{\bsh}{\overline{\sh}}
+\newcommand{\bch}{\overline{\ch}}
+\newcommand{\bshd}{\overline{\mathrm{sh}}\,}
+\newcommand{\bchd}{\overline{\mathrm{ch}}\,}
+\newcommand{\shd}{\mathrm{sh}\,}
+\newcommand{\chd}{\mathrm{ch}\,}
+\newcommand{\Gcom}[1]{\textbf{\color{blue}#1}}
+\newcommand{\Gmis}[1]{{\color{red}#1}}
+\renewcommand{\sp}{p\hspace{-.40em}/}
+\newcommand{\st}{t\hspace{-.40em}/}
+\newcommand{\sT}{T\hspace{-.70em}/}
+
+
+\def\su2{{SU(2)}}
+
+
+
+
+\def\eps{{\epsilon}}
+\def\o{{\omega}}
+\def\a{{\alpha}}
+\def\si{{\sigma}}
+\def\[{\left[}
+\def\]{\right]}
+\def\Tr{\text{Tr\,}}
+
+
+\def\L{\Lambda}
+\def\l{\lambda}
+\def\e{\epsilon}
+\def\om{\omega}
+\def\s{\sigma}
+\def\a{\alpha}
+\def\b{\beta}
+\def\th{\theta}
+
+\def\({\left(}
+\def\){\right)}
+\def\[{\left[}
+\def\]{\right]}
+\def\lan{\langle}
+\def\ran{\rangle}
+\def\<{\langle}
+\def\>{\rangle}
+\def\Det{\rm Det~}
+
+\def\sG{\,\slash\!\!\!\! G}
+\def\sH{\slash\!\!\!\! H}
+\def\pint{-\hskip-0.41cm \int}
+\def\i2{\frac{i}{2}}
+\def\tv{{\tilde v}}
+\def\tu{{\tilde u}}
+\def\tQ{{\tilde Q}}
+\def\bg{{\bar g}}
+\def\bphi{{\bar \phi}}
+\def\bPhi{{\bar \Phi}}
+\def\tQ{{\tilde Q}}
+\def\bQ{{\bar Q}}
+\def\bR{{\bar R}}
+\def\tR{{\tilde R}}
+\def\bPhi{{\bar \Phi}}
+\def\tPhi{{\tilde \Phi}}
+\def\hPhi{{\hat \Phi}}
+\def\bq{{\bar q}}
+
+\def\cF{{\cal F}}
+\def\cC{{\cal C}}
+\def\cR{{\cal R}}
+\def\cO{{\cal O}}
+\def\cK{{\cal K}}
+\def\cN{{\cal N}}
+\def\cS{{\cal S}}
+\def\cH{{\cal H}}
+\def\cP{{\cal P}}
+\def\cY{{\cal Y}}
+\def\cS{{\mathbf S}}
+\def\2F1{\,_2{\rm F}_1}
+\def\sumint{\sum\hspace{-1.4em}\int}
+
+\def\blue{\color{blue}}
+\def\black{\color{black}}
+\newcommand{\Blue}[1]{{\color{blue}#1\color{black}}}
+\newcommand{\Red}[1]{{\color{red}#1\color{black}}}
+
+
+\newcommand{\rrangle}{\rangle \hspace{-.15em} \rangle}
+\newcommand{\llangle}{\langle\hspace{-.15em}\langle}
+
+
+
+\def\ds{\displaystyle}
+
+\newcommand{\ft}[2]{{\textstyle\frac{#1}{#2}}}
+
+
+ \def\nref#1{{(\ref{#1})}}
+
+
+
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{color}
+\usepackage{graphicx}
+\usepackage{dcolumn}
+\usepackage{bm}
+\usepackage{hyperref}
+
+
+
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\beqq}{\begin{equation*}}
+\newcommand{\eeqq}{\end{equation*}}
+\newcommand\beqa{\begin{eqnarray}}
+\newcommand\eeqa{\end{eqnarray}}
+\newcommand\beqaa{\begin{eqnarray*}}
+\newcommand\eeqaa{\end{eqnarray*}}
+\newcommand\bea{\begin{array}}
+\newcommand\eea{\end{array}}
+
+
+
+
+
+\begin{document}
+
+\title{Hexagonal Wilson Loops in Planar $\mathcal{N}=4$ SYM Theory at Finite Coupling}
+
+
+\author{Benjamin Basso$^{\displaystyle\hexagon}$, Amit Sever$^{{\displaystyle\Box}}$ and Pedro Vieira$^{\displaystyle\pentagon}$}
+
+\affiliation{
+\vspace{5mm}
+$^{\displaystyle\hexagon}$Laboratoire de Physique Th\'eorique, \'Ecole Normale Sup\'erieure, Paris 75005, France\\
+$^{\displaystyle\Box}$School of Physics and Astronomy, Tel Aviv University, Ramat Aviv 69978, Israel\\
+$^{\displaystyle\pentagon}$Perimeter Institute for Theoretical Physics,
+Waterloo, Ontario N2L 2Y5, Canada
+}
+
+\begin{abstract}
+\vspace{1mm}
+We report on the complete OPE series for the 6-gluon MHV and NMHV amplitudes in planar $\mathcal{N}=4$ SYM theory. Namely, we provide a finite coupling prediction for all the terms in the expansion of these amplitudes around the collinear limit. These furnish a non-perturbative representation of the full amplitudes.
+
+\end{abstract}
+
+\maketitle
+
+In~\cite{short}, building on \cite{OPEpaper}, the so-called POPE (Pentagon Operator Product Expansion) program was put forward. Its goal is to put to full use the integrability of the chromodynamic flux tube of planar $\mathcal{N}=4$ SYM theory to study scattering amplitudes and polygonal Wilson loops at any value of the {'t Hooft} coupling {$g = \sqrt{\lambda}/4\pi$}. 
+
+Since then, through a series of works \cite{data,2pt,Andrei1,O6paper,gluons,Andrei2,Andrei3,shortSuper,Andrei4,heptagonPaper}, a simple physical and mathematical structure underpinning these objects has emerged. In this short letter, we collect all known information about hexagonal loops -- i.e. 6-gluon scattering amplitudes -- and present their complete non-perturbative expression as a POPE expansion. 
+
+Within the POPE formalism, the {renormalized hexagonal} Wilson loops \cite{OPEpaper,short} are given by an infinite sum 
+\beq
+\centering\def\svgwidth{7cm}\input{eq1.pdf_tex}\la{sum} 
+\eeq
+{over all possible $n$-particle states of the colour flux tube, integrated over their $n$-dimensional phase space,} and with $S_{n}$ a symmetry factor for identical particles; it is equal to $n_{1}!n_{2}!\ldots n_{k}!$ with $n=n_{1}+\ldots n_{k}$ and $n_{j}$ the number of identical particles of a given kind. {The POPE integrand in~(\ref{sum}) stands for the probability that the corresponding state gets successively produced and annihilated on, respectively, the bottom and top pentagons inside the hexagon. It} can be conveniently decomposed as a product of {three} simpler building blocks as
+\beq\la{integrand}
+\Pi =  \Pi_\text{dyn} \times\Pi_{\textrm{FF}}\times \Pi_{\textrm{mat}}\, .
+\eeq
+{The product of the first two terms was spelled out explicitly in~\cite{heptagonPaper}. The last factor, the so-called matrix part, deals with the $SU(4)$ R-symmetry degrees of freedom of the excitations,} and was partially unveiled in~\cite{O6paper} for scalar excitations in the hexagon MHV Wilson loop. Below we quote this last missing factor for any state on any hexagon.  The derivation of this matrix part factor and its generalization to any polygon will be given in~\cite{Frank}. 
+
+The \textit{dynamical part} neatly factorizes as
+\beq
+\Pi_\text{dyn}=\prod\limits_i\mu(u_i)\,e^{-E(u_i)\tau+ip(u_i)\sigma+im_i\phi} \,{\prod_{i<j}\frac{1}{|P(u_{i}|u_{j})|^2}}\, , \nn
+\eeq
+where $\tau$, $\sigma$ and $\phi$ are the thee independent conformal cross ratios we denote in the OPE as time, space and angle, see \cite{short}. The hexagon geometry enters only in these exponentials. Most importantly, we have the pentagon transition link $P(u_{i}|u_{j})$ between excitation $i$ and excitation $j$ and their corresponding flux tube measures $\mu(u_i)$.
+
+Next we have the {\textit{form factor part}} given once more by a simple factorized product 
+\beq\la{ffpart}
+\Pi_{\textrm{FF}} =g^{\frac{r_b(r_b-4)}{8}+\frac{r_t(r_t-4)}{8}}\times\prod_{i} h(u_i)^{r_t-r_b}\, ,\nn
+\eeq
+where $r_b$ ($r_t$) {$=0, 1, \ldots, 4$} is the R-charge carried by the bottom (top) pentagon \cite{shortSuper,heptagonPaper}. {For NMHV hexagons we have $r_t=4-r_b$, while for MHV and N$^2$MHV amplitudes we have $r_b=r_t=0$ and $r_b=r_t=4$, respectively. Therefore this factor is only needed to describe (any of the five independent) NMHV hexagons.}
+
+Note that $P$, $\mu$, $h$ and the propagation charges implicitly depend on the flavour of the excitation; e.g.~if excitation $i$ is a fermion $\psi$ and excitation $j$ a scalar $\phi$, then in the notation of~\cite{shortSuper} we have $P(u_{i}|u_{j}) = P_{\psi\phi}(u_{i}|u_{j})$, $\mu(u_i)=\mu_\psi(u_i)$, $h(u_i)=h_\psi(u_i)$, $E(u_i)=E_\psi(u_i)$ etc. All form factors, transitions and measures are summarized in~\cite{heptagonPaper} while the dispersion relations can be found in~\cite{2pt}. For scalar and gluon excitations the contour of the integration in (\ref{sum}) is over the real axis. For fermions it is slightly more involved. As described in \cite{data}, for these excitations it is often convenient to divide the integration contour into so-called large and small fermion contours. 
+
+Finally we have the \textit{matrix part} which encodes the $SU(4)$ R-symmetry structure of the theory. It comes about from the contraction of R-charge indices between the bottom and top pentagons. The matrix part is a coupling independent rational function of (differences of) the rapidities $\{u_i\}$. For generic number of excitations it does not exhibit any obvious factorization, in contrast with the two contributions described thus far. As an example, consider a three-scalar contribution in an NMHV hexagon with two units of R-charge at the bottom and similarly at the top. For such state the matrix part is given by 
+\beq
+\!\!\! \Pi_\text{mat}=\frac{ \big(7+\sum\limits_{i} s_i^2-\sum\limits_{i<j}s_i s_j\big) \big(12+\sum\limits_{i}s_i^2-\sum\limits_{i<j}s_i s_j\big) }{\frac{1}{6i}\prod\limits_{i<j}\left(\left(s_i-s_j\right){}^2+1\right)
+   \left(\left(s_i-s_j\right){}^2+4\right) } \la{example3phi}
+\eeq
+where $\{s_{1},s_2,s_3\}$ are the rapidities of the three scalars. The matrix part for states with more scalars or fermions typically lead to gigantic rational functions.
+Nonetheless, viewed from an appropriate angle, a neat factorization is actually there \textit{even} for the matrix part!   
+
+Indeed, it so happens that this matrix part itself admits an integral representation over auxiliary rapidities with a very simple and totally factorized integrand. To describe it one must split the rapidities $\{u_j\}$ into those carried by the scalars, fermions and antifermions, which we denote as $\{s_i\}, \{v_i\}$ and $\{\bar v_i\}$, respectively.
+The remaining rapidities  -- those of the gluons -- do not enter the matrix part since gluons do not carry R-charge. Then
+\beqa
+&&\!\!\!\!\Pi_\text{mat}={1\over K_1!K_2!K_3!}\int\prod\limits_{i=1}^{K_1}{dw_i^{1}\over2\pi}\int\prod\limits_{i=1}^{K_2}{dw_i^{2}\over2\pi}\int\prod\limits_{i=1}^{K_3}{dw_i^{3}\over2\pi} \nn\\
+&&\!\!\!\!\quad\times{g({\bf w}^1)g({\bf w}^2)g({\bf w}^3)\over f({\bf w}^1,{\bf w}^2)f({\bf w}^2,{\bf w}^3)f({\bf w}^1,{\bf v})f({\bf w}^2,{\bf s})f({\bf w}^3,{\bf\bar v})}\la{matrixpart} \nn \,,
+\eeqa
+where all integrals are over the real axis and where we use the short-hand notation 
+\beq
+g({\bf w})=\prod\limits_{i<j}g(w_i-w_j)\ ,\quad f({\bf w},{\bf v})=\prod\limits_{i,j}f(w_i-v_j) \nn \,,
+\eeq
+with $f(x)=x^2+1/4$ {and} $g(x)=x^2(x^2+1)$ to describe the fully factorized matrix part integrand, also depicted in figure \ref{auxiliaryroots}.  The numbers of auxiliary roots 
+$K_{1,2,3}$ are given by the solution to 
+\begin{figure}[t]
+\centering
+\def\svgwidth{7cm}
+\minput{auxiliaryroots2.pdf_tex}
+\caption{The pattern of auxiliary rapidities entering the matrix part has a simple group theoretical interpretation. The three sets of rapidities $w^{1,2,3}$ can be identified with the three nodes of the $SU(4)$ Dynkin diagram. The occupation numbers $K_{1,2,3}$ are fixed such that the overall state with $N_\phi$ scalars, $N_\psi$ fermions and $N_{\bar\psi}$ anti-fermions belongs to the $SU(4)$ representation $\{{\bf 1},{\bf\bar 4},{\bf 6},{\bf4},{\bf 1}\}$ for $r_b=\{0,1,2,3,4\}$ respectively. The cartoon depicted here is related to (\ref{matrixpart}) by identifying the solid lines with $f$'s and the dashed lines with $g$'s. }\label{auxiliaryroots}
+\end{figure}
+\beqa
+&&N_\psi - 2 K_1 + {\color{white}2}K_2{ \color{white} -2K_3}\,\,\,= \delta_{r_b,3} \,, \nn \\
+&&N_{\phi} \,+ {\color{white}2}K_1- 2 K_2 + {\color{white}2}K_3 = \delta_{r_b,2}\,, \nn \\
+&&N_{\bar\psi} {\color{white}-2K_3\,}\,\,+{\color{white}2}K_2-\, 2 K_3 = \delta_{r_b,1}\,.  \nn
+\eeqa
+All integrals in the matrix part representation can be straightforwardly performed by residues. For an NMHV hexagon with~$r_b=2$, $N_{\phi}=3$ and $N_{\psi} = N_{\bar \psi}=0$, for instance, we readily reproduce (\ref{example3phi}) in this way.
+
+This is it. All these ingredients can now be straightforwardly plugged in (\ref{sum}) to yield a fully non-perturbative representation of any six-point scattering amplitudes in planar $\mathcal{N}=4$ SYM theory at any value of the coupling. 
+
+As usual with bootstrap based approaches, our result lies somewhere between a physics conjecture and a mathematical theorem. Any efforts to rigorously establish (\ref{sum}) or to yield further evidence for it would be {most valuable.} 
+
+In the meantime, it is a fascinating problem to investigate the POPE sum in detail and look for physically interesting regimes where it simplifies. 
+
+One such limit is weak coupling. At weak coupling almost all integrals can be trivially done. More precisely, all fermion integrals over the so-called small fermion domain can be performed straightforwardly leaving one with the integration over the rapidities of the others excitations -- be them large fermions, scalars or gluons. The number of such integrations grows very slowly in perturbation theory. For MHV say, at~$l$ loops, we have at most~$\sqrt{2l}$ non-trivial integrations to perform! This is extremely economical as compared to any perturbative expansion and is one of the reasons why the POPE approach is so convenient as a boundary data provider for the so-called hexagon bootstrap program \cite{LanceEtAl1,LanceEtAl2,LanceEtAl3,LanceEtAl4,LanceEtAl5}. {Reproducing the full kinematical dependence of the $l$-loop amplitude, away from the collinear regime, still requires summing over infinite families of flux tube excitations (arising mostly from integrating out any number of small fermions as discussed above). This calls for the development of efficient methods for both performing the OPE integrals and re-summing them, as tackled recently in \cite{georgiosjames,georgios} for the so called gluonic double scaling limit \cite{gluons}.} 
+
+Another very interesting regime is strong coupling. Equipped with the POPE representation (\ref{sum}) one might want to derive the full strong coupling classical result~\cite{AM,bubble,Ysystem}, and address the question of computing sub-leading quantum corrections, {following analyses of~\cite{strongC1,strongC2,O6paper,strongC3,strongC4} for amplitudes and similar problems.}
+
+It is an equally fascinating problem to try to access other physically relevant kinematical regimes starting from the OPE sum. {One such regime is the Regge limit \cite{regge1,Simon,regge2,regge3} tackled from the POPE lens in \cite{BFKL,Yasuyuki,BLP}.}
+{It is also very interesting to establish a relation to the Q-bar approach \cite{Qbar1,Qbar2} as initiated in \cite{Andrei5}.}
+
+Finally, we look forward to Monte Carlo simulating the flux tube gas (\ref{sum}) on a computer and plot a six gluon amplitude all the way from weak to strong coupling~\cite{MattEtAl}.
+
+Rare are the examples of CFT correlators for which the complete OPE series was found. {Excitingly, thanks to integrablity, this turned out to be possible here.}
+
+\section*{Acknowledgements} 
+We are obliged to J.~Caetano, L.~Cordova, F.~Coronado, V.~Kazakov and M.~von Hippel for illuminating discussions and specially to L.~Dixon for invaluable discussions and data exchanges over the past years.
+Research at the Perimeter Institute is supported in part by the Government of Canada through NSERC and by the Province of Ontario through MRI. A.S. has been supported by the I-CORE Program of the Planning and Budgeting Committee, The Israel Science Foundation (grant No. 1937/12) and the EU-FP7 Marie Curie, CIG fellowship. 
+
+\begin{thebibliography}{99}
+
+\vspace*{-9mm}
+
+\bibitem{short}
+B.~Basso, A.~Sever and P.~Vieira,
+  %``Spacetime and Flux Tube S-Matrices at Finite Coupling for N=4 Supersymmetric Yang-Mills Theory,''
+  Phys.\ Rev.\ Lett.\  {\bf 111} (2013) 9,  091602.
+%  [arXiv:1303.1396 [hep-th]].
+
+\bibitem{OPEpaper}
+  L.~F.~Alday, D.~Gaiotto, J.~Maldacena, A.~Sever and P.~Vieira,
+  %``An Operator Product Expansion for Polygonal null Wilson Loops,''
+  JHEP {\bf 1104} (2011) 088.
+%  [arXiv:1006.2788].
+  %%CITATION = ARXIV:1006.2788;%%
+
+%\bibitem{AmplitudeWilson}
+% G.~P.~Korchemsky, J.~M.~Drummond, E.~Sokatchev,
+% % ``Conformal properties of four-gluon planar amplitudes and Wilson loops,''
+%  Nucl.\ Phys.\  {\bf B795}, (2008) 385-408
+%%  [arXiv:0707.0243]
+%$\bullet$  A.~Brandhuber, P.~Heslop, G.~Travaglini,
+%%  ``MHV amplitudes in N=4 super Yang-Mills and Wilson loops,''
+%  Nucl.\ Phys.\  {\bf B794}, (2008) 231-243
+%  %[arXiv:0707.1153]
+%  $\bullet$  Z.~Bern, L.~J.~Dixon, D.~A.~Kosower, R.~Roiban, M.~Spradlin, C.~Vergu and A.~Volovich,
+%%  ``The Two-Loop Six-Gluon MHV Amplitude in Maximally Supersymmetric Yang-Mills Theory,''
+%  Phys.\ Rev.\  D {\bf 78}, (2008) 045007
+%  %[arXiv:0803.1465]
+%$\bullet$  J.~M.~Drummond, J.~Henn, G.~P.~Korchemsky and E.~Sokatchev,
+%%  ``Hexagon Wilson loop = six-gluon MHV amplitude,''
+%  Nucl.\ Phys.\  B {\bf 815} (2009) 142
+%  %[arXiv:0803.1466]
+%$\bullet$  N.~Berkovits, J.~Maldacena,
+%%  ``Fermionic T-Duality, Dual Superconformal Symmetry, and the Amplitude/Wilson Loop Connection,''
+%  JHEP {\bf 0809}, (2008) 062 
+%  %[arXiv:0807.3196].
+  
+\bibitem{data}
+  B.~Basso, A.~Sever and P.~Vieira,
+  %``Space-time S-matrix and Flux tube S-matrix II. Extracting and Matching Data,''
+  JHEP {\bf 1401} (2014) 008.
+%  [arXiv:1306.2058 [hep-th]].
+  %%CITATION = ARXIV:1306.2058;%%
+  
+  \bibitem{Andrei1} 
+  A.~V.~Belitsky, S.~E.~Derkachov and A.~N.~Manashov,
+  %``Quantum mechanics of null polygonal Wilson loops,''
+  Nucl.\ Phys.\ B {\bf 882}, 303 (2014).
+%  [arXiv:1401.7307 [hep-th]].
+  %%CITATION = ARXIV:1401.7307;%%
+  
+ \bibitem{2pt}
+ B.~Basso, A.~Sever and P.~Vieira,
+ %``Space-time S-matrix and Flux-tube S-matrix III. The two-particle contributions,''
+ JHEP {\bf 1408}, 085 (2014).
+%[arXiv:1402.3307 [hep-th]].
+  %%CITATION = ARXIV:1402.3307;%%
+
+\bibitem{O6paper}
+  B.~Basso, A.~Sever and P.~Vieira,
+  %``Collinear Limit of Scattering Amplitudes at Strong Coupling,''
+  Phys.\ Rev.\ Lett.\  {\bf 113} (2014) 26,  261604.
+  %[arXiv:1405.6350 [hep-th]].
+  %%CITATION = ARXIV:1405.6350;%%
+  
+  \bibitem{gluons}
+  B.~Basso, A.~Sever and P.~Vieira,
+  %``Space-time S-matrix and Flux-tube S-matrix IV. Gluons and Fusion,''
+  JHEP {\bf 1409} (2014) 149.
+  %[arXiv:1407.1736 [hep-th]].
+  %%CITATION = ARXIV:1407.1736;%%
+  
+  \bibitem{Andrei2}
+  A.~V.~Belitsky,
+  %``Nonsinglet pentagons and NMHV amplitudes,''
+  Nucl.\ Phys.\ B {\bf 896} (2015) 493.
+  %[arXiv:1407.2853 [hep-th]].
+  %%CITATION = ARXIV:1407.2853;%%
+  
+  \bibitem{Andrei3}
+  A.~V.~Belitsky,
+  % ``Fermionic pentagons and NMHV hexagon,''
+  Nucl.\ Phys.\ B {\bf 894} (2015) 108.
+  %[arXiv:1410.2534 [hep-th]].
+  
+  \bibitem{shortSuper}
+  B.~Basso, J.~Caetano, L.~Cordova, A.~Sever and P.~Vieira,
+  %``OPE for all Helicity Amplitudes,''
+  JHEP {\bf 1508}, 018 (2015).
+  %[arXiv:1412.1132 [hep-th]].
+  %%CITATION = ARXIV:1412.1132;%%
+  
+  \bibitem{Andrei4} 
+  A.~V.~Belitsky,
+  %``On factorization of multiparticle pentagons,''
+  Nucl.\ Phys.\ B {\bf 897}, 346 (2015).
+  %[arXiv:1501.06860 [hep-th]].
+  %%CITATION = ARXIV:1501.06860;%%
+  
+  \bibitem{heptagonPaper}
+  B.~Basso, J.~Caetano, L.~Cordova, A.~Sever and P.~Vieira, 
+  ``OPE for all Helicity Amplitudes II. Form Factors and Data analysis.''
+  
+  \bibitem{Frank}
+  B.~Basso, F.~Coronado, A.~Sever and P.~Vieira, 
+to appear.
+
+\bibitem{LanceEtAl1}
+L.~J.~Dixon, J.~M.~Drummond and J.~M.~Henn,
+%``Bootstrapping the three-loop hexagon,''
+JHEP {\bf 1111} (2011) 023.
+%[arXiv:1108.4461]. 
+\bibitem{LanceEtAl2}
+L.~J.~Dixon, J.~M.~Drummond, M.~von Hippel and J.~Pennington,
+% ``Hexagon functions and the three-loop remainder function,''
+JHEP {\bf 1312}, 049 (2013).
+% arXiv:1308.2276 [hep-th].
+\bibitem{LanceEtAl3}
+L.~J.~Dixon, J.~M.~Drummond, C.~Duhr and J.~Pennington,
+%``The four-loop remainder function and multi-Regge behavior at NNLLA in planar N = 4 super-Yang-Mills theory,''
+JHEP {\bf 1406}, 116 (2014).
+%[arXiv:1402.3300 [hep-th]]. 
+\bibitem{LanceEtAl4}
+L.~J.~Dixon, J.~M.~Drummond, C.~Duhr, M.~von Hippel and J.~Pennington,
+%``Bootstrapping six-gluon scattering in planar N=4 super-Yang-Mills theory,''
+PoS LL {\bf 2014} (2014) 077.
+%[arXiv:1407.4724 [hep-th]].
+\bibitem{LanceEtAl5}
+L.~J.~Dixon and M.~von Hippel,
+%``Bootstrapping an NMHV amplitude through three loops,''
+JHEP {\bf 1410} (2014) 65.
+%[arXiv:1408.1505 [hep-th]]. 
+  
+  
+\bibitem{georgiosjames}
+J.~M.~Drummond and G.~Papathanasiou,
+%``Hexagon OPE Resummation and Multi-Regge Kinematics,''
+arXiv:1507.08982 [hep-th].
+  
+\bibitem{georgios}
+G.~Papathanasiou,
+%``Hexagon Wilson Loop OPE and Harmonic Polylogarithms,''
+JHEP {\bf 1311} (2013) 150.
+%[arXiv:1310.5735 [hep-th]].
+%%CITATION = ARXIV:1310.5735;%%
+   
+   \bibitem{AM}
+    L.~F.~Alday and J.~M.~Maldacena,
+    %``Gluon scattering amplitudes at strong coupling,''
+    JHEP {\bf 0706} (2007) 064.
+    %[arXiv:0705.0303 [hep-th]].
+    
+    \bibitem{bubble}
+ L.~F.~Alday, D.~Gaiotto and J.~Maldacena,
+ %``Thermodynamic Bubble Ansatz,''
+ JHEP {\bf 1109} (2011) 032.
+ %[arXiv:0911.4708 [hep-th]].
+    
+    \bibitem{Ysystem}
+ L.~F.~Alday, J.~Maldacena, A.~Sever and P.~Vieira,
+ %``Y-system for Scattering Amplitudes,''
+ J.\ Phys.\ A {\bf 43} (2010) 485401.
+ %[arXiv:1002.2459 [hep-th]].
+    
+  \bibitem{strongC1}
+  J.~E.~Bourgine,
+  %``Notes on Mayer Expansions and Matrix Models,''
+  Nucl.\ Phys.\ B {\bf 880} (2014) 476.
+  %[arXiv:1310.3566 [hep-th]].
+  %%CITATION = ARXIV:1310.3566;%%
+  \bibitem{strongC2} 
+  C.~Meneghelli and G.~Yang,
+  %``Mayer-Cluster Expansion of Instanton Partition Functions and Thermodynamic Bethe Ansatz,''
+  JHEP {\bf 1405} (2014) 112.
+  %[arXiv:1312.4537 [hep-th]].
+  %%CITATION = ARXIV:1312.4537;%%
+  \bibitem{strongC3}
+   D.~Fioravanti, S.~Piscaglia and M.~Rossi,
+  %``Asymptotic Bethe Ansatz on the GKP vacuum as a defect spin chain: scattering, particles and minimal area Wilson loops,''
+  Nucl.\ Phys.\ B {\bf 898} (2015) 301.
+  %[arXiv:1503.08795 [hep-th]].
+  %%CITATION = ARXIV:1503.08795;%%
+\bibitem{strongC4} 
+  J.~E.~Bourgine and D.~Fioravanti,
+  %``Finite $\epsilon_2$-corrections to the $\mathcal{N}=2$ SYM prepotential,''
+  arXiv:1506.01340 [hep-th].
+  %%CITATION = ARXIV:1506.01340;%%
+
+\bibitem{regge1}
+  J.~Bartels, L.~N.~Lipatov and A.~Sabio Vera,
+  %``N=4 supersymmetric Yang Mills scattering amplitudes at high energies: The Regge cut contribution,''
+  Eur.\ Phys.\ J.\ C {\bf 65} (2010) 587.
+  %{arXiv:0807.0894 [hep-th]}.
+  %%CITATION = ARXIV:0807.0894;%%
+
+\bibitem{Simon} 
+  S.~Caron-Huot,
+  %``When does the gluon reggeize?,''
+  JHEP {\bf 1505}, 093 (2015).
+  %[arXiv:1309.6521 [hep-th]].
+  %%CITATION = ARXIV:1309.6521;%%
+
+\bibitem{regge2}
+J.~Bartels, J.~Kotanski and V.~Schomerus,
+% ``Excited Hexagon Wilson Loops for Strongly Coupled N=4 SYM,''
+ JHEP {\bf 1101} (2011) 096.
+ %[arXiv:1009.3938 [hep-th]].
+\bibitem{regge3}
+ J.~Bartels, J.~Kotanski, V.~Schomerus and M.~Sprenger,
+% ``The Excited Hexagon Reloaded,''
+ arXiv:1311.1512 [hep-th].
+
+\bibitem{BFKL}
+  B.~Basso, S.~Caron-Huot and A.~Sever,
+  %``Adjoint BFKL at finite coupling: a short-cut from the collinear limit,''
+  JHEP {\bf 1501} (2015) 027.
+  %[arXiv:1407.3766 [hep-th]].
+
+\bibitem{Yasuyuki} 
+  Y.~Hatsuda,
+  %``Wilson loop OPE, analytic continuation and multi-Regge limit,''
+  JHEP {\bf 1410}, 38 (2014).
+  %[arXiv:1404.6506 [hep-th]].
+  %%CITATION = ARXIV:1404.6506;%%
+
+\bibitem{BLP}
+ J.~Bartels, L.~N.~Lipatov and A.~Prygarin,
+% ``Collinear and Regge behavior of $2 \to 4$ MHV amplitude in N = 4 super Yang-Mills theory,''
+ arXiv:1104.4709 [hep-th].
+ %%CITATION = ARXIV:1104.4709;%%
+
+  \bibitem{Qbar1}
+  M.~Bullimore and D.~Skinner,
+  %``Descent Equations for Superamplitudes,''
+  arXiv:1112.1056 [hep-th].
+  %%CITATION = ARXIV:1112.1056;%%
+  
+  \bibitem{Qbar2}
+  S.~Caron-Huot and S.~He,
+  %``Jumpstarting the All-Loop S-Matrix of Planar N=4 Super Yang-Mills,''
+  JHEP {\bf 1207} (2012) 174.
+  %[arXiv:1112.1060 [hep-th]].
+  %%CITATION = ARXIV:1112.1060;%%
+  
+  \bibitem{Andrei5}
+  A.~V.~Belitsky,
+  %``Descent equation for superloop and cyclicity of OPE,''
+  arXiv:1506.02598 [hep-th].
+  
+  \bibitem{MattEtAl}
+  B.~Basso, A.~Sever and P.~Vieira, M.~Von~Hippel,
+In progress
+
+
+\end{thebibliography}
+
+\end{document}
