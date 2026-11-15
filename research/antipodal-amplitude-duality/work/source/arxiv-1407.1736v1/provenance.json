@@ -1,0 +1,10 @@
+{
+  "source": "https://arxiv.org/src/1407.1736v1",
+  "retrieved": "2026-11-15",
+  "scope": "Bound-state measure, pentagon, and one-loop energy from Appendix A.3; factorized creation formula",
+  "sha256": "55cb418d1bd418f817a7e199375a3b40b0c4755a92530519c9c205e2ba0024a3",
+  "extracted": {
+    "GluonPaper.tex": "7bfcea17c8d85f344d824cf5d1104259204a74222a64b6e2217f4111c8b5a4d1",
+    "expansions.txt": "705360dffc116b02768a4df168fbea5201f7098aac6b616b0f0fec9535e2afcf"
+  }
+}

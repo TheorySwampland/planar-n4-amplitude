@@ -1,0 +1,21 @@
+{
+  "arxiv": "1606.00423v1",
+  "source_url": "https://arxiv.org/src/1606.00423v1",
+  "retrieved_utc": "2026-11-15T22:39:44.261777+00:00",
+  "extraction_scope": [
+    "resumhex_final.tex"
+  ],
+  "purpose": "Twist-four Born small-fermion state, dispersion, and rational residue analysis",
+  "file": [
+    {
+      "name": "source.tar",
+      "bytes": 913971,
+      "sha256": "46b3119af2887ff8f691dacd7608c5098e83cff6847f05888df7173dd75b3a49"
+    },
+    {
+      "name": "resumhex_final.tex",
+      "bytes": 83479,
+      "sha256": "b27c954d895d8147c957106d2fa2e827e2f5f653ca85a20cfd0d5baea328bd9f"
+    }
+  ]
+}

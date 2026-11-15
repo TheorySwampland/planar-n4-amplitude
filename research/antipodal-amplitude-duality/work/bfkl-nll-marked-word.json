@@ -1,0 +1,31 @@
+{
+  "status": "Exact free-algebra identity; no finite-loop fit",
+  "source": "https://arxiv.org/html/1512.04963v1#S3.SS3",
+  "marked_harmonic_formula": "J_p = (Q+X) X^(p-1) (Q-X) / 2, p>=2",
+  "rational_eigenvalue_piece": {
+    "QXXX": "-1/8",
+    "XQXX": "1/8",
+    "XXQX": "-1/8",
+    "XXXQ": "1/8"
+  },
+  "marked_h2": {
+    "QXQ": "1/2",
+    "QXX": "-1/2",
+    "XXQ": "1/2",
+    "XXX": "-1/2"
+  },
+  "marked_h3": {
+    "QXXQ": "1/2",
+    "QXXX": "-1/2",
+    "XXXQ": "1/2",
+    "XXXX": "-1/2"
+  },
+  "eigenvalue_insertion": {
+    "QXQX": "1/8",
+    "QXXQ": "-1/4",
+    "XQXQ": "1/8"
+  },
+  "pure_X_specialization": {},
+  "nll_generator": "P(t)=-Q''/2-3[X,[X,Q]]/8+t*(XQXQ+QXQX-2QXXQ)/8",
+  "scope": "Highest iterated length of the standard BFKL NLL insertion; positive-weight periods projected out"
+}

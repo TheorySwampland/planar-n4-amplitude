@@ -1,0 +1,136 @@
+{
+  "scope": "Independent two- and three-loop highest-length first-power NLL anchors",
+  "input_sha256": {
+    "physical-collinear-symbol-jet.json": "efa9bbf02e81383adebf8279641e79f064fa96ff6711084c18f4d3b319cb55b1",
+    "three-loop-target.json": "60e91781255db34adb1dcda6ab67e58b705b8f68913b83d179cf427d204feed2"
+  },
+  "source": "arXiv:2012.12286v2, anc/cEandRsymbols.txt",
+  "alphabet": [
+    "u",
+    "1-u"
+  ],
+  "jet_method": "Regular last-entry derivative; u(1-u) prefactor; trailing log(v) extraction",
+  "prediction": "u(1-u) S_(k+3)[v log(v)^k] F3^(k+2)=2^k [t^k] C(P)",
+  "two_loop": {
+    "ordinary_log_power": 0,
+    "word_count": 2,
+    "scaled_symbol": [
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        "-8"
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        "-8"
+      ]
+    ],
+    "match": true
+  },
+  "three_loop": {
+    "ordinary_log_power": 1,
+    "full_scaled_jet_word_count": 130,
+    "word_count": 10,
+    "scaled_symbol": [
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        "-24"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        "-8"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        "-20"
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "-20"
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        "-24"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        "-24"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        "-20"
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        "-20"
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        "-8"
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        "-24"
+      ]
+    ],
+    "match": true
+  },
+  "qualification": "The analytic BFKL generator uses no FF coefficient in its recurrence. These anchors do not prove physical NLL FF sewing."
+}

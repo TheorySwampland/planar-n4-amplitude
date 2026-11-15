@@ -1,0 +1,10 @@
+{
+  "source_url": "https://arxiv.org/src/2009.11297v2",
+  "retrieved_date": "2026-11-15",
+  "purpose": "Primary source for first-power form-factor NLL insertion",
+  "sha256": {
+    "bib.bib": "9421beb7cccbbd1546e8c6d0b205953c0b54c338e6e4103aded36098cf54efbd",
+    "main.tex": "f5dd0f2d965fe6ad003df3631450b9e68f35fa3258702400a8668bb1a7d18b02",
+    "source.tar": "e02448dd1ac0749f11a67ecf8d5405f94fff2b42d5a43f7040715347fc8bb50a"
+  }
+}

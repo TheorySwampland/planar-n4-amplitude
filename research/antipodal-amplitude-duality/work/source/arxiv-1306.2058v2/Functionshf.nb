@@ -1,0 +1,5088 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 9.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       157,          7]
+NotebookDataLength[    186560,       5079]
+NotebookOptionsPosition[    185976,       5057]
+NotebookOutlinePosition[    186332,       5073]
+CellTagsIndexPosition[    186289,       5070]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[TextData[{
+ "For ",
+ Cell[BoxData[
+  FormBox[
+   SubscriptBox["h", "2"], TraditionalForm]],
+  FormatType->"TraditionalForm"],
+ " and ",
+ Cell[BoxData[
+  FormBox[
+   SubscriptBox[
+    OverscriptBox["h", "_"], "2"], TraditionalForm]],
+  FormatType->"TraditionalForm"],
+ " we find"
+}], "Text",
+ CellChangeTimes->{{3.575327212364272*^9, 3.5753272230507193`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"h2", "=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", "8"}], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1"}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"]}], "+", 
+    RowBox[{
+     FractionBox["8", "3"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "3"]}], "-", 
+    RowBox[{"8", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2"}], 
+    "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", "\[Sigma]2"}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", "\[Sigma]2"}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", "\[Sigma]2"}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "+", 
+    RowBox[{
+     FractionBox["8", "3"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "3"]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"6", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ",
+      "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "3"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "3"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "3"]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"6", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ",
+      "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "3"]}], "+", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "3"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "3"]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "6"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"8", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"8", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ",
+      "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"8", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"3", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"3", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"3", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"3", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["5", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["5", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "3"]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "3"]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "3"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]2"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox[
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"-", "2"}], " ", "\[Sigma]1"}]], 
+         RowBox[{"1", "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"3", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}]}]}], 
+  ";"}]], "Code", "Input",
+ CellChangeTimes->{{3.575308293682992*^9, 3.575308319839336*^9}, {
+   3.575308812156515*^9, 3.575308812344138*^9}, 3.575308855671755*^9, {
+   3.578262136784432*^9, 3.5782621374130297`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"h2bar", "=", 
+   RowBox[{
+    RowBox[{
+     FractionBox["1", "3"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Pi]", "2"]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", "\[Sigma]1"}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]1", "2"]}], "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", "\[Sigma]2"}], 
+    "+", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox["\[Sigma]2", "2"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", "\[Sigma]1", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "-", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", "\[Sigma]2", " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "-", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]]}], "]"}], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{
+         RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+         RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "-", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     SuperscriptBox[
+      RowBox[{"Log", "[", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+          RowBox[{"2", " ", "\[Sigma]2"}]}]]}], "]"}], "2"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"Log", "[", 
+      RowBox[{"1", "+", 
+       FractionBox["1", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{
+           RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+           RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]1"}]]}]}], "]"}]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "\[Sigma]2"}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "-", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "+", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{
+             RowBox[{"-", "2"}], " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{"\[Sigma]1", "-", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}], "-", 
+    RowBox[{
+     SuperscriptBox["\[ExponentialE]", 
+      RowBox[{
+       RowBox[{"-", "\[Sigma]1"}], "+", "\[Sigma]2"}]], " ", 
+     RowBox[{"PolyLog", "[", 
+      RowBox[{"2", ",", 
+       RowBox[{"-", 
+        FractionBox["1", 
+         RowBox[{
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]1"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{"2", " ", "\[Sigma]2"}]], "+", 
+          SuperscriptBox["\[ExponentialE]", 
+           RowBox[{
+            RowBox[{"2", " ", "\[Sigma]1"}], "+", 
+            RowBox[{"2", " ", "\[Sigma]2"}]}]]}]]}]}], "]"}]}]}]}], 
+  ";"}]], "Code",
+ CellChangeTimes->{{3.575308725062092*^9, 3.575308759106145*^9}, 
+   3.5753088092172527`*^9, {3.578262197124486*^9, 3.57826219754173*^9}}],
+
+Cell[TextData[{
+ "For ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SubscriptBox["f", "1"], ",", 
+    SubscriptBox["f", "2"], ",", 
+    SubscriptBox["f", "3"], ",", 
+    SubscriptBox["f", "4"]}], TraditionalForm]],
+  FormatType->"TraditionalForm"],
+ " we use the standard notation of the ",
+ StyleBox["HPL ",
+  FontWeight->"Bold"],
+ "package for Harmonic Polylogs. Also x=Exp[-2\[Sigma]]. Then"
+}], "Text",
+ CellChangeTimes->{{3.575327227442831*^9, 3.5753272773373203`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f1", "=", 
+   RowBox[{
+    RowBox[{
+     SqrtBox["x"], " ", 
+     RowBox[{"HPL", "[", 
+      RowBox[{
+       RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       FractionBox["1", 
+        SqrtBox["x"]], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"HPL", "[", 
+      RowBox[{
+       RowBox[{"{", "1", "}"}], ",", 
+       RowBox[{"-", "x"}]}], "]"}]}]}]}], ";"}]], "Code",
+ CellChangeTimes->{{3.57532760929788*^9, 3.575327609682269*^9}, {
+  3.575327821163083*^9, 3.575327822295987*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f2", "=", 
+   RowBox[{
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", 
+        FractionBox["1", 
+         SqrtBox["x"]]}], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", "4"}], " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "-", 
+       RowBox[{
+        FractionBox["1", "3"], " ", 
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}]}], ")"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       FractionBox["1", 
+        SqrtBox["x"]], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox["1", "3"]}], " ", 
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "-", 
+       RowBox[{
+        FractionBox["2", "3"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"2", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             SuperscriptBox[
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], "2"]}], ")"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"6", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"3", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+             SuperscriptBox[
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], "3"], "+", 
+             RowBox[{"3", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "3", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}]}], 
+      ")"}]}]}]}], ";"}]], "Code",
+ CellChangeTimes->{{3.5753275892765913`*^9, 3.57532760613802*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f3", "=", 
+   RowBox[{
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", 
+        FractionBox["1", 
+         SqrtBox["x"]]}], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        FractionBox["1", "180"], " ", 
+        SuperscriptBox["\[Pi]", "4"], " ", 
+        RowBox[{"(", 
+         RowBox[{"5", "+", 
+          RowBox[{"44", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        FractionBox["1", "2"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "2", "}"}], ",", 
+          RowBox[{"-", "x"}]}], "]"}]}], "+", 
+       RowBox[{
+        FractionBox["1", "12"], " ", 
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"28", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "+", 
+          SuperscriptBox[
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], "+", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"2", " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "2", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{"9", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"2", ",", "1"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}]}], ")"}]}], "-", 
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "3", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "4", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "3", "]"}]}]}], ")"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       FractionBox["1", 
+        SqrtBox["x"]], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"36", " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+       RowBox[{
+        FractionBox["40", "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+       RowBox[{"4", " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "4"]}], "+", 
+       RowBox[{
+        FractionBox["4", "5"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "5"]}], "+", 
+       RowBox[{
+        FractionBox["1", "180"], " ", 
+        SuperscriptBox["\[Pi]", "4"], " ", 
+        RowBox[{"(", 
+         RowBox[{"5", "+", 
+          RowBox[{"44", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        FractionBox["1", "6"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"12", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"3", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        FractionBox["1", "12"], " ", 
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"7", "+", 
+             RowBox[{"8", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"12", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+             RowBox[{"4", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"9", "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "2", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "3", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", 
+                   RowBox[{"2", ",", "1"}], "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}]}], ")"}]}]}], ")"}]}]}], 
+         ")"}]}], "+", 
+       RowBox[{"4", " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "1", "}"}], ",", 
+          RowBox[{"-", "x"}]}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{"18", "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "4", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+       RowBox[{"2", " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{"18", "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+          SuperscriptBox[
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], "4"], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"2", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"5", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "3", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "4", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"9", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "4", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "5", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"2", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+          RowBox[{
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "3", "]"}]}]}], ")"}]}]}]}], ";"}]], "Code",
+ CellChangeTimes->{{3.5753274639678993`*^9, 3.5753274642264853`*^9}, {
+  3.575327575563006*^9, 3.575327576092387*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f4", "=", 
+   RowBox[{
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", 
+        FractionBox["1", 
+         SqrtBox["x"]]}], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["\[Pi]", "6"], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "77"}], "-", 
+           RowBox[{"438", " ", 
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}]}], ")"}]}], 
+        "1890"], "+", 
+       RowBox[{
+        FractionBox["1", "180"], " ", 
+        SuperscriptBox["\[Pi]", "4"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "80"}], "-", 
+          RowBox[{"378", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "-", 
+          RowBox[{"21", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"]}], "-", 
+          RowBox[{"86", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+       RowBox[{
+        FractionBox["1", "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"], " ", 
+        RowBox[{"(", 
+         RowBox[{"4", "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "2", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "1"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "-", 
+       RowBox[{"2", " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "3", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+       RowBox[{"2", " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{"200", "+", 
+          RowBox[{"16", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "4", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "5", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"32", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "3"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"3", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"44", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"48", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"4", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "4", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "5", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "6", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"16", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"7", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "4"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"16", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"7", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"3", ",", "3"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"4", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"5", ",", "1"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"32", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"22", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"44", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"24", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"48", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "1", ",", "1"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "2"}], " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"]}], "-", 
+          SuperscriptBox[
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"(", 
+            RowBox[{"8", "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "3", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "3", "]"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"4", "-", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}]}], ")"}], " ", 
+        SuperscriptBox[
+         RowBox[{"Zeta", "[", "3", "]"}], "2"]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           FractionBox["1", "18"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"]}], "-", 
+             RowBox[{"12", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{"2", "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "2", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "-", 
+             RowBox[{"6", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"80", "+", 
+                RowBox[{"13", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "3", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "+", 
+                RowBox[{"15", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"12", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"12", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"4", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "3", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "4", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "+", 
+                RowBox[{"15", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", 
+                   RowBox[{"2", ",", "2"}], "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"3", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"15", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "-", 
+          RowBox[{
+           FractionBox["4", "3"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "2"}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], ")"}], " ", 
+           RowBox[{"Zeta", "[", "3", "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"8", "-", 
+          RowBox[{"16", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "5", "]"}]}]}], ")"}]}], "+", 
+    RowBox[{
+     FractionBox["1", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       FractionBox["1", 
+        SqrtBox["x"]], "+", 
+       SqrtBox["x"]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox["64", "5"]}], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "5"]}], "-", 
+       RowBox[{
+        FractionBox["8", "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "6"]}], "-", 
+       RowBox[{
+        FractionBox["8", "21"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "7"]}], "+", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["\[Pi]", "6"], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            RowBox[{"-", "438"}], " ", 
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "-", 
+           RowBox[{"77", " ", 
+            RowBox[{"(", 
+             RowBox[{"1", "+", 
+              RowBox[{"2", " ", 
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "1890"],
+        "+", 
+       RowBox[{
+        FractionBox["4", "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "4"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "37"}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        FractionBox["1", "540"], " ", 
+        SuperscriptBox["\[Pi]", "4"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "63"}], " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"189", "+", 
+             RowBox[{"226", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"113", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+             RowBox[{"32", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"546", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+             RowBox[{"182", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+             RowBox[{"6", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"139", "+", 
+                RowBox[{"21", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+             RowBox[{"3", " ", 
+              RowBox[{"(", 
+               RowBox[{"40", "+", 
+                RowBox[{"31", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"44", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "3", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"64", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}]}], 
+         ")"}]}], "-", 
+       RowBox[{
+        FractionBox["1", "9"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"4", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+          SuperscriptBox[
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], "4"], "+", 
+          RowBox[{"3", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"3", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"(", 
+            RowBox[{"4", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"3", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"2", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"2", ",", "1"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        FractionBox["8", "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "3"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "58"}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"20", " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "1", "}"}], ",", 
+           RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "20"}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "5", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "3"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"3", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+       RowBox[{
+        FractionBox["2", "15"], " ", 
+        SuperscriptBox[
+         RowBox[{"HPL", "[", 
+          RowBox[{
+           RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"30", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "4"]}], "+", 
+          RowBox[{"6", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "5"]}], "+", 
+          RowBox[{"5", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "3"], " ", 
+           RowBox[{"(", 
+            RowBox[{"19", "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"15", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"14", "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"30", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"10", "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"2", ",", "2"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"15", " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "4", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "5", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"9", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"4", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"9", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"12", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "+", 
+       RowBox[{"8", " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "1", "}"}], ",", 
+          RowBox[{"-", "x"}]}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "100"}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "3", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", "4", "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "5", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"14", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "6", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "4"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"15", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"3", ",", "3"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "-", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"4", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"5", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"20", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"5", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"20", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+       RowBox[{
+        FractionBox["2", "3"], " ", 
+        RowBox[{"HPL", "[", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"12", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "5"]}], "+", 
+          RowBox[{"2", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "6"]}], "+", 
+          RowBox[{"12", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "4"], " ", 
+           RowBox[{"(", 
+            RowBox[{"4", "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "3"], " ", 
+           RowBox[{"(", 
+            RowBox[{"37", "+", 
+             RowBox[{"12", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "3", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"12", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"6", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"58", "+", 
+             RowBox[{"19", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "3", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "4", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"24", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"5", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"24", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"6", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"100", "+", 
+             RowBox[{"28", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"3", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "3", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "4", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"3", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "5", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"38", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"10", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"2", ",", "3"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"3", ",", "2"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"4", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"48", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"10", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"10", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"48", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"3", " ", 
+           RowBox[{"(", 
+            RowBox[{"200", "+", 
+             RowBox[{"40", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"12", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "3", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"3", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "5", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"40", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "6", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"56", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"16", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"2", ",", "3"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "4"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", 
+                RowBox[{"3", ",", "2"}], "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "3"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"4", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"4", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"24", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"5", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"76", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"20", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "3"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"20", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"8", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "3", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"8", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"4", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"96", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"20", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"20", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"20", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"8", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"96", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1", ",", "1", ",", "1"}], "}"}],
+                 ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "+", 
+       RowBox[{"4", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", "17"}], " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "5", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"14", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "6", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"100", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "7", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"2", ",", "4"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "5"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"16", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"3", ",", "3"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "4"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"HPL", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"4", ",", "2"}], "}"}], ",", 
+            RowBox[{"-", "x"}]}], "]"}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"5", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"5", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"56", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"6", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "4"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "4", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"32", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"9", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"10", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"4", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"5", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "3"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "3", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"18", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "3", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "-", 
+          RowBox[{"36", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1", ",", "2"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "2", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"12", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "2", ",", "1", ",", "1"}], "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"24", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "1", ",", "2"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"24", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "1", ",", "2", ",", "1"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"24", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "1", ",", "2", ",", "1", ",", "1"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"24", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"2", ",", "2", ",", "1", ",", "1", ",", "1"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"48", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"3", ",", "1", ",", "1", ",", "1", ",", "1"}], "}"}], 
+             ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", 
+            SuperscriptBox[
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"]}], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"2", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             SuperscriptBox[
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], "2"], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "2", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"1", "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "2", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}]}], ")"}]}], "+", 
+             RowBox[{"8", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "3", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"(", 
+            RowBox[{"8", "+", 
+             RowBox[{"8", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+             RowBox[{"2", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "4"]}], "+", 
+             RowBox[{"9", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "2", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{"19", "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+             RowBox[{"HPL", "[", 
+              RowBox[{
+               RowBox[{"{", "3", "}"}], ",", 
+               RowBox[{"-", "x"}]}], "]"}], "+", 
+             RowBox[{"6", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "4", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"14", "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "3", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"9", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "-", 
+             RowBox[{"4", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"3", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}], "+", 
+             RowBox[{"12", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "3", "]"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"4", "-", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}]}], "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}], " ", 
+        SuperscriptBox[
+         RowBox[{"Zeta", "[", "3", "]"}], "2"]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[Pi]", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           FractionBox["1", "90"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"-", "360"}], " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "4"]}], "-", 
+             RowBox[{"72", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "5"]}], "-", 
+             RowBox[{"5", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "3"], " ", 
+              SuperscriptBox[
+               RowBox[{"(", 
+                RowBox[{"1", "+", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], ")"}], "2"]}], "-", 
+             RowBox[{"20", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "3"], " ", 
+              RowBox[{"(", 
+               RowBox[{"57", "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"30", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{"4", "+", 
+                RowBox[{"9", " ", 
+                 SuperscriptBox[
+                  RowBox[{"HPL", "[", 
+                   RowBox[{
+                    RowBox[{"{", "1", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "2"]}], "+", 
+                RowBox[{"3", " ", 
+                 SuperscriptBox[
+                  RowBox[{"HPL", "[", 
+                   RowBox[{
+                    RowBox[{"{", "1", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+                RowBox[{"3", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}], " ", 
+                 RowBox[{"(", 
+                  RowBox[{"7", "+", 
+                   RowBox[{"2", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "2", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+                RowBox[{"6", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"60", " ", 
+              SuperscriptBox[
+               RowBox[{"HPL", "[", 
+                RowBox[{
+                 RowBox[{"{", "1", "}"}], ",", 
+                 RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{"42", "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "3", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"120", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"30", "+", 
+                RowBox[{"4", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "3", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "4", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}], "-", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"3", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "2"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"3", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"5", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"10", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"76", " ", 
+                 SuperscriptBox[
+                  RowBox[{"HPL", "[", 
+                   RowBox[{
+                    RowBox[{"{", "1", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "3"]}], "+", 
+                RowBox[{"19", " ", 
+                 SuperscriptBox[
+                  RowBox[{"HPL", "[", 
+                   RowBox[{
+                    RowBox[{"{", "1", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "4"]}], "+", 
+                RowBox[{"3", " ", 
+                 SuperscriptBox[
+                  RowBox[{"HPL", "[", 
+                   RowBox[{
+                    RowBox[{"{", "1", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "2"], " ", 
+                 RowBox[{"(", 
+                  RowBox[{"61", "+", 
+                   RowBox[{"15", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "2", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+                RowBox[{"6", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}], " ", 
+                 RowBox[{"(", 
+                  RowBox[{"48", "+", 
+                   RowBox[{"15", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "2", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                   RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "3", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}], "-", 
+                   RowBox[{"15", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+                RowBox[{"3", " ", 
+                 RowBox[{"(", 
+                  RowBox[{"80", "+", 
+                   RowBox[{"23", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "2", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                   RowBox[{"3", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "3", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                   RowBox[{"2", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", "4", "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                   RowBox[{"31", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                   RowBox[{"6", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"2", ",", "2"}], "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                   RowBox[{"28", " ", 
+                    RowBox[{"HPL", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                    RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "+", 
+             
+             RowBox[{"60", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{
+                 RowBox[{"-", "4"}], " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "2", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"9", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "3", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "4", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"4", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "5", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"9", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"6", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "2"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "3"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"9", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"3", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"3", ",", "2"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"4", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "-", 
+                RowBox[{"9", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"6", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "2"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"6", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "2", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"12", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"3", ",", "1", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                RowBox[{"12", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", 
+                    RowBox[{"2", ",", "1", ",", "1", ",", "1"}], "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}]}], ")"}]}], "-", 
+          RowBox[{
+           FractionBox["4", "3"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"1", "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "-", 
+             RowBox[{"2", " ", 
+              RowBox[{"(", 
+               RowBox[{"1", "+", 
+                RowBox[{"2", " ", 
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}]}], "+", 
+                SuperscriptBox[
+                 RowBox[{"HPL", "[", 
+                  RowBox[{
+                   RowBox[{"{", "1", "}"}], ",", 
+                   RowBox[{"-", "x"}]}], "]"}], "2"], "+", 
+                RowBox[{"HPL", "[", 
+                 RowBox[{
+                  RowBox[{"{", "2", "}"}], ",", 
+                  RowBox[{"-", "x"}]}], "]"}]}], ")"}]}]}], ")"}], " ", 
+           RowBox[{"Zeta", "[", "3", "]"}]}]}], ")"}]}], "+", 
+       RowBox[{"8", " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          RowBox[{"8", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "1", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}], "+", 
+          RowBox[{"4", " ", 
+           SuperscriptBox[
+            RowBox[{"HPL", "[", 
+             RowBox[{
+              RowBox[{"{", "1", "}"}], ",", 
+              RowBox[{"-", "x"}]}], "]"}], "2"]}], "-", 
+          RowBox[{"2", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "0", "}"}], ",", "x"}], "]"}], " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", " ", 
+              RowBox[{"HPL", "[", 
+               RowBox[{
+                RowBox[{"{", "1", "}"}], ",", 
+                RowBox[{"-", "x"}]}], "]"}]}]}], ")"}]}], "+", 
+          RowBox[{"4", " ", 
+           RowBox[{"HPL", "[", 
+            RowBox[{
+             RowBox[{"{", "2", "}"}], ",", 
+             RowBox[{"-", "x"}]}], "]"}]}]}], ")"}], " ", 
+        RowBox[{"Zeta", "[", "5", "]"}]}]}], ")"}]}]}]}], ";"}]], "Code",
+ CellChangeTimes->{{3.5753274519484167`*^9, 3.575327456412015*^9}}],
+
+Cell[BoxData[
+ RowBox[{"340", "/", "60"}]], "Input",
+ CellChangeTimes->{{3.578260336449638*^9, 3.578260337651011*^9}}]
+},
+WindowSize->{1440, 803},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"9.0 for Mac OS X x86 (32-bit, 64-bit Kernel) (November 20, \
+2012)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[557, 20, 363, 14, 33, "Text"],
+Cell[923, 36, 63520, 1686, 68, "Code"],
+Cell[64446, 1724, 15250, 413, 69, "Code"],
+Cell[79699, 2139, 473, 15, 32, "Text"],
+Cell[80175, 2156, 583, 20, 73, "Code"],
+Cell[80761, 2178, 2788, 86, 73, "Code"],
+Cell[83552, 2266, 16147, 467, 73, "Code"],
+Cell[99702, 2735, 86149, 2316, 76, "Code"],
+Cell[185854, 5053, 118, 2, 28, "Input"]
+}
+]
+*)
+
+(* End of internal cache information *)

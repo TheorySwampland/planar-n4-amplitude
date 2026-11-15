@@ -1,0 +1,49 @@
+{
+  "scope": "Conditional Born gluon-bound-state pair sector; not complete twist four",
+  "exact_seed_identity": "P2 = -(A d/dA)^2 Ppsi_FP / 16",
+  "seed": "A**2*(-A**2 + (A**2 + 1)*log(A) + 1)/(A**2 - 1)**3",
+  "seed_at_A_1": "1/12",
+  "density_a1": "-pi**2/cosh(pi*r)**2",
+  "density_a2": "pi**2*r**2/(2*sinh(pi*r)**2)",
+  "alphabet": [
+    "A",
+    "1-A",
+    "1+A"
+  ],
+  "moment_kernel": "J_(1+a/2) P = 4 integral_0^1 z/(1-z^2) [P(A)-z^a(P(A/z)+P(Az))/2] dz",
+  "gamma_reduction_samples": [
+    {
+      "a": 1,
+      "r": "0.37",
+      "error": "3.5032e-46"
+    },
+    {
+      "a": 2,
+      "r": "0.37",
+      "error": "8.7581e-47"
+    }
+  ],
+  "quadrature_samples": [
+    {
+      "A": "1.0",
+      "seed": "0.083333333333333333333333333333333333",
+      "first_moment": "0.17271184462600421425019294442380297",
+      "seed_error": "0.0",
+      "evolution_error": "2.1895e-47"
+    },
+    {
+      "A": "2.0",
+      "seed": "0.068997911525885414383134904783834495",
+      "first_moment": "0.14092209198878274000630037818751397",
+      "seed_error": "3.2843e-47",
+      "evolution_error": "0.0"
+    },
+    {
+      "A": "3.0",
+      "seed": "0.052490441367441156690570451802787722",
+      "first_moment": "0.10508917425468178784060191306326625",
+      "seed_error": "0.0",
+      "evolution_error": "0.0"
+    }
+  ]
+}

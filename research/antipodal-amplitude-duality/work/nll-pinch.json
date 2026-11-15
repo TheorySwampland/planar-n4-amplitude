@@ -1,0 +1,60 @@
+{
+  "scope": "Maximal-length combined NLL contact for the specified meromorphic Born pair family; terminal ansatz remains conditional",
+  "d": "q^2+epsilon^2",
+  "measure_principal_part": "4/d at j=1; -4/d at either j=2 cluster",
+  "energy_principal_part": "-epsilon/d",
+  "b_principal_part": "(3q^2-5epsilon^2)/d^2",
+  "momentum_principal_part": "-4q/d",
+  "H1_principal_part": "epsilon*(epsilon^2-3q^2)/d^3",
+  "combined_integrand": "(-epsilon)^k exp(2i ell q) {[(3k+3)q^2-(k+5)epsilon^2]/d^(k+3)-2i ell q/d^(k+2)}",
+  "a_k": "(-epsilon)^k exp(2i ell q)/d^(k+2)",
+  "all_order_pointwise_identity": "combined_integrand=epsilon*partial_epsilon(a_k)-partial_q(q*a_k)",
+  "maximal_length": "k+3",
+  "fermion_contact": "0 at maximal length for all k>=0",
+  "each_gluon_cluster_contact": "0 at maximal length for all k>=0",
+  "regular_part_bound": "Every omitted analytic correction lowers the maximum Fourier-log degree by at least one",
+  "finite_part_check": [
+    {
+      "k": 0,
+      "A_finite_part": "4*l**3/3",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 1,
+      "A_finite_part": "-l**4/4",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 2,
+      "A_finite_part": "0",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 3,
+      "A_finite_part": "l**6/288",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 4,
+      "A_finite_part": "0",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 5,
+      "A_finite_part": "-l**8/23040",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 6,
+      "A_finite_part": "0",
+      "NLL_contact_finite_part": "0"
+    },
+    {
+      "k": 7,
+      "A_finite_part": "l**10/2580480",
+      "NLL_contact_finite_part": "0"
+    }
+  ],
+  "endpoint": "Independently zero for the combined NLL primitive; see nll-endpoint.md",
+  "proof": "nll-pinch.md"
+}

@@ -1,0 +1,237 @@
+{
+  "scope": "Maximal-length bilocal NLL primitive endpoint; no physical contour identification is assumed",
+  "normalization": "p_k=partial_t^k P(0); ordinary generating coefficient is p_k/k!",
+  "monotone_quotient": "B U=0, U=[[z,z],[0,0]], B=[[0,0],[0,w]]",
+  "Q_mixed_generator": "2 z w (exp(t(z+w)/2)-1)/(z+w)",
+  "P_mixed_generator": "-z w (4(z+w)+t(z^2+w^2)) exp(t(z+w)/2)/4",
+  "block_coefficient": "-2^(-k)[binom(k+1,a-1)+(k/2)(binom(k-1,a-3)+binom(k-1,a-1))], a+b=k+3",
+  "endpoint": "sum_(a=1)^(k+2) d_(a,k+3-a) (lambda-ell)^a (lambda+ell)^(k+3-a)/(a!(k+3-a)!)",
+  "all_order_finite_part": "0 for every k>=0",
+  "proof": "Two-block quotient and binomial cancellation in nll-endpoint.md",
+  "finite_implementation_check": [
+    {
+      "k": 0,
+      "moment_endpoint_polynomial": "lambda*(ell - lambda)*(ell + lambda)",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          2,
+          "-1"
+        ],
+        [
+          2,
+          1,
+          "-1"
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "moment_endpoint_polynomial": "lambda**2*(ell - lambda)*(ell + lambda)/2",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          3,
+          "-3/4"
+        ],
+        [
+          2,
+          2,
+          "-1"
+        ],
+        [
+          3,
+          1,
+          "-3/4"
+        ]
+      ]
+    },
+    {
+      "k": 2,
+      "moment_endpoint_polynomial": "-lambda*(ell - lambda)*(ell + lambda)*(ell**2 - 5*lambda**2)/24",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          4,
+          "-1/2"
+        ],
+        [
+          2,
+          3,
+          "-1"
+        ],
+        [
+          3,
+          2,
+          "-1"
+        ],
+        [
+          4,
+          1,
+          "-1/2"
+        ]
+      ]
+    },
+    {
+      "k": 3,
+      "moment_endpoint_polynomial": "-lambda**2*(ell - lambda)*(ell + lambda)*(3*ell**2 - 7*lambda**2)/96",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          5,
+          "-5/16"
+        ],
+        [
+          2,
+          4,
+          "-7/8"
+        ],
+        [
+          3,
+          3,
+          "-9/8"
+        ],
+        [
+          4,
+          2,
+          "-7/8"
+        ],
+        [
+          5,
+          1,
+          "-5/16"
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "moment_endpoint_polynomial": "lambda*(ell - lambda)*(ell + lambda)*(ell**4 - 14*ell**2*lambda**2 + 21*lambda**4)/960",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          6,
+          "-3/16"
+        ],
+        [
+          2,
+          5,
+          "-11/16"
+        ],
+        [
+          3,
+          4,
+          "-9/8"
+        ],
+        [
+          4,
+          3,
+          "-9/8"
+        ],
+        [
+          5,
+          2,
+          "-11/16"
+        ],
+        [
+          6,
+          1,
+          "-3/16"
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "moment_endpoint_polynomial": "lambda**2*(ell - lambda)*(ell + lambda)*(5*ell**4 - 30*ell**2*lambda**2 + 33*lambda**4)/5760",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          7,
+          "-7/64"
+        ],
+        [
+          2,
+          6,
+          "-1/2"
+        ],
+        [
+          3,
+          5,
+          "-65/64"
+        ],
+        [
+          4,
+          4,
+          "-5/4"
+        ],
+        [
+          5,
+          3,
+          "-65/64"
+        ],
+        [
+          6,
+          2,
+          "-1/2"
+        ],
+        [
+          7,
+          1,
+          "-7/64"
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "moment_endpoint_polynomial": "-lambda*(ell - lambda)*(ell + lambda)*(5*ell**6 - 135*ell**4*lambda**2 + 495*ell**2*lambda**4 - 429*lambda**6)/322560",
+      "finite_part": "0",
+      "moment_block_coefficient": [
+        [
+          1,
+          8,
+          "-1/16"
+        ],
+        [
+          2,
+          7,
+          "-11/32"
+        ],
+        [
+          3,
+          6,
+          "-27/32"
+        ],
+        [
+          4,
+          5,
+          "-5/4"
+        ],
+        [
+          5,
+          4,
+          "-5/4"
+        ],
+        [
+          6,
+          3,
+          "-27/32"
+        ],
+        [
+          7,
+          2,
+          "-11/32"
+        ],
+        [
+          8,
+          1,
+          "-1/16"
+        ]
+      ]
+    }
+  ]
+}

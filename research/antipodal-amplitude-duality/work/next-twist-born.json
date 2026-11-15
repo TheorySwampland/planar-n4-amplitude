@@ -1,0 +1,53 @@
+{
+  "scope": "Twist-four Born divisor certificate; attachment normalization is not fixed here",
+  "rational_attachment_kernel": {
+    "gluon": "t**2/((-r + t)**2 + 1/4)",
+    "fermion": "t**2*(4*(r - t)**2 + 22)/(((r - t)**2 + 1)*((r - t)**2 + 4))",
+    "scalar": "t**2*((2*r - 2*t)*(-s + t) - 21/2)/(((-r + t)**2 + 9/4)*((-s + t)**2 + 9/4))"
+  },
+  "i_times_lower_residue_sum": {
+    "gluon": "-(2*r - I)**2/4",
+    "fermion": "-36*(5*r**2/72 - I*r/9 - 1/36)",
+    "scalar": "-I*(2*r**3 - 2*r**2*s + 4*I*r**2 - 2*r*s**2 + 12*I*r*s + 18*r + 2*s**3 + 4*I*s**2 + 18*s - 9*I)/(2*(r - s - 3*I)*(r - s + 3*I))"
+  },
+  "small_contour_infinity_expansion": {
+    "gluon": "2*inverse_t*r + 1",
+    "fermion": "8*inverse_t*r + 4",
+    "scalar": "inverse_t*(-2*r - 2*s) - 2"
+  },
+  "scalar_new_relative_divisor": "(r - s - 3*I)*(r - s + 3*I)",
+  "scalar_seed_relative_rates": [
+    1,
+    2,
+    3
+  ],
+  "coordinate_seed_resultant": "x + y - 1",
+  "one_loop_T2": "-2*(A + 2 + 1/A)*log(1 + 1/A) + 2 - 2*log(A)/A",
+  "one_loop_T4": "-A - (A**2 + 4*A + 2)*log(A) + (A**2 + 4*A + 2 + A**(-2))*log(A + 1) - 7/2 - 1/A",
+  "one_loop_T4_at_A1": "-11/2 + log(256)",
+  "fixed_u_A_series": "-v**2 - v - 1 + 1/u",
+  "fixed_u_v2_coefficient": "B0 - B1 + C0",
+  "assertion_count": 9,
+  "source": [
+    {
+      "path": "source/arxiv-2105.13367v2/paperII.tex",
+      "sha256": "d8580dfa11af9cb8fa1bc94037a2554616ce5e2c551c0eddbe071f5e340240c3"
+    },
+    {
+      "path": "source/arxiv-2112.10569v2/paperIII.tex",
+      "sha256": "fe4deb824dfe4df03f34136c2f086b4f49ad62088d86f966f7dc6c85d7d298a0"
+    },
+    {
+      "path": "source/arxiv-1402.3307v1/2pt.tex",
+      "sha256": "02818a71adbc76acfb73bcf9393f7411123f7121d1cc32257dd6577c689e2b74"
+    },
+    {
+      "path": "source/arxiv-1508.02987v2/Second-paper-v4.tex",
+      "sha256": "98365a98dadbaabfbf7bb9546f72b70bb862a804ff52c52e5f64f33dddc3e3a5"
+    },
+    {
+      "path": "source/arxiv-1606.00423v1/resumhex_final.tex",
+      "sha256": "b27c954d895d8147c957106d2fa2e827e2f5f653ca85a20cfd0d5baea328bd9f"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "Highest-length pure scalar HPL coefficient algebra; rational prefactor and physical contour corrections are separate",
+  "alphabet": {
+    "U": "log(u)",
+    "B": "log(1-u)",
+    "X": "B-U=2 sigma",
+    "S": "U+B"
+  },
+  "D_m": {
+    "U": "U B X^m",
+    "B": "B U X^m"
+  },
+  "L_m": "D_m+left(S X^m)/2",
+  "commutator": "[shuffle_X,L_m]=(m+1)L_(m+1)",
+  "covariant": "nabla_m=D_m+ad_(S X^m)/2",
+  "nabla_m_X": "0",
+  "nabla_m_S": "(S X^m S-X^(m+2))/2",
+  "commuting": "[L_m,L_n]=[nabla_m,nabla_n]=0",
+  "Theta": "sum_m t_m X^(m+1)",
+  "A_inverse": "cosh(Theta/2)-S sinh(Theta/2)/X",
+  "G": "S cosh(Theta/2)-X sinh(Theta/2)",
+  "Q": "A G",
+  "Q_flow": "partial_(t_m) Q=(Q X^m Q-X^(m+2))/2",
+  "spectral_L2": "[psi_2(s+i r)+psi_2(s-i r)]/4 at s=1/2, at highest length",
+  "energy": "H1=-(pi^2/3)H0-L2-3 zeta3; H1_top=-L2",
+  "energy_time": "Theta=t X-g^2 t X^3",
+  "finite_checks": [
+    {
+      "m": 0,
+      "commutator_word_checks": 15
+    },
+    {
+      "m": 1,
+      "commutator_word_checks": 15
+    },
+    {
+      "m": 2,
+      "commutator_word_checks": 15
+    },
+    {
+      "m": 3,
+      "commutator_word_checks": 15
+    },
+    {
+      "m": 4,
+      "commutator_word_checks": 15
+    }
+  ],
+  "proof": "All-order algebraic proof in ope-word-hierarchy.md; finite records check implementation only"
+}

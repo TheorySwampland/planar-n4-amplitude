@@ -1,0 +1,58 @@
+{
+  "quadrature": {
+    "nodes": 700,
+    "range": [
+      -8,
+      8
+    ],
+    "fermion_imaginary_shift": 0.25
+  },
+  "status": "four full-function points agree",
+  "result": [
+    {
+      "sigma": 0.0,
+      "channel": {
+        "scalar": 0.7947431769148164,
+        "fermion": 6.383544774722834,
+        "gluon": 4.963281042116232
+      },
+      "total": 12.141568993753882,
+      "expected": 12.141568993754007,
+      "absolute_error": 1.2434497875801753e-13
+    },
+    {
+      "sigma": 0.3,
+      "channel": {
+        "scalar": 0.7136470341309911,
+        "fermion": 3.264342085461168,
+        "gluon": 4.649753367601863
+      },
+      "total": 8.627742487194023,
+      "expected": 8.627742487194412,
+      "absolute_error": 3.89028029154014e-13
+    },
+    {
+      "sigma": 0.7,
+      "channel": {
+        "scalar": 0.4631965000412732,
+        "fermion": 1.2004984438470618,
+        "gluon": 3.550731116510886
+      },
+      "total": 5.214426060399221,
+      "expected": 5.214426060399637,
+      "absolute_error": 4.156696924375114e-13
+    },
+    {
+      "sigma": 1.1,
+      "channel": {
+        "scalar": 0.24783766428138077,
+        "fermion": 0.43191162526292537,
+        "gluon": 2.3258817141364285
+      },
+      "total": 3.0056310036807345,
+      "expected": 3.0056310036811644,
+      "absolute_error": 4.298813544503782e-13
+    }
+  ],
+  "scope": "numerical validation at two loops, not an all-order proof"
+}

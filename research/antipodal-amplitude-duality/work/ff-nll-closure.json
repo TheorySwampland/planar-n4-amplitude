@@ -1,0 +1,21 @@
+{
+  "status": "new-source and contact identities passed",
+  "scalar_thermal_Fourier_polynomial": "5*pi**2/12 - 7*x**2/2 + 2*x*y - 7*y**2/2",
+  "scalar_diagonal_thermal_plus_momentum": "5*pi**2/12 + 3*sigma**2 - 9*y**2/4",
+  "fermion_k0_contact": "-4*pi**2*sigma/3",
+  "fermion_k1_residue": "0",
+  "k_ge_2": "all combined fixed-rapidity NLL summands regular at r=0",
+  "alphabet": [
+    "u1",
+    "u2",
+    "1-u1",
+    "1-u2",
+    "1-u1-u2"
+  ],
+  "diagonal_alphabet": [
+    "A",
+    "1-A",
+    "1+A"
+  ],
+  "length_bound": "k+3"
+}
