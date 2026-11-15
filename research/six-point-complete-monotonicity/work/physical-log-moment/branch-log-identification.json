@@ -1,0 +1,16 @@
+{
+  "scope": "Exact leading-power residue and analytic span obstruction, not a numerical fit.",
+  "logarithm_convention": "x=-log(u), y=-log(v), z=-log(w)",
+  "Hlog_LP": "x**2*y*z/2 + x**2*zeta2/2 + x*y**2*z/2 + 2*x*y*zeta2 + x*z*zeta2 + x*zeta3 + y**2*zeta2/2 + y*z*zeta2 + y*zeta3 + 2*z*zeta3 + 2*zeta2**2",
+  "F1_LP_constant": "An unknown common constant is omitted; it cannot affect the nonconstant obstruction.",
+  "forced_coefficients": {
+    "F1u": "1/2",
+    "F1v": "1/2",
+    "F1w": "1",
+    "Phi_logu": "-1/2",
+    "Phi_logv": "-1/2",
+    "Phi_logw": "0"
+  },
+  "residual_with_F1_constants_omitted": "-2*x*zeta3 - 2*y*zeta3 + 2*zeta2**2",
+  "nonconstant_residual": "-2*x*zeta3 - 2*y*zeta3"
+}

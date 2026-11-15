@@ -1,0 +1,211 @@
+{
+  "target_rectangle": [
+    2,
+    2
+  ],
+  "matrix_combination": [
+    {
+      "1-u": 1,
+      "1-v": 1,
+      "1-w": 1
+    },
+    {
+      "w": -1,
+      "yw": 1
+    },
+    {
+      "u": -1,
+      "yu": -1
+    },
+    {
+      "v": -1,
+      "yv": -1
+    },
+    {
+      "yu": 1
+    },
+    {
+      "yv": 1
+    },
+    {
+      "yw": 1
+    }
+  ],
+  "unshifted_kernel": [
+    {
+      "mode": 0,
+      "kernel": "1/t"
+    },
+    {
+      "mode": 1,
+      "kernel": "1/(1-t)"
+    }
+  ],
+  "transverse_kernel": [
+    {
+      "shift": [
+        1,
+        0
+      ],
+      "mode": 2,
+      "polynomial": {
+        "0": 1
+      }
+    },
+    {
+      "shift": [
+        2,
+        0
+      ],
+      "mode": 2,
+      "polynomial": {
+        "1": 1
+      }
+    },
+    {
+      "shift": [
+        0,
+        1
+      ],
+      "mode": 3,
+      "polynomial": {
+        "0": 1
+      }
+    },
+    {
+      "shift": [
+        0,
+        2
+      ],
+      "mode": 3,
+      "polynomial": {
+        "1": 1
+      }
+    },
+    {
+      "shift": [
+        1,
+        1
+      ],
+      "mode": 4,
+      "polynomial": {
+        "0": -2
+      }
+    },
+    {
+      "shift": [
+        1,
+        1
+      ],
+      "mode": 5,
+      "polynomial": {
+        "0": -2
+      }
+    },
+    {
+      "shift": [
+        1,
+        1
+      ],
+      "mode": 6,
+      "polynomial": {
+        "0": 2
+      }
+    },
+    {
+      "shift": [
+        1,
+        2
+      ],
+      "mode": 4,
+      "polynomial": {
+        "0": -2
+      }
+    },
+    {
+      "shift": [
+        1,
+        2
+      ],
+      "mode": 5,
+      "polynomial": {
+        "0": -4
+      }
+    },
+    {
+      "shift": [
+        1,
+        2
+      ],
+      "mode": 6,
+      "polynomial": {
+        "0": 4
+      }
+    },
+    {
+      "shift": [
+        2,
+        1
+      ],
+      "mode": 4,
+      "polynomial": {
+        "0": -4
+      }
+    },
+    {
+      "shift": [
+        2,
+        1
+      ],
+      "mode": 5,
+      "polynomial": {
+        "0": -2
+      }
+    },
+    {
+      "shift": [
+        2,
+        1
+      ],
+      "mode": 6,
+      "polynomial": {
+        "0": 4
+      }
+    },
+    {
+      "shift": [
+        2,
+        2
+      ],
+      "mode": 4,
+      "polynomial": {
+        "0": -12,
+        "1": 6
+      }
+    },
+    {
+      "shift": [
+        2,
+        2
+      ],
+      "mode": 5,
+      "polynomial": {
+        "0": -12,
+        "1": 6
+      }
+    },
+    {
+      "shift": [
+        2,
+        2
+      ],
+      "mode": 6,
+      "polynomial": {
+        "0": 18,
+        "1": -6
+      }
+    }
+  ],
+  "generic_inverse_root_formula": "r_ij(t)=sum_m (i+j)!/(m!^2(i-m)!(j-m)!)*(1-t)^m",
+  "new_coefficient_values_evaluated": false
+}

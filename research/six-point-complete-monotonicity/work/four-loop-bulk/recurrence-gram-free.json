@@ -1,0 +1,330 @@
+{
+  "success": true,
+  "scope": "Exact parity/source algebra and Gram-free formal coefficient recurrence; no amplitude coefficients evaluated.",
+  "source": "research/six-point-complete-monotonicity/work/four-loop-scan/system.json",
+  "source_sha256": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c",
+  "state_count": 442,
+  "even_count": 390,
+  "odd_count": 52,
+  "parity_inference": "Solve parity(row) XOR parity(parent)=0 for ordinary letters and =1 for y letters, anchored by the even unit seed and nonzero boundary constants; no guessed unanchored component.",
+  "parity_anchor": [
+    {
+      "flat_index": 0,
+      "parity": "even",
+      "reason": "Weight-zero seed G[0,1]=1",
+      "component_size": 441
+    },
+    {
+      "flat_index": 216,
+      "parity": "even",
+      "reason": "Nonzero supplied Euclidean boundary polynomial",
+      "component_size": 1
+    }
+  ],
+  "connected_component_count": 2,
+  "parity_by_weight": [
+    {
+      "weight": 0,
+      "even_count": 1,
+      "odd_count": 0,
+      "odd_author_indices": []
+    },
+    {
+      "weight": 1,
+      "even_count": 3,
+      "odd_count": 0,
+      "odd_author_indices": []
+    },
+    {
+      "weight": 2,
+      "even_count": 6,
+      "odd_count": 0,
+      "odd_author_indices": []
+    },
+    {
+      "weight": 3,
+      "even_count": 12,
+      "odd_count": 1,
+      "odd_author_indices": [
+        13
+      ]
+    },
+    {
+      "weight": 4,
+      "even_count": 25,
+      "odd_count": 2,
+      "odd_author_indices": [
+        26,
+        27
+      ]
+    },
+    {
+      "weight": 5,
+      "even_count": 48,
+      "odd_count": 6,
+      "odd_author_indices": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "weight": 6,
+      "even_count": 99,
+      "odd_count": 13,
+      "odd_author_indices": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "weight": 7,
+      "even_count": 195,
+      "odd_count": 30,
+      "odd_author_indices": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225
+      ]
+    },
+    {
+      "weight": 8,
+      "even_count": 1,
+      "odd_count": 0,
+      "odd_author_indices": []
+    }
+  ],
+  "letter_block_count": [
+    {
+      "letter": "u",
+      "nonzero_entries": 4216,
+      "ee": 4141,
+      "eo": 0,
+      "oe": 0,
+      "oo": 75
+    },
+    {
+      "letter": "v",
+      "nonzero_entries": 3450,
+      "ee": 3371,
+      "eo": 0,
+      "oe": 0,
+      "oo": 79
+    },
+    {
+      "letter": "w",
+      "nonzero_entries": 3027,
+      "ee": 2948,
+      "eo": 0,
+      "oe": 0,
+      "oo": 79
+    },
+    {
+      "letter": "1-u",
+      "nonzero_entries": 3240,
+      "ee": 3187,
+      "eo": 0,
+      "oe": 0,
+      "oo": 53
+    },
+    {
+      "letter": "1-v",
+      "nonzero_entries": 3263,
+      "ee": 3211,
+      "eo": 0,
+      "oe": 0,
+      "oo": 52
+    },
+    {
+      "letter": "1-w",
+      "nonzero_entries": 3225,
+      "ee": 3173,
+      "eo": 0,
+      "oe": 0,
+      "oo": 52
+    },
+    {
+      "letter": "yu",
+      "nonzero_entries": 2822,
+      "ee": 0,
+      "eo": 68,
+      "oe": 2754,
+      "oo": 0
+    },
+    {
+      "letter": "yv",
+      "nonzero_entries": 2812,
+      "ee": 0,
+      "eo": 67,
+      "oe": 2745,
+      "oo": 0
+    },
+    {
+      "letter": "yw",
+      "nonzero_entries": 2809,
+      "ee": 0,
+      "eo": 65,
+      "oe": 2744,
+      "oo": 0
+    }
+  ],
+  "odd_boundary_all_exactly_zero": true,
+  "normalization": {
+    "even": "E=even author states",
+    "odd": "O=odd author states/R, not divided by sqrt(Delta)=t*R",
+    "Euler": "D=t*d_t"
+  },
+  "Q": "(1-a-b)^2-4*a*b*(1-t)",
+  "Q_monomial": [
+    {
+      "a": 2,
+      "b": 0,
+      "t": 0,
+      "coefficient": "1"
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "t": 1,
+      "coefficient": "4"
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "t": 0,
+      "coefficient": "-2"
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "t": 0,
+      "coefficient": "-2"
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "t": 0,
+      "coefficient": "1"
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "t": 0,
+      "coefficient": "-2"
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "t": 0,
+      "coefficient": "1"
+    }
+  ],
+  "Lbar": "A0-a*t/(1-a*t)*Mu-b*t/(1-b*t)*Mv-t/(1-t)*Mw",
+  "A0": "M_(1-u)+M_(1-v)+M_(1-w)",
+  "Ybar": "-a*t*(1-a+b)/(1-a*t)*Myu-b*t*(1+a-b)/(1-b*t)*Myv+t*(1-a-b)/(1-t)*Myw",
+  "even_equation": "D E=Lbar_ee E+Ybar_eo O",
+  "odd_equation": "Q D O=Q Lbar_oo O-2*a*b*t O+Ybar_oe E",
+  "conjugation_identity": {
+    "R_times_D_R": "(D Q)/2=2*a*b*t",
+    "symbolic_residual": "0",
+    "reason": "D(R O)=R D O+(D R)O; multiply the odd equation by R and use R^2=Q."
+  },
+  "odd_initial_condition": "O_(i,j,0)=0 for every transverse i,j; supplied odd author boundary constants vanish and R is invertible at the formal origin.",
+  "odd_coefficient_source": "S_(i,j,n)=[a^i b^j t^n](Q Lbar_oo O+Ybar_oe E)",
+  "odd_coefficient_recurrence": "n O_(i,j,n)=S_(i,j,n)+2n O_(i-1,j,n)+2n O_(i,j-1,n)-n O_(i-2,j,n)-n O_(i,j-2,n)+2n O_(i-1,j-1,n)-(4n-2) O_(i-1,j-1,n-1)",
+  "self_neighbor": [
+    {
+      "shift": [
+        -1,
+        0,
+        0
+      ],
+      "coefficient": "2*n"
+    },
+    {
+      "shift": [
+        0,
+        -1,
+        0
+      ],
+      "coefficient": "2*n"
+    },
+    {
+      "shift": [
+        -2,
+        0,
+        0
+      ],
+      "coefficient": "-n"
+    },
+    {
+      "shift": [
+        0,
+        -2,
+        0
+      ],
+      "coefficient": "-n"
+    },
+    {
+      "shift": [
+        -1,
+        -1,
+        0
+      ],
+      "coefficient": "2*n"
+    },
+    {
+      "shift": [
+        -1,
+        -1,
+        -1
+      ],
+      "coefficient": "-(4*n-2)"
+    }
+  ],
+  "recurrence_scope": "n>=1, absent/negative indices are zero. Ordinary and y source matrices lower weight; same-weight self-neighbors lower i+j. Divide only by the positive Euler degree n, never by Q or sqrt(Delta).",
+  "formal_solvability": "The a^0 b^0 coefficient of Q is identically one. Weight grading and ascending transverse degree make the six-neighbor recurrence triangular.",
+  "boundary_note": "Even source boundary data and their residue compatibility are retained unchanged; no finite normalization factor is added.",
+  "proof_status": "Algebraic identities established from exact source matrices; no independent mathematical review claimed."
+}

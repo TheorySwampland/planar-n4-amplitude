@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15. The joint Mellin lift passes a stronger test than its one-parameter boundary restrictions: its coefficient of total Mellin degree \(m\), after multiplication by \(\sqrt\Delta\), has a representation as a pure multiple polylogarithm of weight \(m+3\) over an algebraic kinematic alphabet. A three-step simple-pole integration proves this statement. It does **not** yet identify that alphabet with the nine-letter hexagon alphabet, or place the resulting function in the supplied \(G\) basis. The new derivation has not been independently reviewed.
 
-An independent necessary alphabet test also passes at every degree: the finite Landau divisors are contained in the usual hexagon set, and the leading Landau coefficient uses only logarithms of its rational letters. Thus neither a mixed-weight term nor a new finite Landau divisor obstructs this candidate. The remaining task is an exact alphabet and coproduct identification, not a positivity test of the raw moments.
+An independent necessary alphabet test also passes at every degree: the finite Landau divisors are contained in the usual hexagon set, and the leading Landau coefficient uses only logarithms of its rational letters. Thus neither a mixed-weight term nor a new finite Landau divisor obstructs this candidate. Subsequent exact cubic and quartic identification, with physical branch control, has determined their primitive images and excluded the quartic family as a representation of the required amplitude sector. The all-degree alphabet question remains separate.
 
 Use the family and fixed normalization in [joint-mellin.md](../joint-mellin.md), and the exact integral reduction in [assessment.md](assessment.md). Write
 
@@ -176,7 +176,9 @@ up to branch phases exponential in \(s,t\). Such phases insert only weight-one m
 
 ## Remaining identification
 
-The degree-four candidate is therefore a pure weight-seven algebraic multiple polylogarithm, and its raw scalar representative remains globally CM by the existing positive parameter argument. What is still missing is proof that its differential closes on the nine hexagon letters, with the required first entries, and an exact identification of its image modulo cyclic ladders and lower-weight products. The parameter quotient and the leading Landau test do not perform that identification.
+The degree-four candidate is therefore a pure weight-seven algebraic multiple polylogarithm, and its raw scalar representative remains globally CM by the existing positive parameter argument. The subsequent [exact Horn identification](identification.md) and [homogeneous branch theorem](branch-class.md) have fixed its primitive image: all amplitude-detecting degree-seven witnesses vanish on the entire actual quartic family, whereas they are nonzero on the amplitude. The [resulting exclusion](quartic-comparison.md) remains valid after all cyclic ladders and lower-weight products are added. The parameter quotient and the leading Landau test alone would not have established this result.
+
+Full finite-constant function identities and an all-degree nine-letter alphabet statement remain distinct from that completed primitive comparison. The same integration argument has now been extended to [the physical rung with logarithmic insertions](../physical-log-moment/purity.md), with one additional linear intermediate letter.
 
 Naively retaining every pairwise resultant of the integration letters can introduce spurious radicals. For example, one intermediate linear factor is \(a-\eta v\); after conic rationalization its quadratic discriminant contains \(u(u+4v^2-4v)\). The original projective singularity analysis does not allow this as a new finite Landau divisor. A reduced alphabet calculation must retain the cancellations or integration compatibility that remove such artifacts. This note does not declare that spurious intermediate alphabet to be the function's actual alphabet.
 

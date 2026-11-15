@@ -1,0 +1,14 @@
+{
+  "scope": "Exact origin leading-power residue only; no sign scan or full-function fit.",
+  "convention": "h_pq=[s^p t^q] J_W; tu=-log(u), tv=-log(v), tw=-log(w)",
+  "input": "Exact gamma Mellin transform times the closed total-T=1 Dirichlet rung factor.",
+  "gamma_log_degree": 6,
+  "polynomial": {
+    "h00": "(5*tu**2*tv**2*tw + 10*tu**2*tv*zeta2 + 10*tu**2*tw*zeta2 + 10*tu**2*zeta3 + 10*tu*tv**2*zeta2 + 20*tu*tv*tw*zeta2 - 20*tu*tw*zeta3 + 40*tu*zeta2**2 + 10*tv**2*tw*zeta2 + 10*tv**2*zeta3 - 20*tv*tw*zeta3 + 40*tv*zeta2**2 + 42*tw*zeta2**2)/20",
+    "h01": "-(tu - tv)*(5*tu**2*tv**2*tw + 10*tu**2*tv*zeta2 + 10*tu**2*tw*zeta2 + 10*tu**2*zeta3 + 10*tu*tv**2*zeta2 - 5*tu*tv*tw*zeta2 - 20*tu*tv*zeta3 + 3*tu*zeta2**2 + 10*tv**2*tw*zeta2 + 10*tv**2*zeta3 + 3*tv*zeta2**2 + 57*tw*zeta2**2 + 90*zeta2*zeta3)/30"
+  },
+  "latex": {
+    "h00": "\\frac{5 tu^{2} tv^{2} tw + 10 tu^{2} tv \\zeta_{2} + 10 tu^{2} tw \\zeta_{2} + 10 tu^{2} \\zeta_{3} + 10 tu tv^{2} \\zeta_{2} + 20 tu tv tw \\zeta_{2} - 20 tu tw \\zeta_{3} + 40 tu \\zeta_{2}^{2} + 10 tv^{2} tw \\zeta_{2} + 10 tv^{2} \\zeta_{3} - 20 tv tw \\zeta_{3} + 40 tv \\zeta_{2}^{2} + 42 tw \\zeta_{2}^{2}}{20}",
+    "h01": "- \\frac{\\left(tu - tv\\right) \\left(5 tu^{2} tv^{2} tw + 10 tu^{2} tv \\zeta_{2} + 10 tu^{2} tw \\zeta_{2} + 10 tu^{2} \\zeta_{3} + 10 tu tv^{2} \\zeta_{2} - 5 tu tv tw \\zeta_{2} - 20 tu tv \\zeta_{3} + 3 tu \\zeta_{2}^{2} + 10 tv^{2} tw \\zeta_{2} + 10 tv^{2} \\zeta_{3} + 3 tv \\zeta_{2}^{2} + 57 tw \\zeta_{2}^{2} + 90 \\zeta_{2} \\zeta_{3}\\right)}{30}"
+  }
+}

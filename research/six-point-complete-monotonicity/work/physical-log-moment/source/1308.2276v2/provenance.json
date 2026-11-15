@@ -1,0 +1,99 @@
+{
+  "url": "https://arxiv.org/src/1308.2276v2",
+  "version": "v2",
+  "sha256": "6340f47de80521346abb18c444bc1de3a6b1dbd7dde740ba3e1282d4ddc3e83c",
+  "bytes": 4096753,
+  "extracted_text_files": [
+    "R63.tex"
+  ],
+  "archive_files": [
+    {
+      "name": "R63.tex",
+      "bytes": 296696
+    },
+    {
+      "name": "R63R62_Ratio_uu1_logu.eps",
+      "bytes": 31773
+    },
+    {
+      "name": "R63_11w.eps",
+      "bytes": 23764
+    },
+    {
+      "name": "R63_uu1.eps",
+      "bytes": 20854
+    },
+    {
+      "name": "R63vsR62_uuu_Large_u.eps",
+      "bytes": 58453
+    },
+    {
+      "name": "RatioPlane.eps",
+      "bytes": 495807
+    },
+    {
+      "name": "Regions.eps",
+      "bytes": 1036966
+    },
+    {
+      "name": "WL_uuu.eps",
+      "bytes": 48862
+    },
+    {
+      "name": "anc/Basis_MRK.m",
+      "bytes": 16871
+    },
+    {
+      "name": "anc/R63_T2.m",
+      "bytes": 15355
+    },
+    {
+      "name": "anc/Basis_RegII.m",
+      "bytes": 5436638
+    },
+    {
+      "name": "anc/Basis_EMRK.m",
+      "bytes": 5531
+    },
+    {
+      "name": "anc/Basis_T2.m",
+      "bytes": 129621
+    },
+    {
+      "name": "anc/R63_MRK.m",
+      "bytes": 1882
+    },
+    {
+      "name": "anc/Basis_RegI.m",
+      "bytes": 5251196
+    },
+    {
+      "name": "anc/R63_RegII.m",
+      "bytes": 1794505
+    },
+    {
+      "name": "anc/R63_RegI.m",
+      "bytes": 1753619
+    },
+    {
+      "name": "contours_u75_v25_w50.eps",
+      "bytes": 91204
+    },
+    {
+      "name": "triangle.eps",
+      "bytes": 435826
+    },
+    {
+      "name": "uomvPlane.eps",
+      "bytes": 672040
+    },
+    {
+      "name": "uvPlaneCurrent.eps",
+      "bytes": 559371
+    },
+    {
+      "name": "wstacksheaves.eps",
+      "bytes": 1194942
+    }
+  ]
+}

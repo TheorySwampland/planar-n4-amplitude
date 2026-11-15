@@ -1,0 +1,35 @@
+{
+  "paper_version": "1509.08127v1",
+  "source_index": "https://www.slac.stanford.edu/~lance/V4/",
+  "index_sha256": "d0189eae5a3fe2e8d96506bc487c72860ce34f4d8331892a1a676b0ddb1e96e6",
+  "files": [
+    {
+      "file": "OddHexagonBasisWeight6.m",
+      "url": "https://www.slac.stanford.edu/~lance/V4/OddHexagonBasisWeight6.m",
+      "effective_url": "https://s3df.slac.stanford.edu//people/lance/V4/OddHexagonBasisWeight6.m",
+      "sha256": "93ab421806cd7a73a44691e9e7d83a64b5539175967b166cdfd7b2bbcfc5dd80",
+      "bytes": 85807
+    },
+    {
+      "file": "OddHexagonBasisWeight7.m",
+      "url": "https://www.slac.stanford.edu/~lance/V4/OddHexagonBasisWeight7.m",
+      "effective_url": "https://s3df.slac.stanford.edu//people/lance/V4/OddHexagonBasisWeight7.m",
+      "sha256": "c902a9a262a5b4674013e9be71b6131e3f38f719f7c5f38c8b5eebc6a70996a8",
+      "bytes": 487005
+    },
+    {
+      "file": "IntegrabilityRelations.m",
+      "url": "https://www.slac.stanford.edu/~lance/V4/IntegrabilityRelations.m",
+      "effective_url": "https://s3df.slac.stanford.edu//people/lance/V4/IntegrabilityRelations.m",
+      "sha256": "c16902b0492487994ed01b78f6be37a02f42b903b3e0fe4a7af270a88351ee3f",
+      "bytes": 1794
+    },
+    {
+      "file": "EvenHexagonBasisWeight6.m",
+      "url": "https://s3df.slac.stanford.edu/people/lance/V4/EvenHexagonBasisWeight6.m",
+      "effective_url": "https://s3df.slac.stanford.edu/people/lance/V4/EvenHexagonBasisWeight6.m",
+      "sha256": "a72e0fc2a9af5b2faee275b1c46890bc3eb2d495c20077ea6844f851a5854d2e",
+      "bytes": 126302
+    }
+  ]
+}

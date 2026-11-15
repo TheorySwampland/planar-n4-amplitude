@@ -1,0 +1,75 @@
+{
+  "scope": "Closed symbolic arbitrary-index radial kernels and fixed-sector HPL closure; no coefficient evaluation or positivity claim for full amplitude combinations.",
+  "curve": [
+    "1-alpha*t",
+    "1-beta*t",
+    "1-t"
+  ],
+  "x": "1-t",
+  "R_squared": "(1-alpha-beta)^2-4*alpha*beta*x",
+  "root_branch": "R=1 at alpha=beta=0",
+  "inverse_root_coefficient": {
+    "indices": "i,j>=0",
+    "formula": "r_ij(x)=sum_(m=0)^min(i,j) (i+j)!/(m!^2*(i-m)!*(j-m)!)*x^m"
+  },
+  "positive_bracket": {
+    "definition": "b_aj=r_aj-r_(a-1,j)+r_(a,j-1)",
+    "coefficient_for_j_positive": "[x^m]b_aj=2*j*(a+j-1)!/(m!^2*(a-m)!*(j-m)!), 0<=m<=min(a,j)",
+    "j_zero": "b_(a,0)=delta_(a,0)"
+  },
+  "mixed_kernel": {
+    "indices": "i,j>=1",
+    "N": "i+j",
+    "degree": "min(i,j)-1, exactly",
+    "h_ij": "sum_(r=0)^min(i-1,j-1) binomial(i-1,r)*binomial(j-1,r)*x^r",
+    "minus_K_yu": "2*i/N*binomial(N,i)*h_ij(x)",
+    "minus_K_yv": "2*j/N*binomial(N,i)*h_ij(x)",
+    "K_yw": "2*i*j/N*binomial(N,i)*sum_r binomial(i-1,r)*binomial(j-1,r)*x^r/(r+1)",
+    "derivative_identity": "beta*d_beta(-K_yu)=d_x(x*K_yw)=2*alpha*beta*(1-alpha-beta)/R^3"
+  },
+  "pure_kernel": {
+    "K_yu_i0": "-t^(i-1), i>=1",
+    "K_yu_0j": "0, j>=0",
+    "K_yv_0j": "-t^(j-1), j>=1",
+    "K_yv_i0": "0, i>=0",
+    "K_yw_00": "1/(1-t)",
+    "K_yw_i0_or_0j": "0 at positive pure index"
+  },
+  "mixed_matrix_coefficient": "K_ij(t)=sum_r [2/N*binomial(N,i)*binomial(i-1,r)*binomial(j-1,r)]*(1-t)^r*(-i*M_yu-j*M_yv+i*j*M_yw/(r+1))",
+  "zero_sector_matrix": {
+    "A": "M_(1-u)+M_(1-v)+M_(1-w)",
+    "B": "-M_w+M_yw",
+    "kernel": "A/t+B/(1-t)"
+  },
+  "pure_sector_matrix": {
+    "i0": "-t^(i-1)*(M_u+M_yu)",
+    "0j": "-t^(j-1)*(M_v+M_yv)"
+  },
+  "function_space": {
+    "transverse_degree": "D=i+j",
+    "polynomial_power_range": [
+      0,
+      "D"
+    ],
+    "HPL_word_length_nonzero_sector_max": 7,
+    "HPL_word_length_zero_sector_max": 8,
+    "reason": "Every nonzero sector requires a polynomial-dt insertion, which does not increase HPL length; at most seven remaining weight-lowering integrations can increase it."
+  },
+  "vector_recurrence": "((n+1)I-A)f_(i,j,n+1)=B*sum_(m=0)^n f_(i,j,m)+sum_(a<=i,b<=j,a+b>0)sum_(d=0)^n K_(a,b,d)*f_(i-a,j-b,n-d)",
+  "inverse_operator": "((n+1)I-A)^(-1)=sum_(q=0)^8 A^q/(n+1)^(q+1), since A^9=0",
+  "scalar_recurrence": {
+    "empty": "a_empty(n)=delta_(n,0)",
+    "leading_zero": "a_(0w)(n)=a_w(n)/n",
+    "leading_one": "a_(1w)(n)=sum_(m=0)^(n-1)a_w(m)/n",
+    "scope": "n>=1, for regular HPLs"
+  },
+  "amplitude_coefficient": "c_(i,j,n)=sum_(p,w) C_(i,j,p,w)*a_w(n+i+j-p)",
+  "normalization": "E4=euvw[4]/16; alpha,beta are kinematic ray parameters, not the coupling.",
+  "source_sha256": {
+    "ordinary_dlog": "be4bcf0a4743617424e33f52540abf7d7ee23a96d0dcada75c13a27a94ae2464",
+    "prepared_four_loop_system": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c",
+    "first_sector_kernel": "056af2452873a593757873e0723d8ecff7c9ea8b9c3c9168205605ce30720988"
+  },
+  "proof_file": "radial-coefficient-proof.md",
+  "proof_status": "Complete algebraic derivation; not independently reviewed."
+}

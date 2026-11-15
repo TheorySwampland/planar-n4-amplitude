@@ -1,0 +1,30 @@
+Installed 3 packages in 43ms
+{"weight": 0, "state_count": 1, "rational_monomial_terms": 1, "seconds": 0.04735266696661711}
+{"weight": 1, "state_count": 3, "rational_monomial_terms": 5, "seconds": 0.048371209064498544}
+{"weight": 2, "state_count": 6, "rational_monomial_terms": 26, "seconds": 0.050415709149092436}
+{"weight": 3, "state_count": 13, "rational_monomial_terms": 105, "seconds": 0.05436770897358656}
+{"weight": 4, "state_count": 27, "rational_monomial_terms": 518, "seconds": 0.06806766707450151}
+{"weight": 5, "state_count": 54, "rational_monomial_terms": 2579, "seconds": 0.19249233417212963}
+{"weight": 6, "state_count": 112, "rational_monomial_terms": 12548, "seconds": 0.3298915841151029}
+{"weight": 7, "state_count": 225, "rational_monomial_terms": 67990, "seconds": 1.2693137500900775}
+{"weight": 8, "state_count": 1, "rational_monomial_terms": 2503, "seconds": 1.3594801251310855}
+{
+  "target_pair": [
+    2,
+    2
+  ],
+  "function": "[alpha^2 beta^2] E4(1-alpha*t,1-beta*t,1-t)=t^4 sum_n c_(2,2,n)t^n",
+  "physical_coupling": "E4=euvw[4]/16; alpha,beta are radial parameters, unrelated to coupling a",
+  "unused_constant": "Weight-eight additive constant omitted; every nonconstant transverse sector is unchanged",
+  "scope": "Exact fixed-pair generating function and arbitrary-index recurrence; no finite Taylor sign scan or bulk theorem",
+  "sector_count": 9,
+  "expression_term_count": 333,
+  "maximum_polynomial_power": 4,
+  "maximum_hpl_word_length": 7,
+  "checks": {
+    "exact_existing_11_projection_identity": true,
+    "vanishes_below_degree_i_plus_j": true,
+    "exact_c220_face_normalization": true
+  },
+  "seconds": 1.4630061250645667
+}

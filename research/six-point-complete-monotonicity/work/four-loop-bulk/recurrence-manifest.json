@@ -1,0 +1,28 @@
+{
+  "scope": "Exact recurrence/projection provenance; no all-index positivity certificate or coefficient box",
+  "projected_pair": [
+    2,
+    2
+  ],
+  "expression_terms": 333,
+  "source_sha256": {
+    "four-loop-scan/system.json": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c",
+    "four-loop-scan/system-exact.json": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+    "four-loop-bulk-line/derive.py": "9ba553280e1712fdffdcdb73924a2c16a7a3793c01a0e62407d7fba95d002664",
+    "four-loop-bulk-line/hpl.json": "33ff9a3650af0295f0f3322acd900c13e028feb10c1c822b2b777d9837875cbd",
+    "four-loop-face/initial.json": "f59b971af4c51d8246d14fcc6ccedc9b66cbc66fb1eab681c55bc69b1e940334"
+  },
+  "artifact_sha256": {
+    "recurrence.py": "4e3bd2c835703f6eed790f826845736968e3a99168d0b32dbca0840dbfe7cc54",
+    "recurrence.md": "5bafd9b671ddc42dcd517ccf970b3affce91415ef31f526134c899766910407d",
+    "recurrence-projection-2-2.json": "82682aa79aa8c4524af74dc529547264404ed83d211555726a106d5096a67f73",
+    "recurrence-kernel-2-2.json": "8900955042230fe6ac49c955d6ae932dee119301202c66d28822cf48306447d4",
+    "recurrence-run-2-2.log": "ef6b7987137b778dc62264b04a6934a6a8d8aa851423bf8da3514452c42f44c5",
+    "recurrence-gram-free.json": "7505b92a97f0cfa4df65e36951b52dd6328515e15ff0f8130e20ac16540e9c0a",
+    "radial-coefficient-proof.md": "d4decb43a3b36b5e3f7e8a50c01f7bea06f449b2ecf7135ce07f0e2a51f34d79",
+    "radial-coefficient-proof.json": "915b2379de105080bfc6d8fb669b0f21d7723f6fbb34a8da9760f35e6ca405a3"
+  },
+  "coefficient_sign_scan_performed": false,
+  "gram_free_coefficient_engine_implemented": false,
+  "note": "The exact HPL projector is implemented; the finite-band Gram-free coefficient update is derived and source-certified, not yet a numerical/interval engine. The CLI validation was subsequently restricted to positive requested pairs; the completed (2,2) calculation is unaffected."
+}

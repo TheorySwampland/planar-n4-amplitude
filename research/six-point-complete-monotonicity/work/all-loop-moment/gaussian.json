@@ -1,0 +1,21 @@
+{
+  "scope": "Exact toy identity, not an amplitude representation",
+  "matrix": "Matrix([[-u - v/4 - w/4 + 1, -sqrt(3)*v/4 + sqrt(3)*w/4], [-sqrt(3)*v/4 + sqrt(3)*w/4, -3*v/4 - 3*w/4 + 1]])",
+  "determinant": "3*a**2*u*v + 3*a**2*u*w - 4*a**2*u + 3*a**2*v*w - 4*a**2*v - 4*a**2*w + 4*a**2 - 2*a*u - 2*a*v - 2*a*w + 4*a + 1",
+  "h": {
+    "1": "-u - v - w + 2",
+    "2": "u**2 + u*v/2 + u*w/2 - 2*u + v**2 + v*w/2 - 2*v + w**2 - 2*w + 2",
+    "3": "-4*u**3/3 - u**2*v - u**2*w + 4*u**2 - u*v**2 + u*v*w + 2*u*v - u*w**2 + 2*u*w - 4*u - 4*v**3/3 - v**2*w + 4*v**2 - v*w**2 + 2*v*w - 4*v - 4*w**3/3 + 4*w**2 - 4*w + 8/3"
+  },
+  "pair_traces": [
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "triple_trace": "-1/8",
+  "signed_log_triple": "-1",
+  "signed_full_third_coefficient_triple": "3/2",
+  "sharp_bound_difference": "0",
+  "all_assertions_passed": true,
+  "script_sha256": "e42ec0d32c27f9f9999a1f93f74f8a752a315f6ed13e020eecb1a6315f5db244"
+}

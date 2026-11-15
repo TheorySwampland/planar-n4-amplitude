@@ -1,0 +1,369 @@
+{
+  "scope": "Exact degree-eight and zeta2 degree-six homogeneous origin-log sectors of the physical E4. No estimate for the omitted full-amplitude coefficient remainder.",
+  "source_sha256": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+  "normalization": "amplitude[4] in system-exact.json, already euvw[4]/16",
+  "origin_residue": [
+    "M_u+M_yu",
+    "M_v+M_yv",
+    "M_w+M_yw"
+  ],
+  "factorization_degree8": "(log(u)^2+log(v)^2+log(w)^2)^4/6144",
+  "factorization_zeta2_degree6": "zeta2*S2^2*(3*S2+2*P2)/256, S2=sum log(ui)^2, P2=sum_(i<j) log(ui)*log(uj)",
+  "log_degree8": [
+    {
+      "log_power": [
+        8,
+        0,
+        0
+      ],
+      "coefficient": "1/6144"
+    },
+    {
+      "log_power": [
+        6,
+        2,
+        0
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        6,
+        0,
+        2
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        4,
+        4,
+        0
+      ],
+      "coefficient": "1/1024"
+    },
+    {
+      "log_power": [
+        4,
+        2,
+        2
+      ],
+      "coefficient": "1/512"
+    },
+    {
+      "log_power": [
+        4,
+        0,
+        4
+      ],
+      "coefficient": "1/1024"
+    },
+    {
+      "log_power": [
+        2,
+        6,
+        0
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        2,
+        4,
+        2
+      ],
+      "coefficient": "1/512"
+    },
+    {
+      "log_power": [
+        2,
+        2,
+        4
+      ],
+      "coefficient": "1/512"
+    },
+    {
+      "log_power": [
+        2,
+        0,
+        6
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        0,
+        8,
+        0
+      ],
+      "coefficient": "1/6144"
+    },
+    {
+      "log_power": [
+        0,
+        6,
+        2
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        0,
+        4,
+        4
+      ],
+      "coefficient": "1/1024"
+    },
+    {
+      "log_power": [
+        0,
+        2,
+        6
+      ],
+      "coefficient": "1/1536"
+    },
+    {
+      "log_power": [
+        0,
+        0,
+        8
+      ],
+      "coefficient": "1/6144"
+    }
+  ],
+  "zeta2_log_degree6": [
+    {
+      "log_power": [
+        6,
+        0,
+        0
+      ],
+      "coefficient": "3/256"
+    },
+    {
+      "log_power": [
+        5,
+        1,
+        0
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        5,
+        0,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        4,
+        2,
+        0
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        4,
+        1,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        4,
+        0,
+        2
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        3,
+        3,
+        0
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        3,
+        2,
+        1
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        3,
+        1,
+        2
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        3,
+        0,
+        3
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        2,
+        4,
+        0
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        2,
+        3,
+        1
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        2,
+        2,
+        2
+      ],
+      "coefficient": "9/128"
+    },
+    {
+      "log_power": [
+        2,
+        1,
+        3
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        2,
+        0,
+        4
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        1,
+        5,
+        0
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        1,
+        4,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        1,
+        3,
+        2
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        1,
+        2,
+        3
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        1,
+        1,
+        4
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        1,
+        0,
+        5
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        0,
+        6,
+        0
+      ],
+      "coefficient": "3/256"
+    },
+    {
+      "log_power": [
+        0,
+        5,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        0,
+        4,
+        2
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        0,
+        3,
+        3
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "log_power": [
+        0,
+        2,
+        4
+      ],
+      "coefficient": "9/256"
+    },
+    {
+      "log_power": [
+        0,
+        1,
+        5
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "log_power": [
+        0,
+        0,
+        6
+      ],
+      "coefficient": "3/256"
+    }
+  ],
+  "seed_weight2_origin_constant": [
+    "2*zeta2",
+    "-zeta2",
+    "2*zeta2",
+    "-zeta2",
+    "2*zeta2",
+    "-zeta2"
+  ],
+  "degree7": "Zero: all supplied weight-one functions are -log(u_i), with no origin constant."
+}

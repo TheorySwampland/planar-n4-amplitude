@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-11-15",
+  "files": [
+    {
+      "arxiv": "1301.2449v3",
+      "url": "https://arxiv.org/src/1301.2449v3",
+      "archive_member": "compmono_final_expanded_arXiv_v3.tex",
+      "file": "1301.2449v3-compmono_final_expanded_arXiv_v3.tex",
+      "bytes": 393136,
+      "sha256": "33a88a344c7b861bbf2bcc9abfc7e76b8bffe4342bb5a0384c1ebb32090da8a9"
+    },
+    {
+      "arxiv": "2001.05460v2",
+      "url": "https://arxiv.org/src/2001.05460v2",
+      "archive_member": "origin.v2.tex",
+      "file": "2001.05460v2-origin.v2.tex",
+      "bytes": 98466,
+      "sha256": "308e9edb3d72ea891ebebd54e28d1ed90cd9904e174f937c53643e092c372a6d"
+    }
+  ]
+}
