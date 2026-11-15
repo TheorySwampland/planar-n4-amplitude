@@ -1,0 +1,4430 @@
+{
+  "scope": "Dilogarithm exterior symbols for the fourteen full cobracket factors",
+  "normalization": "deltaLi2(z)=-[1-z] wedge[z]",
+  "candidate_direction_count": 51,
+  "candidate_rank": 28,
+  "factor": {
+    "1_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "1",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 4,
+          "coefficient": "-1/2",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 6,
+          "coefficient": "1/2",
+          "argument": "-tau/u",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "1_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "6",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "6",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 4,
+          "coefficient": "-7",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 6,
+          "coefficient": "1",
+          "argument": "-tau/u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 9,
+          "coefficient": "-6",
+          "argument": "(tau + u)/(u - 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 15,
+          "coefficient": "6",
+          "argument": "(tau*u + u)/(u - 1)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "2_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 2,
+          "coefficient": "1",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 3,
+          "coefficient": "-1",
+          "argument": "u + v",
+          "chart": "x"
+        },
+        {
+          "candidate": 5,
+          "coefficient": "-1",
+          "argument": "-v/u",
+          "chart": "x"
+        },
+        {
+          "candidate": 7,
+          "coefficient": "-1",
+          "argument": "(1 - u)/v",
+          "chart": "x"
+        },
+        {
+          "candidate": 10,
+          "coefficient": "1",
+          "argument": "(-u - v + 1)/(tau*u + 1)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "2_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 4,
+          "coefficient": "-1",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 10,
+          "coefficient": "1",
+          "argument": "(-u - v + 1)/(tau*u + 1)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "3_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 6,
+          "coefficient": "1",
+          "argument": "-tau/u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 12,
+          "coefficient": "1",
+          "argument": "tau*v/(tau + u)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "3_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 1,
+          "coefficient": "-1",
+          "argument": "v",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "1",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 7,
+          "coefficient": "-1",
+          "argument": "(1 - u)/v",
+          "chart": "x"
+        },
+        {
+          "candidate": 8,
+          "coefficient": "-1",
+          "argument": "(1 - v)/u",
+          "chart": "x"
+        },
+        {
+          "candidate": 12,
+          "coefficient": "-1",
+          "argument": "tau*v/(tau + u)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "4_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 18,
+          "coefficient": "-1/2",
+          "argument": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 20,
+          "coefficient": "1/2",
+          "argument": "(x + 1)/(u + x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 23,
+          "coefficient": "-1/2",
+          "argument": "(1 - u)/(v*x + v)",
+          "chart": "x"
+        },
+        {
+          "candidate": 30,
+          "coefficient": "1/2",
+          "argument": "(-u**2 + u)/(u*v + v*x)",
+          "chart": "x"
+        }
+      ],
+      "reconstruction": true
+    },
+    "4_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "-4",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 1,
+          "coefficient": "4",
+          "argument": "v",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "-4",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 3,
+          "coefficient": "4",
+          "argument": "u + v",
+          "chart": "x"
+        },
+        {
+          "candidate": 4,
+          "coefficient": "4",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 9,
+          "coefficient": "-4",
+          "argument": "(tau + u)/(u - 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 15,
+          "coefficient": "-4",
+          "argument": "(tau*u + u)/(u - 1)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "5_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "-2",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "-2",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 7,
+          "coefficient": "-1",
+          "argument": "(1 - u)/v",
+          "chart": "x"
+        },
+        {
+          "candidate": 19,
+          "coefficient": "-2",
+          "argument": "-x/u",
+          "chart": "x"
+        },
+        {
+          "candidate": 20,
+          "coefficient": "-2",
+          "argument": "(x + 1)/(u + x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 23,
+          "coefficient": "2",
+          "argument": "(1 - u)/(v*x + v)",
+          "chart": "x"
+        },
+        {
+          "candidate": 24,
+          "coefficient": "-2",
+          "argument": "(-u - v + 1)/(v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 30,
+          "coefficient": "-2",
+          "argument": "(-u**2 + u)/(u*v + v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 33,
+          "coefficient": "2",
+          "argument": "(u*x + u)/(u + x)",
+          "chart": "x"
+        }
+      ],
+      "reconstruction": true
+    },
+    "5_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "-2",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "-4",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 4,
+          "coefficient": "2",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 9,
+          "coefficient": "-2",
+          "argument": "(tau + u)/(u - 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 10,
+          "coefficient": "1",
+          "argument": "(-u - v + 1)/(tau*u + 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 12,
+          "coefficient": "-1",
+          "argument": "tau*v/(tau + u)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 15,
+          "coefficient": "-2",
+          "argument": "(tau*u + u)/(u - 1)",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "6_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 2,
+          "coefficient": "1",
+          "argument": "-tau",
+          "chart": "tau"
+        }
+      ],
+      "reconstruction": true
+    },
+    "6_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "2",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "4",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 4,
+          "coefficient": "2",
+          "argument": "-tau*u",
+          "chart": "tau"
+        },
+        {
+          "candidate": 7,
+          "coefficient": "4",
+          "argument": "(1 - u)/v",
+          "chart": "x"
+        },
+        {
+          "candidate": 9,
+          "coefficient": "-2",
+          "argument": "(tau + u)/(u - 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 15,
+          "coefficient": "-2",
+          "argument": "(tau*u + u)/(u - 1)",
+          "chart": "tau"
+        },
+        {
+          "candidate": 18,
+          "coefficient": "4",
+          "argument": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 19,
+          "coefficient": "4",
+          "argument": "-x/u",
+          "chart": "x"
+        },
+        {
+          "candidate": 23,
+          "coefficient": "-8",
+          "argument": "(1 - u)/(v*x + v)",
+          "chart": "x"
+        },
+        {
+          "candidate": 24,
+          "coefficient": "4",
+          "argument": "(-u - v + 1)/(v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 33,
+          "coefficient": "-4",
+          "argument": "(u*x + u)/(u + x)",
+          "chart": "x"
+        }
+      ],
+      "reconstruction": true
+    },
+    "7_left": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 18,
+          "coefficient": "-1",
+          "argument": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 20,
+          "coefficient": "1",
+          "argument": "(x + 1)/(u + x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 23,
+          "coefficient": "1",
+          "argument": "(1 - u)/(v*x + v)",
+          "chart": "x"
+        },
+        {
+          "candidate": 30,
+          "coefficient": "-1",
+          "argument": "(-u**2 + u)/(u*v + v*x)",
+          "chart": "x"
+        }
+      ],
+      "reconstruction": true
+    },
+    "7_right": {
+      "complete": true,
+      "term": [
+        {
+          "candidate": 0,
+          "coefficient": "-4",
+          "argument": "u",
+          "chart": "x"
+        },
+        {
+          "candidate": 2,
+          "coefficient": "-4",
+          "argument": "-tau",
+          "chart": "tau"
+        },
+        {
+          "candidate": 7,
+          "coefficient": "-4",
+          "argument": "(1 - u)/v",
+          "chart": "x"
+        },
+        {
+          "candidate": 18,
+          "coefficient": "-4",
+          "argument": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 19,
+          "coefficient": "-4",
+          "argument": "-x/u",
+          "chart": "x"
+        },
+        {
+          "candidate": 23,
+          "coefficient": "8",
+          "argument": "(1 - u)/(v*x + v)",
+          "chart": "x"
+        },
+        {
+          "candidate": 24,
+          "coefficient": "-4",
+          "argument": "(-u - v + 1)/(v*x)",
+          "chart": "x"
+        },
+        {
+          "candidate": 33,
+          "coefficient": "4",
+          "argument": "(u*x + u)/(u + x)",
+          "chart": "x"
+        }
+      ],
+      "reconstruction": true
+    }
+  },
+  "candidate": [
+    {
+      "argument": "u",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "u": "1"
+      },
+      "log_one_minus_argument": {
+        "1-u": "1"
+      }
+    },
+    {
+      "argument": "v",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1"
+      }
+    },
+    {
+      "argument": "-tau",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1"
+      },
+      "log_one_minus_argument": {
+        "1+tau": "1"
+      }
+    },
+    {
+      "argument": "u + v",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1-w": "1"
+      },
+      "log_one_minus_argument": {
+        "w": "1"
+      }
+    },
+    {
+      "argument": "-tau*u",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+u*tau",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1",
+        "u": "1"
+      },
+      "log_one_minus_argument": {
+        "1+u*tau": "1"
+      }
+    },
+    {
+      "argument": "-v/u",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-w": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "-tau/u",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "tau",
+            "tau+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau+u": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "(1 - u)/v",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-u": "1",
+        "v": "-1"
+      },
+      "log_one_minus_argument": {
+        "w": "1",
+        "v": "-1"
+      }
+    },
+    {
+      "argument": "(1 - v)/u",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-v": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "w": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "(tau + u)/(u - 1)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "tau+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "tau+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "tau+u": "1",
+        "1-u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1+tau": "1",
+        "1-u": "-1"
+      }
+    },
+    {
+      "argument": "(-u - v + 1)/(tau*u + 1)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+u*tau",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "w": "1",
+        "1+u*tau": "-1"
+      },
+      "log_one_minus_argument": {
+        "u*tau+u+v": "1",
+        "1+u*tau": "-1"
+      }
+    },
+    {
+      "argument": "(tau*v - tau)/u",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-v": "1",
+        "tau": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "u+(1-v)*tau": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "tau*v/(tau + u)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "tau",
+            "tau+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau+u",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "v"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "tau": "1",
+        "tau+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "u+(1-v)*tau": "1",
+        "tau+u": "-1"
+      }
+    },
+    {
+      "argument": "(-tau*u - u)/v",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "v"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "u": "1",
+        "v": "-1"
+      },
+      "log_one_minus_argument": {
+        "u*tau+u+v": "1",
+        "v": "-1"
+      }
+    },
+    {
+      "argument": "-tau*u/(u + v)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u*tau+u+v"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1",
+        "u": "1",
+        "1-w": "-1"
+      },
+      "log_one_minus_argument": {
+        "u*tau+u+v": "1",
+        "1-w": "-1"
+      }
+    },
+    {
+      "argument": "(tau*u + u)/(u - 1)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1+u*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "u": "1",
+        "1-u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1+u*tau": "1",
+        "1-u": "-1"
+      }
+    },
+    {
+      "argument": "(tau + 1)/(tau*u + 1)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1+u*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "1-u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "tau"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1+u*tau": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "1-u": "1",
+        "1+u*tau": "-1"
+      }
+    },
+    {
+      "argument": "(-tau*v + tau + u)/(u + v - 1)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "u+(1-v)*tau": "1",
+        "w": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "1+tau": "1",
+        "w": "-1"
+      }
+    },
+    {
+      "argument": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "vx-w": "1",
+        "vx-uw": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-u": "1",
+        "w": "1",
+        "vx-uw": "-1"
+      }
+    },
+    {
+      "argument": "-x/u",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-2",
+        "x+u": "1",
+        "vx-w": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "x+u": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "(x + 1)/(u + x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1",
+        "vx-uw": "-1",
+        "vx-w": "1"
+      },
+      "log_one_minus_argument": {
+        "1-u": "1",
+        "x+u": "-1"
+      }
+    },
+    {
+      "argument": "(u + x)/(u + v*x + v - 1)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "x+u": "1",
+        "vx-w": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "tau": "1",
+        "vx-uw": "-1",
+        "x+u": "1"
+      }
+    },
+    {
+      "argument": "u*v/(u + v - 1)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "u": "1",
+        "w": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "1-u": "1",
+        "w": "-1"
+      }
+    },
+    {
+      "argument": "(1 - u)/(v*x + v)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1-u": "1",
+        "v": "-1",
+        "tau": "-1",
+        "vx-uw": "1",
+        "vx-w": "-1",
+        "x+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "v": "-1",
+        "tau": "-1",
+        "vx-uw": "1",
+        "x+u": "-1"
+      }
+    },
+    {
+      "argument": "(-u - v + 1)/(v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "w": "1",
+        "v": "-1",
+        "1+tau": "-1",
+        "1-u": "2",
+        "x+u": "-1",
+        "vx-w": "-1"
+      },
+      "log_one_minus_argument": {
+        "v": "-1",
+        "1+tau": "-1",
+        "1-u": "2",
+        "x+u": "-1"
+      }
+    },
+    {
+      "argument": "(tau*u + u)/(tau + u)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "tau+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "tau+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "tau+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "u": "1",
+        "tau+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "1-u": "1",
+        "tau+u": "-1"
+      }
+    },
+    {
+      "argument": "(u*v + v**2 - v)/u",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "w": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "1-w": "1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "v/(u**2 + u*v - u)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "u": "-1",
+        "w": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-u": "1",
+        "1-w": "1",
+        "u": "-1",
+        "w": "-1"
+      }
+    },
+    {
+      "argument": "u*v/(-tau*v + tau + u)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau+u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "v"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "u": "1",
+        "u+(1-v)*tau": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "tau+u": "1",
+        "u+(1-v)*tau": "-1"
+      }
+    },
+    {
+      "argument": "-tau*v/(tau*u + u + v)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "v"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "tau": "1",
+        "u*tau+u+v": "-1"
+      },
+      "log_one_minus_argument": {
+        "1+tau": "1",
+        "1-w": "1",
+        "u*tau+u+v": "-1"
+      }
+    },
+    {
+      "argument": "(-u**2 + u)/(u*v + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "u": "1",
+        "1-u": "1",
+        "v": "-1",
+        "x+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "vx-uw": "1",
+        "v": "-1",
+        "x+u": "-1"
+      }
+    },
+    {
+      "argument": "(tau*u + u)/(-tau*v + tau + u)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "u": "1",
+        "u+(1-v)*tau": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "w": "1",
+        "u+(1-v)*tau": "-1"
+      }
+    },
+    {
+      "argument": "(u*v + v*x)/(u*v - u - v + 1)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "x+u": "1",
+        "1-v": "-1",
+        "1-u": "-1"
+      },
+      "log_one_minus_argument": {
+        "vx-w": "1",
+        "1-v": "-1",
+        "1-u": "-1"
+      }
+    },
+    {
+      "argument": "(u*x + u)/(u + x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "tau": "1",
+        "vx-uw": "-1",
+        "vx-w": "1",
+        "u": "1"
+      },
+      "log_one_minus_argument": {
+        "1+tau": "1",
+        "1-u": "-1",
+        "vx-w": "1"
+      }
+    },
+    {
+      "argument": "(-u*x + x)/(u + v*x + v - 1)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-1",
+        "x+u": "1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "vx-uw": "-1",
+        "x+u": "1",
+        "w": "1"
+      }
+    },
+    {
+      "argument": "(-u*x + x)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-1",
+        "x+u": "1",
+        "vx-w": "1",
+        "vx-uw": "-1"
+      },
+      "log_one_minus_argument": {
+        "w": "1",
+        "x+u": "1",
+        "vx-uw": "-1"
+      }
+    },
+    {
+      "argument": "(tau*u**2 + tau*u*v + u + v)/(tau*u + u + v)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+u*tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-w": "1",
+        "1+u*tau": "1",
+        "u*tau+u+v": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "u": "1",
+        "w": "1",
+        "u*tau+u+v": "-1"
+      }
+    },
+    {
+      "argument": "(u*x + v*x**2 + v*x - x)/(-u**2 - u*v + u + v*x**2)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "gram"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "gram"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "gram",
+            "vx-w"
+          ],
+          "2"
+        ],
+        [
+          [
+            "gram",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "2"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "2"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-2",
+        "x+u": "1",
+        "vx-w": "2",
+        "gram": "-1"
+      },
+      "log_one_minus_argument": {
+        "w": "1",
+        "x+u": "1",
+        "gram": "-1"
+      }
+    },
+    {
+      "argument": "-x",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-2",
+        "x+u": "1",
+        "vx-w": "1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "vx-uw": "-1",
+        "vx-w": "1",
+        "x+u": "1"
+      }
+    },
+    {
+      "argument": "(-u**2 - u*v + u - v*x)/(u*x + u)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "vx-uw"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-w",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "vx-uw": "2",
+        "tau": "-1",
+        "vx-w": "-1",
+        "x+u": "-1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-w": "1",
+        "tau": "-1",
+        "vx-uw": "1",
+        "vx-w": "-1",
+        "u": "-1"
+      }
+    },
+    {
+      "argument": "(v*x**2 + v*x)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "gram"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "gram"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "gram",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "gram",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "gram",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "gram",
+            "vx-w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "gram",
+            "x+u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "2"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "2"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "1+tau": "1",
+        "1-u": "-2",
+        "x+u": "2",
+        "vx-w": "2",
+        "tau": "1",
+        "vx-uw": "-2"
+      },
+      "log_one_minus_argument": {
+        "gram": "1",
+        "vx-uw": "-1"
+      }
+    },
+    {
+      "argument": "(-u**2 - u*v + u + v)/(v*x + v)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-w",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "1-u": "1",
+        "1-w": "1",
+        "v": "-1",
+        "tau": "-1",
+        "vx-uw": "1",
+        "vx-w": "-1",
+        "x+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "vx-uw": "2",
+        "v": "-1",
+        "tau": "-1",
+        "vx-w": "-1",
+        "x+u": "-1"
+      }
+    },
+    {
+      "argument": "(-u*v*x + v*x)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "1+tau": "1",
+        "1-u": "-1",
+        "x+u": "1",
+        "vx-w": "1",
+        "vx-uw": "-1"
+      },
+      "log_one_minus_argument": {
+        "u": "1",
+        "vx-w": "1",
+        "vx-uw": "-1"
+      }
+    },
+    {
+      "argument": "(-u*v*x - u*v - v**2*x - v**2 + v*x + v)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-w",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "tau": "1",
+        "vx-uw": "-2",
+        "vx-w": "1",
+        "x+u": "1",
+        "w": "1"
+      },
+      "log_one_minus_argument": {
+        "1-w": "1",
+        "vx-w": "1",
+        "vx-uw": "-1"
+      }
+    },
+    {
+      "argument": "(-tau*u**2 + tau*u - u**2 - u*v + u + v)/(tau*u*v + v)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1+u*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "u*tau+u+v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+u*tau",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u*tau+u+v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u*tau+u+v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-u": "1",
+        "u*tau+u+v": "1",
+        "v": "-1",
+        "1+u*tau": "-1"
+      },
+      "log_one_minus_argument": {
+        "1+tau": "1",
+        "u": "1",
+        "w": "1",
+        "v": "-1",
+        "1+u*tau": "-1"
+      }
+    },
+    {
+      "argument": "(tau*u*v + u*v)/(tau*u + tau*v - tau + u**2 + u*v - u)",
+      "chart": "tau",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "1-u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "tau+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "tau+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau+u",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau+u",
+            "u+(1-v)*tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau+u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "u+(1-v)*tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u+(1-v)*tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "1+tau": "1",
+        "u": "1",
+        "w": "-1",
+        "tau+u": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-u": "1",
+        "u+(1-v)*tau": "1",
+        "w": "-1",
+        "tau+u": "-1"
+      }
+    },
+    {
+      "argument": "(u*v*x - u*x - v*x + x)/(u**2 + u*v*x + u*v - u)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1-v": "1",
+        "1+tau": "1",
+        "1-u": "-1",
+        "x+u": "1",
+        "u": "-1"
+      },
+      "log_one_minus_argument": {
+        "w": "1",
+        "x+u": "1",
+        "u": "-1",
+        "vx-w": "-1"
+      }
+    },
+    {
+      "argument": "(u**2*v + u*v**2 + u*v*x - u*v + v**2*x - v*x)/(u**2 + u*v*x + u*v - u)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-v",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-v",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-v",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "1"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "w": "1",
+        "x+u": "1",
+        "u": "-1",
+        "vx-w": "-1"
+      },
+      "log_one_minus_argument": {
+        "1-v": "1",
+        "vx-uw": "1",
+        "u": "-1",
+        "vx-w": "-1"
+      }
+    },
+    {
+      "argument": "(-u**2 - u*v + u)/(v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "u",
+            "v"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "v",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "u": "1",
+        "w": "1",
+        "v": "-1",
+        "1+tau": "-1",
+        "1-u": "2",
+        "x+u": "-1",
+        "vx-w": "-1"
+      },
+      "log_one_minus_argument": {
+        "vx-uw": "1",
+        "v": "-1",
+        "1+tau": "-1",
+        "1-u": "2",
+        "x+u": "-1",
+        "vx-w": "-1"
+      }
+    },
+    {
+      "argument": "(u**2*v*x + u**2*v + u*v**2*x + u*v**2 + u*v*x**2 - u*v + v**2*x**2 + v**2*x - v*x**2 - v*x)/(-u**3 - u**2*v + 2*u**2 + u*v*x**2 + u*v - u - v*x**2)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "2"
+        ],
+        [
+          [
+            "gram",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "gram",
+            "v"
+          ],
+          "1"
+        ],
+        [
+          [
+            "gram",
+            "vx-uw"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "gram",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "gram",
+            "x+u"
+          ],
+          "2"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "v",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-w",
+            "x+u"
+          ],
+          "-2"
+        ]
+      ],
+      "log_argument": {
+        "v": "1",
+        "tau": "1",
+        "vx-uw": "-1",
+        "vx-w": "1",
+        "x+u": "2",
+        "w": "1",
+        "1-u": "-1",
+        "gram": "-1"
+      },
+      "log_one_minus_argument": {
+        "vx-w": "1",
+        "vx-uw": "1",
+        "1-u": "-1",
+        "gram": "-1"
+      }
+    },
+    {
+      "argument": "(-u**2*x - u*v*x + u*x + v*x)/(u**2 + u*v - u + v*x)",
+      "chart": "x",
+      "wedge": [
+        [
+          [
+            "1+tau",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-uw"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1+tau",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1+tau",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-u",
+            "tau"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "vx-uw"
+          ],
+          "2"
+        ],
+        [
+          [
+            "1-u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "1-w",
+            "tau"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "vx-uw"
+          ],
+          "-2"
+        ],
+        [
+          [
+            "1-w",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "1-w",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "tau",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "tau",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "vx-uw"
+          ],
+          "1"
+        ],
+        [
+          [
+            "u",
+            "vx-w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "u",
+            "x+u"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "vx-w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-uw",
+            "w"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "vx-uw",
+            "x+u"
+          ],
+          "1"
+        ],
+        [
+          [
+            "vx-w",
+            "w"
+          ],
+          "1"
+        ],
+        [
+          [
+            "w",
+            "x+u"
+          ],
+          "-1"
+        ]
+      ],
+      "log_argument": {
+        "1+tau": "1",
+        "1-u": "-1",
+        "x+u": "1",
+        "vx-w": "1",
+        "1-w": "1",
+        "vx-uw": "-1"
+      },
+      "log_one_minus_argument": {
+        "tau": "1",
+        "vx-uw": "-2",
+        "vx-w": "1",
+        "x+u": "1",
+        "u": "1",
+        "w": "1"
+      }
+    }
+  ]
+}

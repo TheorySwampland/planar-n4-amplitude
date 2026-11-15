@@ -1,0 +1,10 @@
+[
+	"eps^2 - 2*eps*tau + tau^2 + 2*eps*u - 2*eps^2*u + 2*tau*u + 2*eps*tau*u + u^2 - 2*eps*u^2 + eps^2*u^2 + 2*eps*v - 2*eps^2*v - 2*tau*v + 4*eps*tau*v - 2*tau^2*v + 2*u*v - 4*eps*u*v + 2*eps^2*u*v + 2*tau*u*v - 2*eps*tau*u*v + v^2 - 2*eps*v^2 + eps^2*v^2 + 2*tau*v^2 - 2*eps*tau*v^2 + tau^2*v^2",
+	"-1 + eps - tau",
+	"1 - 2*eps + eps^2 - 2*u + 4*eps*u - 4*eps^2*u + 2*eps^3*u + u^2 - 2*eps*u^2 + 3*eps^2*u^2 - 2*eps^3*u^2 + eps^4*u^2 + 2*eps*v + 2*eps^3*v - 2*eps*u*v + 4*eps^2*u*v - 4*eps^3*u*v + 2*eps^4*u*v + eps^2*v^2 - 2*eps^3*v^2 + eps^4*v^2",
+	"1 - eps + eps^2",
+	"eps^2 - 2*eps*tau + 2*eps^2*tau + tau^2 - 2*eps*tau^2 + eps^2*tau^2 + 2*eps^2*u - 4*eps^3*u - 2*eps*tau*u + 6*eps^2*tau*u - 4*eps^3*tau*u + eps^2*u^2 - 4*eps^3*v + 6*eps^2*tau*v - 4*eps^3*tau*v - 2*eps*tau^2*v + 2*eps^2*tau^2*v - 2*eps^2*tau*u*v + eps^2*tau^2*v^2",
+	"-4*eps^3*u^2 - 4*eps^4*tau*u^2 - eps^4*tau^2*u^2 + 4*eps^3*u^3 - 2*eps^3*tau*u^3 + 4*eps^4*tau*u^3 - eps^2*u^4 - 4*eps^2*u*v - 4*eps^3*u*v + 2*eps^2*tau*u*v - 4*eps^3*tau*u*v - 4*eps^4*tau*u*v - 2*eps*u^2*v + 4*eps^2*u^2*v + 8*eps^3*u^2*v - 8*eps^2*tau*u^2*v + 2*eps^3*tau*u^2*v + 8*eps^4*tau*u^2*v - 2*eps^3*tau^2*u^2*v - 2*eps^2*u^3*v + 2*eps^2*tau*u^3*v - v^2 - 4*eps^2*v^2 - 4*eps^3*tau*v^2 - 2*eps*u*v^2 + 8*eps^2*u*v^2 + 4*eps^3*u*v^2 - 2*eps*tau*u*v^2 - 8*eps^2*tau*u*v^2 + 8*eps^3*tau*u*v^2 + 4*eps^4*tau*u*v^2 - 2*eps^3*tau^2*u*v^2 - eps^2*u^2*v^2 + 4*eps^2*tau*u^2*v^2 - eps^2*tau^2*u^2*v^2 + 4*eps^2*v^3 - 2*eps*tau*v^3 + 4*eps^3*tau*v^3 + 2*eps^2*tau*u*v^3 - 2*eps^2*tau^2*u*v^3 - eps^2*tau^2*v^4",
+	"eps",
+	"u - tau*v"
+]

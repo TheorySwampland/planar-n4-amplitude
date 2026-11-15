@@ -1,0 +1,4264 @@
+{
+  "scope": "All 88 retained alphabet letters, norms of 124 arguments, five root squares",
+  "negative_sector": "eps=-h, tau=h**scale*T, h>0, T>0",
+  "norm_divisor_count": 64,
+  "root_divisor_count": 8,
+  "union_divisor_count": 65,
+  "balance": [
+    "-1",
+    "0",
+    "1",
+    "2"
+  ],
+  "active_norm_divisor_count": 52,
+  "divisor": [
+    {
+      "divisor": "eps*u + eps*v - u",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2 - eps + 1",
+      "source": "norm_and_root",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + eps*v - tau*v",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps - tau - 1",
+      "source": "norm_and_root",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps",
+      "source": "norm_and_root",
+      "balance": [],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**4*u**2 + 2*eps**4*u*v + eps**4*v**2 - 2*eps**3*u**2 - 4*eps**3*u*v + 2*eps**3*u - 2*eps**3*v**2 + 2*eps**3*v + 3*eps**2*u**2 + 4*eps**2*u*v - 4*eps**2*u + eps**2*v**2 + eps**2 - 2*eps*u**2 - 2*eps*u*v + 4*eps*u + 2*eps*v - 2*eps + u**2 - 2*u + 1",
+      "source": "norm_and_root",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u - u + 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*tau*u + eps**2*tau*v - eps*tau**2*v - eps*tau*u - eps*tau*v + eps*tau + eps + tau*u - tau",
+      "source": "norm",
+      "balance": [
+        "-1",
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**3 - eps**2*tau*v + eps**2*tau - 2*eps**2*u - 2*eps**2*v + 2*eps**2 + eps*tau*v + 2*eps*u + eps*v - eps - u + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v - eps**2*u - eps**2*v - eps*tau*u + eps*tau + eps + tau*u - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*u + eps**2*v - eps*tau - eps*u - eps - tau*v + tau + u",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau + eps - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "tau*u + 1",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v - 2*eps**2*u - 2*eps**2*v + eps*tau*v + eps*tau + 2*eps*u + eps*v + eps - tau - u",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*tau*u - eps**2*u - eps**2*v + eps**2 + eps*tau*v + 2*eps*u + eps*v - eps - u + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps + tau*u - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**4*tau*u + eps**4*u**2 + 2*eps**4*u*v - 2*eps**4*u + eps**4*v**2 - 2*eps**4*v + eps**4 - eps**3*tau*u*v - eps**3*tau*v**2 + 2*eps**3*tau*v - 3*eps**3*u**2 - 5*eps**3*u*v + 6*eps**3*u - 2*eps**3*v**2 + 4*eps**3*v - 2*eps**3 + 2*eps**2*tau*u*v + eps**2*tau*v**2 - eps**2*tau*v + 4*eps**2*u**2 + 5*eps**2*u*v - 7*eps**2*u + eps**2*v**2 - 3*eps**2*v + 3*eps**2 - eps*tau*u*v + eps*tau*v - 3*eps*u**2 - 2*eps*u*v + 5*eps*u + 2*eps*v - 2*eps + u**2 - 2*u + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v + eps*tau*u**2 + eps*tau*u*v - 2*eps*tau*u - eps*tau*v + eps*tau - eps*u + eps - tau*u**2 + 2*tau*u - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*tau*u**2 + eps**2*tau*u*v + eps*tau*v + 2*eps*u + eps*v - eps - u + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**5*u**2 + 2*eps**5*u*v + eps**5*v**2 - eps**4*tau*u*v - eps**4*tau*v**2 - 2*eps**4*u**2 - 4*eps**4*u*v - 2*eps**4*v**2 + eps**3*tau*u*v + eps**3*tau*v**2 + eps**3*tau*v + 2*eps**3*u**2 + 3*eps**3*u*v + eps**3*u + eps**3*v**2 + 2*eps**3*v + eps**2*tau*u - 2*eps**2*tau*v - eps**2*tau - eps**2*u**2 - eps**2*u*v - eps**2*v - eps**2 - 2*eps*tau*u + 2*eps*tau + eps + tau*u - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps + v - 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**3 - eps**2*tau*v + eps**2*tau - eps**2*u - eps**2*v + eps**2 + eps*tau*v + eps*u + v",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*u + eps**2*v + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "tau*u + u + v",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*v - eps - v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "-eps**2*tau + eps**2*u + eps**2*v - eps**2 - eps*tau*v + eps*tau - eps*u - eps*v + u",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "tau",
+      "source": "norm",
+      "balance": [],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**4*u**2 + 2*eps**4*u*v - 2*eps**4*u + eps**4*v**2 - 2*eps**4*v + eps**4 - 2*eps**3*tau*u*v + 2*eps**3*tau*u - 2*eps**3*tau*v**2 + 4*eps**3*tau*v - 2*eps**3*tau - 2*eps**3*u**2 - 4*eps**3*u*v + 4*eps**3*u - 2*eps**3*v**2 + 4*eps**3*v - 2*eps**3 + eps**2*tau**2*v**2 - 2*eps**2*tau**2*v + eps**2*tau**2 + 3*eps**2*tau*u*v - eps**2*tau*u + 3*eps**2*tau*v**2 - 5*eps**2*tau*v + 2*eps**2*tau + 2*eps**2*u**2 + 3*eps**2*u*v - 3*eps**2*u + eps**2*v**2 - 2*eps**2*v + eps**2 - eps*tau**2*v**2 + eps*tau**2*v - 2*eps*tau*u*v + eps*tau*u - eps*tau*v**2 + 2*eps*tau*v - eps*u**2 - eps*u*v + 2*eps*u + tau*u*v + v",
+      "source": "norm",
+      "balance": [
+        "-1",
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau*u**2 + eps*tau*u*v - eps*tau*u - tau**2*u*v + tau**2*u + 2*tau*u + u + v",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**2 + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps - 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + eps*v - eps - u + 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**4*u + eps**4*v + 2*eps**2*v + eps*u*v + eps*v**2 - eps*v - u*v + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps*tau*v - eps*tau - eps*u*v - eps*v**2 + eps*v - eps + tau*v**2 - 2*tau*v + tau + u",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + eps*v - eps - tau*v + tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**2*v + eps**2 - 2*eps + 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*u**2 + 2*eps**2*u*v + eps**2*v**2 + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u**2 + 2*eps**3*u*v + eps**3*v**2 - eps**2*tau*u*v - eps**2*tau*u - eps**2*tau*v**2 - eps**2*tau - 2*eps**2*u**2 - 4*eps**2*u*v - 2*eps**2*v**2 + eps**2*v - eps**2 + eps*tau**2 + eps*tau*u*v + 2*eps*tau*u + eps*tau*v**2 - eps*tau*v + 2*eps*tau + 2*eps*u**2 + 3*eps*u*v + eps*u + eps*v**2 + tau**2*v - tau**2 - 2*tau*u - u**2 - u*v",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "eps**2*tau - eps**2*u - eps**2*v + eps**2 + eps*tau*v - eps*tau + eps*u + eps*v - u",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + eps - tau - u",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*tau*u + eps**2*tau*v + eps**2*tau + eps**2 - eps*tau**2*v - eps*tau**2 - eps*tau*u - eps*tau*v - 2*eps*tau + tau**2 + tau*u",
+      "source": "norm",
+      "balance": [
+        "0",
+        "2"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2 - 2*eps*tau + tau**2 + tau*u",
+      "source": "norm",
+      "balance": [
+        "0",
+        "2"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau*u + eps*tau*v - eps*tau - eps - tau*u + tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*v - 1",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v - eps**2*tau - eps**2*u - eps**2*v - eps**2 + 2*eps*tau + eps*u + eps - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*tau*u + eps**2*tau*v - eps**2*tau - eps*tau**2*v + eps*tau**2 - eps*tau*u - eps*tau*v + 2*eps*tau + tau*u + 1",
+      "source": "norm",
+      "balance": [
+        "-1",
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*u**2 + eps**2*u*v - eps**2*u - eps*tau*u*v + eps*tau*u - eps*u**2 - eps*u*v + 2*eps*u + tau*u*v + v",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*tau - eps**2*u - eps**2*v + 2*eps**2 + eps*tau*v + eps*u + eps*v - eps - u + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u - eps**2*u*v - eps**2*v**2 + 2*eps**2*v + 2*eps*u*v + eps*v**2 - eps*v - u*v + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau - eps*u - eps*v + eps + tau*v - tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau*u + eps*tau*v + 1",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u**2 + eps*u*v + v",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*tau + u + v",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps*u + u*v + v**2",
+      "source": "norm",
+      "balance": [],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**3 - eps**2*tau*v + eps**2*tau + eps*tau*v + eps*u + u*v + v**2",
+      "source": "norm",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "tau*u + u**2 + 2*u*v + v**2",
+      "source": "norm",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "eps**2*u**2 + 2*eps**2*u*v - 2*eps**2*u + eps**2*v**2 - 2*eps**2*v + eps**2 - 2*eps*tau*u*v + 2*eps*tau*u - 2*eps*tau*v**2 + 4*eps*tau*v - 2*eps*tau - 2*eps*u**2 - 4*eps*u*v + 2*eps*u - 2*eps*v**2 + 2*eps*v + tau**2*v**2 - 2*tau**2*v + tau**2 + 2*tau*u*v + 2*tau*u + 2*tau*v**2 - 2*tau*v + u**2 + 2*u*v + v**2",
+      "source": "norm_and_root",
+      "balance": [
+        "0"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "-eps*tau + eps*u + eps*v - eps - tau*v + tau",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "-eps*u - eps*v + tau*v",
+      "source": "norm",
+      "balance": [
+        "1"
+      ],
+      "active_norm": true
+    },
+    {
+      "divisor": "-4*eps**3*tau*u - 4*eps**3*tau*v - 4*eps**3*u - 4*eps**3*v + eps**2*tau**2*v**2 + 2*eps**2*tau**2*v + eps**2*tau**2 - 2*eps**2*tau*u*v + 6*eps**2*tau*u + 6*eps**2*tau*v + 2*eps**2*tau + eps**2*u**2 + 2*eps**2*u + eps**2 - 2*eps*tau**2*v - 2*eps*tau**2 - 2*eps*tau*u - 2*eps*tau + tau**2",
+      "source": "norm_and_root",
+      "balance": [
+        "1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "-eps**4*tau**2*u**2 + 4*eps**4*tau*u**3 + 8*eps**4*tau*u**2*v - 4*eps**4*tau*u**2 + 4*eps**4*tau*u*v**2 - 4*eps**4*tau*u*v - 2*eps**3*tau**2*u**2*v - 2*eps**3*tau**2*u*v**2 - 2*eps**3*tau*u**3 + 2*eps**3*tau*u**2*v + 8*eps**3*tau*u*v**2 - 4*eps**3*tau*u*v + 4*eps**3*tau*v**3 - 4*eps**3*tau*v**2 + 4*eps**3*u**3 + 8*eps**3*u**2*v - 4*eps**3*u**2 + 4*eps**3*u*v**2 - 4*eps**3*u*v - eps**2*tau**2*u**2*v**2 - 2*eps**2*tau**2*u*v**3 - eps**2*tau**2*v**4 + 2*eps**2*tau*u**3*v + 4*eps**2*tau*u**2*v**2 - 8*eps**2*tau*u**2*v + 2*eps**2*tau*u*v**3 - 8*eps**2*tau*u*v**2 + 2*eps**2*tau*u*v - eps**2*u**4 - 2*eps**2*u**3*v - eps**2*u**2*v**2 + 4*eps**2*u**2*v + 8*eps**2*u*v**2 - 4*eps**2*u*v + 4*eps**2*v**3 - 4*eps**2*v**2 - 2*eps*tau*u*v**2 - 2*eps*tau*v**3 - 2*eps*u**2*v - 2*eps*u*v**2 - v**2",
+      "source": "norm_and_root",
+      "balance": [
+        "-1"
+      ],
+      "active_norm": false
+    },
+    {
+      "divisor": "-tau*v + u",
+      "source": "root",
+      "balance": [
+        "0"
+      ],
+      "active_norm": false
+    }
+  ],
+  "front": {
+    "-1": {
+      "longitudinal_factor": [
+        "T",
+        "T + (u - 1)/v",
+        "T + u/(v - 1)",
+        "T - 1",
+        "T - 1/(u + v)",
+        "T - u - v"
+      ],
+      "divisor_front": [
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*v"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(T*v + u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v - u + 1"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*(v - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*u"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v - u + 1"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)*(T*v + u - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v - u + 1"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(T - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*v - T + u"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*v*(T*v - T + u)"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "-T**2*u*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(v - 1)**2"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "T**2*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v + T - u"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "T**2"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "T**2"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(T*v - T + u)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*u*v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v - u + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*u - T*v + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T + u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(-T + u + v)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*u"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "T**2*(v - 1)**2"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*(v - 1)"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "T*v"
+        },
+        {
+          "valuation": "-2",
+          "coefficient": "T**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v**2*(T*u + T*v - 1)**2"
+        },
+        {
+          "valuation": "-1",
+          "coefficient": "-T*v"
+        }
+      ]
+    },
+    "0": {
+      "longitudinal_factor": [
+        "T",
+        "T + (u + v)/u",
+        "T + (u**2 + 2*u*v + v**2)/u",
+        "T + 1",
+        "T + 1/u",
+        "T + u",
+        "T + u/(v**2 - 2*v + 1)",
+        "T - u/(v - 1)",
+        "T - u/v",
+        "T**2 + T*(2*u*v + 2*u + 2*v**2 - 2*v)/(v**2 - 2*v + 1) + (u**2 + 2*u*v + v**2)/(v**2 - 2*v + 1)",
+        "T**2 - 2*T*u/(v - 1) + (-u**2 - u*v)/(v - 1)",
+        "T**2 - 2*T/(v - 1) + (-u - v)/(u*v - u)"
+      ],
+      "divisor_front": [
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T - 1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v + T + u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*u + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*u + u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(T*u + 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T**2*u*v + T**2*u + 2*T*u + u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*v**2 - 2*T*v + T + u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T**2*v - T**2 - 2*T*u - u**2 - u*v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(T + u)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(T + u)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*u + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(T*u + 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*u + u**2 + 2*u*v + v**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T**2*v**2 - 2*T**2*v + T**2 + 2*T*u*v + 2*T*u + 2*T*v**2 - 2*T*v + u**2 + 2*u*v + v**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*(v - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T*v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "T**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-T*v + u"
+        }
+      ]
+    },
+    "1": {
+      "longitudinal_factor": [
+        "T",
+        "T + (u + v - 1)/(v - 1)",
+        "T + (u + v)/v",
+        "T + 1",
+        "T + u + 1",
+        "T - 1/(u - 1)"
+      ],
+      "divisor_front": [
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T*v - u - v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u - T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u - T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u - T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-(u - 1)*(T*u - T - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u - T - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T*v + T - u - v + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T*u + T + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T - u - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*v - T + u + v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u + v)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u + v)**2"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-T*v + T - u - v + 1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "T*v + u + v"
+        },
+        {
+          "valuation": "2",
+          "coefficient": "(T + u + 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        }
+      ]
+    },
+    "2": {
+      "longitudinal_factor": [
+        "T",
+        "T + 1/u"
+      ],
+      "divisor_front": [
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-u - v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u - 1)**2"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "u - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "2",
+          "coefficient": "T"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-u - v + 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-u"
+        },
+        {
+          "valuation": "2",
+          "coefficient": "T*u + 1"
+        },
+        {
+          "valuation": "2",
+          "coefficient": "T*u + 1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-u - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1 - u"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v*(u - 1)"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "u + v - 1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "1"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "v*(u + v)"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u + v)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "(u + v)**2"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "-u - v + 1"
+        },
+        {
+          "valuation": "1",
+          "coefficient": "u + v"
+        },
+        {
+          "valuation": "2",
+          "coefficient": "(u + 1)**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "-v**2"
+        },
+        {
+          "valuation": "0",
+          "coefficient": "u"
+        }
+      ]
+    }
+  },
+  "corner": {
+    "deep_left": {
+      "substitution": "eps=-x, tau=x**2*y",
+      "divisor": [
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-u - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            2,
+            1
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-u - v + 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            2,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            2,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "u + v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-u - v + 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            2,
+            0
+          ],
+          "unit": "(u + 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        }
+      ],
+      "all_unit_nonzero": true,
+      "external_unit_factor": [
+        "u",
+        "u + 1",
+        "u + v",
+        "u + v - 1",
+        "u - 1",
+        "v",
+        "v - 1"
+      ]
+    },
+    "left_overlap_2_1": {
+      "substitution": "eps=-x*y, tau=x*y**2",
+      "divisor": [
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-u - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            2
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-u - v + 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            2
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            2
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "u + v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-u - v + 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            2,
+            2
+          ],
+          "unit": "(u + 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        }
+      ],
+      "all_unit_nonzero": true,
+      "external_unit_factor": [
+        "u",
+        "u + 1",
+        "u + v",
+        "u + v - 1",
+        "u - 1",
+        "v",
+        "v - 1"
+      ]
+    },
+    "left_overlap_1_0": {
+      "substitution": "eps=-x*y, tau=y",
+      "divisor": [
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "-(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            1
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            2
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        }
+      ],
+      "all_unit_nonzero": true,
+      "external_unit_factor": [
+        "u",
+        "u + v",
+        "u - 1",
+        "v",
+        "v - 1"
+      ]
+    },
+    "right_overlap_0_minus1": {
+      "substitution": "eps=-x*y, tau=1/x",
+      "divisor": [
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u*v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "-u*(v - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "(v - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u*v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "u + v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "(v - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        }
+      ],
+      "all_unit_nonzero": true,
+      "external_unit_factor": [
+        "u",
+        "u + v",
+        "u - 1",
+        "v",
+        "v - 1"
+      ]
+    },
+    "deep_right": {
+      "substitution": "eps=-x, tau=1/(x*y)",
+      "divisor": [
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            1,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -2
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-(u - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -2
+          ],
+          "unit": "v*(v - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "-u*(v - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "(v - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "1 - u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -2
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u*v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "-v*(u - 1)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "v - 1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-u - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            0
+          ],
+          "unit": "v*(u + v)",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "u",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "(v - 1)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "1 - v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "v",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -2,
+            -2
+          ],
+          "unit": "1",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            0,
+            -2
+          ],
+          "unit": "-v**2*(u + v)**2",
+          "nonzero": true
+        },
+        {
+          "monomial_order": [
+            -1,
+            -1
+          ],
+          "unit": "-v",
+          "nonzero": true
+        }
+      ],
+      "all_unit_nonzero": true,
+      "external_unit_factor": [
+        "u",
+        "u + v",
+        "u - 1",
+        "v",
+        "v - 1"
+      ]
+    }
+  }
+}

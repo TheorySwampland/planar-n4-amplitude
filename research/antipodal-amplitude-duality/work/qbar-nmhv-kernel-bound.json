@@ -1,0 +1,114 @@
+{
+  "scope": "New rational-measure inputs for the finite-order uniform NMHV estimate",
+  "longitudinal_denominator_factor": [
+    {
+      "factor": "eps - tau - 1",
+      "degree_tau": 1,
+      "exact_root": "eps - 1",
+      "negative_regulator_root_leading": {
+        "power": 0,
+        "coefficient": "-1"
+      }
+    },
+    {
+      "factor": "eps**2*tau - eps**2*u - eps**2*v + eps**2 + eps*tau*v - eps*tau + eps*u + eps*v - u",
+      "degree_tau": 1,
+      "exact_root": "(eps**2*u + eps**2*v - eps**2 - eps*u - eps*v + u)/(eps*(eps + v - 1))",
+      "negative_regulator_root_leading": {
+        "power": -1,
+        "coefficient": "-u/(v - 1)"
+      }
+    },
+    {
+      "factor": "eps**2*tau*u + eps**2*tau*v - eps*tau**2*v - eps*tau*u - eps*tau*v + eps*tau + eps + tau*u - tau",
+      "degree_tau": 2,
+      "negative_left_front": {
+        "power": 1,
+        "coefficient": "T*u - T - 1"
+      },
+      "negative_right_front": {
+        "power": -1,
+        "coefficient": "T*(T*v + u - 1)"
+      }
+    },
+    {
+      "factor": "eps**3*u + eps**3*v - eps**2*tau*v - 2*eps**2*u - 2*eps**2*v + eps*tau*v + eps*tau + 2*eps*u + eps*v + eps - tau - u",
+      "degree_tau": 1,
+      "exact_root": "(eps**3*u + eps**3*v - 2*eps**2*u - 2*eps**2*v + 2*eps*u + eps*v + eps - u)/((eps - 1)*(eps*v - 1))",
+      "negative_regulator_root_leading": {
+        "power": 0,
+        "coefficient": "-u"
+      }
+    },
+    {
+      "factor": "eps*u + eps*v - tau*v",
+      "degree_tau": 1,
+      "exact_root": "eps*(u + v)/v",
+      "negative_regulator_root_leading": {
+        "power": 1,
+        "coefficient": "-(u + v)/v"
+      }
+    },
+    {
+      "factor": "tau*u + 1",
+      "degree_tau": 1,
+      "exact_root": "-1/u",
+      "negative_regulator_root_leading": {
+        "power": 0,
+        "coefficient": "-1/u"
+      }
+    }
+  ],
+  "deep_left_tau_h2_measure": {
+    "even1": {
+      "power": 1,
+      "coefficient": "-1/(u + v)"
+    },
+    "even2": {
+      "power": 1,
+      "coefficient": "1/((u + v)*(u + v - 1))"
+    },
+    "even3": {
+      "power": null,
+      "coefficient": "0"
+    },
+    "even4": {
+      "power": 1,
+      "coefficient": "1/(u + v - 1)"
+    },
+    "odd1": {
+      "power": 1,
+      "coefficient": "-1/(u + v)"
+    },
+    "odd2": {
+      "power": 1,
+      "coefficient": "1/((u + v)*(u + v - 1))"
+    },
+    "odd3": {
+      "power": null,
+      "coefficient": "0"
+    },
+    "triangle1": {
+      "power": 1,
+      "coefficient": "1/(u + v - 1)"
+    },
+    "triangle2": {
+      "power": 1,
+      "coefficient": "1/((u + v)*(u + v - 1))"
+    }
+  },
+  "negative_right_ordered_collision": [
+    "u/(1 - v)",
+    "u + v",
+    "1",
+    "1/(u + v)",
+    "(1 - u)/v"
+  ],
+  "negative_right_positive_gap": [
+    "v*(u + v - 1)/(v - 1)",
+    "-u - v + 1",
+    "-(u + v - 1)/(u + v)",
+    "-u*(u + v - 1)/(v*(u + v))"
+  ],
+  "triangle_root_note": "r1 and r2 stay uniformly nonzero near eps=0 on the compactified positive ray; see qbar-nmhv-uniform.md"
+}

@@ -1,0 +1,3904 @@
+{
+  "schema_version": 2,
+  "log_convention": "Logarithmic classes modulo nonzero algebraic constants. Signs vanish; coefficients are exact rational strings.",
+  "point_order": [
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "g+",
+    "g-",
+    "f13+",
+    "f13-",
+    "f14+",
+    "f14-",
+    "f15+",
+    "f15-",
+    "f16+",
+    "f16-",
+    "f17+",
+    "f17-",
+    "f18+",
+    "f18-"
+  ],
+  "point_definition": {
+    "p0": "0",
+    "p1": "-1",
+    "p2": "-u",
+    "p3": "-u*(u + v - 1)/v",
+    "p4": "-(u + v - 1)/v",
+    "g+": "r, r^2=-q",
+    "g-": "-r",
+    "f13+": "alpha_13_plus, root of x^2-S_13*x-q",
+    "f13-": "alpha_13_minus, root of x^2-S_13*x-q",
+    "f14+": "alpha_14_plus, root of x^2-S_14*x-q",
+    "f14-": "alpha_14_minus, root of x^2-S_14*x-q",
+    "f15+": "alpha_15_plus, root of x^2-S_15*x-q",
+    "f15-": "alpha_15_minus, root of x^2-S_15*x-q",
+    "f16+": "alpha_16_plus, root of x^2-S_16*x-q",
+    "f16-": "alpha_16_minus, root of x^2-S_16*x-q",
+    "f17+": "alpha_17_plus, root of x^2-S_17*x-q",
+    "f17-": "alpha_17_minus, root of x^2-S_17*x-q",
+    "f18+": "alpha_18_plus, root of x^2-S_18*x-q",
+    "f18-": "alpha_18_minus, root of x^2-S_18*x-q"
+  },
+  "root_label_convention": "alpha_18_sigma=A+B*alpha_17_sigma, sigma=plus,minus",
+  "pair_key": "Lexicographically sorted point IDs, joined with a comma. Diagonal differences are undefined.",
+  "factor_registry": {
+    "k01": {
+      "polynomial": "u",
+      "category": "simplex",
+      "source_basis_index": 1,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_c",
+        "fiber_leading_coefficient",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "root_product",
+        "shared_extension_norm",
+        "source_over_fiber"
+      ]
+    },
+    "k02": {
+      "polynomial": "v",
+      "category": "simplex",
+      "source_basis_index": 2,
+      "usage": [
+        "S",
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_leading_coefficient",
+        "leading_coefficient",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "root_product",
+        "root_sum",
+        "shared_extension_norm"
+      ]
+    },
+    "k03": {
+      "polynomial": "u - 1",
+      "category": "simplex",
+      "source_basis_index": 3,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_leading_coefficient",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "shared_extension_norm",
+        "source_over_fiber"
+      ]
+    },
+    "k04": {
+      "polynomial": "v - 1",
+      "category": "simplex",
+      "source_basis_index": 4,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_c",
+        "fiber_leading_coefficient",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "shared_extension_affine_map",
+        "shared_extension_discriminant_ratio",
+        "source_over_fiber"
+      ]
+    },
+    "k05": {
+      "polynomial": "u + v",
+      "category": "simplex",
+      "source_basis_index": 5,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_c",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "shared_extension_affine_map",
+        "shared_extension_discriminant_ratio"
+      ]
+    },
+    "k06": {
+      "polynomial": "u + v - 1",
+      "category": "simplex",
+      "source_basis_index": 6,
+      "usage": [
+        "S",
+        "S_difference",
+        "c_difference",
+        "discriminant",
+        "fiber_leading_coefficient",
+        "leading_coefficient",
+        "puncture_difference",
+        "puncture_evaluation",
+        "resultant",
+        "root_product",
+        "root_sum",
+        "shared_extension_affine_map",
+        "shared_extension_norm"
+      ]
+    },
+    "k07": {
+      "polynomial": "2*u + v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k08": {
+      "polynomial": "u + 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "S_difference",
+        "c_difference",
+        "resultant",
+        "root_sum",
+        "shared_extension_affine_map"
+      ]
+    },
+    "k09": {
+      "polynomial": "u + v + 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k10": {
+      "polynomial": "u - v + 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k11": {
+      "polynomial": "v - 2",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k12": {
+      "polynomial": "2*u**2 + u*v - u + v - 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "root_sum"
+      ]
+    },
+    "k13": {
+      "polynomial": "4*u**2 + 4*u*v - 4*u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "discriminant",
+        "resultant"
+      ]
+    },
+    "k14": {
+      "polynomial": "u - v**2 + 2*v - 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "S_difference",
+        "discriminant",
+        "fiber_leading_coefficient",
+        "leading_coefficient",
+        "puncture_evaluation",
+        "resultant",
+        "root_sum",
+        "shared_extension_affine_map",
+        "shared_extension_discriminant_ratio",
+        "shared_extension_norm"
+      ]
+    },
+    "k15": {
+      "polynomial": "u - v**2 + v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k16": {
+      "polynomial": "u**2 + 2*u*v - 2*u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k17": {
+      "polynomial": "u**2 + 2*u*v - u + v**2",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "S_difference",
+        "discriminant",
+        "fiber_leading_coefficient",
+        "leading_coefficient",
+        "puncture_evaluation",
+        "resultant",
+        "root_sum",
+        "shared_extension_affine_map",
+        "shared_extension_discriminant_ratio",
+        "shared_extension_norm"
+      ]
+    },
+    "k18": {
+      "polynomial": "u**2 + u*v + 2*u - v + 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "discriminant",
+        "resultant"
+      ]
+    },
+    "k19": {
+      "polynomial": "u**2 + u*v + 3*u + v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "root_sum"
+      ]
+    },
+    "k20": {
+      "polynomial": "u**2 + u*v - u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k21": {
+      "polynomial": "u**2 + v - 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k22": {
+      "polynomial": "u**2 - 2*u*v - u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "discriminant",
+        "resultant"
+      ]
+    },
+    "k23": {
+      "polynomial": "u**2 - u - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant"
+      ]
+    },
+    "k24": {
+      "polynomial": "u**2 - u*v - u - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "root_sum"
+      ]
+    },
+    "k25": {
+      "polynomial": "u*v - 2*u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S_difference",
+        "c_difference",
+        "resultant",
+        "shared_extension_affine_map",
+        "shared_extension_norm"
+      ]
+    },
+    "k26": {
+      "polynomial": "u*v - 3*u + v - 1",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "S",
+        "root_sum"
+      ]
+    },
+    "k27": {
+      "polynomial": "u*v - 4*u + v**2 - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "discriminant",
+        "resultant"
+      ]
+    },
+    "k28": {
+      "polynomial": "u*v - 4*u - v",
+      "category": "extra",
+      "source_basis_index": null,
+      "usage": [
+        "discriminant",
+        "resultant"
+      ]
+    }
+  },
+  "square_class_analysis": {
+    "base_field": "Cbar(u,v), where Cbar is an algebraically closed characteristic-zero constant field",
+    "constant_convention": "Nonzero algebraic constants are ignored modulo squares because they have square roots in the constant closure. This does not quotient out any nonconstant kinematic factor.",
+    "method": "Parity of primitive irreducible Q[u,v] factor valuations. Distinct coprime rational irreducibles stay coprime after constant extension, and each is squarefree in characteristic zero; therefore these valuation classes detect square relations even over the constant closure.",
+    "row_discriminant_index": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "column_factor_id": [
+      "k01",
+      "k02",
+      "k03",
+      "k04",
+      "k05",
+      "k06",
+      "k07",
+      "k08",
+      "k09",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17",
+      "k18",
+      "k19",
+      "k20",
+      "k21",
+      "k22",
+      "k23",
+      "k24",
+      "k25",
+      "k26",
+      "k27",
+      "k28"
+    ],
+    "parity_matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "rank_GF2": 6,
+    "fiber_only_rank_GF2": 5,
+    "independent_discriminant_index": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "dependency_basis_vector": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "dependency_interpretation": "The only nontrivial square-class dependency is [Delta_17]=[Delta_18]; Delta_18=B**2*Delta_17 with B recorded in shared_quadratic_extension.",
+    "class_representative": {
+      "12": {
+        "factor_id": [
+          "k01",
+          "k02",
+          "k06"
+        ],
+        "polynomial": "u*v*(u + v - 1)"
+      },
+      "13": {
+        "factor_id": [
+          "k02",
+          "k03",
+          "k28"
+        ],
+        "polynomial": "v*(u - 1)*(u*v - 4*u - v)"
+      },
+      "14": {
+        "factor_id": [
+          "k03",
+          "k06",
+          "k18"
+        ],
+        "polynomial": "(u - 1)*(u + v - 1)*(u**2 + u*v + 2*u - v + 1)"
+      },
+      "15": {
+        "factor_id": [
+          "k05",
+          "k06",
+          "k22"
+        ],
+        "polynomial": "(u + v)*(u + v - 1)*(u**2 - 2*u*v - u + v**2 - v)"
+      },
+      "16": {
+        "factor_id": [
+          "k02",
+          "k04",
+          "k13"
+        ],
+        "polynomial": "v*(v - 1)*(4*u**2 + 4*u*v - 4*u + v**2 - v)"
+      },
+      "17": {
+        "factor_id": [
+          "k02",
+          "k06",
+          "k27"
+        ],
+        "polynomial": "v*(u + v - 1)*(u*v - 4*u + v**2 - v)"
+      },
+      "18": {
+        "factor_id": [
+          "k02",
+          "k06",
+          "k27"
+        ],
+        "polynomial": "v*(u + v - 1)*(u*v - 4*u + v**2 - v)"
+      }
+    },
+    "independence_witness": {
+      "row_discriminant_index": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "column_factor_id": [
+        "k01",
+        "k28",
+        "k18",
+        "k22",
+        "k13",
+        "k27"
+      ],
+      "parity_minor": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "determinant_GF2": 1
+    },
+    "Gram_class": "[Delta_12]=[-q] since Delta_12=-4*q",
+    "Gram_independent_of_fiber_span": true,
+    "generic_splitting_field_degree": 64,
+    "generic_Galois_group": "(Z/2Z)^6; signs for discriminants 12,...,17 are independent, and the sign for 18 follows 17 through the chosen affine root map",
+    "scope": "A generic function-field statement. Special kinematic loci may change root multiplicity or lower extension degree."
+  },
+  "genericity": "Identities are rational-function identities. Logarithmic use excludes zero factors and coincident punctures; degenerate loci require limits.",
+  "status": "Exact finite presentation sufficient for sound zero certificates; relation completeness is not asserted.",
+  "generator": {
+    "A13": {
+      "argument": "alpha_13_plus",
+      "difference_definition": {
+        "f13+,p0": "1"
+      }
+    },
+    "B13": {
+      "argument": "alpha_13_plus+1",
+      "difference_definition": {
+        "f13+,p1": "1"
+      }
+    },
+    "G13": {
+      "argument": "S_13-2*r",
+      "difference_definition": {
+        "f13+,g+": "2",
+        "f13+,p0": "-1"
+      },
+      "field": "Q(u,v,r), r^2=-q"
+    },
+    "A14": {
+      "argument": "alpha_14_plus",
+      "difference_definition": {
+        "f14+,p0": "1"
+      }
+    },
+    "B14": {
+      "argument": "alpha_14_plus+1",
+      "difference_definition": {
+        "f14+,p1": "1"
+      }
+    },
+    "G14": {
+      "argument": "S_14-2*r",
+      "difference_definition": {
+        "f14+,g+": "2",
+        "f14+,p0": "-1"
+      },
+      "field": "Q(u,v,r), r^2=-q"
+    },
+    "A15": {
+      "argument": "alpha_15_plus",
+      "difference_definition": {
+        "f15+,p0": "1"
+      }
+    },
+    "B15": {
+      "argument": "alpha_15_plus+1",
+      "difference_definition": {
+        "f15+,p1": "1"
+      }
+    },
+    "C15": {
+      "argument": "alpha_15_plus+u",
+      "difference_definition": {
+        "f15+,p2": "1"
+      }
+    },
+    "G15": {
+      "argument": "S_15-2*r",
+      "difference_definition": {
+        "f15+,g+": "2",
+        "f15+,p0": "-1"
+      },
+      "field": "Q(u,v,r), r^2=-q"
+    },
+    "A16": {
+      "argument": "alpha_16_plus",
+      "difference_definition": {
+        "f16+,p0": "1"
+      }
+    },
+    "B16": {
+      "argument": "alpha_16_plus+1",
+      "difference_definition": {
+        "f16+,p1": "1"
+      }
+    },
+    "C16": {
+      "argument": "alpha_16_plus+u",
+      "difference_definition": {
+        "f16+,p2": "1"
+      }
+    },
+    "G16": {
+      "argument": "S_16-2*r",
+      "difference_definition": {
+        "f16+,g+": "2",
+        "f16+,p0": "-1"
+      },
+      "field": "Q(u,v,r), r^2=-q"
+    },
+    "A17": {
+      "argument": "alpha_17_plus",
+      "difference_definition": {
+        "f17+,p0": "1"
+      }
+    },
+    "B17": {
+      "argument": "alpha_17_plus+1",
+      "difference_definition": {
+        "f17+,p1": "1"
+      }
+    },
+    "C17": {
+      "argument": "alpha_17_plus+u",
+      "difference_definition": {
+        "f17+,p2": "1"
+      }
+    },
+    "G17": {
+      "argument": "S_17-2*r",
+      "difference_definition": {
+        "f17+,g+": "2",
+        "f17+,p0": "-1"
+      },
+      "field": "Q(u,v,r), r^2=-q"
+    },
+    "A18": {
+      "argument": "alpha_18_plus",
+      "difference_definition": {
+        "f18+,p0": "1"
+      }
+    },
+    "B18": {
+      "argument": "alpha_18_plus+1",
+      "difference_definition": {
+        "f18+,p1": "1"
+      }
+    },
+    "C18": {
+      "argument": "alpha_18_plus+u",
+      "difference_definition": {
+        "f18+,p2": "1"
+      }
+    },
+    "Bg": {
+      "argument": "r+1",
+      "difference_definition": {
+        "g+,p1": "1"
+      }
+    },
+    "Cg": {
+      "argument": "r+u",
+      "difference_definition": {
+        "g+,p2": "1"
+      }
+    },
+    "Z13_14": {
+      "argument": "alpha_13_plus-alpha_14_plus",
+      "difference_definition": {
+        "f13+,f14+": "1"
+      }
+    },
+    "Z13_15": {
+      "argument": "alpha_13_plus-alpha_15_plus",
+      "difference_definition": {
+        "f13+,f15+": "1"
+      }
+    },
+    "Z13_16": {
+      "argument": "alpha_13_plus-alpha_16_plus",
+      "difference_definition": {
+        "f13+,f16+": "1"
+      }
+    },
+    "Z13_17": {
+      "argument": "alpha_13_plus-alpha_17_plus",
+      "difference_definition": {
+        "f13+,f17+": "1"
+      }
+    },
+    "Z13_18": {
+      "argument": "alpha_13_plus-alpha_18_plus",
+      "difference_definition": {
+        "f13+,f18+": "1"
+      }
+    },
+    "Z14_15": {
+      "argument": "alpha_14_plus-alpha_15_plus",
+      "difference_definition": {
+        "f14+,f15+": "1"
+      }
+    },
+    "Z14_16": {
+      "argument": "alpha_14_plus-alpha_16_plus",
+      "difference_definition": {
+        "f14+,f16+": "1"
+      }
+    },
+    "Z14_17": {
+      "argument": "alpha_14_plus-alpha_17_plus",
+      "difference_definition": {
+        "f14+,f17+": "1"
+      }
+    },
+    "Z14_18": {
+      "argument": "alpha_14_plus-alpha_18_plus",
+      "difference_definition": {
+        "f14+,f18+": "1"
+      }
+    },
+    "Z15_16": {
+      "argument": "alpha_15_plus-alpha_16_plus",
+      "difference_definition": {
+        "f15+,f16+": "1"
+      }
+    },
+    "Z15_17": {
+      "argument": "alpha_15_plus-alpha_17_plus",
+      "difference_definition": {
+        "f15+,f17+": "1"
+      }
+    },
+    "Z15_18": {
+      "argument": "alpha_15_plus-alpha_18_plus",
+      "difference_definition": {
+        "f15+,f18+": "1"
+      }
+    },
+    "Z16_17": {
+      "argument": "alpha_16_plus-alpha_17_plus",
+      "difference_definition": {
+        "f16+,f17+": "1"
+      }
+    },
+    "Z16_18": {
+      "argument": "alpha_16_plus-alpha_18_plus",
+      "difference_definition": {
+        "f16+,f18+": "1"
+      }
+    }
+  },
+  "difference_reduction": {
+    "f13+,f13-": {
+      "k02": "-1/2",
+      "k03": "1/2",
+      "k28": "1/2"
+    },
+    "f13+,f14+": {
+      "Z13_14": "1"
+    },
+    "f13+,f14-": {
+      "A13": "1",
+      "Z13_14": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k08": "1"
+    },
+    "f13+,f15+": {
+      "Z13_15": "1"
+    },
+    "f13+,f15-": {
+      "A13": "1",
+      "Z13_15": "-1",
+      "k02": "-2",
+      "k03": "1",
+      "k23": "1"
+    },
+    "f13+,f16+": {
+      "Z13_16": "1"
+    },
+    "f13+,f16-": {
+      "A13": "1",
+      "Z13_16": "-1",
+      "k01": "1",
+      "k03": "1",
+      "k06": "-1"
+    },
+    "f13+,f17+": {
+      "Z13_17": "1"
+    },
+    "f13+,f17-": {
+      "A13": "1",
+      "Z13_17": "-1",
+      "k01": "1",
+      "k03": "1",
+      "k11": "1",
+      "k14": "-1"
+    },
+    "f13+,f18+": {
+      "Z13_18": "1"
+    },
+    "f13+,f18-": {
+      "A13": "1",
+      "Z13_18": "-1",
+      "k03": "1",
+      "k07": "1",
+      "k17": "-1"
+    },
+    "f13+,g+": {
+      "A13": "1/2",
+      "G13": "1/2"
+    },
+    "f13+,g-": {
+      "A13": "1/2",
+      "G13": "-1/2",
+      "k02": "-1/2",
+      "k03": "1/2",
+      "k28": "1/2"
+    },
+    "f13+,p0": {
+      "A13": "1"
+    },
+    "f13+,p1": {
+      "B13": "1"
+    },
+    "f13+,p2": {
+      "B13": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f13+,p3": {
+      "A13": "1",
+      "B13": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f13+,p4": {
+      "A13": "1",
+      "B13": "1",
+      "k01": "-1"
+    },
+    "f13-,f14+": {
+      "A14": "1",
+      "Z13_14": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k08": "1"
+    },
+    "f13-,f14-": {
+      "A13": "-1",
+      "A14": "-1",
+      "Z13_14": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,f15+": {
+      "A15": "1",
+      "Z13_15": "-1",
+      "k02": "-2",
+      "k03": "1",
+      "k23": "1"
+    },
+    "f13-,f15-": {
+      "A13": "-1",
+      "A15": "-1",
+      "Z13_15": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,f16+": {
+      "A16": "1",
+      "Z13_16": "-1",
+      "k01": "1",
+      "k03": "1",
+      "k06": "-1"
+    },
+    "f13-,f16-": {
+      "A13": "-1",
+      "A16": "-1",
+      "Z13_16": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,f17+": {
+      "A17": "1",
+      "Z13_17": "-1",
+      "k01": "1",
+      "k03": "1",
+      "k11": "1",
+      "k14": "-1"
+    },
+    "f13-,f17-": {
+      "A13": "-1",
+      "A17": "-1",
+      "Z13_17": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,f18+": {
+      "A18": "1",
+      "Z13_18": "-1",
+      "k03": "1",
+      "k07": "1",
+      "k17": "-1"
+    },
+    "f13-,f18-": {
+      "A13": "-1",
+      "A18": "-1",
+      "Z13_18": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,g+": {
+      "A13": "-1/2",
+      "G13": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "f13-,g-": {
+      "A13": "-1/2",
+      "G13": "-1/2",
+      "k01": "1/2",
+      "k02": "-1",
+      "k03": "1/2",
+      "k06": "1/2",
+      "k28": "1/2"
+    },
+    "f13-,p0": {
+      "A13": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,p1": {
+      "B13": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f13-,p2": {
+      "B13": "1"
+    },
+    "f13-,p3": {
+      "A13": "-1",
+      "B13": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f13-,p4": {
+      "A13": "-1",
+      "B13": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "1",
+      "k06": "1"
+    },
+    "f14+,f14-": {
+      "k02": "-1",
+      "k03": "1/2",
+      "k06": "1/2",
+      "k18": "1/2"
+    },
+    "f14+,f15+": {
+      "Z14_15": "1"
+    },
+    "f14+,f15-": {
+      "A14": "1",
+      "Z14_15": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "1",
+      "k06": "1"
+    },
+    "f14+,f16+": {
+      "Z14_16": "1"
+    },
+    "f14+,f16-": {
+      "A14": "1",
+      "Z14_16": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "-1",
+      "k21": "1"
+    },
+    "f14+,f17+": {
+      "Z14_17": "1"
+    },
+    "f14+,f17-": {
+      "A14": "1",
+      "Z14_17": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1",
+      "k10": "1",
+      "k14": "-1"
+    },
+    "f14+,f18+": {
+      "Z14_18": "1"
+    },
+    "f14+,f18-": {
+      "A14": "1",
+      "Z14_18": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1",
+      "k09": "1",
+      "k17": "-1"
+    },
+    "f14+,g+": {
+      "A14": "1/2",
+      "G14": "1/2"
+    },
+    "f14+,g-": {
+      "A14": "1/2",
+      "G14": "-1/2",
+      "k02": "-1",
+      "k03": "1/2",
+      "k06": "1/2",
+      "k18": "1/2"
+    },
+    "f14+,p0": {
+      "A14": "1"
+    },
+    "f14+,p1": {
+      "B14": "1"
+    },
+    "f14+,p2": {
+      "A14": "2",
+      "B14": "-1",
+      "k03": "1",
+      "k06": "-1"
+    },
+    "f14+,p3": {
+      "A14": "1",
+      "B14": "-1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f14+,p4": {
+      "A14": "-1",
+      "B14": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,f15+": {
+      "A15": "1",
+      "Z14_15": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "1",
+      "k06": "1"
+    },
+    "f14-,f15-": {
+      "A14": "-1",
+      "A15": "-1",
+      "Z14_15": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,f16+": {
+      "A16": "1",
+      "Z14_16": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "-1",
+      "k21": "1"
+    },
+    "f14-,f16-": {
+      "A14": "-1",
+      "A16": "-1",
+      "Z14_16": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,f17+": {
+      "A17": "1",
+      "Z14_17": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1",
+      "k10": "1",
+      "k14": "-1"
+    },
+    "f14-,f17-": {
+      "A14": "-1",
+      "A17": "-1",
+      "Z14_17": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,f18+": {
+      "A18": "1",
+      "Z14_18": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1",
+      "k09": "1",
+      "k17": "-1"
+    },
+    "f14-,f18-": {
+      "A14": "-1",
+      "A18": "-1",
+      "Z14_18": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,g+": {
+      "A14": "-1/2",
+      "G14": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "f14-,g-": {
+      "A14": "-1/2",
+      "G14": "-1/2",
+      "k01": "1/2",
+      "k02": "-3/2",
+      "k03": "1/2",
+      "k06": "1",
+      "k18": "1/2"
+    },
+    "f14-,p0": {
+      "A14": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,p1": {
+      "B14": "-1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f14-,p2": {
+      "A14": "-2",
+      "B14": "1",
+      "k01": "2",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,p3": {
+      "A14": "-1",
+      "B14": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f14-,p4": {
+      "A14": "1",
+      "B14": "-1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "f15+,f15-": {
+      "k02": "-2",
+      "k03": "1",
+      "k05": "1/2",
+      "k06": "1/2",
+      "k22": "1/2"
+    },
+    "f15+,f16+": {
+      "Z15_16": "1"
+    },
+    "f15+,f16-": {
+      "A15": "1",
+      "Z15_16": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k06": "-1",
+      "k20": "1"
+    },
+    "f15+,f17+": {
+      "Z15_17": "1"
+    },
+    "f15+,f17-": {
+      "A15": "1",
+      "Z15_17": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k06": "1",
+      "k14": "-1",
+      "k15": "1"
+    },
+    "f15+,f18+": {
+      "Z15_18": "1"
+    },
+    "f15+,f18-": {
+      "A15": "1",
+      "Z15_18": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "2",
+      "k05": "1",
+      "k06": "1",
+      "k17": "-1"
+    },
+    "f15+,g+": {
+      "A15": "1/2",
+      "G15": "1/2"
+    },
+    "f15+,g-": {
+      "A15": "1/2",
+      "G15": "-1/2",
+      "k02": "-2",
+      "k03": "1",
+      "k05": "1/2",
+      "k06": "1/2",
+      "k22": "1/2"
+    },
+    "f15+,p0": {
+      "A15": "1"
+    },
+    "f15+,p1": {
+      "B15": "1"
+    },
+    "f15+,p2": {
+      "C15": "1"
+    },
+    "f15+,p3": {
+      "A15": "1",
+      "B15": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k05": "1"
+    },
+    "f15+,p4": {
+      "A15": "1",
+      "C15": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "2"
+    },
+    "f15-,f16+": {
+      "A16": "1",
+      "Z15_16": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k06": "-1",
+      "k20": "1"
+    },
+    "f15-,f16-": {
+      "A15": "-1",
+      "A16": "-1",
+      "Z15_16": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f15-,f17+": {
+      "A17": "1",
+      "Z15_17": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k06": "1",
+      "k14": "-1",
+      "k15": "1"
+    },
+    "f15-,f17-": {
+      "A15": "-1",
+      "A17": "-1",
+      "Z15_17": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f15-,f18+": {
+      "A18": "1",
+      "Z15_18": "-1",
+      "k01": "1",
+      "k02": "-2",
+      "k03": "2",
+      "k05": "1",
+      "k06": "1",
+      "k17": "-1"
+    },
+    "f15-,f18-": {
+      "A15": "-1",
+      "A18": "-1",
+      "Z15_18": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f15-,g+": {
+      "A15": "-1/2",
+      "G15": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "f15-,g-": {
+      "A15": "-1/2",
+      "G15": "-1/2",
+      "k01": "1/2",
+      "k02": "-5/2",
+      "k03": "1",
+      "k05": "1/2",
+      "k06": "1",
+      "k22": "1/2"
+    },
+    "f15-,p0": {
+      "A15": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f15-,p1": {
+      "B15": "-1",
+      "k02": "-2",
+      "k03": "2",
+      "k05": "1"
+    },
+    "f15-,p2": {
+      "C15": "-1",
+      "k01": "2",
+      "k02": "-2",
+      "k03": "2"
+    },
+    "f15-,p3": {
+      "A15": "-1",
+      "B15": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f15-,p4": {
+      "A15": "-1",
+      "C15": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f16+,f16-": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1",
+      "k13": "1/2"
+    },
+    "f16+,f17+": {
+      "Z16_17": "1"
+    },
+    "f16+,f17-": {
+      "A16": "1",
+      "Z16_17": "-1",
+      "k01": "1",
+      "k03": "2",
+      "k04": "1",
+      "k06": "-1",
+      "k14": "-1"
+    },
+    "f16+,f18+": {
+      "Z16_18": "1"
+    },
+    "f16+,f18-": {
+      "A16": "1",
+      "Z16_18": "-1",
+      "k03": "2",
+      "k06": "-1",
+      "k16": "1",
+      "k17": "-1"
+    },
+    "f16+,g+": {
+      "A16": "1/2",
+      "G16": "1/2"
+    },
+    "f16+,g-": {
+      "A16": "1/2",
+      "G16": "-1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1",
+      "k13": "1/2"
+    },
+    "f16+,p0": {
+      "A16": "1"
+    },
+    "f16+,p1": {
+      "B16": "1"
+    },
+    "f16+,p2": {
+      "C16": "1"
+    },
+    "f16+,p3": {
+      "A16": "1",
+      "B16": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k06": "-1"
+    },
+    "f16+,p4": {
+      "A16": "1",
+      "C16": "-1",
+      "k02": "-1",
+      "k03": "2",
+      "k04": "1",
+      "k06": "-1"
+    },
+    "f16-,f17+": {
+      "A17": "1",
+      "Z16_17": "-1",
+      "k01": "1",
+      "k03": "2",
+      "k04": "1",
+      "k06": "-1",
+      "k14": "-1"
+    },
+    "f16-,f17-": {
+      "A16": "-1",
+      "A17": "-1",
+      "Z16_17": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f16-,f18+": {
+      "A18": "1",
+      "Z16_18": "-1",
+      "k03": "2",
+      "k06": "-1",
+      "k16": "1",
+      "k17": "-1"
+    },
+    "f16-,f18-": {
+      "A16": "-1",
+      "A18": "-1",
+      "Z16_18": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f16-,g+": {
+      "A16": "-1/2",
+      "G16": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "f16-,g-": {
+      "A16": "-1/2",
+      "G16": "-1/2",
+      "k01": "1/2",
+      "k02": "-1",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1/2",
+      "k13": "1/2"
+    },
+    "f16-,p0": {
+      "A16": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f16-,p1": {
+      "B16": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k06": "-1"
+    },
+    "f16-,p2": {
+      "C16": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k04": "1",
+      "k06": "-1"
+    },
+    "f16-,p3": {
+      "A16": "-1",
+      "B16": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f16-,p4": {
+      "A16": "-1",
+      "C16": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f17+,f17-": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1",
+      "k06": "1/2",
+      "k14": "-1",
+      "k27": "1/2"
+    },
+    "f17+,f18+": {
+      "A17": "1/2",
+      "A18": "1/2",
+      "k01": "-1/2",
+      "k03": "1",
+      "k14": "-1/2",
+      "k17": "-1/2",
+      "k25": "1"
+    },
+    "f17+,f18-": {
+      "A17": "1/2",
+      "A18": "-1/2",
+      "k01": "1/2",
+      "k03": "1",
+      "k06": "1",
+      "k14": "-1/2",
+      "k17": "-1/2"
+    },
+    "f17+,g+": {
+      "A17": "1/2",
+      "G17": "1/2"
+    },
+    "f17+,g-": {
+      "A17": "1/2",
+      "G17": "-1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1",
+      "k06": "1/2",
+      "k14": "-1",
+      "k27": "1/2"
+    },
+    "f17+,p0": {
+      "A17": "1"
+    },
+    "f17+,p1": {
+      "B17": "1"
+    },
+    "f17+,p2": {
+      "C17": "1"
+    },
+    "f17+,p3": {
+      "A17": "1",
+      "B17": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k14": "-1"
+    },
+    "f17+,p4": {
+      "A17": "1",
+      "C17": "-1",
+      "k02": "-1",
+      "k03": "2",
+      "k04": "2",
+      "k14": "-1"
+    },
+    "f17-,f18+": {
+      "A17": "-1/2",
+      "A18": "1/2",
+      "k01": "1/2",
+      "k03": "1",
+      "k06": "1",
+      "k14": "-1/2",
+      "k17": "-1/2"
+    },
+    "f17-,f18-": {
+      "A17": "-1/2",
+      "A18": "-1/2",
+      "k01": "1/2",
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1",
+      "k14": "-1/2",
+      "k17": "-1/2",
+      "k25": "1"
+    },
+    "f17-,g+": {
+      "A17": "-1/2",
+      "G17": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "f17-,g-": {
+      "A17": "-1/2",
+      "G17": "-1/2",
+      "k01": "1/2",
+      "k02": "-1",
+      "k03": "1",
+      "k04": "1",
+      "k06": "1",
+      "k14": "-1",
+      "k27": "1/2"
+    },
+    "f17-,p0": {
+      "A17": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f17-,p1": {
+      "B17": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k14": "-1"
+    },
+    "f17-,p2": {
+      "C17": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k04": "2",
+      "k14": "-1"
+    },
+    "f17-,p3": {
+      "A17": "-1",
+      "B17": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f17-,p4": {
+      "A17": "-1",
+      "C17": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f18+,f18-": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k05": "1",
+      "k06": "1/2",
+      "k17": "-1",
+      "k27": "1/2"
+    },
+    "f18+,g+": {
+      "A18": "1/2",
+      "Bg": "1",
+      "Cg": "1",
+      "G17": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "1/2",
+      "k14": "-1/2",
+      "k17": "-1/2",
+      "k27": "1/2"
+    },
+    "f18+,g-": {
+      "A18": "1/2",
+      "Bg": "-1",
+      "Cg": "-1",
+      "G17": "1/2",
+      "k01": "1/2",
+      "k02": "-1",
+      "k03": "1",
+      "k05": "1",
+      "k14": "1/2",
+      "k17": "-1/2"
+    },
+    "f18+,p0": {
+      "A18": "1"
+    },
+    "f18+,p1": {
+      "B18": "1"
+    },
+    "f18+,p2": {
+      "C18": "1"
+    },
+    "f18+,p3": {
+      "A18": "1",
+      "B18": "-1",
+      "k02": "-1",
+      "k03": "2",
+      "k05": "2",
+      "k17": "-1"
+    },
+    "f18+,p4": {
+      "A18": "1",
+      "C18": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "2",
+      "k17": "-1"
+    },
+    "f18-,g+": {
+      "A18": "-1/2",
+      "Bg": "1",
+      "Cg": "1",
+      "G17": "-1/2",
+      "k06": "1",
+      "k14": "-1/2",
+      "k17": "-1/2",
+      "k27": "1/2"
+    },
+    "f18-,g-": {
+      "A18": "-1/2",
+      "Bg": "-1",
+      "Cg": "-1",
+      "G17": "1/2",
+      "k01": "1",
+      "k02": "-3/2",
+      "k03": "1",
+      "k05": "1",
+      "k06": "1/2",
+      "k14": "1/2",
+      "k17": "-1/2"
+    },
+    "f18-,p0": {
+      "A18": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f18-,p1": {
+      "B18": "-1",
+      "k02": "-1",
+      "k03": "2",
+      "k05": "2",
+      "k17": "-1"
+    },
+    "f18-,p2": {
+      "C18": "-1",
+      "k01": "2",
+      "k02": "-1",
+      "k03": "2",
+      "k17": "-1"
+    },
+    "f18-,p3": {
+      "A18": "-1",
+      "B18": "1",
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "f18-,p4": {
+      "A18": "-1",
+      "C18": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "g+,g-": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "g+,p0": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "g+,p1": {
+      "Bg": "1"
+    },
+    "g+,p2": {
+      "Cg": "1"
+    },
+    "g+,p3": {
+      "Bg": "1",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "g+,p4": {
+      "Cg": "1",
+      "k01": "-1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "g-,p0": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "g-,p1": {
+      "Bg": "-1",
+      "k02": "-1",
+      "k03": "1",
+      "k05": "1"
+    },
+    "g-,p2": {
+      "Cg": "-1",
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1",
+      "k04": "1"
+    },
+    "g-,p3": {
+      "Bg": "-1",
+      "k01": "1/2",
+      "k02": "-3/2",
+      "k03": "1",
+      "k05": "1",
+      "k06": "1/2"
+    },
+    "g-,p4": {
+      "Cg": "-1",
+      "k01": "1/2",
+      "k02": "-3/2",
+      "k03": "1",
+      "k04": "1",
+      "k06": "1/2"
+    },
+    "p0,p1": {},
+    "p0,p2": {
+      "k01": "1"
+    },
+    "p0,p3": {
+      "k01": "1",
+      "k02": "-1",
+      "k06": "1"
+    },
+    "p0,p4": {
+      "k02": "-1",
+      "k06": "1"
+    },
+    "p1,p2": {
+      "k03": "1"
+    },
+    "p1,p3": {
+      "k02": "-1",
+      "k03": "1",
+      "k05": "1"
+    },
+    "p1,p4": {
+      "k02": "-1",
+      "k03": "1"
+    },
+    "p2,p3": {
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "p2,p4": {
+      "k02": "-1",
+      "k03": "1",
+      "k04": "1"
+    },
+    "p3,p4": {
+      "k02": "-1",
+      "k03": "1",
+      "k06": "1"
+    }
+  },
+  "linear_relation_row": [
+    {
+      "D:f13+,f13-": "1",
+      "k02": "1/2",
+      "k03": "-1/2",
+      "k28": "-1/2"
+    },
+    {
+      "D:f13+,f14+": "1",
+      "Z13_14": "-1"
+    },
+    {
+      "D:f13+,f14-": "1",
+      "A13": "-1",
+      "Z13_14": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k08": "-1"
+    },
+    {
+      "D:f13+,f15+": "1",
+      "Z13_15": "-1"
+    },
+    {
+      "D:f13+,f15-": "1",
+      "A13": "-1",
+      "Z13_15": "1",
+      "k02": "2",
+      "k03": "-1",
+      "k23": "-1"
+    },
+    {
+      "D:f13+,f16+": "1",
+      "Z13_16": "-1"
+    },
+    {
+      "D:f13+,f16-": "1",
+      "A13": "-1",
+      "Z13_16": "1",
+      "k01": "-1",
+      "k03": "-1",
+      "k06": "1"
+    },
+    {
+      "D:f13+,f17+": "1",
+      "Z13_17": "-1"
+    },
+    {
+      "D:f13+,f17-": "1",
+      "A13": "-1",
+      "Z13_17": "1",
+      "k01": "-1",
+      "k03": "-1",
+      "k11": "-1",
+      "k14": "1"
+    },
+    {
+      "D:f13+,f18+": "1",
+      "Z13_18": "-1"
+    },
+    {
+      "D:f13+,f18-": "1",
+      "A13": "-1",
+      "Z13_18": "1",
+      "k03": "-1",
+      "k07": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f13+,g+": "1",
+      "A13": "-1/2",
+      "G13": "-1/2"
+    },
+    {
+      "D:f13+,g-": "1",
+      "A13": "-1/2",
+      "G13": "1/2",
+      "k02": "1/2",
+      "k03": "-1/2",
+      "k28": "-1/2"
+    },
+    {
+      "D:f13+,p0": "1",
+      "A13": "-1"
+    },
+    {
+      "D:f13+,p1": "1",
+      "B13": "-1"
+    },
+    {
+      "D:f13+,p2": "1",
+      "B13": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f13+,p3": "1",
+      "A13": "-1",
+      "B13": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f13+,p4": "1",
+      "A13": "-1",
+      "B13": "-1",
+      "k01": "1"
+    },
+    {
+      "D:f13-,f14+": "1",
+      "A14": "-1",
+      "Z13_14": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k08": "-1"
+    },
+    {
+      "D:f13-,f14-": "1",
+      "A13": "1",
+      "A14": "1",
+      "Z13_14": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,f15+": "1",
+      "A15": "-1",
+      "Z13_15": "1",
+      "k02": "2",
+      "k03": "-1",
+      "k23": "-1"
+    },
+    {
+      "D:f13-,f15-": "1",
+      "A13": "1",
+      "A15": "1",
+      "Z13_15": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,f16+": "1",
+      "A16": "-1",
+      "Z13_16": "1",
+      "k01": "-1",
+      "k03": "-1",
+      "k06": "1"
+    },
+    {
+      "D:f13-,f16-": "1",
+      "A13": "1",
+      "A16": "1",
+      "Z13_16": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,f17+": "1",
+      "A17": "-1",
+      "Z13_17": "1",
+      "k01": "-1",
+      "k03": "-1",
+      "k11": "-1",
+      "k14": "1"
+    },
+    {
+      "D:f13-,f17-": "1",
+      "A13": "1",
+      "A17": "1",
+      "Z13_17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,f18+": "1",
+      "A18": "-1",
+      "Z13_18": "1",
+      "k03": "-1",
+      "k07": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f13-,f18-": "1",
+      "A13": "1",
+      "A18": "1",
+      "Z13_18": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,g+": "1",
+      "A13": "1/2",
+      "G13": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:f13-,g-": "1",
+      "A13": "1/2",
+      "G13": "1/2",
+      "k01": "-1/2",
+      "k02": "1",
+      "k03": "-1/2",
+      "k06": "-1/2",
+      "k28": "-1/2"
+    },
+    {
+      "D:f13-,p0": "1",
+      "A13": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,p1": "1",
+      "B13": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f13-,p2": "1",
+      "B13": "-1"
+    },
+    {
+      "D:f13-,p3": "1",
+      "A13": "1",
+      "B13": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f13-,p4": "1",
+      "A13": "1",
+      "B13": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-1",
+      "k06": "-1"
+    },
+    {
+      "D:f14+,f14-": "1",
+      "k02": "1",
+      "k03": "-1/2",
+      "k06": "-1/2",
+      "k18": "-1/2"
+    },
+    {
+      "D:f14+,f15+": "1",
+      "Z14_15": "-1"
+    },
+    {
+      "D:f14+,f15-": "1",
+      "A14": "-1",
+      "Z14_15": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-1",
+      "k06": "-1"
+    },
+    {
+      "D:f14+,f16+": "1",
+      "Z14_16": "-1"
+    },
+    {
+      "D:f14+,f16-": "1",
+      "A14": "-1",
+      "Z14_16": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "1",
+      "k21": "-1"
+    },
+    {
+      "D:f14+,f17+": "1",
+      "Z14_17": "-1"
+    },
+    {
+      "D:f14+,f17-": "1",
+      "A14": "-1",
+      "Z14_17": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1",
+      "k10": "-1",
+      "k14": "1"
+    },
+    {
+      "D:f14+,f18+": "1",
+      "Z14_18": "-1"
+    },
+    {
+      "D:f14+,f18-": "1",
+      "A14": "-1",
+      "Z14_18": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1",
+      "k09": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f14+,g+": "1",
+      "A14": "-1/2",
+      "G14": "-1/2"
+    },
+    {
+      "D:f14+,g-": "1",
+      "A14": "-1/2",
+      "G14": "1/2",
+      "k02": "1",
+      "k03": "-1/2",
+      "k06": "-1/2",
+      "k18": "-1/2"
+    },
+    {
+      "D:f14+,p0": "1",
+      "A14": "-1"
+    },
+    {
+      "D:f14+,p1": "1",
+      "B14": "-1"
+    },
+    {
+      "D:f14+,p2": "1",
+      "A14": "-2",
+      "B14": "1",
+      "k03": "-1",
+      "k06": "1"
+    },
+    {
+      "D:f14+,p3": "1",
+      "A14": "-1",
+      "B14": "1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f14+,p4": "1",
+      "A14": "1",
+      "B14": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,f15+": "1",
+      "A15": "-1",
+      "Z14_15": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,f15-": "1",
+      "A14": "1",
+      "A15": "1",
+      "Z14_15": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,f16+": "1",
+      "A16": "-1",
+      "Z14_16": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "1",
+      "k21": "-1"
+    },
+    {
+      "D:f14-,f16-": "1",
+      "A14": "1",
+      "A16": "1",
+      "Z14_16": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,f17+": "1",
+      "A17": "-1",
+      "Z14_17": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1",
+      "k10": "-1",
+      "k14": "1"
+    },
+    {
+      "D:f14-,f17-": "1",
+      "A14": "1",
+      "A17": "1",
+      "Z14_17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,f18+": "1",
+      "A18": "-1",
+      "Z14_18": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1",
+      "k09": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f14-,f18-": "1",
+      "A14": "1",
+      "A18": "1",
+      "Z14_18": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,g+": "1",
+      "A14": "1/2",
+      "G14": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:f14-,g-": "1",
+      "A14": "1/2",
+      "G14": "1/2",
+      "k01": "-1/2",
+      "k02": "3/2",
+      "k03": "-1/2",
+      "k06": "-1",
+      "k18": "-1/2"
+    },
+    {
+      "D:f14-,p0": "1",
+      "A14": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,p1": "1",
+      "B14": "1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f14-,p2": "1",
+      "A14": "2",
+      "B14": "-1",
+      "k01": "-2",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,p3": "1",
+      "A14": "1",
+      "B14": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f14-,p4": "1",
+      "A14": "-1",
+      "B14": "1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:f15+,f15-": "1",
+      "k02": "2",
+      "k03": "-1",
+      "k05": "-1/2",
+      "k06": "-1/2",
+      "k22": "-1/2"
+    },
+    {
+      "D:f15+,f16+": "1",
+      "Z15_16": "-1"
+    },
+    {
+      "D:f15+,f16-": "1",
+      "A15": "-1",
+      "Z15_16": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k06": "1",
+      "k20": "-1"
+    },
+    {
+      "D:f15+,f17+": "1",
+      "Z15_17": "-1"
+    },
+    {
+      "D:f15+,f17-": "1",
+      "A15": "-1",
+      "Z15_17": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k06": "-1",
+      "k14": "1",
+      "k15": "-1"
+    },
+    {
+      "D:f15+,f18+": "1",
+      "Z15_18": "-1"
+    },
+    {
+      "D:f15+,f18-": "1",
+      "A15": "-1",
+      "Z15_18": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-2",
+      "k05": "-1",
+      "k06": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f15+,g+": "1",
+      "A15": "-1/2",
+      "G15": "-1/2"
+    },
+    {
+      "D:f15+,g-": "1",
+      "A15": "-1/2",
+      "G15": "1/2",
+      "k02": "2",
+      "k03": "-1",
+      "k05": "-1/2",
+      "k06": "-1/2",
+      "k22": "-1/2"
+    },
+    {
+      "D:f15+,p0": "1",
+      "A15": "-1"
+    },
+    {
+      "D:f15+,p1": "1",
+      "B15": "-1"
+    },
+    {
+      "D:f15+,p2": "1",
+      "C15": "-1"
+    },
+    {
+      "D:f15+,p3": "1",
+      "A15": "-1",
+      "B15": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k05": "-1"
+    },
+    {
+      "D:f15+,p4": "1",
+      "A15": "-1",
+      "C15": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-2"
+    },
+    {
+      "D:f15-,f16+": "1",
+      "A16": "-1",
+      "Z15_16": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k06": "1",
+      "k20": "-1"
+    },
+    {
+      "D:f15-,f16-": "1",
+      "A15": "1",
+      "A16": "1",
+      "Z15_16": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f15-,f17+": "1",
+      "A17": "-1",
+      "Z15_17": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k06": "-1",
+      "k14": "1",
+      "k15": "-1"
+    },
+    {
+      "D:f15-,f17-": "1",
+      "A15": "1",
+      "A17": "1",
+      "Z15_17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f15-,f18+": "1",
+      "A18": "-1",
+      "Z15_18": "1",
+      "k01": "-1",
+      "k02": "2",
+      "k03": "-2",
+      "k05": "-1",
+      "k06": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f15-,f18-": "1",
+      "A15": "1",
+      "A18": "1",
+      "Z15_18": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f15-,g+": "1",
+      "A15": "1/2",
+      "G15": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:f15-,g-": "1",
+      "A15": "1/2",
+      "G15": "1/2",
+      "k01": "-1/2",
+      "k02": "5/2",
+      "k03": "-1",
+      "k05": "-1/2",
+      "k06": "-1",
+      "k22": "-1/2"
+    },
+    {
+      "D:f15-,p0": "1",
+      "A15": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f15-,p1": "1",
+      "B15": "1",
+      "k02": "2",
+      "k03": "-2",
+      "k05": "-1"
+    },
+    {
+      "D:f15-,p2": "1",
+      "C15": "1",
+      "k01": "-2",
+      "k02": "2",
+      "k03": "-2"
+    },
+    {
+      "D:f15-,p3": "1",
+      "A15": "1",
+      "B15": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f15-,p4": "1",
+      "A15": "1",
+      "C15": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f16+,f16-": "1",
+      "k02": "1/2",
+      "k03": "-1",
+      "k04": "-1/2",
+      "k06": "1",
+      "k13": "-1/2"
+    },
+    {
+      "D:f16+,f17+": "1",
+      "Z16_17": "-1"
+    },
+    {
+      "D:f16+,f17-": "1",
+      "A16": "-1",
+      "Z16_17": "1",
+      "k01": "-1",
+      "k03": "-2",
+      "k04": "-1",
+      "k06": "1",
+      "k14": "1"
+    },
+    {
+      "D:f16+,f18+": "1",
+      "Z16_18": "-1"
+    },
+    {
+      "D:f16+,f18-": "1",
+      "A16": "-1",
+      "Z16_18": "1",
+      "k03": "-2",
+      "k06": "1",
+      "k16": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f16+,g+": "1",
+      "A16": "-1/2",
+      "G16": "-1/2"
+    },
+    {
+      "D:f16+,g-": "1",
+      "A16": "-1/2",
+      "G16": "1/2",
+      "k02": "1/2",
+      "k03": "-1",
+      "k04": "-1/2",
+      "k06": "1",
+      "k13": "-1/2"
+    },
+    {
+      "D:f16+,p0": "1",
+      "A16": "-1"
+    },
+    {
+      "D:f16+,p1": "1",
+      "B16": "-1"
+    },
+    {
+      "D:f16+,p2": "1",
+      "C16": "-1"
+    },
+    {
+      "D:f16+,p3": "1",
+      "A16": "-1",
+      "B16": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k06": "1"
+    },
+    {
+      "D:f16+,p4": "1",
+      "A16": "-1",
+      "C16": "1",
+      "k02": "1",
+      "k03": "-2",
+      "k04": "-1",
+      "k06": "1"
+    },
+    {
+      "D:f16-,f17+": "1",
+      "A17": "-1",
+      "Z16_17": "1",
+      "k01": "-1",
+      "k03": "-2",
+      "k04": "-1",
+      "k06": "1",
+      "k14": "1"
+    },
+    {
+      "D:f16-,f17-": "1",
+      "A16": "1",
+      "A17": "1",
+      "Z16_17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f16-,f18+": "1",
+      "A18": "-1",
+      "Z16_18": "1",
+      "k03": "-2",
+      "k06": "1",
+      "k16": "-1",
+      "k17": "1"
+    },
+    {
+      "D:f16-,f18-": "1",
+      "A16": "1",
+      "A18": "1",
+      "Z16_18": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f16-,g+": "1",
+      "A16": "1/2",
+      "G16": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:f16-,g-": "1",
+      "A16": "1/2",
+      "G16": "1/2",
+      "k01": "-1/2",
+      "k02": "1",
+      "k03": "-1",
+      "k04": "-1/2",
+      "k06": "1/2",
+      "k13": "-1/2"
+    },
+    {
+      "D:f16-,p0": "1",
+      "A16": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f16-,p1": "1",
+      "B16": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k06": "1"
+    },
+    {
+      "D:f16-,p2": "1",
+      "C16": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k04": "-1",
+      "k06": "1"
+    },
+    {
+      "D:f16-,p3": "1",
+      "A16": "1",
+      "B16": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f16-,p4": "1",
+      "A16": "1",
+      "C16": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f17+,f17-": "1",
+      "k02": "1/2",
+      "k03": "-1",
+      "k04": "-1",
+      "k06": "-1/2",
+      "k14": "1",
+      "k27": "-1/2"
+    },
+    {
+      "D:f17+,f18+": "1",
+      "A17": "-1/2",
+      "A18": "-1/2",
+      "k01": "1/2",
+      "k03": "-1",
+      "k14": "1/2",
+      "k17": "1/2",
+      "k25": "-1"
+    },
+    {
+      "D:f17+,f18-": "1",
+      "A17": "-1/2",
+      "A18": "1/2",
+      "k01": "-1/2",
+      "k03": "-1",
+      "k06": "-1",
+      "k14": "1/2",
+      "k17": "1/2"
+    },
+    {
+      "D:f17+,g+": "1",
+      "A17": "-1/2",
+      "G17": "-1/2"
+    },
+    {
+      "D:f17+,g-": "1",
+      "A17": "-1/2",
+      "G17": "1/2",
+      "k02": "1/2",
+      "k03": "-1",
+      "k04": "-1",
+      "k06": "-1/2",
+      "k14": "1",
+      "k27": "-1/2"
+    },
+    {
+      "D:f17+,p0": "1",
+      "A17": "-1"
+    },
+    {
+      "D:f17+,p1": "1",
+      "B17": "-1"
+    },
+    {
+      "D:f17+,p2": "1",
+      "C17": "-1"
+    },
+    {
+      "D:f17+,p3": "1",
+      "A17": "-1",
+      "B17": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k14": "1"
+    },
+    {
+      "D:f17+,p4": "1",
+      "A17": "-1",
+      "C17": "1",
+      "k02": "1",
+      "k03": "-2",
+      "k04": "-2",
+      "k14": "1"
+    },
+    {
+      "D:f17-,f18+": "1",
+      "A17": "1/2",
+      "A18": "-1/2",
+      "k01": "-1/2",
+      "k03": "-1",
+      "k06": "-1",
+      "k14": "1/2",
+      "k17": "1/2"
+    },
+    {
+      "D:f17-,f18-": "1",
+      "A17": "1/2",
+      "A18": "1/2",
+      "k01": "-1/2",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1",
+      "k14": "1/2",
+      "k17": "1/2",
+      "k25": "-1"
+    },
+    {
+      "D:f17-,g+": "1",
+      "A17": "1/2",
+      "G17": "-1/2",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:f17-,g-": "1",
+      "A17": "1/2",
+      "G17": "1/2",
+      "k01": "-1/2",
+      "k02": "1",
+      "k03": "-1",
+      "k04": "-1",
+      "k06": "-1",
+      "k14": "1",
+      "k27": "-1/2"
+    },
+    {
+      "D:f17-,p0": "1",
+      "A17": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f17-,p1": "1",
+      "B17": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k14": "1"
+    },
+    {
+      "D:f17-,p2": "1",
+      "C17": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k04": "-2",
+      "k14": "1"
+    },
+    {
+      "D:f17-,p3": "1",
+      "A17": "1",
+      "B17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f17-,p4": "1",
+      "A17": "1",
+      "C17": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f18+,f18-": "1",
+      "k02": "1/2",
+      "k03": "-1",
+      "k05": "-1",
+      "k06": "-1/2",
+      "k17": "1",
+      "k27": "-1/2"
+    },
+    {
+      "D:f18+,g+": "1",
+      "A18": "-1/2",
+      "Bg": "-1",
+      "Cg": "-1",
+      "G17": "1/2",
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "-1/2",
+      "k14": "1/2",
+      "k17": "1/2",
+      "k27": "-1/2"
+    },
+    {
+      "D:f18+,g-": "1",
+      "A18": "-1/2",
+      "Bg": "1",
+      "Cg": "1",
+      "G17": "-1/2",
+      "k01": "-1/2",
+      "k02": "1",
+      "k03": "-1",
+      "k05": "-1",
+      "k14": "-1/2",
+      "k17": "1/2"
+    },
+    {
+      "D:f18+,p0": "1",
+      "A18": "-1"
+    },
+    {
+      "D:f18+,p1": "1",
+      "B18": "-1"
+    },
+    {
+      "D:f18+,p2": "1",
+      "C18": "-1"
+    },
+    {
+      "D:f18+,p3": "1",
+      "A18": "-1",
+      "B18": "1",
+      "k02": "1",
+      "k03": "-2",
+      "k05": "-2",
+      "k17": "1"
+    },
+    {
+      "D:f18+,p4": "1",
+      "A18": "-1",
+      "C18": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-2",
+      "k17": "1"
+    },
+    {
+      "D:f18-,g+": "1",
+      "A18": "1/2",
+      "Bg": "-1",
+      "Cg": "-1",
+      "G17": "1/2",
+      "k06": "-1",
+      "k14": "1/2",
+      "k17": "1/2",
+      "k27": "-1/2"
+    },
+    {
+      "D:f18-,g-": "1",
+      "A18": "1/2",
+      "Bg": "1",
+      "Cg": "1",
+      "G17": "-1/2",
+      "k01": "-1",
+      "k02": "3/2",
+      "k03": "-1",
+      "k05": "-1",
+      "k06": "-1/2",
+      "k14": "-1/2",
+      "k17": "1/2"
+    },
+    {
+      "D:f18-,p0": "1",
+      "A18": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f18-,p1": "1",
+      "B18": "1",
+      "k02": "1",
+      "k03": "-2",
+      "k05": "-2",
+      "k17": "1"
+    },
+    {
+      "D:f18-,p2": "1",
+      "C18": "1",
+      "k01": "-2",
+      "k02": "1",
+      "k03": "-2",
+      "k17": "1"
+    },
+    {
+      "D:f18-,p3": "1",
+      "A18": "1",
+      "B18": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:f18-,p4": "1",
+      "A18": "1",
+      "C18": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:g+,g-": "1",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:g+,p0": "1",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:g+,p1": "1",
+      "Bg": "-1"
+    },
+    {
+      "D:g+,p2": "1",
+      "Cg": "-1"
+    },
+    {
+      "D:g+,p3": "1",
+      "Bg": "-1",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:g+,p4": "1",
+      "Cg": "-1",
+      "k01": "1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:g-,p0": "1",
+      "k01": "-1/2",
+      "k02": "1/2",
+      "k06": "-1/2"
+    },
+    {
+      "D:g-,p1": "1",
+      "Bg": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k05": "-1"
+    },
+    {
+      "D:g-,p2": "1",
+      "Cg": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1",
+      "k04": "-1"
+    },
+    {
+      "D:g-,p3": "1",
+      "Bg": "1",
+      "k01": "-1/2",
+      "k02": "3/2",
+      "k03": "-1",
+      "k05": "-1",
+      "k06": "-1/2"
+    },
+    {
+      "D:g-,p4": "1",
+      "Cg": "1",
+      "k01": "-1/2",
+      "k02": "3/2",
+      "k03": "-1",
+      "k04": "-1",
+      "k06": "-1/2"
+    },
+    {
+      "D:p0,p1": "1"
+    },
+    {
+      "D:p0,p2": "1",
+      "k01": "-1"
+    },
+    {
+      "D:p0,p3": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:p0,p4": "1",
+      "k02": "1",
+      "k06": "-1"
+    },
+    {
+      "D:p1,p2": "1",
+      "k03": "-1"
+    },
+    {
+      "D:p1,p3": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k05": "-1"
+    },
+    {
+      "D:p1,p4": "1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:p2,p3": "1",
+      "k01": "-1",
+      "k02": "1",
+      "k03": "-1"
+    },
+    {
+      "D:p2,p4": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k04": "-1"
+    },
+    {
+      "D:p3,p4": "1",
+      "k02": "1",
+      "k03": "-1",
+      "k06": "-1"
+    }
+  ],
+  "generator_projection": {
+    "A13": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B13": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1/2"
+    },
+    "G13": {
+      "k02": "-1/2",
+      "k03": "1/2",
+      "k28": "1/2"
+    },
+    "A14": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B14": {
+      "k02": "-1/2",
+      "k03": "1/2"
+    },
+    "G14": {
+      "k02": "-1",
+      "k03": "1/2",
+      "k06": "1/2",
+      "k18": "1/2"
+    },
+    "A15": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B15": {
+      "k02": "-1",
+      "k03": "1",
+      "k05": "1/2"
+    },
+    "C15": {
+      "k01": "1",
+      "k02": "-1",
+      "k03": "1"
+    },
+    "G15": {
+      "k02": "-2",
+      "k03": "1",
+      "k05": "1/2",
+      "k06": "1/2",
+      "k22": "1/2"
+    },
+    "A16": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B16": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k06": "-1/2"
+    },
+    "C16": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1/2"
+    },
+    "G16": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1",
+      "k13": "1/2"
+    },
+    "A17": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B17": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k14": "-1/2"
+    },
+    "C17": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1",
+      "k14": "-1/2"
+    },
+    "G17": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k04": "1",
+      "k06": "1/2",
+      "k14": "-1",
+      "k27": "1/2"
+    },
+    "A18": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k06": "1/2"
+    },
+    "B18": {
+      "k02": "-1/2",
+      "k03": "1",
+      "k05": "1",
+      "k17": "-1/2"
+    },
+    "C18": {
+      "k01": "1",
+      "k02": "-1/2",
+      "k03": "1",
+      "k17": "-1/2"
+    },
+    "Bg": {
+      "k02": "-1/2",
+      "k03": "1/2",
+      "k05": "1/2"
+    },
+    "Cg": {
+      "k01": "1/2",
+      "k02": "-1/2",
+      "k03": "1/2",
+      "k04": "1/2"
+    },
+    "Z13_14": {
+      "k01": "1/4",
+      "k02": "-3/4",
+      "k03": "1/2",
+      "k06": "1/4",
+      "k08": "1/2"
+    },
+    "Z13_15": {
+      "k01": "1/4",
+      "k02": "-5/4",
+      "k03": "1/2",
+      "k06": "1/4",
+      "k23": "1/2"
+    },
+    "Z13_16": {
+      "k01": "3/4",
+      "k02": "-1/4",
+      "k03": "1/2",
+      "k06": "-1/4"
+    },
+    "Z13_17": {
+      "k01": "3/4",
+      "k02": "-1/4",
+      "k03": "1/2",
+      "k06": "1/4",
+      "k11": "1/2",
+      "k14": "-1/2"
+    },
+    "Z13_18": {
+      "k01": "1/4",
+      "k02": "-1/4",
+      "k03": "1/2",
+      "k06": "1/4",
+      "k07": "1/2",
+      "k17": "-1/2"
+    },
+    "Z14_15": {
+      "k01": "3/4",
+      "k02": "-5/4",
+      "k03": "1/2",
+      "k06": "3/4"
+    },
+    "Z14_16": {
+      "k01": "1/4",
+      "k02": "-3/4",
+      "k03": "1/2",
+      "k06": "-1/4",
+      "k21": "1/2"
+    },
+    "Z14_17": {
+      "k01": "1/4",
+      "k02": "-3/4",
+      "k03": "1/2",
+      "k06": "3/4",
+      "k10": "1/2",
+      "k14": "-1/2"
+    },
+    "Z14_18": {
+      "k01": "3/4",
+      "k02": "-3/4",
+      "k03": "1/2",
+      "k06": "3/4",
+      "k09": "1/2",
+      "k17": "-1/2"
+    },
+    "Z15_16": {
+      "k01": "1/4",
+      "k02": "-5/4",
+      "k03": "1",
+      "k06": "-1/4",
+      "k20": "1/2"
+    },
+    "Z15_17": {
+      "k01": "1/4",
+      "k02": "-5/4",
+      "k03": "1",
+      "k06": "3/4",
+      "k14": "-1/2",
+      "k15": "1/2"
+    },
+    "Z15_18": {
+      "k01": "3/4",
+      "k02": "-5/4",
+      "k03": "1",
+      "k05": "1/2",
+      "k06": "3/4",
+      "k17": "-1/2"
+    },
+    "Z16_17": {
+      "k01": "3/4",
+      "k02": "-1/4",
+      "k03": "1",
+      "k04": "1/2",
+      "k06": "-1/4",
+      "k14": "-1/2"
+    },
+    "Z16_18": {
+      "k01": "1/4",
+      "k02": "-1/4",
+      "k03": "1",
+      "k06": "-1/4",
+      "k16": "1/2",
+      "k17": "-1/2"
+    }
+  },
+  "shared_Gram_relation": {
+    "identity": "(S_17-2*r)*(S_18-2*r)=H*(r+1)^2*(r+u)^2",
+    "H": "-v*(u + v - 1)*(u*v - 4*u + v**2 - v)/(u*(u - v**2 + 2*v - 1)*(u**2 + 2*u*v - u + v**2))",
+    "H_log": {
+      "k01": "-1",
+      "k02": "1",
+      "k06": "1",
+      "k14": "-1",
+      "k17": "-1",
+      "k27": "1"
+    },
+    "G18_reduction": {
+      "Bg": "2",
+      "Cg": "2",
+      "G17": "-1",
+      "k01": "-1",
+      "k02": "1",
+      "k06": "1",
+      "k14": "-1",
+      "k17": "-1",
+      "k27": "1"
+    }
+  },
+  "input_letter_linearization": {
+    "0": {
+      "source_expression": "epsilon",
+      "constant_log": {},
+      "root_linear_log": {},
+      "regulator_log": {
+        "epsilon": "1"
+      }
+    },
+    "1": {
+      "source_expression": "u",
+      "constant_log": {
+        "k01": "1"
+      },
+      "root_linear_log": {}
+    },
+    "2": {
+      "source_expression": "v",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {}
+    },
+    "3": {
+      "source_expression": "-1 + u",
+      "constant_log": {
+        "k03": "1"
+      },
+      "root_linear_log": {}
+    },
+    "4": {
+      "source_expression": "-1 + v",
+      "constant_log": {
+        "k04": "1"
+      },
+      "root_linear_log": {}
+    },
+    "5": {
+      "source_expression": "u + v",
+      "constant_log": {
+        "k05": "1"
+      },
+      "root_linear_log": {}
+    },
+    "6": {
+      "source_expression": "-1 + u + v",
+      "constant_log": {
+        "k06": "1"
+      },
+      "root_linear_log": {}
+    },
+    "7": {
+      "source_expression": "x",
+      "constant_log": {},
+      "root_linear_log": {
+        "p0": "1"
+      },
+      "leading_coefficient": "1",
+      "degree": 1
+    },
+    "8": {
+      "source_expression": "1 + x",
+      "constant_log": {},
+      "root_linear_log": {
+        "p1": "1"
+      },
+      "leading_coefficient": "1",
+      "degree": 1
+    },
+    "9": {
+      "source_expression": "u + x",
+      "constant_log": {},
+      "root_linear_log": {
+        "p2": "1"
+      },
+      "leading_coefficient": "1",
+      "degree": 1
+    },
+    "10": {
+      "source_expression": "-1 + u + v + v*x",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {
+        "p4": "1"
+      },
+      "leading_coefficient": "v",
+      "degree": 1
+    },
+    "11": {
+      "source_expression": "-u + u^2 + u*v + v*x",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {
+        "p3": "1"
+      },
+      "leading_coefficient": "v",
+      "degree": 1
+    },
+    "12": {
+      "source_expression": "-u + u^2 + u*v - v*x^2",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {
+        "g+": "1",
+        "g-": "1"
+      },
+      "leading_coefficient": "-v",
+      "degree": 2
+    },
+    "13": {
+      "source_expression": "-u + u^2 + u*v + v*x + u*v*x + v*x^2",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {
+        "f13+": "1",
+        "f13-": "1"
+      },
+      "leading_coefficient": "v",
+      "degree": 2
+    },
+    "14": {
+      "source_expression": "-u + u^2 + u*v - x + u^2*x + v*x + u*v*x + v*x^2",
+      "constant_log": {
+        "k02": "1"
+      },
+      "root_linear_log": {
+        "f14+": "1",
+        "f14-": "1"
+      },
+      "leading_coefficient": "v",
+      "degree": 2
+    },
+    "15": {
+      "source_expression": "u*v - u^2*v - u*v^2 + u*x - 2*u^2*x + u^3*x + v*x - u*v*x - v^2*x - u*v^2*x - v^2*x^2",
+      "constant_log": {
+        "k02": "2"
+      },
+      "root_linear_log": {
+        "f15+": "1",
+        "f15-": "1"
+      },
+      "leading_coefficient": "-v**2",
+      "degree": 2
+    },
+    "16": {
+      "source_expression": "u - 2*u^2 + u^3 - 2*u*v + 2*u^2*v + u*v^2 - v*x - u*v*x + 2*u^2*v*x + v^2*x + u*v^2*x - v*x^2 + u*v*x^2 + v^2*x^2",
+      "constant_log": {
+        "k02": "1",
+        "k06": "1"
+      },
+      "root_linear_log": {
+        "f16+": "1",
+        "f16-": "1"
+      },
+      "leading_coefficient": "v*(u + v - 1)",
+      "degree": 2
+    },
+    "17": {
+      "source_expression": "u - 2*u^2 + u^3 - 3*u*v + 3*u^2*v + 3*u*v^2 - u^2*v^2 - u*v^3 - v*x - 2*u*v*x + 3*u^2*v*x + 2*v^2*x + 3*u*v^2*x - u^2*v^2*x - v^3*x - u*v^3*x - v*x^2 + u*v*x^2 + 2*v^2*x^2 - v^3*x^2",
+      "constant_log": {
+        "k02": "1",
+        "k14": "1"
+      },
+      "root_linear_log": {
+        "f17+": "1",
+        "f17-": "1"
+      },
+      "leading_coefficient": "v*(u - v**2 + 2*v - 1)",
+      "degree": 2
+    },
+    "18": {
+      "source_expression": "u^2 - 2*u^3 + u^4 - 3*u^2*v + 3*u^3*v - u*v^2 + 3*u^2*v^2 + u*v^3 - 3*u*v*x + 2*u^2*v*x + u^3*v*x - v^2*x + 3*u*v^2*x + 2*u^2*v^2*x + v^3*x + u*v^3*x - u*v*x^2 + u^2*v*x^2 + 2*u*v^2*x^2 + v^3*x^2",
+      "constant_log": {
+        "k02": "1",
+        "k17": "1"
+      },
+      "root_linear_log": {
+        "f18+": "1",
+        "f18-": "1"
+      },
+      "leading_coefficient": "v*(u**2 + 2*u*v - u + v**2)",
+      "degree": 2
+    },
+    "19": {
+      "source_expression": "u^2*v - 2*u^3*v + u^4*v - 2*u^2*v^2 + 2*u^3*v^2 + u^2*v^3 + 2*u*v*x - 2*u^2*v*x - 2*u^3*v*x + 2*u^4*v*x - 4*u*v^2*x + 4*u^3*v^2*x + 2*u*v^3*x + 2*u^2*v^3*x + u*x^2 - 3*u^2*x^2 + 3*u^3*x^2 - u^4*x^2 + v*x^2 - u*v*x^2 - u^3*v*x^2 + u^4*v*x^2 - 2*v^2*x^2 - 4*u*v^2*x^2 + 4*u^2*v^2*x^2 + 2*u^3*v^2*x^2 + v^3*x^2 + 4*u*v^3*x^2 + u^2*v^3*x^2 - 2*v^2*x^3 + 2*u^2*v^2*x^3 + 2*v^3*x^3 + 2*u*v^3*x^3 + v^3*x^4",
+      "scope": "Formal four-root linearization; these unused source letters are outside the 19-point difference table.",
+      "root_definition": "The four roots with multiplicity of source polynomial 19.",
+      "constant_log": {
+        "k02": "3"
+      },
+      "root_linear_log": {
+        "h19_1": "1",
+        "h19_2": "1",
+        "h19_3": "1",
+        "h19_4": "1"
+      },
+      "leading_coefficient": "v**3",
+      "degree": 4
+    },
+    "20": {
+      "source_expression": "-u^2 + 3*u^3 - 3*u^4 + u^5 + 3*u^2*v - 6*u^3*v + 3*u^4*v - 3*u^2*v^2 + 3*u^3*v^2 + u^2*v^3 + 2*u*v*x - 2*u^2*v*x - 2*u^3*v*x + 2*u^4*v*x - 4*u*v^2*x + 4*u^3*v^2*x + 2*u*v^3*x + 2*u^2*v^3*x + u*v*x^2 - 2*u^2*v*x^2 + u^3*v*x^2 - v^2*x^2 - 5*u*v^2*x^2 + 5*u^2*v^2*x^2 + u^3*v^2*x^2 + v^3*x^2 + 4*u*v^3*x^2 + u^2*v^3*x^2 - 2*v^2*x^3 + 2*u^2*v^2*x^3 + 2*v^3*x^3 + 2*u*v^3*x^3 - v^2*x^4 + u*v^2*x^4 + v^3*x^4",
+      "scope": "Formal four-root linearization; these unused source letters are outside the 19-point difference table.",
+      "root_definition": "The four roots with multiplicity of source polynomial 20.",
+      "constant_log": {
+        "k02": "2",
+        "k06": "1"
+      },
+      "root_linear_log": {
+        "h20_1": "1",
+        "h20_2": "1",
+        "h20_3": "1",
+        "h20_4": "1"
+      },
+      "leading_coefficient": "v**2*(u + v - 1)",
+      "degree": 4
+    }
+  },
+  "summary": {
+    "finite_point_count": 19,
+    "difference_count": 171,
+    "retained_algebraic_generator_count": 37,
+    "rational_factor_count_used": 24,
+    "not_a_dimension_claim": "The 37 retained algebraic logs may satisfy additional multiplicative relations.",
+    "verified": [
+      "universal polynomial identities",
+      "all puncture norm rows",
+      "all generator definitions",
+      "full reduction versus direct Galois norm",
+      "source coefficient factorization"
+    ]
+  }
+}

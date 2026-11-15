@@ -1,0 +1,442 @@
+[
+	{
+		"original_index":1,
+		"epsilon_power":0,
+		"leading_factor":"u"
+	},
+	{
+		"original_index":2,
+		"epsilon_power":2,
+		"leading_factor":"tt*v"
+	},
+	{
+		"original_index":3,
+		"epsilon_power":2,
+		"leading_factor":"1 - u - v"
+	},
+	{
+		"original_index":4,
+		"epsilon_power":0,
+		"leading_factor":"1 - u - v"
+	},
+	{
+		"original_index":5,
+		"epsilon_power":0,
+		"leading_factor":"u"
+	},
+	{
+		"original_index":6,
+		"epsilon_power":0,
+		"leading_factor":"v"
+	},
+	{
+		"original_index":7,
+		"epsilon_power":0,
+		"leading_factor":"1 - u - v"
+	},
+	{
+		"original_index":8,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":9,
+		"epsilon_power":0,
+		"leading_factor":"1 - u"
+	},
+	{
+		"original_index":10,
+		"epsilon_power":0,
+		"leading_factor":"1 - v"
+	},
+	{
+		"original_index":11,
+		"epsilon_power":0,
+		"leading_factor":"u + v"
+	},
+	{
+		"original_index":12,
+		"epsilon_power":1,
+		"leading_factor":"-((u*(-1 + u + v))\/v)"
+	},
+	{
+		"original_index":13,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/v"
+	},
+	{
+		"original_index":14,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":15,
+		"epsilon_power":0,
+		"leading_factor":"-1 + u + v"
+	},
+	{
+		"original_index":16,
+		"epsilon_power":0,
+		"leading_factor":"-u - v"
+	},
+	{
+		"original_index":17,
+		"epsilon_power":0,
+		"leading_factor":"-1 + u"
+	},
+	{
+		"original_index":18,
+		"epsilon_power":0,
+		"leading_factor":"-u"
+	},
+	{
+		"original_index":19,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":20,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/v"
+	},
+	{
+		"original_index":21,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/v"
+	},
+	{
+		"original_index":22,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":23,
+		"epsilon_power":1,
+		"leading_factor":"-(((-1 + u)*u*(-1 + u + v))\/v)"
+	},
+	{
+		"original_index":24,
+		"epsilon_power":0,
+		"leading_factor":"-(u*v)"
+	},
+	{
+		"original_index":25,
+		"epsilon_power":0,
+		"leading_factor":"v*(-1 + u + v)"
+	},
+	{
+		"original_index":26,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v)*(u + v))\/v"
+	},
+	{
+		"original_index":27,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/v"
+	},
+	{
+		"original_index":28,
+		"epsilon_power":0,
+		"leading_factor":"-(v*(u + v))"
+	},
+	{
+		"original_index":29,
+		"epsilon_power":0,
+		"leading_factor":"-((-1 + u)*(-1 + u + v))"
+	},
+	{
+		"original_index":30,
+		"epsilon_power":0,
+		"leading_factor":"-u - v"
+	},
+	{
+		"original_index":31,
+		"epsilon_power":0,
+		"leading_factor":"-1 + u"
+	},
+	{
+		"original_index":32,
+		"epsilon_power":0,
+		"leading_factor":"-(u*(u + v))"
+	},
+	{
+		"original_index":33,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u)*v"
+	},
+	{
+		"original_index":34,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/v"
+	},
+	{
+		"original_index":35,
+		"epsilon_power":0,
+		"leading_factor":"-(-1 + u)^2"
+	},
+	{
+		"original_index":36,
+		"epsilon_power":0,
+		"leading_factor":"-u"
+	},
+	{
+		"original_index":37,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":38,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v)*(u + v))\/v"
+	},
+	{
+		"original_index":39,
+		"epsilon_power":1,
+		"leading_factor":"-(((-1 + u)*u*(-1 + u + v))\/v)"
+	},
+	{
+		"original_index":40,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":41,
+		"epsilon_power":0,
+		"leading_factor":"-1 + u + v"
+	},
+	{
+		"original_index":42,
+		"epsilon_power":0,
+		"leading_factor":"-(u + v)^2"
+	},
+	{
+		"original_index":45,
+		"epsilon_power":0,
+		"leading_factor":"(u + v)^2"
+	},
+	{
+		"original_index":46,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u)^2"
+	},
+	{
+		"original_index":47,
+		"epsilon_power":0,
+		"leading_factor":"-((-1 + u)^2*v)"
+	},
+	{
+		"original_index":48,
+		"epsilon_power":1,
+		"leading_factor":"-((u*(-1 + v)*(-1 + u + v))\/v)"
+	},
+	{
+		"original_index":49,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":50,
+		"epsilon_power":1,
+		"leading_factor":"(u^2*(-1 + u + v)*(u + v))\/v"
+	},
+	{
+		"original_index":51,
+		"epsilon_power":0,
+		"leading_factor":"-(v*(u + v)^2)"
+	},
+	{
+		"original_index":52,
+		"epsilon_power":1,
+		"leading_factor":"((-1 + u)*u*(-1 + u + v)^2)\/v"
+	},
+	{
+		"original_index":53,
+		"epsilon_power":0,
+		"leading_factor":"-v"
+	},
+	{
+		"original_index":54,
+		"epsilon_power":1,
+		"leading_factor":"-((u*(-1 + v)*(-1 + u + v))\/v)"
+	},
+	{
+		"original_index":55,
+		"epsilon_power":2,
+		"leading_factor":"(u^2*(-1 + v)^2*(-1 + u + v)^2)\/v^2"
+	},
+	{
+		"original_index":56,
+		"epsilon_power":0,
+		"leading_factor":"v^2"
+	},
+	{
+		"original_index":57,
+		"epsilon_power":-2,
+		"leading_factor":"-((-1 + u)^2\/(-1 + u + v))"
+	},
+	{
+		"original_index":58,
+		"epsilon_power":0,
+		"leading_factor":"u^(-1)"
+	},
+	{
+		"original_index":59,
+		"epsilon_power":-2,
+		"leading_factor":"(u + v)^2\/(tt*v)"
+	},
+	{
+		"original_index":60,
+		"epsilon_power":0,
+		"leading_factor":"-(-1 + u + v)^(-1)"
+	},
+	{
+		"original_index":61,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u + v)\/v"
+	},
+	{
+		"original_index":62,
+		"epsilon_power":-1,
+		"leading_factor":"-(((-1 + u)*v)\/(u*(-1 + u + v)))"
+	},
+	{
+		"original_index":63,
+		"epsilon_power":0,
+		"leading_factor":"-(u\/v)"
+	},
+	{
+		"original_index":64,
+		"epsilon_power":1,
+		"leading_factor":"(u*(-1 + u + v))\/(v*(u + v))"
+	},
+	{
+		"original_index":65,
+		"epsilon_power":1,
+		"leading_factor":"v\/(-1 + v)"
+	},
+	{
+		"original_index":66,
+		"epsilon_power":0,
+		"leading_factor":"u\/(-1 + u + v)"
+	},
+	{
+		"original_index":67,
+		"epsilon_power":1,
+		"leading_factor":"(tt*v^2)\/(u*(-1 + v))"
+	},
+	{
+		"original_index":68,
+		"epsilon_power":0,
+		"leading_factor":"u\/(-1 + u + v)"
+	},
+	{
+		"original_index":69,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u)\/u"
+	},
+	{
+		"original_index":70,
+		"epsilon_power":2,
+		"leading_factor":"tt*(-1 + u)"
+	},
+	{
+		"original_index":71,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u + v)\/(u + v)"
+	},
+	{
+		"original_index":72,
+		"epsilon_power":2,
+		"leading_factor":"((-1 + u + v)*(u + v))\/v"
+	},
+	{
+		"original_index":74,
+		"epsilon_power":0,
+		"leading_factor":"1 - v"
+	},
+	{
+		"original_index":75,
+		"epsilon_power":0,
+		"leading_factor":"u\/(u + v)"
+	},
+	{
+		"original_index":77,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":78,
+		"epsilon_power":-1,
+		"leading_factor":"u\/(tt*v)"
+	},
+	{
+		"original_index":79,
+		"epsilon_power":0,
+		"leading_factor":"1 - v"
+	},
+	{
+		"original_index":80,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":81,
+		"epsilon_power":0,
+		"leading_factor":"(-1 + u + v)\/(-1 + u)"
+	},
+	{
+		"original_index":82,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":83,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":84,
+		"epsilon_power":0,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":85,
+		"epsilon_power":-2,
+		"leading_factor":"u\/(tt*v)"
+	},
+	{
+		"original_index":86,
+		"epsilon_power":2,
+		"leading_factor":"(tt*v)\/u"
+	},
+	{
+		"original_index":88,
+		"epsilon_power":1,
+		"leading_factor":"1"
+	},
+	{
+		"original_index":89,
+		"epsilon_power":-1,
+		"leading_factor":"(u*(-1 + u + v))\/(tt*(-1 + u)*v)"
+	},
+	{
+		"original_index":90,
+		"epsilon_power":1,
+		"leading_factor":"(-1 + u + v)\/(-1 + u)"
+	},
+	{
+		"original_index":91,
+		"epsilon_power":-1,
+		"leading_factor":"(u + v)\/(tt*v)"
+	},
+	{
+		"original_index":92,
+		"epsilon_power":-2,
+		"leading_factor":"(u*(-1 + v)^2)\/(tt*v)"
+	},
+	{
+		"original_index":93,
+		"epsilon_power":1,
+		"leading_factor":"(u + v)^2\/u^2"
+	}
+]

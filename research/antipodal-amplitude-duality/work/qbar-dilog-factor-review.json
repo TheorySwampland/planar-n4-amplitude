@@ -1,0 +1,204 @@
+{
+  "scope": "Independent verification from Q(u,v,x), without importing the fit or using its alphabet substitution",
+  "tau": "(x + 1)*(-u*(-u - v + 1) + v*x)/((u + x)*(-u - v*x - v + 1))",
+  "normalization": "deltaLi2(z)=-[1-z] wedge[z]; delta22(abcd)=(a wedge b) wedge(c wedge d)",
+  "used_argument_count": 20,
+  "candidate_check": {
+    "0": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "1": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "2": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "3": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "4": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "5": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "6": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "7": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "8": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "9": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "10": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "12": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "15": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "18": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "19": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "20": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "23": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "24": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "30": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    },
+    "33": {
+      "log_argument": true,
+      "log_one_minus_argument": true,
+      "stored_wedge": true
+    }
+  },
+  "factor_check": {
+    "1_left": {
+      "rational_pair_count": 14,
+      "residual_count": 0
+    },
+    "1_right": {
+      "rational_pair_count": 27,
+      "residual_count": 0
+    },
+    "2_left": {
+      "rational_pair_count": 26,
+      "residual_count": 0
+    },
+    "2_right": {
+      "rational_pair_count": 19,
+      "residual_count": 0
+    },
+    "3_left": {
+      "rational_pair_count": 19,
+      "residual_count": 0
+    },
+    "3_right": {
+      "rational_pair_count": 26,
+      "residual_count": 0
+    },
+    "4_left": {
+      "rational_pair_count": 11,
+      "residual_count": 0
+    },
+    "4_right": {
+      "rational_pair_count": 18,
+      "residual_count": 0
+    },
+    "5_left": {
+      "rational_pair_count": 17,
+      "residual_count": 0
+    },
+    "5_right": {
+      "rational_pair_count": 38,
+      "residual_count": 0
+    },
+    "6_left": {
+      "rational_pair_count": 12,
+      "residual_count": 0
+    },
+    "6_right": {
+      "rational_pair_count": 23,
+      "residual_count": 0
+    },
+    "7_left": {
+      "rational_pair_count": 15,
+      "residual_count": 0
+    },
+    "7_right": {
+      "rational_pair_count": 13,
+      "residual_count": 0
+    }
+  },
+  "direct_source_check": {
+    "source": "E1_0+E4_0-2W4",
+    "source_word_count": 11967,
+    "rational_cobracket_count": 1046,
+    "seven_wedge_residual_count": 0
+  },
+  "argument_in_x": {
+    "0": "u",
+    "1": "v",
+    "2": "(u**2*x + u**2 + u*v*x + u*v - u*x - u + v*x**2 + v*x)/(u**2 + u*v*x + u*v + u*x - u + v*x**2 + v*x - x)",
+    "3": "u + v",
+    "4": "(u**3*x + u**3 + u**2*v*x + u**2*v - u**2*x - u**2 + u*v*x**2 + u*v*x)/(u**2 + u*v*x + u*v + u*x - u + v*x**2 + v*x - x)",
+    "5": "-v/u",
+    "6": "(u**2*x + u**2 + u*v*x + u*v - u*x - u + v*x**2 + v*x)/(u**3 + u**2*v*x + u**2*v + u**2*x - u**2 + u*v*x**2 + u*v*x - u*x)",
+    "7": "(1 - u)/v",
+    "8": "(1 - v)/u",
+    "9": "(u**2 + u*v*x + u*v - u + v*x**2 + v*x)/(u**2 + u*v*x + u*v + u*x - u + v*x**2 + v*x - x)",
+    "10": "(u**3 + u**2*v*x + 2*u**2*v + u**2*x - 2*u**2 + u*v**2*x + u*v**2 + u*v*x**2 + u*v*x - 2*u*v - 2*u*x + u + v**2*x**2 + v**2*x - v*x**2 - 2*v*x + x)/(u**3*x + u**3 + u**2*v*x + u**2*v - u**2*x - 2*u**2 + u*v*x**2 - u*v - u*x + u - v*x**2 - v*x + x)",
+    "12": "(-u**2*v*x - u**2*v - u*v**2*x - u*v**2 + u*v*x + u*v - v**2*x**2 - v**2*x)/(u**3 + u**2*v*x + u**2*v - 2*u**2 + u*v*x**2 - u*v + u - v*x**2 - v*x)",
+    "15": "(-u**2*x + u*x)/(u**2 + u*v*x + u*v + u*x - u + v*x**2 + v*x - x)",
+    "18": "(u + v*x + v - 1)/(u**2 + u*v - u + v*x)",
+    "19": "-x/u",
+    "20": "(x + 1)/(u + x)",
+    "23": "(1 - u)/(v*x + v)",
+    "24": "(-u - v + 1)/(v*x)",
+    "30": "(-u**2 + u)/(u*v + v*x)",
+    "33": "(u*x + u)/(u + x)"
+  },
+  "root_identity_check": {
+    "a_maps_to_b": true,
+    "c_maps_to_d": true,
+    "tau_invariant": true,
+    "cd": true,
+    "one_minus_c_times_one_minus_d": true,
+    "delta_F4_involution_even": true,
+    "delta_F7_odd_is_half_triangle_difference": true
+  },
+  "limitation": "Equalities concern exterior weight-two symbols. Product-log terms and branch constants in full weight-two functions are not fixed."
+}

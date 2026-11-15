@@ -1,0 +1,1313 @@
+{
+  "physical": [
+    {
+      "divisor_index": 1,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 2,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 3,
+      "h_order": 1,
+      "Y_order": 1,
+      "corner_unit": "-v",
+      "leading_factor": "-T*v"
+    },
+    {
+      "divisor_index": 4,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 5,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 6,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "(u - 1)**2",
+      "leading_factor": "(u - 1)**2"
+    },
+    {
+      "divisor_index": 7,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 8,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v - 1)/v",
+      "leading_factor": "(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 9,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 10,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v - 1)/v",
+      "leading_factor": "(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 11,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 12,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "-u/v",
+      "leading_factor": "-(T*v + u)/v"
+    },
+    {
+      "divisor_index": 13,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 14,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "-u/v",
+      "leading_factor": "-(T*v + u)/v"
+    },
+    {
+      "divisor_index": 15,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 16,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 17,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v - 1)/v",
+      "leading_factor": "(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 18,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "(u - 1)**2",
+      "leading_factor": "(u - 1)**2"
+    },
+    {
+      "divisor_index": 19,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "-u*(u - 1)*(u + v - 1)/v",
+      "leading_factor": "-(u - 1)*(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 20,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 21,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v - 1)/v",
+      "leading_factor": "(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 22,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v - 1",
+      "leading_factor": "v - 1"
+    },
+    {
+      "divisor_index": 23,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 24,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 25,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 26,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 27,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 28,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-v",
+      "leading_factor": "-v"
+    },
+    {
+      "divisor_index": 29,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 30,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "(u + v)/v",
+      "leading_factor": "(T*v + u + v)/v"
+    },
+    {
+      "divisor_index": 31,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 32,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 33,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 34,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 35,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 36,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-v*(u - 1)",
+      "leading_factor": "-v*(u - 1)"
+    },
+    {
+      "divisor_index": 37,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 38,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u/v",
+      "leading_factor": "(-T*v**2 + T*v + u)/v"
+    },
+    {
+      "divisor_index": 39,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 40,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 41,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-u*(u + v)",
+      "leading_factor": "-u*(u + v)"
+    },
+    {
+      "divisor_index": 42,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 43,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 44,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v)/v",
+      "leading_factor": "u*(T*v + u + v)/v"
+    },
+    {
+      "divisor_index": 45,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(u + v)/v",
+      "leading_factor": "u*(T*v + u + v)/v"
+    },
+    {
+      "divisor_index": 46,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "-u*(u + v - 1)/v",
+      "leading_factor": "-(T*u*v - T*v + u**2 + u*v - u)/v"
+    },
+    {
+      "divisor_index": 47,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 48,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u*(v - 1)/v",
+      "leading_factor": "(-T*v + u*v - u)/v"
+    },
+    {
+      "divisor_index": 49,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 50,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 51,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 52,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-v*(u - 1)",
+      "leading_factor": "-v*(u - 1)"
+    },
+    {
+      "divisor_index": 53,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "-u/v",
+      "leading_factor": "-(-T*v**2 + T*v + u)/v"
+    },
+    {
+      "divisor_index": 54,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 55,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 56,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 57,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v*(u + v)",
+      "leading_factor": "v*(u + v)"
+    },
+    {
+      "divisor_index": 58,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "v*(u + v)",
+      "leading_factor": "v*(u + v)"
+    },
+    {
+      "divisor_index": 59,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "(u + v)**2",
+      "leading_factor": "(u + v)**2"
+    },
+    {
+      "divisor_index": 60,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "(u + v)**2",
+      "leading_factor": "(u + v)**2"
+    },
+    {
+      "divisor_index": 61,
+      "h_order": 1,
+      "Y_order": 0,
+      "corner_unit": "u/v",
+      "leading_factor": "(-T*v**2 + T*v + u)/v"
+    },
+    {
+      "divisor_index": 62,
+      "h_order": 1,
+      "Y_order": 1,
+      "corner_unit": "v",
+      "leading_factor": "T*v"
+    },
+    {
+      "divisor_index": 63,
+      "h_order": 2,
+      "Y_order": 0,
+      "corner_unit": "u**2*(v - 1)**2/v**2",
+      "leading_factor": "(-T*v + u*v - u)**2/v**2"
+    },
+    {
+      "divisor_index": 64,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "-v**2",
+      "leading_factor": "-v**2"
+    },
+    {
+      "divisor_index": 65,
+      "h_order": 0,
+      "Y_order": 0,
+      "corner_unit": "u",
+      "leading_factor": "u"
+    }
+  ],
+  "spurious": [
+    {
+      "divisor_index": 1,
+      "h_order": 0,
+      "pole_value": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 2,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 3,
+      "h_order": 1,
+      "pole_value": "u*(u + v - 1)/(u - 1)",
+      "leading_factor": "u*(u + v - 1)/(u - 1)"
+    },
+    {
+      "divisor_index": 4,
+      "h_order": 0,
+      "pole_value": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 5,
+      "h_order": 1,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 6,
+      "h_order": 0,
+      "pole_value": "(u - 1)**2",
+      "leading_factor": "(u - 1)**2"
+    },
+    {
+      "divisor_index": 7,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 8,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "(T*u**2 - 2*T*u + T + u + v - 1)/(u - 1)"
+    },
+    {
+      "divisor_index": 9,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 10,
+      "h_order": 2,
+      "pole_value": "-u*(u + v - 1)/(u - 1)",
+      "leading_factor": "T*u - T - u - v + 1"
+    },
+    {
+      "divisor_index": 11,
+      "h_order": 0,
+      "pole_value": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 12,
+      "h_order": 1,
+      "pole_value": "u/(u - 1)",
+      "leading_factor": "u/(u - 1)"
+    },
+    {
+      "divisor_index": 13,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 14,
+      "h_order": 1,
+      "pole_value": "u/(u - 1)",
+      "leading_factor": "u/(u - 1)"
+    },
+    {
+      "divisor_index": 15,
+      "h_order": 0,
+      "pole_value": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 16,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 17,
+      "h_order": 2,
+      "pole_value": "-(u + v - 1)/(u - 1)",
+      "leading_factor": "T*(u - 1)"
+    },
+    {
+      "divisor_index": 18,
+      "h_order": 0,
+      "pole_value": "(u - 1)**2",
+      "leading_factor": "(u - 1)**2"
+    },
+    {
+      "divisor_index": 19,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "-T*u**2 + 2*T*u - T - u - v + 1"
+    },
+    {
+      "divisor_index": 20,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 21,
+      "h_order": 2,
+      "pole_value": "-u**2*(u + v - 1)/(u - 1)",
+      "leading_factor": "T*u - T - u**2 - u*v - v + 1"
+    },
+    {
+      "divisor_index": 22,
+      "h_order": 0,
+      "pole_value": "v - 1",
+      "leading_factor": "v - 1"
+    },
+    {
+      "divisor_index": 23,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 24,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 25,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 26,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 27,
+      "h_order": 0,
+      "pole_value": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 28,
+      "h_order": 0,
+      "pole_value": "-v",
+      "leading_factor": "-v"
+    },
+    {
+      "divisor_index": 29,
+      "h_order": 0,
+      "pole_value": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 30,
+      "h_order": 1,
+      "pole_value": "-1/(u - 1)",
+      "leading_factor": "-1/(u - 1)"
+    },
+    {
+      "divisor_index": 31,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 32,
+      "h_order": 0,
+      "pole_value": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 33,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 34,
+      "h_order": 0,
+      "pole_value": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 35,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 36,
+      "h_order": 0,
+      "pole_value": "-v*(u - 1)",
+      "leading_factor": "-v*(u - 1)"
+    },
+    {
+      "divisor_index": 37,
+      "h_order": 0,
+      "pole_value": "u",
+      "leading_factor": "u"
+    },
+    {
+      "divisor_index": 38,
+      "h_order": 1,
+      "pole_value": "u*(u + v - 2)/(u - 1)",
+      "leading_factor": "u*(u + v - 2)/(u - 1)"
+    },
+    {
+      "divisor_index": 39,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 40,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 41,
+      "h_order": 0,
+      "pole_value": "-u*(u + v)",
+      "leading_factor": "-u*(u + v)"
+    },
+    {
+      "divisor_index": 42,
+      "h_order": 0,
+      "pole_value": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 43,
+      "h_order": 0,
+      "pole_value": "-u",
+      "leading_factor": "-u"
+    },
+    {
+      "divisor_index": 44,
+      "h_order": 1,
+      "pole_value": "-u/(u - 1)",
+      "leading_factor": "-u/(u - 1)"
+    },
+    {
+      "divisor_index": 45,
+      "h_order": 1,
+      "pole_value": "-u/(u - 1)",
+      "leading_factor": "-u/(u - 1)"
+    },
+    {
+      "divisor_index": 46,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "-(T*u**2 - 2*T*u + T + u + v - 1)/(u - 1)"
+    },
+    {
+      "divisor_index": 47,
+      "h_order": 0,
+      "pole_value": "-1",
+      "leading_factor": "-1"
+    },
+    {
+      "divisor_index": 48,
+      "h_order": 1,
+      "pole_value": "u**2/(u - 1)",
+      "leading_factor": "u**2/(u - 1)"
+    },
+    {
+      "divisor_index": 49,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 50,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 51,
+      "h_order": 0,
+      "pole_value": "1 - u",
+      "leading_factor": "1 - u"
+    },
+    {
+      "divisor_index": 52,
+      "h_order": 0,
+      "pole_value": "-v*(u - 1)",
+      "leading_factor": "-v*(u - 1)"
+    },
+    {
+      "divisor_index": 53,
+      "h_order": 1,
+      "pole_value": "-u*(u + v - 2)/(u - 1)",
+      "leading_factor": "-u*(u + v - 2)/(u - 1)"
+    },
+    {
+      "divisor_index": 54,
+      "h_order": 0,
+      "pole_value": "1",
+      "leading_factor": "1"
+    },
+    {
+      "divisor_index": 55,
+      "h_order": 0,
+      "pole_value": "v",
+      "leading_factor": "v"
+    },
+    {
+      "divisor_index": 56,
+      "h_order": 0,
+      "pole_value": "u + v",
+      "leading_factor": "u + v"
+    },
+    {
+      "divisor_index": 57,
+      "h_order": 0,
+      "pole_value": "v*(u + v)",
+      "leading_factor": "v*(u + v)"
+    },
+    {
+      "divisor_index": 58,
+      "h_order": 0,
+      "pole_value": "v*(u + v)",
+      "leading_factor": "v*(u + v)"
+    },
+    {
+      "divisor_index": 59,
+      "h_order": 0,
+      "pole_value": "(u + v)**2",
+      "leading_factor": "(u + v)**2"
+    },
+    {
+      "divisor_index": 60,
+      "h_order": 0,
+      "pole_value": "(u + v)**2",
+      "leading_factor": "(u + v)**2"
+    },
+    {
+      "divisor_index": 61,
+      "h_order": 1,
+      "pole_value": "u*(u + v - 2)/(u - 1)",
+      "leading_factor": "u*(u + v - 2)/(u - 1)"
+    },
+    {
+      "divisor_index": 62,
+      "h_order": 1,
+      "pole_value": "-u*(u + v - 1)/(u - 1)",
+      "leading_factor": "-u*(u + v - 1)/(u - 1)"
+    },
+    {
+      "divisor_index": 63,
+      "h_order": 2,
+      "pole_value": "u**4/(u - 1)**2",
+      "leading_factor": "u**4/(u - 1)**2"
+    },
+    {
+      "divisor_index": 64,
+      "h_order": 0,
+      "pole_value": "-v**2",
+      "leading_factor": "-v**2"
+    },
+    {
+      "divisor_index": 65,
+      "h_order": 0,
+      "pole_value": "u",
+      "leading_factor": "u"
+    }
+  ],
+  "physical_corner_failure": [],
+  "physical_corner_external_unit_factor": [
+    "u",
+    "u + v",
+    "u + v - 1",
+    "u - 1",
+    "v",
+    "v - 1"
+  ],
+  "spurious_leading_collision": [
+    {
+      "divisor_index": 8,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "(T*u**2 - 2*T*u + T + u + v - 1)/(u - 1)"
+    },
+    {
+      "divisor_index": 19,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "-T*u**2 + 2*T*u - T - u - v + 1"
+    },
+    {
+      "divisor_index": 46,
+      "h_order": 2,
+      "pole_value": "0",
+      "leading_factor": "-(T*u**2 - 2*T*u + T + u + v - 1)/(u - 1)"
+    }
+  ],
+  "spurious_collision_root_series": {
+    "8": {
+      "tau_coefficient_h1_through_h4": [
+        "-1/(u - 1)",
+        "-(u + v - 1)/(u - 1)**2",
+        "-(v - 1)*(u + v - 1)/(u - 1)**3",
+        "(u + v - 1)*(u**2 - v**2 + 3*v - 1)/(u - 1)**4"
+      ]
+    },
+    "19": {
+      "tau_coefficient_h1_through_h4": [
+        "-1/(u - 1)",
+        "-(u + v - 1)/(u - 1)**2",
+        "-(v - 1)*(u + v - 1)/(u - 1)**3",
+        "-(u + v - 1)*(u*v - u + v**2 - 3*v + 1)/(u - 1)**4"
+      ],
+      "first_separation_power": 4,
+      "first_separation_coefficient": "-u*(u + v - 1)**2/(u - 1)**4",
+      "resultant_with_prefactor_pole": "-eps**4*(u + v - 1)**2*(eps*u - u + 1)*(eps*u + eps*v - u)"
+    },
+    "46": {
+      "tau_coefficient_h1_through_h4": [
+        "-1/(u - 1)",
+        "-(u + v - 1)/(u - 1)**2",
+        "-(u + v - 1)**2/(u - 1)**3",
+        "-(u + v - 1)**3/(u - 1)**4"
+      ],
+      "first_separation_power": 3,
+      "first_separation_coefficient": "-u*(u + v - 1)/(u - 1)**3",
+      "resultant_with_prefactor_pole": "eps**3*(u + v - 1)*(eps*u + eps*v - u)"
+    }
+  },
+  "spurious_terminal_clearance": {
+    "substitution": "eps=h,tau=tau_pole_through_h4+h**5*T",
+    "prefactor_pole_index": 8,
+    "divisor": [
+      {
+        "divisor_index": 1,
+        "h_order": 0,
+        "leading_factor": "-u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 2,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 3,
+        "h_order": 1,
+        "leading_factor": "u*(u + v - 1)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 4,
+        "h_order": 0,
+        "leading_factor": "-1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 5,
+        "h_order": 1,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 6,
+        "h_order": 0,
+        "leading_factor": "(u - 1)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 7,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 9,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 10,
+        "h_order": 2,
+        "leading_factor": "-u*(u + v - 1)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 11,
+        "h_order": 0,
+        "leading_factor": "u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 12,
+        "h_order": 1,
+        "leading_factor": "u/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 13,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 14,
+        "h_order": 1,
+        "leading_factor": "u/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 15,
+        "h_order": 0,
+        "leading_factor": "-u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 16,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 17,
+        "h_order": 2,
+        "leading_factor": "-(u + v - 1)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 18,
+        "h_order": 0,
+        "leading_factor": "(u - 1)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 19,
+        "h_order": 4,
+        "leading_factor": "-u*(u + v - 1)**2/(u - 1)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 20,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 21,
+        "h_order": 2,
+        "leading_factor": "-u**2*(u + v - 1)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 22,
+        "h_order": 0,
+        "leading_factor": "v - 1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 23,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 24,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 25,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 26,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 27,
+        "h_order": 0,
+        "leading_factor": "u + v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 28,
+        "h_order": 0,
+        "leading_factor": "-v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 29,
+        "h_order": 0,
+        "leading_factor": "u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 30,
+        "h_order": 1,
+        "leading_factor": "-1/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 31,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 32,
+        "h_order": 0,
+        "leading_factor": "u + v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 33,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 34,
+        "h_order": 0,
+        "leading_factor": "-1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 35,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 36,
+        "h_order": 0,
+        "leading_factor": "-v*(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 37,
+        "h_order": 0,
+        "leading_factor": "u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 38,
+        "h_order": 1,
+        "leading_factor": "u*(u + v - 2)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 39,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 40,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 41,
+        "h_order": 0,
+        "leading_factor": "-u*(u + v)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 42,
+        "h_order": 0,
+        "leading_factor": "-u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 43,
+        "h_order": 0,
+        "leading_factor": "-u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 44,
+        "h_order": 1,
+        "leading_factor": "-u/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 45,
+        "h_order": 1,
+        "leading_factor": "-u/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 46,
+        "h_order": 3,
+        "leading_factor": "-u*(u + v - 1)/(u - 1)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 47,
+        "h_order": 0,
+        "leading_factor": "-1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 48,
+        "h_order": 1,
+        "leading_factor": "u**2/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 49,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 50,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 51,
+        "h_order": 0,
+        "leading_factor": "1 - u",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 52,
+        "h_order": 0,
+        "leading_factor": "-v*(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 53,
+        "h_order": 1,
+        "leading_factor": "-u*(u + v - 2)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 54,
+        "h_order": 0,
+        "leading_factor": "1",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 55,
+        "h_order": 0,
+        "leading_factor": "v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 56,
+        "h_order": 0,
+        "leading_factor": "u + v",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 57,
+        "h_order": 0,
+        "leading_factor": "v*(u + v)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 58,
+        "h_order": 0,
+        "leading_factor": "v*(u + v)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 59,
+        "h_order": 0,
+        "leading_factor": "(u + v)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 60,
+        "h_order": 0,
+        "leading_factor": "(u + v)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 61,
+        "h_order": 1,
+        "leading_factor": "u*(u + v - 2)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 62,
+        "h_order": 1,
+        "leading_factor": "-u*(u + v - 1)/(u - 1)",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 63,
+        "h_order": 2,
+        "leading_factor": "u**4/(u - 1)**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 64,
+        "h_order": 0,
+        "leading_factor": "-v**2",
+        "independent_fifth_order_displacement": true
+      },
+      {
+        "divisor_index": 65,
+        "h_order": 0,
+        "leading_factor": "u",
+        "independent_fifth_order_displacement": true
+      }
+    ],
+    "all_other_divisors_clear": true,
+    "external_unit_factor": [
+      "u",
+      "u + v",
+      "u + v - 1",
+      "u + v - 2",
+      "u - 1",
+      "v",
+      "v - 1"
+    ]
+  },
+  "scope": "All 65 norm/root divisors; physical eps=h,tau=h*((u+v)/v+Y); spurious eps=h,tau=h/(1-u)+h**2*T"
+}

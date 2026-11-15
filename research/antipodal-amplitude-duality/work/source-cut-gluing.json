@@ -1,0 +1,33 @@
+{
+  "scope": "Rejects finite generic auxiliary-leg unfolding with real positive source fraction; not the antipodal duality",
+  "hexagon_order": [
+    "P1",
+    "P2",
+    "z*P",
+    "A",
+    "B",
+    "(1-z)*P"
+  ],
+  "constraint": "P1+P2+P=q, A+B=-q, all six hexagon edges null",
+  "source_fraction": "z=tau/(1+tau), 0<z<1",
+  "unfolded_cross_ratio": "-u/((u*z - u - z)*(u*z - z + 1))",
+  "denominator_identity": "u + z*(1 - u)**2*(1 - z)",
+  "lower_bound": "4*u/(u + 1)**2",
+  "target_cross_ratio": "v*(-u - v + 1)/((1 - v)*(u + v))",
+  "symmetric_target": "1/4",
+  "symmetric_lower_bound": "3/4",
+  "symmetric_complex_fraction": [
+    "1/2 - sqrt(2)*I",
+    "1/2 + sqrt(2)*I"
+  ],
+  "outside_split_pair": "s34=0 gives an ordinary hexagon collinear divisor when auxiliary invariants remain generic",
+  "cut_count": {
+    "Grassmann_degree": "k_left+k_right=r-2 for an MHV r-particle cut",
+    "loop_count": "L_left+L_right=L-r+1",
+    "two_particle": "MHV factors, total L-1 loops",
+    "three_particle": "One NMHV and one MHV factor, total L-2 loops"
+  },
+  "gluing_regulator": "Y/(1-Y)",
+  "regulator_identity": "R(Y)+R(1/Y)=-1",
+  "caution": "The regulator identity alone does not transform the full Grassmannian measure or implement a symbol antipode"
+}

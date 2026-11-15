@@ -1,0 +1,27 @@
+{
+  "scope": "Exact multiplicative relations, modulo nonzero constant logarithms",
+  "field": "Q(u,v)[t]/(t^2-S17*t-q)",
+  "relation": {
+    "R1": {
+      "log_left": "-A17-3*A18+2*B17+6*B18",
+      "log_right": "-2*Q+P17+3*P18",
+      "rational_product": "-(u - 1)**8*(u + v)**6/(u*v**2*(u + v - 1)**2*(u - v**2 + 2*v - 1)*(u**2 + 2*u*v - u + v**2)**3)",
+      "constant_sign": -1,
+      "exact_remainder_zero": true
+    },
+    "R4": {
+      "log_left": "-4*A17+2*B17+6*C17",
+      "log_right": "-2*Q+P17+3*R17",
+      "rational_product": "u**2*(u - 1)**8*(v - 1)**6/(v**2*(u + v - 1)**2*(u - v**2 + 2*v - 1)**4)",
+      "constant_sign": 1,
+      "exact_remainder_zero": true
+    },
+    "R5": {
+      "log_left": "A17-A18-2*B17+2*C18",
+      "log_right": "R18-P17",
+      "rational_product": "-u*(u - v**2 + 2*v - 1)/(u**2 + 2*u*v - u + v**2)",
+      "constant_sign": -1,
+      "exact_remainder_zero": true
+    }
+  }
+}

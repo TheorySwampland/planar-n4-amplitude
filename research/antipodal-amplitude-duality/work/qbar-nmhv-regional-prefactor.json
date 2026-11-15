@@ -1,0 +1,487 @@
+{
+	"convention":"R_i=O_i; bar R_i=-B_i; kernels include eps^2*d tau\/dT",
+	"triangle_root_limits":{
+		"triangle1":"1-u",
+		"triangle2":"u+v"
+	},
+	"exact_odd_relation":"0",
+	"exact_even3":"0",
+	"exact_odd3":"0",
+	"negative_left":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> h*T"
+		],
+		"jacobian":"h",
+		"triangle_root_limits":[
+			"1 - u",
+			"u + v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"(1 + T)\/((-1 - T + T*u)*(u + v + T*v))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"1\/((-1 + u + v)*(u + v + T*v))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"-(1\/((-1 - T + T*u)*(-1 + u + v)))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"(1 + T)\/((-1 - T + T*u)*(u + v + T*v))"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"1\/((-1 + u + v)*(u + v + T*v))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-(1\/((-1 - T + T*u)*(-1 + u + v)))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"1\/((-1 + u + v)*(u + v + T*v))"
+			},
+			"tree":{
+				"power":0,
+				"coefficient":"1\/((-1 + u + v)*(u + v + T*v))"
+			}
+		}
+	},
+	"positive_left":{
+		"substitution":[
+			"eps -> h",
+			"tau -> h*T"
+		],
+		"jacobian":"h",
+		"triangle_root_limits":[
+			"1 - u",
+			"u + v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"-((-1 + T)\/((1 - T + T*u)*(u + v - T*v)))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"-(1\/((-1 + u + v)*(u + v - T*v)))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"-(1\/((1 - T + T*u)*(-1 + u + v)))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"-((-1 + T)\/((1 - T + T*u)*(u + v - T*v)))"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"-(1\/((-1 + u + v)*(u + v - T*v)))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-(1\/((1 - T + T*u)*(-1 + u + v)))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"-(1\/((-1 + u + v)*(u + v - T*v)))"
+			},
+			"tree":{
+				"power":0,
+				"coefficient":"-(1\/((-1 + u + v)*(u + v - T*v)))"
+			}
+		}
+	},
+	"positive_pole":{
+		"substitution":[
+			"eps -> h",
+			"tau -> h^2*T + (h*(u + v))\/v"
+		],
+		"jacobian":"h^2",
+		"triangle_root_limits":[
+			"1 - u",
+			"u + v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":1,
+				"coefficient":"-(v\/(u*(-1 + u + v)^2))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":1,
+				"coefficient":"-(v\/(u*(-1 + u + v)^2))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"tree":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			}
+		}
+	},
+	"positive_spurious_pole":{
+		"substitution":[
+			"eps -> h",
+			"tau -> h^2*T + h\/(1 - u)"
+		],
+		"jacobian":"h^2",
+		"triangle_root_limits":[
+			"1 - u",
+			"u + v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"(-1 + u)\/((-1 + u + v)*(-1 + T + u - 2*T*u + T*u^2 + v))"
+			},
+			"even2":{
+				"power":1,
+				"coefficient":"-((-1 + u)\/(u*(-1 + u + v)^2))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"-((-1 + u)\/((-1 + u + v)*(-1 + T + u - 2*T*u + T*u^2 + v)))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"(-1 + u)\/((-1 + u + v)*(-1 + T + u - 2*T*u + T*u^2 + v))"
+			},
+			"odd2":{
+				"power":1,
+				"coefficient":"-((-1 + u)\/(u*(-1 + u + v)^2))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-((-1 + u)\/((-1 + u + v)*(-1 + T + u - 2*T*u + T*u^2 + v)))"
+			},
+			"triangle2":{
+				"power":1,
+				"coefficient":"-((-1 + u)\/(u*(-1 + u + v)^2))"
+			},
+			"tree":{
+				"power":1,
+				"coefficient":"-((-1 + u)\/(u*(-1 + u + v)^2))"
+			}
+		}
+	},
+	"negative_right":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> T\/h"
+		],
+		"jacobian":"h^(-1)",
+		"triangle_root_limits":[
+			"1 - u",
+			"1 - v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*v))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*(-1 + u + v))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*v)"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*(-1 + u + v)))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"-(1\/(T*v*(-1 + u + v)))"
+			},
+			"tree":{
+				"power":1,
+				"coefficient":"(T*u + u^2 + v + u*v + T*u*v + T*v^2)\/(T^2*u*v*(-1 + u + v))"
+			}
+		}
+	},
+	"negative_right_power2":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> T\/h^2"
+		],
+		"jacobian":"h^(-2)",
+		"triangle_root_limits":[
+			"1 - u",
+			"1 - v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*v))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*(-1 + u + v))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*v)"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*(-1 + u + v)))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"-(1\/(T*v*(-1 + u + v)))"
+			},
+			"tree":{
+				"power":1,
+				"coefficient":"(u + u*v + v^2)\/(T*u*v*(-1 + u + v))"
+			}
+		}
+	},
+	"negative_right_power3":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> T\/h^3"
+		],
+		"jacobian":"h^(-3)",
+		"triangle_root_limits":[
+			"1 - u",
+			"1 - v"
+		],
+		"kernel":{
+			"even1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*v))"
+			},
+			"even2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*(-1 + u + v))"
+			},
+			"odd1":{
+				"power":0,
+				"coefficient":"1\/(T*(-1 + u)*v)"
+			},
+			"odd2":{
+				"power":0,
+				"coefficient":"1\/(T*v*(-1 + u + v))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":0,
+				"coefficient":"-(1\/(T*(-1 + u)*(-1 + u + v)))"
+			},
+			"triangle2":{
+				"power":0,
+				"coefficient":"-(1\/(T*v*(-1 + u + v)))"
+			},
+			"tree":{
+				"power":1,
+				"coefficient":"(u + u*v + v^2)\/(T*u*v*(-1 + u + v))"
+			}
+		}
+	},
+	"negative_right_spurious1":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> T + (1 - u)\/(h*v)"
+		],
+		"jacobian":"1",
+		"triangle_root_limits":[
+			"1 - u",
+			"1 - v"
+		],
+		"kernel":{
+			"even1":{
+				"power":1,
+				"coefficient":"(u - 2*u^2 + u^3 - 2*u*v - T*u*v + 2*u^2*v + T*u^2*v + v^2 + u*v^2 + T*u*v^2)\/((-1 + u)^2*u*(-1 + u + v)*(-1 + u + v + T*v))"
+			},
+			"even2":{
+				"power":1,
+				"coefficient":"-(1\/((-1 + u)*(-1 + u + v)))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":1,
+				"coefficient":"-((v*(-u + u^2 + v + u*v + T*u*v))\/((-1 + u)^2*u*(-1 + u + v)*(-1 + u + v + T*v)))"
+			},
+			"odd1":{
+				"power":1,
+				"coefficient":"-((u - 2*u^2 + u^3 - 2*u*v - T*u*v + 2*u^2*v + T*u^2*v - v^2 + u*v^2 + T*u*v^2)\/((-1 + u)^2*u*(-1 + u + v)*(-1 + u + v + T*v)))"
+			},
+			"odd2":{
+				"power":1,
+				"coefficient":"-(1\/((-1 + u)*(-1 + u + v)))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":1,
+				"coefficient":"(v*(-u + u^2 + v + u*v + T*u*v))\/((-1 + u)^2*u*(-1 + u + v)*(-1 + u + v + T*v))"
+			},
+			"triangle2":{
+				"power":1,
+				"coefficient":"1\/((-1 + u)*(-1 + u + v))"
+			},
+			"tree":{
+				"power":2,
+				"coefficient":"-((-u + u^2 - u*v - 2*v^2)\/((-1 + u)^2*u*(-1 + u + v)))"
+			}
+		}
+	},
+	"negative_right_spurious2":{
+		"substitution":[
+			"eps -> -h",
+			"tau -> T + u\/(h*(1 - v))"
+		],
+		"jacobian":"1",
+		"triangle_root_limits":[
+			"1 - u",
+			"1 - v"
+		],
+		"kernel":{
+			"even1":{
+				"power":1,
+				"coefficient":"((-1 + v)*(-T - u + T*u + u^2 + v + 3*T*v - 2*u*v - 2*T*u*v + u^2*v - 2*v^2 - 3*T*v^2 + 2*u*v^2 + T*u*v^2 + v^3 + T*v^3))\/((-1 + u)*u*v*(-1 + u + v)*(T - v - 2*T*v + u*v + v^2 + T*v^2))"
+			},
+			"even2":{
+				"power":1,
+				"coefficient":"-(((-1 + v)*(T + u - v - 2*T*v + u*v + v^2 + T*v^2))\/(u*v*(-1 + u + v)*(T - v - 2*T*v + u*v + v^2 + T*v^2)))"
+			},
+			"even3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"even4":{
+				"power":1,
+				"coefficient":"-((-1 + v)\/((-1 + u)*u*(-1 + u + v)))"
+			},
+			"odd1":{
+				"power":1,
+				"coefficient":"-(((-1 + v)*(-T + u + T*u - u^2 + v + 3*T*v - 2*u*v - 2*T*u*v + u^2*v - 2*v^2 - 3*T*v^2 + 2*u*v^2 + T*u*v^2 + v^3 + T*v^3))\/((-1 + u)*u*v*(-1 + u + v)*(T - v - 2*T*v + u*v + v^2 + T*v^2)))"
+			},
+			"odd2":{
+				"power":1,
+				"coefficient":"-(((-1 + v)^2*(-T + u + v + T*v))\/(u*v*(-1 + u + v)*(T - v - 2*T*v + u*v + v^2 + T*v^2)))"
+			},
+			"odd3":{
+				"power":null,
+				"coefficient":"0"
+			},
+			"triangle1":{
+				"power":1,
+				"coefficient":"(-1 + v)\/((-1 + u)*u*(-1 + u + v))"
+			},
+			"triangle2":{
+				"power":1,
+				"coefficient":"((-1 + v)*(T + u - v - 2*T*v + u*v + v^2 + T*v^2))\/(u*v*(-1 + u + v)*(T - v - 2*T*v + u*v + v^2 + T*v^2))"
+			},
+			"tree":{
+				"power":2,
+				"coefficient":"-(((-1 + v)*(2*u^2 + v + u*v - v^2))\/(u^3*v*(-1 + u + v)))"
+			}
+		}
+	}
+}

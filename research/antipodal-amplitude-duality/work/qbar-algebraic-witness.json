@@ -1,0 +1,56 @@
+{
+  "scope": "Exact slotwise character13 dlog functional on the finite bulk source",
+  "normalization": "chi13=(1/|G|) sum_g chi13(g)g on logarithmic classes; other slots use the trivial-character projection",
+  "evaluation": "In each slot apply partial_u at fixed v after its character projection. alpha13=t at the listed rational point.",
+  "point": [
+    {
+      "u": "1/3",
+      "v": "8/45",
+      "t": "1/2"
+    },
+    {
+      "u": "1/4",
+      "v": "75/544",
+      "t": "3/5"
+    },
+    {
+      "u": "1/5",
+      "v": "36/325",
+      "t": "2/3"
+    },
+    {
+      "u": "1/6",
+      "v": "245/2664",
+      "t": "5/7"
+    },
+    {
+      "u": "1/7",
+      "v": "96/1225",
+      "t": "3/4"
+    }
+  ],
+  "chi13_log_map": {
+    "A13": {
+      "A13": "1"
+    },
+    "B13": {
+      "B13": "1"
+    },
+    "Z13_14": {
+      "A13": "1/2"
+    },
+    "Z13_15": {
+      "A13": "1/2"
+    },
+    "Z13_16": {
+      "A13": "1/2"
+    },
+    "Z13_17": {
+      "A13": "1/2"
+    },
+    "Z13_18": {
+      "A13": "1/2"
+    }
+  },
+  "value": []
+}
