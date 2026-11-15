@@ -1,0 +1,18 @@
+{
+  "scope": "Algebraic consequences of the published octagon-kernel CDD ansatz, not a physical amplitude/form-factor identity",
+  "kernel_identity": "K_oct=K_BES+Pi*K_BES*Pi",
+  "resolvent_identity": "R_oct=(R_BES^(-1)+Pi*R_BES^(-1)*Pi-I)^(-1)",
+  "two_mode_identity_verified": true,
+  "gaussian_phase_symmetrization_verified": true,
+  "rapidity_coordinate": {
+    "r": "tanh(pi*u)",
+    "s": "tanh(pi*v)"
+  },
+  "log_G_through_g4": "pi**2*g**2*(r - s)**2*(15*pi**2*g**2*r**2 + 18*pi**2*g**2*r*s + 15*pi**2*g**2*s**2 - 16*pi**2*g**2 + 6)/12",
+  "octagon_minus_naive_BES_through_g4": "-pi**4*g**4*(r - s)**2/6",
+  "published_g4_coefficient_match": true,
+  "opposite_rapidity_log_G": "2*pi^2*g^2*(R_oct)[1,1]=(pi^2/2)*Gamma_oct",
+  "opposite_rapidity_G_using_octagon_resolvent": "cosh(2*pi*g)",
+  "rapidity_limit_scope": "Coefficientwise in weak coupling; a fixed-coupling infinite-mode limit needs extra convergence",
+  "opposite_rapidity_g4_check": true
+}

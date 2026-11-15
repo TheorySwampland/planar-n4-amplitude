@@ -1,0 +1,408 @@
+{
+  "scope": "Direct planar boundary attachment/subdivision of the unmodified G9 scalar core",
+  "source": "arXiv:1006.4064v2, section6.3, 9loopPlanar.eps",
+  "source_sha256": "2283c85a671af3411d435118c9fcb657b5cd75a003c39f826f6eaa61f2901d71",
+  "vertex_coordinate": {
+    "A": [
+      2700,
+      900
+    ],
+    "B": [
+      8400,
+      900
+    ],
+    "C": [
+      5700,
+      2115
+    ],
+    "D": [
+      2700,
+      3300
+    ],
+    "E": [
+      5700,
+      3300
+    ],
+    "F": [
+      8400,
+      3300
+    ],
+    "G": [
+      10500,
+      3300
+    ],
+    "H": [
+      8400,
+      5400
+    ],
+    "I": [
+      4200,
+      5100
+    ],
+    "J": [
+      7200,
+      4500
+    ]
+  },
+  "edge": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "A",
+      "D"
+    ],
+    [
+      "A",
+      "H"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "B",
+      "F"
+    ],
+    [
+      "B",
+      "G"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "C",
+      "E"
+    ],
+    [
+      "D",
+      "I"
+    ],
+    [
+      "E",
+      "F"
+    ],
+    [
+      "E",
+      "I"
+    ],
+    [
+      "F",
+      "G"
+    ],
+    [
+      "F",
+      "J"
+    ],
+    [
+      "G",
+      "H"
+    ],
+    [
+      "H",
+      "I"
+    ],
+    [
+      "H",
+      "J"
+    ],
+    [
+      "I",
+      "J"
+    ]
+  ],
+  "vertices": 10,
+  "edges": 18,
+  "loops": 9,
+  "planar": true,
+  "vertex_connectivity": 3,
+  "face": [
+    [
+      "A",
+      "B",
+      "C"
+    ],
+    [
+      "A",
+      "B",
+      "G",
+      "H"
+    ],
+    [
+      "A",
+      "C",
+      "D"
+    ],
+    [
+      "A",
+      "D",
+      "I",
+      "H"
+    ],
+    [
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    [
+      "B",
+      "F",
+      "G"
+    ],
+    [
+      "C",
+      "D",
+      "I",
+      "E"
+    ],
+    [
+      "E",
+      "F",
+      "J",
+      "I"
+    ],
+    [
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    [
+      "H",
+      "I",
+      "J"
+    ]
+  ],
+  "outer_face_test": [
+    {
+      "outer_face": [
+        "A",
+        "B",
+        "C"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "A",
+        "B",
+        "G",
+        "H"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "A",
+        "C",
+        "D"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "A",
+        "D",
+        "I",
+        "H"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "F",
+          "G"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "B",
+        "F",
+        "G"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "C",
+        "D",
+        "I",
+        "E"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "H",
+          "I",
+          "J"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "E",
+        "F",
+        "J",
+        "I"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "B",
+          "F",
+          "G"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "F",
+        "G",
+        "H",
+        "J"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ]
+      ]
+    },
+    {
+      "outer_face": [
+        "H",
+        "I",
+        "J"
+      ],
+      "persistent_inner_triangle": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "B",
+          "F",
+          "G"
+        ]
+      ]
+    }
+  ],
+  "minimum_persistent_inner_triangle": 2,
+  "local_dci_weight_requirement": "denominator_degree - polynomial_numerator_degree = 4",
+  "persistent_triangle_degree": 3,
+  "polynomial_dci_numerator_possible": false,
+  "eight_loop_G8_planar": false,
+  "caution": "No conclusion about completed topologies, graph minors, nonplanar-color form factors, or the full observable"
+}

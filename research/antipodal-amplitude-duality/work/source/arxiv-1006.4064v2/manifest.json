@@ -1,0 +1,18 @@
+{
+  "source": "https://arxiv.org/src/1006.4064v2",
+  "retrieved": "2026-11-15",
+  "file": {
+    "9loopPlanar.eps": {
+      "bytes": 4903,
+      "sha256": "2283c85a671af3411d435118c9fcb657b5cd75a003c39f826f6eaa61f2901d71"
+    },
+    "K3inphifourARCHIVEv1.tex": {
+      "bytes": 104505,
+      "sha256": "dc89b3cab75b706253f832925ea8fad4b60514b1999c60274729d06a1837cbda"
+    },
+    "source.tar": {
+      "bytes": 53827,
+      "sha256": "503020053b6e3b53fab649fff892cc9ee324ac12b4630c7c2b74aeeda2b3bc10"
+    }
+  }
+}

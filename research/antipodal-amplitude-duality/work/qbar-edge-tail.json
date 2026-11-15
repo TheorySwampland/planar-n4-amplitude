@@ -1,0 +1,37 @@
+{
+  "scope": "Weight-independent algebraic theorem for constant-coefficient tensors in the two-sector source ansatz",
+  "physical_assumption": "Periodic equation, common regulator, source prefactor basis, and MPL existence are separate",
+  "unknown_order": [
+    "A0",
+    "B0",
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "Gd",
+    "Ge",
+    "Gf"
+  ],
+  "coefficient_constraint_rank": 5,
+  "equivalent_constraint": [
+    "A0 - B0 + Gd",
+    "A1 - B1 + Ge",
+    "A2 - B2 + Gf",
+    "A0 - A1 + B0 - B1 + Gd + Ge - 2*Gf",
+    "A0 - A2 + B0 - B2 - Gd + 2*Ge - Gf"
+  ],
+  "tail": "Gd=B0-A0; Ge=B1-A1; Gf=B2-A2",
+  "gauge": "Q=A+B+Ge-Gf must be cyclic invariant; common H shift=Q/2",
+  "source_integral_tail": "J4-J1-I(T1)+I(O1)",
+  "O1_definition": "f_minus_1+f_minus_4 in the independent odd basis",
+  "common_tree_kernel": "(u - 1)*(u + 1)/((tau + u)*(tau*u + 1))",
+  "common_tree_endpoint": [
+    "(u - 1)*(u + 1)/u",
+    "(u - 1)*(u + 1)/u"
+  ],
+  "three_loop": {
+    "tail_words": 795,
+    "exact_independent_tail_match": true,
+    "gauge_words": 0
+  }
+}

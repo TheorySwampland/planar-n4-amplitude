@@ -1,0 +1,22 @@
+{
+  "scope": "One-gluon leading-twist sector only; full higher-twist uniformity is not assumed",
+  "source": "https://arxiv.org/html/1310.5735v2, equations (14)\u2013(23), (37)\u2013(38), anc/MHV_full.m",
+  "hash": {
+    "source.tar": "fde625223f33f75073c2340a255ad5a366ab41d8b9b029fdf1fece37f3d04dab",
+    "WL_OPE07.tex": "b656a452d2aa4db1f05065ac499e37a6906b6f42f366c17665185e9706fed03f",
+    "MHV_full.m": "1e99255a110ee47018bde59f4f45792d69ac6b465b8b2a782673bed00eb96ba5"
+  },
+  "coordinate": "hat_tau=tau+sigma, hat_sigma=tau-sigma, phi=0, T=exp(-tau)",
+  "coupling": "g^2=lambda/(4*pi)^2",
+  "h_leading": {
+    "h01": "-2*hat_sigma - 1",
+    "h02": "4*hat_sigma + 2*pi**2*hat_sigma/3 + 6",
+    "h12": "4*hat_sigma + 4"
+  },
+  "coefficient_of_g2_T2_in_r": "4*sigma - 4*tau - 2",
+  "coefficient_of_g4_T2_in_r": "8*hat_sigma*hat_tau + 8*hat_sigma + 4*pi**2*hat_sigma/3 + 8*hat_tau + 12",
+  "coefficient_of_g4_T2_in_R": "-8*sigma**2 + 8*tau**2 + 16*tau - 2*pi**2/3 + 12",
+  "all_loop_highest_hat_tau_term": "-2^L*(-hat_tau)^(L-1)/(L-1)!*(2*hat_sigma+L)*T^2",
+  "pole_k_power": "T^(2*k+2)*exp(2*k*sigma), k=0,1,...",
+  "exact_checks": true
+}

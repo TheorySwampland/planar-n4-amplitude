@@ -1,0 +1,73 @@
+{
+  "source": "https://arxiv.org/src/2112.09123v2",
+  "paper": "https://arxiv.org/abs/2112.09123v2",
+  "retrieved_date": "2026-11-15",
+  "scope": "Primary four-loop three-point stress-tensor form-factor integrand and its source",
+  "files": [
+    {
+      "name": "1_FormFactor_MasterNumerators_FullParameters.m",
+      "bytes": 4188801,
+      "sha256": "3c6bc30d253d5f1656840a0ee8abb10cfc54451e092bc9a4b8166d19fb180982"
+    },
+    {
+      "name": "2_FormFactor_MasterNumerators_Simplified.m",
+      "bytes": 92060,
+      "sha256": "65966835f4b48a96f5882278e4dd0d020fbe015ca6c316bcd8c3b4650aceabed"
+    },
+    {
+      "name": "3_FormFactor_All_CK_Factors.m",
+      "bytes": 492365,
+      "sha256": "c53e555f63e1175bbaa37785a7f1362b4d4efabc0ff06de8fdd62a9b89cd9c8c"
+    },
+    {
+      "name": "4loopCuts.eps",
+      "bytes": 138114,
+      "sha256": "e32cf5db197cfd122977ad338ed480b7f2d365fa992461ffd891c0b6cd624794"
+    },
+    {
+      "name": "CK4Loop_SCPMA_v3.tex",
+      "bytes": 86865,
+      "sha256": "d75228bf79f8c6975b56426f61fd6d309e6d800684b744f1ce6700c8f7887be6"
+    },
+    {
+      "name": "DualSpace3pt.eps",
+      "bytes": 159284,
+      "sha256": "9d9d9911a54d6088f8512b74d2a8fb2a13c74debb4bbdbb57733ec549e09f416"
+    },
+    {
+      "name": "Readme_for_supplemental_files.txt",
+      "bytes": 629,
+      "sha256": "e52f15f99ff53e90cbfc74e796ae169605329e14575f59675f76b3938a81b163"
+    },
+    {
+      "name": "TriangleQleg.eps",
+      "bytes": 164907,
+      "sha256": "64dd16c6e617d4c9fad4a9713101e4e2f02d47dd95734e9bbb045c76a1459171"
+    },
+    {
+      "name": "phi2TopSamples.eps",
+      "bytes": 155944,
+      "sha256": "5680e80dde3f7913bc62566f204fe80022248d5144ddb8c5f2de550fe7f90f63"
+    },
+    {
+      "name": "phi2master.eps",
+      "bytes": 162131,
+      "sha256": "d68cf1cd85a3da0dc5d17567eb89dbcb15c11cac3a7034db2be525ffc909fcc9"
+    },
+    {
+      "name": "source.tar",
+      "bytes": 1756122,
+      "sha256": "b0f72c17e9bc8b25cfd1aafb525d0d800c4c655adec7750bf4b3e36ea129e26b"
+    },
+    {
+      "name": "top2loopAtq20.eps",
+      "bytes": 174142,
+      "sha256": "202f70cd83cc71f7ee1d102dafa44b00ca9d8f4443de2ac6231b7fce7ba6ea3e"
+    },
+    {
+      "name": "top2loopAtq20cancel.eps",
+      "bytes": 174056,
+      "sha256": "faafd0255d1ac83509c1d799ec9a66e36113e03a4874d3e209df79802db7aa54"
+    }
+  ]
+}

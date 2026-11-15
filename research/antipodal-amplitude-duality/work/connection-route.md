@@ -105,3 +105,5 @@ It is a small benchmark, not new evidence beyond the already supplied two-loop i
 ## Status
 
 The transport implication (1)–(2) and rank implication (3) are established algebraically here, subject to the stated representation hypotheses. The physical module identification, its extension to arbitrary loop order, regular restriction, and all-loop MPL representation remain open in this route. The result has not received an independent review.
+
+The subsequent [relative cut analysis](cut-relative-lift.md) supplies an explicit physical three-particle sewing kernel, a routing-sensitive residue, and precise quotient/specialization diagnostics for a proposed lift. It also puts the reduced periodic tail on \(u<t<1/u\) and identifies the left spurious boundary by parity. These make the missing physical map testable without constructing another tautological pairing from integrated symbols; they do not construct the map itself.

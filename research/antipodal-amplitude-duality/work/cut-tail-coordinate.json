@@ -1,0 +1,31 @@
+{
+  "scope": "Exact coordinate and parity-divisor algebra; all-loop source ansatz remains conditional",
+  "coordinate": "(tau + u)/(tau*u + 1)",
+  "inverse": "(t - u)/(-t*u + 1)",
+  "positive_interval": [
+    "u",
+    "1/u"
+  ],
+  "reciprocal_involution": "tau->1/tau implies t->1/t",
+  "tail_coefficient": {
+    "dlog(t-u)": "E1-E4+O1-T1",
+    "dlog(1-u*t)": "E1-E4-O1+T1",
+    "dlog(t)": "-2*E1"
+  },
+  "primary_spurious_bracket": "-eps*(eps*u - u + 1)",
+  "parity_spurious_bracket": "-eps**4*(u + v - 1)**2*(eps**2*tau*u + eps**2*tau*v - eps*tau**2*v - eps*tau*u - eps*tau*v + eps*tau + eps + tau*u - tau)",
+  "longitudinal_pole_polynomial": "eps*tau**2*v - eps + tau*(-eps**2*(u + v) + eps*(u + v - 1) - u + 1)",
+  "small_pole": "eps**2*(-u - v + 1)/(1 - u)**2 + eps/(1 - u) + O(eps^3)",
+  "left_coefficient_identity": "E1-E4+O1-T1 = -(bar_f4-f1+T1)",
+  "spurious_root_component": {
+    "discriminant": "Disc_tau(P)=(1-eps+eps^2)^2*r2^2",
+    "ordinary_boundary_residue": "Res_P(ordinary1)=Res_P(boundary4); scalar O1 denotes the separate odd coefficient",
+    "trace_to_ordinary_residue": "(eps**2*u + eps**2*v - 2*eps*tau*v - eps*u - eps*v + eps + u - 1)/(eps**2 - eps + 1)",
+    "left_component": "P_tau=+(1-eps+eps^2)*r2: f1-bar_f4-T1",
+    "other_component": "P_tau=-(1-eps+eps^2)*r2: f1-bar_f4+T1",
+    "other_component_even_odd": "E1-E4+O1+T1",
+    "compact_upper_coefficient": "E1-E4-O1+T1",
+    "difference": "2*O1"
+  },
+  "right_scope": "The other spurious root does not directly give the compact upper coefficient; an extra parity/path identification is missing at nonzero O1"
+}

@@ -1,8 +1,8 @@
 # Finite source convention
 
-The imported two-loop coefficient tensors are the NMHV/MHV ratio, not the minimally subtracted hard function or a BDS-normalized NMHV object. No additional hard-function conversion term is missing from that input. The current rational-boundary sign choice also agrees with the source data's collinear and spurious-pole constraints. This focused check supplies no convention correction that could remove the unprojected finite bulk residual.
+The imported two-loop coefficient tensors are the NMHV/MHV ratio, not the minimally subtracted hard function or a BDS-normalized NMHV object. No additional hard-function conversion term is missing from that input. The current rational-boundary sign choice also agrees with the source data's collinear and spurious-pole constraints. This focused check found no necessary convention correction.
 
-The check was prompted by the difference between the exact [norm-projected match](qbar-norm-integration.md) and the unresolved algebraic part of the full endpoint tensor. It does not independently verify the entire import, integration, or periodic equation.
+The check was prompted by the difference between the exact [norm-projected match](qbar-norm-integration.md) and an initially unresolved algebraic part of the full endpoint tensor. The subsequent [full calculation](qbar-full-integration.md) removed that formal residual with exact multiplicative identities. This convention check does not independently verify the entire import, integration, or periodic equation.
 
 ## Imported object
 
@@ -83,4 +83,4 @@ The literal supplement formula and its stated parity/odd identities still disagr
 
 The primary NMHV files inspected here do not spell out a separate coupling definition in their data documentation. The unit coefficient in the finite norm-projected differential comparison is an empirical normalization check, not an independent proof of every coupling convention. A common coupling rescaling cannot selectively remove a nonzero algebraic tensor while preserving the already matched nonzero rational projection.
 
-No complete physical three-loop conclusion follows from this note. The full algebraic tensor, transverse endpoint matching, and finite Ward–kink normalization remain the relevant questions.
+No complete physical three-loop conclusion follows from this note alone. Full algebraic descent and conditional endpoint control are supplied by the separate integration and endpoint calculations; finite Ward–kink normalization remains outside this convention check.

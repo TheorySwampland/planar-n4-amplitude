@@ -1,0 +1,1310 @@
+%\documentclass[aps,prl, preprintnumbers,amsmath,amssymb,latexsym,array,enumerate,letter,twocolumn,superscriptaddress]{revtex4-1}
+\documentclass[prl,twocolumn,showpacs, showkeywords,amsmath,amssymb,superscriptaddress,nofootinbib]{revtex4-1}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{epsfig}
+\usepackage{hyperref}
+\usepackage{breakurl}
+\usepackage{xcolor}
+
+\usepackage{graphicx, subfigure, placeins, float}
+
+\usepackage{extarrows}
+
+\usepackage{multirow} % Required for multirows
+\usepackage{longtable} % and/or
+
+\usepackage{romannum}
+
+%\graphicspath{{./figure/}}
+
+%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\itbf}[1]{\textbf{\textit{#1}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\title{Color-Kinematics Duality and Dual Conformal Symmetry \\ for A Four-loop Form Factor in ${\cal N}=4$ SYM }
+\author{Guanda Lin}
+\email{linguandak@pku.edu.cn}
+\affiliation{CAS Key Laboratory of Theoretical Physics, Institute of Theoretical Physics, Chinese Academy of Sciences,  Beijing, 100190, China}
+\author{Gang Yang}
+\email{yangg@itp.ac.cn}
+\affiliation{CAS Key Laboratory of Theoretical Physics, Institute of Theoretical Physics, Chinese Academy of Sciences,  Beijing, 100190, China}
+\affiliation{School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China}
+\affiliation{School of Fundamental Physics and Mathematical Sciences, Hangzhou Institute for Advanced Study, UCAS, Hangzhou 310024, China}
+\affiliation{International Centre for Theoretical Physics Asia-Pacific, Beijing/Hangzhou, 310024, China}
+\author{Siyuan Zhang\vspace{2mm}}
+\email{zhangsiyuan@itp.ac.cn}
+\affiliation{CAS Key Laboratory of Theoretical Physics, Institute of Theoretical Physics, Chinese Academy of Sciences,  Beijing, 100190, China}
+\affiliation{School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China}
+
+
+%%%%%%%%%%%%%%%%%%%%%
+\begin{abstract}
+
+We obtain the integrand of full-color four-loop three-point form factor of the stress-tensor supermultiplet in ${\cal N}=4$ SYM, based on the color-kinematics (CK) duality and generalized unitarity method. 
+Our result not only manifests all dual Jacobi relations via CK duality but also contains 133 free parameters.
+This suggests the constructibility of the form factor at even higher loops via CK duality.
+We also find that the planar form factor has a hidden dual conformal symmetry in the lightlike limit of the operator momentum, which is checked up to four loops. 
+\\ \\
+\noindent{\bf Keywords: S-matrix, supersymmetric model,  Perturbative calculations}
+\end{abstract}
+
+
+
+\keywords{\bf Scattering amplitudes, supersymmetric model,  Perturbative calculations}
+
+\pacs{11.55.Bq, 12.60.Jv, 12.38.Bx}
+
+
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+\label{sec:introduction}
+
+\noindent
+Recent years have witnessed tremendous progress in our understanding of scattering amplitudes, for which the ${\cal N}=4$ super Yang-Mills (SYM) theory has been an important testing ground, see \emph{e.g.}~\cite{Elvang:2013cua,Henn:2014yza,Dixon:2013uaa, Alday:2008yw, 2011JPhA44a0101R} for an introduction.
+These developments not only provide new computational methods but also reveal abundant hidden structures and symmetries.
+For example, in the planar ${\cal N}=4$ SYM,  the dual conformal symmetry was discovered for amplitudes and is related to the duality between amplitudes and lightlike Wilson loops \cite{Drummond:2006rz, Alday:2007hr, Drummond:2007aua, Brandhuber:2007yx, Drummond:2007au}. 
+Beyond the planar limit, an intriguing duality between color and kinematics of amplitudes was discovered in  \cite{Bern:2008qj, Bern:2010ue}, which has significantly enhanced our understanding of the non-planar sector of gauge theories and led to new high-loop results in both (super)Yang-Mills and (super)gravity theories; an extensive review can be found in \cite{Bern:2019prr}.
+
+Inspired by the great success in amplitudes, it is natural to also dig into other important quantities in quantum field theory, such as local operators and correlation functions.
+In this respect, form factors,  as a class of matrix elements involving both asymptotic on-shell states and local operators, have drawn increasing attention in recent years; see \cite{Yang:2019vag} for a recent review.
+In this paper we will consider the three-point form factor of the stress-tensor supermultiplet ${\cal T}$ in $\mathcal{N}=4$ SYM \cite{Brandhuber:2012vm,Lin:2021kht,Dixon:2020bbt,Dixon:2021tdw,Dixon:2022rse}:
+\begin{equation}
+\itbf{F}_{3}(1, 2, 3;q) = \int d^{D} x e^{-i q \cdot x}\langle \Phi(p_1)\Phi(p_2) \Phi(p_3)|\mathcal{T}(x)| 0\rangle,
+\end{equation}
+where $q=\sum_{i=1}^3 p_i$ is the off-shell momentum carried by the operator. 
+From the phenomenological point of view, this form factor is also interesting as it is expected to provide the maximally transcendental part of the Higgs-to-three-gluon amplitude in QCD \cite{Kotikov:2002ab,Kotikov:2004er, Brandhuber:2012vm, Gehrmann:2011aa}.
+Our targets are to construct this form factor with full color-dependence at the unprecedented fourth loop order, and to study its structure of both the color-kinematics duality and the dual conformal symmetry up to this order.
+
+The color-kinematics (CK) duality \cite{Bern:2008qj, Bern:2010ue}, which plays a crucial role in our computation, refers to the conjecture that amplitudes or form factors in gauge theories can be organized into a representation such that
+the kinematic numerators satisfy identities in one-to-one correspondence with color Jacobi identities. 
+The duality puts strong constraints on the loop integrands, 
+and when combined with the generalized unitarity method \cite{Bern:1994zx, Bern:1994cg, Britto:2004nc}, the construction of full-color loop integrands can be particularly efficient. Such a method has been successfully applied to get high-loop amplitudes in SYM \cite{Carrasco:2011mn, Bern:2012uf, Bern:2012cd,Bern:2012gh,Bern:2013uka,Bern:2013qca, Bern:2014sna, Johansson:2017bfl, Bern:2017ucb,Bern:2017yxu, Kalin:2018thp,Bern:2018jmv,Herrmann:2018dja} and pure YM \cite{Boels:2013bi, Bern:2013yya, Bern:2015ooa, Mogull:2015adi}, and also to form factors in ${\cal N}=4$ SYM \cite{Boels:2012ew,Yang:2016ear,Lin:2020dyj,Lin:2021kht,Lin:2021qol}.
+While being proved at tree level \cite{BjerrumBohr:2009rd, Stieberger:2009hq, Feng:2010my},
+the CK duality is still a conjecture at general loop orders and 
+is not clear to what extent it applies. 
+Actually, the constructions of the five-loop four-point amplitude in ${\cal N}=4$ SYM \cite{Bern:2017yxu, Bern:2017ucb} and two-loop five-point amplitude in pure YM \cite{Mogull:2015adi} have shown that the duality can be hard to realize.
+On the other hand, the construction of three-loop form factors in \cite{Lin:2021kht,Lin:2021qol} suggests an alternative picture:  for form factors, the CK-dual solution space can be much larger, 
+indicating that it is easier to achieve the duality.
+In this paper, we extend the construction to the more non-trivial four-loop case. 
+We find that the CK-dual solution space grows as the number of loops increases, and at four loops it contains 133 free parameters.
+
+Given the multi-loop form factor integrands, we further study the hidden dual conformal symmetry in the  large-$N_c$ limit.
+Similar to the aforementioned amplitudes /Wilson-loop duality, a duality between planar form factors and periodic Wilson lines was also proposed \cite{Alday:2007he,Maldacena:2010kp,Brandhuber:2010ad, Brandhuber:2011tv}. 
+New features appear, however, due to the insertion of a color-singlet operator. For example, at one loop, the dual Wilson line computation requires a special truncation to Feynman diagrams within one period to match the form factor results \cite{Brandhuber:2010ad}. Moreover, the planar form factors involve integrals of non-planar topologies beyond one loop. Because of these, the form-factor/Wilson-line duality, as well as the dual conformal symmetry for form factors, are so far only understood at the one-loop level \cite{Brandhuber:2010ad, Bianchi:2018rrj}.
+In this paper, we show for the first time that the planar form factor has a dual conformal symmetry in the lightlike limit $q^2\rightarrow0$, which we check explicitly up to four loops.
+
+Before going into details, let us first give the final four-loop integrand result as follows:
+\begin{equation}\label{eq:fullcolor-4loop}
+ 	\itbf{F}_{3}^{(4)} =  \sum_{\sigma_3} \sum_{i=1}^{229} \int \prod_{j=1}^{4} d^D \ell_j {1\over S_i} \,\sigma_3 \cdot {{\cal F}_{ 3}^{(0)}  C_i \, N_i \over \prod_{\alpha_i} P^2_{\alpha_i}} \,,
+\end{equation}
+where there are 229 cubic graphs,  $S_i$ are symmetry factors, $\sigma_3$ are the permutation operators exchanging external momenta and color indices, $C_i$ are color factors and $N_i$ are kinematic numerators. 
+%
+To get this, we employ a two-step strategy: (\Romannum{1}) to write down an ansatz by imposing the color-kinematics duality,
+and (\Romannum{2}) to solve for the ansatz using diagrammatic symmetries and generalized unitarity cuts \cite{Bern:1994zx, Bern:1994cg, Britto:2004nc}. 
+Our construction will follow closely the three-loop computation in \cite{Lin:2021qol}.
+Reader is also referred to \cite{Bern:2012uf, Carrasco:2015iwa, Yang:2019vag} for further details. 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Integrand Construction (I): CK-dual Ansatz}
+\label{sec:ansatz}
+
+
+
+\noindent
+To begin with, we generate all trivalent diagrams $\Gamma_i$ with one operator $q$-leg and three on-shell legs. 
+%
+As observed in \cite{Bern:2012uf, Boels:2012ew,Yang:2016ear,Lin:2021kht}, for $\mathcal{N}=4$ SYM, it is reasonable to exclude diagrams with tadpole, bubble and triangle sub-graphs, unless the triangle is connected to the $q$-leg. 
+%
+Under these criteria, there are 229 trivalent topologies to consider. 
+Selected examples are shown in Figure~\ref{fig:phi2tops}: 
+the first column $(\text{A}_\text{i})$ are planar diagrams; 
+the second column $(\text{B}_\text{i})$ includes diagrams defined as \textsl{$q$-interior planar} in the sense that after removing the color-singlet $q$-leg, the graphs are planar (they survive in the large-$N_c$ planar limit);
+the third column $(\text{C}_\text{i})$ involves some intrinsic non-planar diagrams; 
+some special one-particle-reducible graphs are shown in the last column as $(\text{D}_\text{i})$.  
+
+
+
+The color factor $C_i$ and propagators $P_{\alpha_i}^2$  in \eqref{eq:fullcolor-4loop} can be read out from the corresponding trivalent diagram, whereas the genuine physical information is encoded in the kinematic numerators $N_i$. 
+As mentioned above, the CK duality imposes strong constraints on numerators:
+\begin{equation}\label{eq:dualJacobi}
+	C_k = C_i + C_j  \ \  \Rightarrow \ \  N_k = N_i + N_j \,.
+\end{equation}
+We refer to the RHS as the dual Jacobi relations which interlock different kinematic numerators. 
+With the help of dual Jacobi relations, we can use the kinematic numerators of a very small subset of graphs, \emph{i.e.}~the \textsl{master graphs}, to generate the numerators of all other diagrams.  
+Practically, it is convenient to pick planar masters, and a minimal set containing four planar masters is given in Figure~\ref{fig:phi2master}.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t]
+\centering
+\includegraphics[clip,scale=0.30]{phi2TopSamples.eps}
+\caption{Selected four-loop diagrams from the 229 topologies. }
+\label{fig:phi2tops}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[b]
+\centering
+\includegraphics[clip,scale=0.33]{phi2master.eps}
+\caption{Four planar master graphs. }
+\label{fig:phi2master}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%
+
+Then we construct ansatzes for master numerators. 
+It is convenient to parametrize the momenta using zone variables \cite{Drummond:2006rz}. For example, in the first diagram of Figure~\ref{fig:phi2master}, $\ell_a=x_{1}-x_{a}\equiv x_{1a}$, and the ansatz of the numerator $N_1^m $ is a polynomial of proper distances $x_{ij}^2$.
+Moreover, since the form factor is half-BPS and has good UV behavior, we can impose the following power-counting constraints on the ansatz: 
+a one-loop $n $-point sub-graph carries no more than $n-4 $ powers of the corresponding loop momentum \cite{Bern:2012uf}, with an exception that if the sub-graph is a one-loop form factor, the maximal power is $n-3$ \cite{Boels:2012ew}, see also \cite{Lin:2021qol} for details. 
+As an example, for the first master in Figure~\ref{fig:phi2master}, monomials like $(x_{ij}^2)^2(x_{ai}^2)^2(x_{dj}^2)$ and $(x_{ij}^2)^3(x_{ad}^2)(x_{aj}^2)$, $i,j=1,2,3,4$, should be considered,  while $x_{b}$ and $x_{c}$ are not allowed to appear. 
+
+In practice, we can simplify the ansatz construction by applying the symmetry as well as the maximal-cut properties of the master graphs. This can be done by starting from the rung-rule numerators \cite{Bern:1998ug,Bern:2010tq} and then adding terms proportional to propagators respecting the graph symmetries. 
+For instance, the rung-rule numerator for the first master $N_1^{\rm m}$ can be obtained as 
+\begin{equation}
+\begin{aligned}
+	N_1^{\rm m}|_{\text{rr}}=&x_{13}^2x_{24}^2 x_{a2}^2 x_{a3}^2(x_{d1}^2-x_{14}^2/2)- (x_{13}^2)^2x_{24}^2x_{a2}^2x_{d4}^2\\
+	&-  x_{13}^2(x_{14}^2-x_{13}^2)(x_{a2}^2)^2x_{d4}^2+ (1\leftrightarrow4)\&(2\leftrightarrow3) ,
+\end{aligned}
+\end{equation}
+which captures the maximal cut of the diagram. To further complement the ansatz, contributions involving propagators like $x_{d2}^2$ and $x_{d3}^2$ can be added in a symmetry-preserving way, such as 
+ \begin{equation}
+	N_1^{\rm m}=N_1^{\rm m}|_{\text{rr}}+\alpha_1 x_{13}^2 x_{24}^2 \big[ (x_{a2}^2)^2x_{d3}^2+(x_{a3}^2)^2x_{d2}^2 \big]+ \cdots.
+\end{equation}
+In the end, an ansatz of the CK-dual integrand with 1433 parameters for $\itbf{F}^{(4)}_3$ is obtained, and the four master numerators contain 257, 562, 479, and 135 parameters respectively. 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Integrand Construction (II): Constraints and Solution}
+\label{sec:fixansatz}
+
+\noindent
+Given the ansatz, we now apply various symmetry and unitarity constraints to fix the parameters. 
+
+First, similar to the master numerators, we require any other numerator $N_i$ to share the symmetry of the corresponding diagram $\Gamma_i$ and also reproduce the maximal cut. 
+These conditions deal with only one numerator at a time and are practically very convenient to solve. Nicely, they put significant restrictions on the ansatz, reducing the number of parameters to 246. 
+
+
+Next, we require the ansatz integrand \eqref{eq:fullcolor-4loop} to match all generalized unitarity cuts. 
+%
+Some typical cuts are shown in Figure~\ref{fig:variouscuts}. 
+Cuts (a) and (b) are relatively simple octuple cuts, cutting the four-loop form factor into five tree blocks \footnote{If we are considering four-loop MHV form factors, all these blocks are actually simple MHV blocks.}. 
+Such octuple cuts can be first conducted, which will eliminate 94 parameters.
+Then we apply the septuple cuts and the sextuple cuts, such as Figure~\ref{fig:variouscuts}(c) and (d). These two types of cuts fix further 19 parameters. 
+The most complicated cuts are the quintuple cuts like Figure~\ref{fig:variouscuts}(e) and (f).  
+For instance, the cut (e) involves over a thousand cut-diagrams coming from the ansatz, of which the sum should reproduce the highly non-trivial tree product $\sum_{\rm helicity} \mathcal{F}^{(0)}_{5} \mathcal{A}^{(0)}_{8}$. We find that the quintuple cuts provide no more constraints on parameters. 
+We emphasize that we have checked both planar and non-planar cuts, and details for performing cuts can be found in \cite{Lin:2021qol}. 
+After all these cuts, we end up with a solution with 133 parameters and all dual Jacobi relations manifestly satisfied.
+Thus, we obtain the CK-dual four-loop physical integrand given in \eqref{eq:fullcolor-4loop} with 133 parameters. 
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t]
+\centering
+\includegraphics[scale=0.40]{4loopCuts.eps}
+\caption{Sample unitarity cuts. }
+\label{fig:variouscuts}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Finally, as an important check, the final form factor result must be independent of these free parameters. We check that all the free parameters manifestly drop out after performing a simplification of the integrand sketched as follows.
+We first simplify the color factors by expressing the trivalent color factors $C_i$ in terms of $N_c$ and ${\tilde f}^{a_1a_2a_3}= {\rm tr}(T^{a_1}T^{a_2}T^{a_3}) -{\rm tr}(T^{a_1}T^{a_3}T^{a_2})$, giving both $N_c$-leading and $N_c$-subleading contributions as \footnote{
+Let us give some details about \eqref{eq:simplified4loop}. There are 76 topologies in \eqref{eq:fullcolor-4loop} contributing to $ {\cal I}_{\rm pl}^{(4)}$, for example $(\rm{A_i})$ and $(\rm{B_i})$ in Figure~\ref{fig:phi2tops}; while
+138 topologies contribute to $ {\cal I}_{\rm np}^{(4)}$, including $(\rm{C_i})$ in Figure~\ref{fig:phi2tops}.
+Also, 28 topologies contribute to both $ {\cal I}_{\rm pl}^{(4)}$ and $ {\cal I}_{\rm np}^{(4)}$, such as  ($\rm{A_3}$) and ($\rm{B_3}$).
+Note that 43 topologies have zero color factors and do not contribute to \eqref{eq:simplified4loop}, such as  ($\rm{D_2}$), but they are necessary to fulfill the CK duality.}
+\begin{align}\label{eq:simplified4loop}
+\itbf{F}_{3}^{(4)} & = {\cal F}_{3}^{(0)} {\tilde f}^{a_1a_2a_3} \big( N_c^4  \int  {\cal I}^{(4)}_{\rm pl} + N_c^2  \int {\cal I}_{\rm np}^{(4)} \big) \,.
+\end{align} 
+Next we manipulate ${\cal I}_{\rm pl}^{(4)}$ and ${\cal I}_{\rm np}^{(4)}$ respectively by expanding the integrands on a set of basis, following the procedure described in detail in \cite{Lin:2021qol}.
+After this simplification, we achieve an equivalent but simplified integrand with all parameters eliminated. 
+
+For the reader's convenience, we provide Supplemental Information on the detailed results:
+the solution of four master numerators with 133 free parameters (as well as a particular solution with all the parameters assigned certain rational numbers), and
+the other numerators $N_i $ as linear combinations of master numerators, together with the symmetry factors $S_i $, the color factors $C_i $, and the propagator lists ${P_{\alpha_i}} $ of all trivalent topologies in the form of \eqref{eq:fullcolor-4loop}. 
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%
+\section{$q^2\rightarrow0$ limit and dual conformal symmetry}
+\label{sec:solutionandcheck}
+
+\noindent
+Given the loop form factor integrands, we would like to explore the dual conformal symmetry. 
+Rather than considering the full-color result, we will focus on the following limits.
+
+(1) We take the planar large-$N_c$ limit. Compared with amplitudes, the form factor in the large-$N_c$ limit is much more involved: due to the existence of a color-singlet operator, there are indispensable contributions from $q$-interior graphs (as $(\text{B}_\text{i})$ in Figure~\ref{fig:phi2tops}), which are topologically similar to non-planar diagrams for amplitudes. These $q$-interior diagrams start to appear at two loops, and there are dozens more at four loops.  
+
+(2) We take the lightlike limit of $q$, namely $q^2 \rightarrow0$. This should be distinguished from the simpler soft limit $q=\sum_{i=1}^{3} p_i\rightarrow0$. In the latter case, one has $s_{12}=s_{23}=s_{13}=0$ and the integrand is trivially zero, since every numerator in the integrand contains at least two $s_{ij}$ factors (this applies also to the lower-loop cases).
+In the lightlike limit, on the other hand, the form factor is simplified but still has a non-trivial integrand. 
+For example, at the second loop order, two trivalent topologies survive in the $q^2\rightarrow 0$ limit as shown in Figure~\ref{fig:2loopDDCI}, where the second one is a crossed-box two-loop integral. 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t]
+\centering
+\includegraphics[scale=0.45]{top2loopAtq20.eps}
+\caption{Two-loop topologies contributing to the $q^2\rightarrow0$ limit.}
+\label{fig:2loopDDCI}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Moreover, to study the dual conformal symmetry, we need to use the dual coordinates in momentum space, which can be represented by a periodic Wilson line configuration \cite{Alday:2007he,Maldacena:2010kp,Brandhuber:2010ad}.
+For the three-point form factor, the (periodic) dual coordinates are defined as in Figure~\ref{fig:dualspace}:
+\begin{equation}
+x_i-x_{i+1} = p_i\,, \quad  \underline{x}_i - x_i = x_i - \bar{x}_i = q \,,
+\end{equation}
+where $q$ is the period of the periodic Wilson lines. 
+Note that the previously mentioned zone variable $x_{4}$ in Figure~\ref{fig:phi2master} is labeled as $\bar{x}_1$ here with $x_{14}=x_{1\bar{1}}=q$ \footnote{We mention that to describe $N_c$-leading form factors, it is sufficient to introduce only $x_{1,2,3}$, $\bar{x}_{1}$ and the loop dual variables $x_{a,b,\ldots}$. When considering a general conformal boost $b^{\mu}$, these dual variables can simultaneously satisfy the transformation rule \eqref{eq:ddcitransformation}. If adding more $\bar{x}$, in general one needs to be careful about whether \eqref{eq:ddcitransformation} still holds for the new $\bar{x}$.}.
+%
+A special conformal transformation acting on the dual coordinates can be defined as
+\begin{equation}\label{eq:ddcitransformation}
+    \delta_{b}x_i^{\mu}=\frac{1}{2}x_i^{2}b^{\mu}-(x_i\cdot b)x_i^{\mu} \,,
+\end{equation}
+where $b^{\mu}$ is a conformal boost vector. 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[t]
+\centering
+\includegraphics[scale=0.4]{DualSpace3pt.eps}
+\caption{Dual momentum space for the form factor.}
+\label{fig:dualspace}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Now we are ready to state the dual conformal symmetry precisely: the four-dimensional planar form factor integrand in the $q$-lightlike limit, denoted as 
+\begin{equation}
+\mathbb{I}^{(\ell)}\equiv\mathcal{I}^{(\ell)}|_{\textrm{leading-}N_c \, \& \, q^2=0\, \& \, D=4}  \,,
+\end{equation}
+satisfies the directional dual conformal invariance (DDCI):
+\begin{equation}
+\label{eq:DDCI}
+\delta_{q} \mathbb{I}^{(\ell)} = 0 \,,
+\end{equation}
+where $\delta_q$ is defined as in \eqref{eq:ddcitransformation} with $b^\mu \propto q^\mu$.
+A similar DDCI symmetry was also considered for the non-planar four- and five-point amplitudes in \cite{Bern:2018oao, Chicherin:2018wes}.
+It is worth mentioning that, for a general off-shell $q$, the special conformal transformation $\delta_q$ will break the periodic structure for the Wilson line; however,
+$\delta_q$ with $q$ lightlike preserves the periodic configuration, with $\delta_{q}q=0$,  suggesting that $\delta_{q}$ is an exact symmetry for the form factor integrand. 
+
+To give more details, the integrand $\mathbb{I}^{(\ell)}$ contains the integration measure and a rational function $R$ of proper distances $x_{ij}^2$ as
+\begin{equation}\label{eq:specialintegrand}
+\mathbb{I}^{(\ell)}= (\prod_a d^4 x_{a}) \times R(x_{ij}^2) \,,
+\end{equation}
+where the measure and the proper distance transform as
+\begin{align}
+\label{eq:DDCImeasure}
+\delta_{q}\left(d^{4} x_{a}\right) &=-4 \left(q \cdot x_{a}\right) d^{4} x_{a}\,, \\
+\label{eq:DDCIprop}
+    \delta_{q}x_{ij}^2 &=-q\cdot(x_i+x_j)x_{ij}^2\,.
+\end{align}
+Note that the proper distance can include $\bar{x}_i$ or $\underline{x}_i$,
+and importantly, the ``bar'' does not alter the weight
+\begin{equation}
+	 \delta_{q}x_{i\bar{j}}^2 =-q\cdot(x_i+x_j)x_{i\bar{j}}^2=-q\cdot(x_i+\bar{x}_j)x_{i\bar{j}}^2\,.
+\end{equation}
+%
+In principle, it should be straightforward to verify the symmetry \eqref{eq:DDCI} using \eqref{eq:DDCImeasure}--\eqref{eq:DDCIprop} and Leibniz rules.
+Some important remarks, however, are required. We will explain them with the help of some examples, in which the difference between the DDCI for form factors and an analog for the non-planar four- and five-point amplitudes in \cite{Bern:2018oao, Chicherin:2018wes} will also be highlighted. 
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%
+\section{Remarks on the form factor DDCI}
+%\label{sec:solutionandcheck}
+
+\noindent
+To begin with, the appearance of  $q$-interior topologies in form factors requires a proper definition of the dual coordinates. 
+To do this,  practically one  can pull the $q$-leg to infinity, which introduces a cut in the plane.
+The cut will divide several regions (or zones) into two pieces, and the periodic dual variables $x$ and $\bar{x}$ should be defined  on the two sides of the cut respectively.  
+
+The two-loop form factor is a good example for us to work this out explicitly. As mentioned above, there are two contributing cubic diagrams given in Figure~\ref{fig:2loopDDCI}. It is trivial to define zone variables for the first planar diagram, while 
+in the second diagram in Figure~\ref{fig:2loopDDCI}, we can introduce $x_1,\bar{x}_1$ on the two sides of the $q$-leg line so that all momenta and propagators can be expressed with the dual coordinates $\{x_1, x_2, x_3, \bar{x}_1, x_a, x_b\}$, for example
+\begin{equation}
+\ell_1^{\prime} = x_a - x_b \,,\quad \ell_1 = x_a - \bar{x}_b =  x_a-x_b+(x_1-{\bar x}_1) \,.  
+\end{equation}
+In general, for an $L$-loop form factor, one needs to introduce $(4+L)$ independent dual coordinates. 
+
+Consider the two numerators for the two-loop diagrams in Figure~\ref{fig:2loopDDCI}. They are expressed in momentum variables as \cite{Brandhuber:2012vm}
+\begin{equation}
+	N_1(\ell_{i},p_{j})=N_2(\ell_{i},p_{j})= 2 s_{12} [ (\ell_{2}\cdot p_1) s_{13}- (\ell_{2}\cdot p_2) s_{23} ],
+\end{equation}
+and the propagators $D_{1,2}(\ell_{i},p_{j})$ can be also easily read out. The integrand $\mathbb{I}^{(2)}$ becomes
+\begin{equation}\label{eq:specialintegrand2loop}
+	\mathbb{I}^{(2)}=d^{4}\ell_{1}d^{4}\ell_{2}\bigg(\sum_{\sigma\in S_3}\sigma\cdot\frac{N_1}{D_1}+\sum_{\rho \in \mathbb{Z}_3}\rho\cdot\frac{N_2}{D_2}\bigg)\,,
+\end{equation}
+where $\sigma$ and $\rho$ acting on external lines $p_j$. 
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure*}[t]
+\includegraphics[width=0.9\textwidth]{top2loopAtq20cancel}
+\caption{The reduction of two-loop topologies after dual conformal transformation.}
+\label{fig:cancel}
+\end{figure*}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Now we can express these rational integrand ($N_{1,2}/D_{1,2}$) in terms of the dual coordinates for both diagrams, giving
+\begin{equation}
+\begin{aligned}
+	N_{1}(x_{ij}^2)=&x_{13}^2\left(x_{13}^2(x_{a1}^2-x_{a2}^2)+x_{3\bar{1}}^2(x_{a1}^2-x_{a3}^2)\right)\,,\\
+	N_{2}(x_{ij}^2)=&x_{13}^2\big(x_{13}^2(x_{a1}^2+x_{b2}^2-x_{a2}^2-x_{b1}^2)\\ & \qquad + x_{3\bar{1}}^2(x_{a1}^2+x_{b3}^2-x_{a3}^2-x_{b1}^2)  \big)\,,\\
+	D_1(x_{ij}^2)&= x_{a1}^2 x_{a \bar{1}}^2 x_{a3}^2 x_{ab}^2 x_{b1}^2 x_{b2}^2 x_{b3}^2\,,\\
+	D_2(x_{ij}^2)&= x_{a1}^2 x_{a3}^2 x_{a \bar{b}}^2 x_{ab}^2 x_{b1}^2 x_{b2}^2 x_{b3}^2\,,
+\end{aligned}
+\end{equation}
+and we have the following result for $\delta_{q}$
+\begin{equation}\label{eq:DDCIres2loop}
+\begin{aligned}
+	&\delta_{q} \ \frac{d^{4}x_{a}d^{4}x_{b} N_1}{D_1}=\frac{x_{a1}^2-x_{a\bar{1}}^2}{2} \frac{d^{4}x_{a}d^{4}x_{b} N_1}{D_1},\\
+	& \delta_{q}\ \frac{d^{4}x_{a}d^{4}x_{b}N_2}{D_2}=\frac{x_{a\bar{b}}^2-x_{ab}^2}{2}\frac{d^{4}x_{a}d^{4}x_{b}{\color{blue}N_1}}{D_2}\,. 
+\end{aligned}
+\end{equation}
+It is worthwhile taking a close look at the results: (1) The planar diagram is not conformal invariant, since we have one more power of $\ell_2$ in the numerator, in contrast with amplitudes in $\mathcal{N}=4$ SYM. (2) When it comes to the non-planar one, we see that the result in the second line of \eqref{eq:DDCIres2loop} involves not $N_2$ but $N_1$,  which  is highlighted by the color blue above. 
+We can transfer \eqref{eq:DDCIres2loop} back to the momentum space 
+\begin{equation}\label{eq:DDCIres2loop2}
+\begin{aligned}
+	\frac{x_{a1}^2-x_{a\bar{1}}^2}{2}\frac{{N_1(x_{ij}^2)}}{D_1(x_{ij}^2)}=\frac{\ell_1^2-(\ell_1^{\prime})^2}{2}\frac{{N_1(\ell_i,p_j)}}{D_1(\ell_i,p_j)}\,,\\
+		\frac{x_{a\bar{b}}^2-x_{ab}^2}{2}\frac{{N_1(x_{ij}^2)}}{D_2(x_{ij}^2)}=\frac{(\ell_1^{\prime})^2-\ell_1^2}{2}\frac{{N_1(\ell_i,p_j)}}{D_2(\ell_i,p_j)}\,,
+\end{aligned}
+\end{equation}
+where we have omitted the measure. 
+We comment that the special conformal transformation $\delta_{q}$ is independent of the way how the $q$-leg is pulled to the infinity, for example  introducing  $\bar{x}_{a}$ rather than $\bar{x}_{b}$. 
+
+In the end, one finds that $\delta_{q} \mathbb{I}^{(2)}=0$ after summing over all the permutations given in \eqref{eq:specialintegrand2loop}. To do this, we observe that from \eqref{eq:DDCIres2loop2},  contributions from both diagrams are proportional to propagators. Subtopologies can be generated by shrinking propagators, and the subtopologies originating from different parent ones cancel between each other, as illustrated in Figure~\ref{fig:cancel}.
+%
+We have used the fact that in \eqref{eq:DDCIres2loop2}, both the $\delta_q$ results involves two propagators ($\ell_1^2$ and $(\ell_1^{\prime})^2$) to shrink and gives two subtopologies. Also, these subtopologies (labeled by $a,b,c$) cancel pairwise, since the numerators are always proportional to the special $N_{1}$ factor but with different signs, which are also indicated in the parentheses at the bottom of  Figure~\ref{fig:cancel}. 
+
+
+We would like to stress several properties as follows.
+
+First, in contrast to the amplitudes DDCI \cite{Bern:2018oao, Chicherin:2018wes}, the DDCI symmetry for form factors does not hold diagrammatically one-by-one. Only after summing over all the diagrams and their permutations can we show that the symmetry holds. 
+In other words, the form factor integrand should be regarded as a whole object to satisfy the dual conformal symmetry. 
+From the point of view of the integral expressions, this new feature (comparing to the amplitude case) is related to the fact that the loop momenta have higher powers for the sub-loops involving the $q$-leg, and this has its physical origin from the insertion of color-singlet operator for the form factor. 
+
+
+Another point worth mentioning is that some topologies require extra attention. These are topologies that have different planar projections, \emph{i.e.}, there are multiple ways of drawing a given topology on a two-dimensional plane without lines crossing\footnote{Finding all planar projections of a topology is equivalent to drawing all possible planar cubic diagrams (neglecting the $q$-leg)  and then inserting the operator $q$-leg. The location of the $q$-leg can be inside the planar diagram.}. 
+%
+Two such four-loop topologies are shown in Figure~\ref{fig:triangleQleg} \footnote{For one-, two- and three-loop integrands, after taking the limit $q^2\rightarrow0$, there exists ways of organizing results in terms of diagrams with unique planar projections. However, this can not be achieved for the  four-loop case.}.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[b]
+\centering
+\includegraphics[scale=0.33]{TriangleQleg.eps}
+\caption{Two examples of different planar projections for the same topology.}
+\label{fig:triangleQleg}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Different planar projections will give different results after applying the special conformal transformation $\delta_{q}$. This is an intrinsicly new feature, irrelevant to how we parametrize the dual coordinates. Consider the first pair in Figure~\ref{fig:triangleQleg}. One can define dual coordinates, perform the $\delta_{q}$  transformation, and transfer the result back to the momentum space, just as in the previous two-loop case. 
+However,  different planar projections will give very different results after the transformation. 
+For example, we consider the first pair of diagram $P_{A,1}$ and $P_{A,2}$ in  Figure~\ref{fig:triangleQleg}. Using the momenta labeling given in Figure~\ref{fig:triangleQleg}, the numerators and propagators corresponding to these two diagrams are exactly the same. 
+However, due to different planar projections, we have to introduce different dual coordinates:
+for $P_{A,1}$ the dual coordinates are purely planar, while for $P_{A,2}$ it is inevitable to pull the interior $q$-leg out and introduce cuts and $\bar{x}_{i}$ coordinates. 
+One can then evaluate the $\delta_q$ transformation for both cases in the dual space and transfer them back to the momentum space. 
+Indeed, one finds that $\delta_{q}\mathbb{I}^{(4)}_{P_{A,1}}$ and  $\delta_{q}\mathbb{I}^{(4)}_{P_{A,2}}$ are different from each other, even though they are identical before the conformal transformation. 
+Similarly, for $P_{B,1}$ and $P_{B,2}$ in Figure~\ref{fig:triangleQleg}, although they are isomorphic diagrammatically, they live in different dual projection space, and one has  to perform the $\delta_{q}$ calculation separately like the $P_{A,i}$ example. 
+In conclusion, in order to get the correct DDCI transformation result, it is important to get the correct planar projections, and this can be determined by matching with the planar cuts \footnote{Practically one can generate all possible planar projections and distribute the integrand contribution equally among them.}.
+%
+Once again, the above subtlety is a new feature for form factors due to the operator insertion. 
+
+As a final remark, we note that the free parameters introduced in the integrand construction appear to play no role in the DDCI discussion: 
+the existence of these parameters does not break the symmetry, and the symmetry can not be used to further constrain these parameters \footnote{At the technical level, these statements mean that (1) one may perform a transformation on the integrand that depends on the parameters, and after simplifying the integrand as explained subsequent to Eq.~\eqref{eq:simplified4loop}, we find that not only do all the parameters cancel, but also that $\delta_{q} \mathbb{I}^{(\ell)} = 0$; and (2) one can try to constrain the numerator of each topology separately, for instance, to require that the master numerator satisfies DDCI independently, which is however not possible in general as can already be seen in the two-loop example.}.
+This once again indicates that the form factor integrand possesses the dual conformal symmetry in an integrated manner. 
+
+
+%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusion and discussion}
+\label{sec:discussion}
+
+\noindent
+In this paper we obtain the full-color four-loop integrand of the three-point form factor of the stress-tensor supermultiplet in ${\cal N}=4$ SYM. The color-kinematics duality has played a crucial role by providing a compact ansatz. 
+At such a high loop order, it is a priori not clear if a CK-dual solution consistent with all unitarity cuts exists. 
+Interestingly, we find the four-loop solution space contains a surprisingly large number of free parameters.
+In Table~\ref{tab:fourloopsummary}, we give a summary of the CK-dual solutions up to four loops.
+We can see that as the number of loops increases, the number of masters (thus the size of the ansatz) increases mildly, while the dimension of the CK-dual solution space grows significantly. This strongly suggests that the construction can be applied to the form factor at five and even higher loops.
+
+Physically, these free parameters can be understood as duality-preserving deformations of the CK-dual integrands. 
+For form factors, the existence of such deformations, and hence the exceptionally large solution space, is closely related to the generalized gauge transformation associated with the operator insertion, as discussed in the lower loop cases \cite{Lin:2021kht, Lin:2021qol}.
+Moreover, this generalized gauge transformation is expected to have a connection with the double copy prescription for form factors for which the progress has been made recently at tree level \cite{Lin:2021pne}, and it would be interesting to explore this further.
+
+
+ \begin{table}[t]
+     \centering
+     \caption{Statistics of CK-dual solutions for the three-point form factor up to four loops.  
+     \label{tab:fourloopsummary}} 
+     \vskip .1 cm
+%   %
+     \begin{tabular}{l|cccc}
+     \hline \hline
+     $L$ loops          & \, $L$=1 \,  & \, $L$=2 \, & \, $L$=3 \, & \, $L$=4 \, \\
+      \hline 
+     \# of cubic graphs & 2  &   6  & 29 & 229\\
+     \# of planar masters & 1 &   2  &  2  & 4\\
+     \# of free parameters & 1 & 4 & 24 & 133\\ \hline \hline
+     \end{tabular}
+ \end{table}
+
+We also show that the planar form factor satisfies a directional dual conformal symmetry, namely,
+the four-dimensional planar integrand in the limit of $q^2\rightarrow0$ satisfies precisely a directional dual conformal symmetry with the boost vector $b^{\mu}\propto q^{\mu}$. 
+Such a hidden symmetry is non-trivial for form factors because non-planar diagrams are involved and are important in preserving the symmetry. It is also expected to be valid for general higher-point and higher-loop form factors of the stress-tensor supermultiplet, since the associated symmetry transformation preserves the periodic structure of the Wilson line configuration. Some two-loop four-point calculations under considerations support this symmetry, and more evidence is certainly expected.
+
+For the \emph{integrated} planar form factors, the symmetry will be broken by infrared divergences, 
+but the anomaly is expected to be captured by the anomalous conformal Ward identities \cite{Drummond:2007au}; 
+%{\color{blue}
+and in this sense, the remainder functions of general $n$-point form factors are expected to have the DDCI property. A simple counting shows that the independent cross ratios appearing in the $n$-point remainder, in the $q^2\rightarrow 0$ limit, is $3n-9$. For the three-point case, the remainder will be pure transcendental numbers in the $q^2\rightarrow 0$ limit, and it is certainly beneficial to make a connection to the three-point planar form factors recently obtained up to remarkable eight loops \cite{Dixon:2020bbt,Dixon:2021tdw,Dixon:2022rse}, in which the $q^2\rightarrow 0$ limit corresponds to $u,v\rightarrow \infty$. For the higher-point cases, on the other hand, the remainders have non-trivial kinematic dependence in this limit, and the DDCI symmetry is expected to play a more non-trivial role.
+%}
+It would be also interesting to explore the DDCI symmetry in the dual Wilson lines picture at both weak and strong coupling \cite{Alday:2007he,Maldacena:2010kp,Brandhuber:2010ad,Gao:2013dza}, as well as in the study of the operator product expansion (OPE) limit of the Wilson lines \cite{Sever:2020jjx, Sever:2021nsq}.
+Since a similar DDCI has been observed for non-planar amplitudes \cite{Bern:2018oao, Chicherin:2018wes} (see also \cite{Ben-Israel:2018ckc}), one may hope that the study of planar form factors also helps to understand non-planar amplitudes. 
+
+\vskip .2 cm 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+{\it Acknowledgments.}
+It is a pleasure to thank Yuanhong Guo, Song He, Congkao Wen, Chen Xia and Mao Zeng for discussions.
+This work is supported in part by the National Natural Science Foundation of China (Grants No.~11935013, 12175291, 11822508, 12047503), 
+and by the CAS under Grants No.~YSBR-101 and XDPB15.
+We also thank the support of the HPC Cluster of ITP-CAS.
+
+
+
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (72) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{70}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Elvang}\ and\ \citenamefont
+  {Huang}(2013)}]{Elvang:2013cua}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Elvang}}\ and\ \bibinfo {author} {\bibfnamefont {Y.-t.}\ \bibnamefont
+  {Huang}},\ }\href@noop {} {\  (\bibinfo {year} {2013})},\ \Eprint
+  {https://arxiv.org/abs/1308.1697} {arXiv:1308.1697 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1308.1697;%%
+\bibitem [{\citenamefont {Henn}\ and\ \citenamefont
+  {Plefka}(2014)}]{Henn:2014yza}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Henn}}\ and\ \bibinfo {author} {\bibfnamefont {J.~C.}\ \bibnamefont
+  {Plefka}},\ }\href {https://doi.org/10.1007/978-3-642-54022-6} {\emph
+  {\bibinfo {title} {{Scattering Amplitudes in Gauge Theories}}}},\ Vol.\
+  \bibinfo {volume} {883}\ (\bibinfo  {publisher} {Springer},\ \bibinfo
+  {address} {Berlin},\ \bibinfo {year} {2014})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dixon}(2014)}]{Dixon:2013uaa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Dixon}},\ }in\ \href {https://doi.org/10.5170/CERN-2014-008.31} {\emph
+  {\bibinfo {booktitle} {{Proceedings, 2012 European School of High-Energy
+  Physics (ESHEP 2012): La Pommeraye, Anjou, France, June 06-19, 2012}}}}\
+  (\bibinfo {year} {2014})\ pp.\ \bibinfo {pages} {31--67},\ \Eprint
+  {https://arxiv.org/abs/1310.5353} {arXiv:1310.5353 [hep-ph]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1310.5353;%%
+\bibitem [{\citenamefont {Alday}\ and\ \citenamefont
+  {Roiban}(2008)}]{Alday:2008yw}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Alday}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\
+  }\href {https://doi.org/10.1016/j.physrep.2008.08.002} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rept.}\ }\textbf {\bibinfo {volume} {468}},\
+  \bibinfo {pages} {153} (\bibinfo {year} {2008})},\ \Eprint
+  {https://arxiv.org/abs/0807.1889} {arXiv:0807.1889 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:0807.1889;%%
+\bibitem [{\citenamefont {{Roiban}}\ \emph {et~al.}(2011)\citenamefont
+  {{Roiban}}, \citenamefont {{Spradlin}},\ and\ \citenamefont
+  {{Volovich}}}]{2011JPhA44a0101R}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {{Roiban}}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {{Spradlin}}},\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {{Volovich}}},\ }\href {https://doi.org/10.1088/1751-8113/44/45/450301}
+  {\bibfield  {journal} {\bibinfo  {journal} {Journal of Physics A}\ }\textbf
+  {\bibinfo {volume} {44}},\ \bibinfo {eid} {010101} (\bibinfo {year}
+  {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Drummond}\ \emph {et~al.}(2007)\citenamefont
+  {Drummond}, \citenamefont {Henn}, \citenamefont {Smirnov},\ and\
+  \citenamefont {Sokatchev}}]{Drummond:2006rz}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Drummond}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Henn}},
+  \bibinfo {author} {\bibfnamefont {V.~A.}\ \bibnamefont {Smirnov}},\ and\
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Sokatchev}},\ }\href
+  {https://doi.org/10.1088/1126-6708/2007/01/064} {\bibfield  {journal}
+  {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {01}},\ \bibinfo
+  {pages} {064}},\ \Eprint {https://arxiv.org/abs/hep-th/0607160}
+  {arXiv:hep-th/0607160} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Alday}\ and\ \citenamefont
+  {Maldacena}(2007{\natexlab{a}})}]{Alday:2007hr}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Alday}}\ and\ \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Maldacena}},\ }\href {https://doi.org/10.1088/1126-6708/2007/06/064}
+  {\bibfield  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo
+  {volume} {06}},\ \bibinfo {pages} {064}},\ \Eprint
+  {https://arxiv.org/abs/0705.0303} {arXiv:0705.0303 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Drummond}\ \emph {et~al.}(2008)\citenamefont
+  {Drummond}, \citenamefont {Korchemsky},\ and\ \citenamefont
+  {Sokatchev}}]{Drummond:2007aua}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Drummond}}, \bibinfo {author} {\bibfnamefont {G.~P.}\ \bibnamefont
+  {Korchemsky}},\ and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Sokatchev}},\ }\href {https://doi.org/10.1016/j.nuclphysb.2007.11.041}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nucl. Phys. B}\ }\textbf
+  {\bibinfo {volume} {795}},\ \bibinfo {pages} {385} (\bibinfo {year}
+  {2008})},\ \Eprint {https://arxiv.org/abs/0707.0243} {arXiv:0707.0243
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brandhuber}\ \emph {et~al.}(2008)\citenamefont
+  {Brandhuber}, \citenamefont {Heslop},\ and\ \citenamefont
+  {Travaglini}}]{Brandhuber:2007yx}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Brandhuber}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Heslop}},\
+  and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Travaglini}},\
+  }\href {https://doi.org/10.1016/j.nuclphysb.2007.11.002} {\bibfield
+  {journal} {\bibinfo  {journal} {Nucl. Phys. B}\ }\textbf {\bibinfo {volume}
+  {794}},\ \bibinfo {pages} {231} (\bibinfo {year} {2008})},\ \Eprint
+  {https://arxiv.org/abs/0707.1153} {arXiv:0707.1153 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Drummond}\ \emph {et~al.}(2010)\citenamefont
+  {Drummond}, \citenamefont {Henn}, \citenamefont {Korchemsky},\ and\
+  \citenamefont {Sokatchev}}]{Drummond:2007au}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Drummond}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Henn}},
+  \bibinfo {author} {\bibfnamefont {G.~P.}\ \bibnamefont {Korchemsky}},\ and\
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Sokatchev}},\ }\href
+  {https://doi.org/10.1016/j.nuclphysb.2009.10.013} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl. Phys. B}\ }\textbf {\bibinfo {volume} {826}},\
+  \bibinfo {pages} {337} (\bibinfo {year} {2010})},\ \Eprint
+  {https://arxiv.org/abs/0712.1223} {arXiv:0712.1223 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(2008)\citenamefont {Bern},
+  \citenamefont {Carrasco},\ and\ \citenamefont {Johansson}}]{Bern:2008qj}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.~M.}\ \bibnamefont
+  {Carrasco}},\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Johansson}},\ }\href {https://doi.org/10.1103/PhysRevD.78.085011} {\bibfield
+   {journal} {\bibinfo  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume}
+  {D78}},\ \bibinfo {pages} {085011} (\bibinfo {year} {2008})},\ \Eprint
+  {https://arxiv.org/abs/0805.3993} {arXiv:0805.3993 [hep-ph]} \BibitemShut
+  {NoStop}%
+%%CITATION = 0805.3993;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2010{\natexlab{a}})\citenamefont {Bern}, \citenamefont {Carrasco},\
+  and\ \citenamefont {Johansson}}]{Bern:2010ue}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.~M.}\ \bibnamefont
+  {Carrasco}},\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Johansson}},\ }\href {https://doi.org/10.1103/PhysRevLett.105.061602}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys.Rev.Lett.}\ }\textbf
+  {\bibinfo {volume} {105}},\ \bibinfo {pages} {061602} (\bibinfo {year}
+  {2010}{\natexlab{a}})},\ \Eprint {https://arxiv.org/abs/1004.0476}
+  {arXiv:1004.0476 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(2019)\citenamefont {Bern},
+  \citenamefont {Carrasco}, \citenamefont {Chiodaroli}, \citenamefont
+  {Johansson},\ and\ \citenamefont {Roiban}}]{Bern:2019prr}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont {Carrasco}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Chiodaroli}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Johansson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ }\href@noop {} {\
+  (\bibinfo {year} {2019})},\ \Eprint {https://arxiv.org/abs/1909.01358}
+  {arXiv:1909.01358 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yang}(2020)}]{Yang:2019vag}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Yang}},\ }\href {https://doi.org/10.1007/s11433-019-1507-0} {\bibfield
+  {journal} {\bibinfo  {journal} {Sci. China Phys. Mech. Astron.}\ }\textbf
+  {\bibinfo {volume} {63}},\ \bibinfo {pages} {270001} (\bibinfo {year}
+  {2020})},\ \Eprint {https://arxiv.org/abs/1912.11454} {arXiv:1912.11454
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brandhuber}\ \emph {et~al.}(2012)\citenamefont
+  {Brandhuber}, \citenamefont {Travaglini},\ and\ \citenamefont
+  {Yang}}]{Brandhuber:2012vm}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Brandhuber}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Travaglini}},\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Yang}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {JHEP}\
+  }\textbf {\bibinfo {volume} {1205}},\ \bibinfo {pages} {082}},\ \Eprint
+  {https://arxiv.org/abs/1201.4170} {arXiv:1201.4170 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1201.4170;%%
+\bibitem [{\citenamefont {Lin}\ \emph {et~al.}(2021)\citenamefont {Lin},
+  \citenamefont {Yang},\ and\ \citenamefont {Zhang}}]{Lin:2021kht}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Lin}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Zhang}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.127.171602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {127}},\
+  \bibinfo {pages} {171602} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2106.05280} {arXiv:2106.05280 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Dixon}\ \emph {et~al.}(2021)\citenamefont {Dixon},
+  \citenamefont {McLeod},\ and\ \citenamefont {Wilhelm}}]{Dixon:2020bbt}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Dixon}}, \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont {McLeod}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wilhelm}},\ }\href
+  {https://doi.org/10.1007/JHEP04(2021)147} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {04}},\ \bibinfo {pages}
+  {147}},\ \Eprint {https://arxiv.org/abs/2012.12286} {arXiv:2012.12286
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dixon}\ \emph
+  {et~al.}(2022{\natexlab{a}})\citenamefont {Dixon}, \citenamefont {Gurdogan},
+  \citenamefont {McLeod},\ and\ \citenamefont {Wilhelm}}]{Dixon:2021tdw}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Dixon}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Gurdogan}},
+  \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont {McLeod}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wilhelm}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.128.111602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {128}},\
+  \bibinfo {pages} {111602} (\bibinfo {year} {2022}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/2112.06243} {arXiv:2112.06243 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Dixon}\ \emph
+  {et~al.}(2022{\natexlab{b}})\citenamefont {Dixon}, \citenamefont {Gurdogan},
+  \citenamefont {McLeod},\ and\ \citenamefont {Wilhelm}}]{Dixon:2022rse}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Dixon}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Gurdogan}},
+  \bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont {McLeod}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wilhelm}},\ }\href
+  {https://doi.org/10.1007/JHEP07(2022)153} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {07}},\ \bibinfo {pages}
+  {153}},\ \Eprint {https://arxiv.org/abs/2204.11901} {arXiv:2204.11901
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kotikov}\ and\ \citenamefont
+  {Lipatov}(2003)}]{Kotikov:2002ab}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~V.}\ \bibnamefont
+  {Kotikov}}\ and\ \bibinfo {author} {\bibfnamefont {L.~N.}\ \bibnamefont
+  {Lipatov}},\ }\href {https://doi.org/10.1016/S0550-3213(03)00264-5,
+  10.1016/j.nuclphysb.2004.02.032} {\bibfield  {journal} {\bibinfo  {journal}
+  {Nucl. Phys.}\ }\textbf {\bibinfo {volume} {B661}},\ \bibinfo {pages} {19}
+  (\bibinfo {year} {2003})},\ \bibinfo {note} {[Erratum: Nucl.
+  Phys.B685,405(2004)]},\ \Eprint {https://arxiv.org/abs/hep-ph/0208220}
+  {arXiv:hep-ph/0208220 [hep-ph]} \BibitemShut {NoStop}%
+%%CITATION = HEP-PH/0208220;%%
+\bibitem [{\citenamefont {Kotikov}\ \emph {et~al.}(2004)\citenamefont
+  {Kotikov}, \citenamefont {Lipatov}, \citenamefont {Onishchenko},\ and\
+  \citenamefont {Velizhanin}}]{Kotikov:2004er}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kotikov}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Lipatov}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Onishchenko}},\ and\
+  \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Velizhanin}},\ }\href
+  {https://doi.org/10.1016/j.physletb.2004.05.078,
+  10.1016/j.physletb.2004.05.078} {\bibfield  {journal} {\bibinfo  {journal}
+  {Phys.Lett.}\ }\textbf {\bibinfo {volume} {B595}},\ \bibinfo {pages} {521}
+  (\bibinfo {year} {2004})},\ \Eprint {https://arxiv.org/abs/hep-th/0404092}
+  {arXiv:hep-th/0404092 [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = HEP-TH/0404092;%%
+\bibitem [{\citenamefont {Gehrmann}\ \emph {et~al.}(2012)\citenamefont
+  {Gehrmann}, \citenamefont {Jaquier}, \citenamefont {Glover},\ and\
+  \citenamefont {Koukoutsakis}}]{Gehrmann:2011aa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Gehrmann}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Jaquier}},
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Glover}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Koukoutsakis}},\ }\href
+  {https://doi.org/10.1007/JHEP02(2012)056} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {1202}},\ \bibinfo {pages}
+  {056}},\ \Eprint {https://arxiv.org/abs/1112.3554} {arXiv:1112.3554 [hep-ph]}
+  \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1112.3554;%%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(1994)\citenamefont {Bern},
+  \citenamefont {Dixon}, \citenamefont {Dunbar},\ and\ \citenamefont
+  {Kosower}}]{Bern:1994zx}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont {Dixon}},
+  \bibinfo {author} {\bibfnamefont {D.~C.}\ \bibnamefont {Dunbar}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.~A.}\ \bibnamefont {Kosower}},\ }\href
+  {https://doi.org/10.1016/0550-3213(94)90179-1} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl.Phys.}\ }\textbf {\bibinfo {volume} {B425}},\
+  \bibinfo {pages} {217} (\bibinfo {year} {1994})},\ \Eprint
+  {https://arxiv.org/abs/hep-ph/9403226} {arXiv:hep-ph/9403226 [hep-ph]}
+  \BibitemShut {NoStop}%
+%%CITATION = HEP-PH/9403226;%%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(1995)\citenamefont {Bern},
+  \citenamefont {Dixon}, \citenamefont {Dunbar},\ and\ \citenamefont
+  {Kosower}}]{Bern:1994cg}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont {Dixon}},
+  \bibinfo {author} {\bibfnamefont {D.~C.}\ \bibnamefont {Dunbar}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.~A.}\ \bibnamefont {Kosower}},\ }\href
+  {https://doi.org/10.1016/0550-3213(94)00488-Z} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl. Phys. B}\ }\textbf {\bibinfo {volume} {435}},\
+  \bibinfo {pages} {59} (\bibinfo {year} {1995})},\ \Eprint
+  {https://arxiv.org/abs/hep-ph/9409265} {arXiv:hep-ph/9409265} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Britto}\ \emph {et~al.}(2005)\citenamefont {Britto},
+  \citenamefont {Cachazo},\ and\ \citenamefont {Feng}}]{Britto:2004nc}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Britto}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Cachazo}},\
+  and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Feng}},\ }\href
+  {https://doi.org/10.1016/j.nuclphysb.2005.07.014} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl.Phys.}\ }\textbf {\bibinfo {volume} {B725}},\
+  \bibinfo {pages} {275} (\bibinfo {year} {2005})},\ \Eprint
+  {https://arxiv.org/abs/hep-th/0412103} {arXiv:hep-th/0412103 [hep-th]}
+  \BibitemShut {NoStop}%
+%%CITATION = HEP-TH/0412103;%%
+\bibitem [{\citenamefont {Carrasco}\ and\ \citenamefont
+  {Johansson}(2012)}]{Carrasco:2011mn}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont
+  {Carrasco}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Johansson}},\ }\href {https://doi.org/10.1103/PhysRevD.85.025006} {\bibfield
+   {journal} {\bibinfo  {journal} {Phys.Rev.}\ }\textbf {\bibinfo {volume}
+  {D85}},\ \bibinfo {pages} {025006} (\bibinfo {year} {2012})},\ \Eprint
+  {https://arxiv.org/abs/1106.4711} {arXiv:1106.4711 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1106.4711;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2012{\natexlab{a}})\citenamefont {Bern}, \citenamefont {Carrasco},
+  \citenamefont {Dixon}, \citenamefont {Johansson},\ and\ \citenamefont
+  {Roiban}}]{Bern:2012uf}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Carrasco}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Dixon}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Johansson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.85.105014} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys.Rev.}\ }\textbf {\bibinfo {volume} {D85}},\ \bibinfo {pages}
+  {105014} (\bibinfo {year} {2012}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/1201.5366} {arXiv:1201.5366 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1201.5366;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2012{\natexlab{b}})\citenamefont {Bern}, \citenamefont {Davies},
+  \citenamefont {Dennen},\ and\ \citenamefont {Huang}}]{Bern:2012cd}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Y.-t.}\ \bibnamefont {Huang}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.108.201301} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys.Rev.Lett.}\ }\textbf {\bibinfo {volume} {108}},\
+  \bibinfo {pages} {201301} (\bibinfo {year} {2012}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1202.3423} {arXiv:1202.3423 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1202.3423;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2012{\natexlab{c}})\citenamefont {Bern}, \citenamefont {Davies},
+  \citenamefont {Dennen},\ and\ \citenamefont {Huang}}]{Bern:2012gh}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}},\ and\ \bibinfo
+  {author} {\bibfnamefont {Y.-t.}\ \bibnamefont {Huang}},\ }\href@noop {} {\
+  (\bibinfo {year} {2012}{\natexlab{c}})},\ \Eprint
+  {https://arxiv.org/abs/1209.2472} {arXiv:1209.2472 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1209.2472;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2013{\natexlab{a}})\citenamefont {Bern}, \citenamefont {Davies},
+  \citenamefont {Dennen}, \citenamefont {Smirnov},\ and\ \citenamefont
+  {Smirnov}}]{Bern:2013uka}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}}, \bibinfo
+  {author} {\bibfnamefont {A.~V.}\ \bibnamefont {Smirnov}},\ and\ \bibinfo
+  {author} {\bibfnamefont {V.~A.}\ \bibnamefont {Smirnov}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.111.231302} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {111}},\
+  \bibinfo {pages} {231302} (\bibinfo {year} {2013}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/1309.2498} {arXiv:1309.2498 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2013{\natexlab{b}})\citenamefont {Bern}, \citenamefont {Davies},\
+  and\ \citenamefont {Dennen}}]{Bern:2013qca}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},\ and\
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.88.065007} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume} {D88}},\ \bibinfo {pages}
+  {065007} (\bibinfo {year} {2013}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1305.4876} {arXiv:1305.4876 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1305.4876;%%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(2014)\citenamefont {Bern},
+  \citenamefont {Davies},\ and\ \citenamefont {Dennen}}]{Bern:2014sna}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},\ and\
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.90.105011} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume} {D90}},\ \bibinfo {pages}
+  {105011} (\bibinfo {year} {2014})},\ \Eprint
+  {https://arxiv.org/abs/1409.3089} {arXiv:1409.3089 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1409.3089;%%
+\bibitem [{\citenamefont {Johansson}\ \emph {et~al.}(2017)\citenamefont
+  {Johansson}, \citenamefont {Kälin},\ and\ \citenamefont
+  {Mogull}}]{Johansson:2017bfl}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Johansson}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Kälin}},\
+  and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Mogull}},\ }\href
+  {https://doi.org/10.1007/JHEP09(2017)019} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {09}},\ \bibinfo {pages}
+  {019}},\ \Eprint {https://arxiv.org/abs/1706.09381} {arXiv:1706.09381
+  [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1706.09381;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2017{\natexlab{a}})\citenamefont {Bern}, \citenamefont {Carrasco},
+  \citenamefont {Chen}, \citenamefont {Johansson}, \citenamefont {Roiban},\
+  and\ \citenamefont {Zeng}}]{Bern:2017ucb}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.~M.}\ \bibnamefont
+  {Carrasco}}, \bibinfo {author} {\bibfnamefont {W.-M.}\ \bibnamefont {Chen}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Johansson}}, \bibinfo
+  {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Zeng}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.96.126012} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume} {D96}},\ \bibinfo {pages}
+  {126012} (\bibinfo {year} {2017}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/1708.06807} {arXiv:1708.06807 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1708.06807;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2017{\natexlab{b}})\citenamefont {Bern}, \citenamefont {Carrasco},
+  \citenamefont {Chen}, \citenamefont {Johansson},\ and\ \citenamefont
+  {Roiban}}]{Bern:2017yxu}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont {Carrasco}},
+  \bibinfo {author} {\bibfnamefont {W.-M.}\ \bibnamefont {Chen}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Johansson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.118.181602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {118}},\
+  \bibinfo {pages} {181602} (\bibinfo {year} {2017}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1701.02519} {arXiv:1701.02519 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1701.02519;%%
+\bibitem [{\citenamefont {Kälin}\ \emph {et~al.}(2019)\citenamefont {Kälin},
+  \citenamefont {Mogull},\ and\ \citenamefont {Ochirov}}]{Kalin:2018thp}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Kälin}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Mogull}},\
+  and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Ochirov}},\ }\href
+  {https://doi.org/10.1007/JHEP07(2019)120} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {07}},\ \bibinfo {pages}
+  {120}},\ \Eprint {https://arxiv.org/abs/1811.09604} {arXiv:1811.09604
+  [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1811.09604;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2018{\natexlab{a}})\citenamefont {Bern}, \citenamefont {Carrasco},
+  \citenamefont {Chen}, \citenamefont {Edison}, \citenamefont {Johansson},
+  \citenamefont {Parra-Martinez}, \citenamefont {Roiban},\ and\ \citenamefont
+  {Zeng}}]{Bern:2018jmv}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont {Carrasco}},
+  \bibinfo {author} {\bibfnamefont {W.-M.}\ \bibnamefont {Chen}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Edison}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Johansson}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Parra-Martinez}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Zeng}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.98.086021} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {98}},\ \bibinfo
+  {pages} {086021} (\bibinfo {year} {2018}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/1804.09311} {arXiv:1804.09311 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Herrmann}\ and\ \citenamefont
+  {Trnka}(2019)}]{Herrmann:2018dja}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Herrmann}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Trnka}},\ }\href {https://doi.org/10.1007/JHEP02(2019)084} {\bibfield
+  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {02}},\
+  \bibinfo {pages} {084}},\ \Eprint {https://arxiv.org/abs/1808.10446}
+  {arXiv:1808.10446 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Boels}\ \emph
+  {et~al.}(2013{\natexlab{a}})\citenamefont {Boels}, \citenamefont {Isermann},
+  \citenamefont {Monteiro},\ and\ \citenamefont {O'Connell}}]{Boels:2013bi}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~H.}\ \bibnamefont
+  {Boels}}, \bibinfo {author} {\bibfnamefont {R.~S.}\ \bibnamefont {Isermann}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Monteiro}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {O'Connell}},\ }\href
+  {https://doi.org/10.1007/JHEP04(2013)107} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {04}},\ \bibinfo {pages}
+  {107}},\ \Eprint {https://arxiv.org/abs/1301.4165} {arXiv:1301.4165 [hep-th]}
+  \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1301.4165;%%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(2015)\citenamefont {Bern},
+  \citenamefont {Davies}, \citenamefont {Dennen}, \citenamefont {Huang},\ and\
+  \citenamefont {Nohle}}]{Bern:2013yya}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Dennen}}, \bibinfo
+  {author} {\bibfnamefont {Y.-t.}\ \bibnamefont {Huang}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Nohle}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.92.045041} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume} {D92}},\ \bibinfo {pages}
+  {045041} (\bibinfo {year} {2015})},\ \Eprint
+  {https://arxiv.org/abs/1303.6605} {arXiv:1303.6605 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1303.6605;%%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(2016)\citenamefont {Bern},
+  \citenamefont {Davies},\ and\ \citenamefont {Nohle}}]{Bern:2015ooa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Davies}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Nohle}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.93.105015} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {93}},\ \bibinfo
+  {pages} {105015} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1510.03448} {arXiv:1510.03448 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mogull}\ and\ \citenamefont
+  {O'Connell}(2015)}]{Mogull:2015adi}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Mogull}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {O'Connell}},\ }\href {https://doi.org/10.1007/JHEP12(2015)135} {\bibfield
+  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {12}},\
+  \bibinfo {pages} {135}},\ \Eprint {https://arxiv.org/abs/1511.06652}
+  {arXiv:1511.06652 [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1511.06652;%%
+\bibitem [{\citenamefont {Boels}\ \emph
+  {et~al.}(2013{\natexlab{b}})\citenamefont {Boels}, \citenamefont {Kniehl},
+  \citenamefont {Tarasov},\ and\ \citenamefont {Yang}}]{Boels:2012ew}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~H.}\ \bibnamefont
+  {Boels}}, \bibinfo {author} {\bibfnamefont {B.~A.}\ \bibnamefont {Kniehl}},
+  \bibinfo {author} {\bibfnamefont {O.~V.}\ \bibnamefont {Tarasov}},\ and\
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\ }\href
+  {https://doi.org/10.1007/JHEP02(2013)063} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {02}},\ \bibinfo {pages}
+  {063}},\ \Eprint {https://arxiv.org/abs/1211.7028} {arXiv:1211.7028 [hep-th]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yang}(2016)}]{Yang:2016ear}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Yang}},\ }\href {https://doi.org/10.1103/PhysRevLett.117.271602} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {117}},\ \bibinfo {pages} {271602} (\bibinfo {year} {2016})},\
+  \Eprint {https://arxiv.org/abs/1610.02394} {arXiv:1610.02394 [hep-th]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lin}\ and\ \citenamefont {Yang}(2021)}]{Lin:2020dyj}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Lin}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\
+  }\href {https://doi.org/10.1007/JHEP04(2021)176} {\bibfield  {journal}
+  {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {04}},\ \bibinfo
+  {pages} {176}},\ \Eprint {https://arxiv.org/abs/2011.06540} {arXiv:2011.06540
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lin}\ \emph {et~al.}(2022)\citenamefont {Lin},
+  \citenamefont {Yang},\ and\ \citenamefont {Zhang}}]{Lin:2021qol}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Lin}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Zhang}},\ }\href
+  {https://doi.org/10.1007/JHEP03(2022)061} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {03}},\ \bibinfo {pages}
+  {061}},\ \Eprint {https://arxiv.org/abs/2111.03021} {arXiv:2111.03021
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bjerrum-Bohr}\ \emph {et~al.}(2009)\citenamefont
+  {Bjerrum-Bohr}, \citenamefont {Damgaard},\ and\ \citenamefont
+  {Vanhove}}]{BjerrumBohr:2009rd}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~E.~J.}\
+  \bibnamefont {Bjerrum-Bohr}}, \bibinfo {author} {\bibfnamefont {P.~H.}\
+  \bibnamefont {Damgaard}},\ and\ \bibinfo {author} {\bibfnamefont
+  {P.}~\bibnamefont {Vanhove}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.103.161602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {103}},\
+  \bibinfo {pages} {161602} (\bibinfo {year} {2009})},\ \Eprint
+  {https://arxiv.org/abs/0907.1425} {arXiv:0907.1425 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:0907.1425;%%
+\bibitem [{\citenamefont {Stieberger}(2009)}]{Stieberger:2009hq}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Stieberger}},\ }\href@noop {} {\  (\bibinfo {year} {2009})},\ \Eprint
+  {https://arxiv.org/abs/0907.2211} {arXiv:0907.2211 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:0907.2211;%%
+\bibitem [{\citenamefont {Feng}\ \emph {et~al.}(2011)\citenamefont {Feng},
+  \citenamefont {Huang},\ and\ \citenamefont {Jia}}]{Feng:2010my}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Feng}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Huang}},\ and\
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Jia}},\ }\href
+  {https://doi.org/10.1016/j.physletb.2010.11.011} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Lett.}\ }\textbf {\bibinfo {volume} {B695}},\
+  \bibinfo {pages} {350} (\bibinfo {year} {2011})},\ \Eprint
+  {https://arxiv.org/abs/1004.3417} {arXiv:1004.3417 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:1004.3417;%%
+\bibitem [{\citenamefont {Alday}\ and\ \citenamefont
+  {Maldacena}(2007{\natexlab{b}})}]{Alday:2007he}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Alday}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Maldacena}},\ }\href {https://doi.org/10.1088/1126-6708/2007/11/068}
+  {\bibfield  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo
+  {volume} {0711}},\ \bibinfo {pages} {068}},\ \Eprint
+  {https://arxiv.org/abs/0710.1060} {arXiv:0710.1060 [hep-th]} \BibitemShut
+  {NoStop}%
+%%CITATION = ARXIV:0710.1060;%%
+\bibitem [{\citenamefont {Maldacena}\ and\ \citenamefont
+  {Zhiboedov}(2010)}]{Maldacena:2010kp}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Maldacena}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Zhiboedov}},\ }\href {https://doi.org/10.1007/JHEP11(2010)104} {\bibfield
+  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {1011}},\
+  \bibinfo {pages} {104}},\ \Eprint {https://arxiv.org/abs/1009.1139}
+  {arXiv:1009.1139 [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1009.1139;%%
+\bibitem [{\citenamefont {Brandhuber}\ \emph
+  {et~al.}(2011{\natexlab{a}})\citenamefont {Brandhuber}, \citenamefont
+  {Spence}, \citenamefont {Travaglini},\ and\ \citenamefont
+  {Yang}}]{Brandhuber:2010ad}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Brandhuber}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Spence}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Travaglini}},\ and\
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\ }\href
+  {https://doi.org/10.1007/JHEP01(2011)134} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {1101}},\ \bibinfo {pages}
+  {134}},\ \Eprint {https://arxiv.org/abs/1011.1899} {arXiv:1011.1899 [hep-th]}
+  \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1011.1899;%%
+\bibitem [{\citenamefont {Brandhuber}\ \emph
+  {et~al.}(2011{\natexlab{b}})\citenamefont {Brandhuber}, \citenamefont
+  {Gurdogan}, \citenamefont {Mooney}, \citenamefont {Travaglini},\ and\
+  \citenamefont {Yang}}]{Brandhuber:2011tv}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Brandhuber}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont
+  {Gurdogan}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Mooney}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Travaglini}},\ and\
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\ }\href
+  {https://doi.org/10.1007/JHEP10(2011)046} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {1110}},\ \bibinfo {pages}
+  {046}},\ \Eprint {https://arxiv.org/abs/1107.5067} {arXiv:1107.5067 [hep-th]}
+  \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1107.5067;%%
+\bibitem [{\citenamefont {Bianchi}\ \emph {et~al.}(2019)\citenamefont
+  {Bianchi}, \citenamefont {Brandhuber}, \citenamefont {Panerai},\ and\
+  \citenamefont {Travaglini}}]{Bianchi:2018rrj}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Bianchi}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Brandhuber}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Panerai}},\ and\ \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Travaglini}},\ }\href
+  {https://doi.org/10.1007/JHEP02(2019)134} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {02}},\ \bibinfo {pages}
+  {134}},\ \Eprint {https://arxiv.org/abs/1812.10468} {arXiv:1812.10468
+  [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1812.10468;%%
+\bibitem [{\citenamefont {Carrasco}(2015)}]{Carrasco:2015iwa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~J.~M.}\
+  \bibnamefont {Carrasco}},\ }in\ \href
+  {https://doi.org/10.1142/9789814678766\_0011} {\emph {\bibinfo {booktitle}
+  {{Theoretical Advanced Study Institute in Elementary Particle Physics}:
+  {Journeys Through the Precision Frontier: Amplitudes for Colliders}}}}\
+  (\bibinfo  {publisher} {WSP},\ \bibinfo {year} {2015})\ pp.\ \bibinfo {pages}
+  {477--557},\ \Eprint {https://arxiv.org/abs/1506.00974} {arXiv:1506.00974
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bern}\ \emph {et~al.}(1998)\citenamefont {Bern},
+  \citenamefont {Dixon}, \citenamefont {Dunbar}, \citenamefont {Perelstein},\
+  and\ \citenamefont {Rozowsky}}]{Bern:1998ug}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont {Dixon}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Dunbar}}, \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Perelstein}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Rozowsky}},\ }\href
+  {https://doi.org/10.1016/S0550-3213(98)00420-9} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl.Phys.}\ }\textbf {\bibinfo {volume} {B530}},\
+  \bibinfo {pages} {401} (\bibinfo {year} {1998})},\ \Eprint
+  {https://arxiv.org/abs/hep-th/9802162} {arXiv:hep-th/9802162 [hep-th]}
+  \BibitemShut {NoStop}%
+%%CITATION = HEP-TH/9802162;%%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2010{\natexlab{b}})\citenamefont {Bern}, \citenamefont {Carrasco},
+  \citenamefont {Dixon}, \citenamefont {Johansson},\ and\ \citenamefont
+  {Roiban}}]{Bern:2010tq}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Carrasco}},
+  \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont {Dixon}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Johansson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {R.}~\bibnamefont {Roiban}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.82.125040} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys.Rev.}\ }\textbf {\bibinfo {volume} {D82}},\ \bibinfo {pages}
+  {125040} (\bibinfo {year} {2010}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1008.3327} {arXiv:1008.3327 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bern}\ \emph
+  {et~al.}(2018{\natexlab{b}})\citenamefont {Bern}, \citenamefont {Enciso},
+  \citenamefont {Shen},\ and\ \citenamefont {Zeng}}]{Bern:2018oao}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Bern}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Enciso}},
+  \bibinfo {author} {\bibfnamefont {C.-H.}\ \bibnamefont {Shen}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Zeng}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.121.121603} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {121}},\
+  \bibinfo {pages} {121603} (\bibinfo {year} {2018}{\natexlab{b}})},\ \Eprint
+  {https://arxiv.org/abs/1806.06509} {arXiv:1806.06509 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Chicherin}\ \emph {et~al.}(2018)\citenamefont
+  {Chicherin}, \citenamefont {Henn},\ and\ \citenamefont
+  {Sokatchev}}]{Chicherin:2018wes}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Chicherin}}, \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Henn}},\ and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Sokatchev}},\ }\href {https://doi.org/10.1007/JHEP09(2018)012} {\bibfield
+  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {09}},\
+  \bibinfo {pages} {012}},\ \Eprint {https://arxiv.org/abs/1807.06321}
+  {arXiv:1807.06321 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lin}\ and\ \citenamefont {Yang}(2022)}]{Lin:2021pne}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Lin}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\
+  }\href {https://doi.org/10.1103/PhysRevLett.129.251601} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {129}},\
+  \bibinfo {pages} {251601} (\bibinfo {year} {2022})},\ \Eprint
+  {https://arxiv.org/abs/2111.12719} {arXiv:2111.12719 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Gao}\ and\ \citenamefont {Yang}(2013)}]{Gao:2013dza}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Gao}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Yang}},\
+  }\href {https://doi.org/10.1007/JHEP06(2013)105} {\bibfield  {journal}
+  {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {1306}},\ \bibinfo
+  {pages} {105}},\ \Eprint {https://arxiv.org/abs/1303.2668} {arXiv:1303.2668
+  [hep-th]} \BibitemShut {NoStop}%
+%%CITATION = ARXIV:1303.2668;%%
+\bibitem [{\citenamefont {Sever}\ \emph
+  {et~al.}(2021{\natexlab{a}})\citenamefont {Sever}, \citenamefont {Tumanov},\
+  and\ \citenamefont {Wilhelm}}]{Sever:2020jjx}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Sever}}, \bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont {Tumanov}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wilhelm}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.126.031602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {126}},\
+  \bibinfo {pages} {031602} (\bibinfo {year} {2021}{\natexlab{a}})},\ \Eprint
+  {https://arxiv.org/abs/2009.11297} {arXiv:2009.11297 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Sever}\ \emph
+  {et~al.}(2021{\natexlab{b}})\citenamefont {Sever}, \citenamefont {Tumanov},\
+  and\ \citenamefont {Wilhelm}}]{Sever:2021nsq}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Sever}}, \bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont {Tumanov}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wilhelm}},\ }\href
+  {https://doi.org/10.1007/JHEP10(2021)071} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {10}},\ \bibinfo {pages}
+  {071}},\ \Eprint {https://arxiv.org/abs/2105.13367} {arXiv:2105.13367
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ben-Israel}\ \emph {et~al.}(2018)\citenamefont
+  {Ben-Israel}, \citenamefont {Tumanov},\ and\ \citenamefont
+  {Sever}}]{Ben-Israel:2018ckc}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Ben-Israel}}, \bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont
+  {Tumanov}},\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Sever}},\ }\href {https://doi.org/10.1007/JHEP08(2018)122} {\bibfield
+  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {08}},\
+  \bibinfo {pages} {122}},\ \Eprint {https://arxiv.org/abs/1802.09395}
+  {arXiv:1802.09395 [hep-th]} \BibitemShut {NoStop}%
+\end{thebibliography}%
+
+
+
+
+\end{document}
+
+
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
