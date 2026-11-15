@@ -68,5 +68,13 @@
     "retrieved": "2026-11-15",
     "bytes": 30727,
     "sha256": "4adc178ecebcb98f75c1c1f54d2d67904a11a37df079a8fff15eb1525d535c15"
+  },
+  {
+    "path": "arxiv-2012.12286v2/anc/cEandRsymbols.txt",
+    "source_url": "https://arxiv.org/src/2012.12286v2/anc/cEandRsymbols.txt",
+    "retrieved": "2026-11-15",
+    "retrieved_utc": "2026-11-15 19:33:12 UTC",
+    "bytes": 4512646,
+    "sha256": "34099198db05c27a8d13f9f5bbc5e1d7e2e604f5f9598fde15a1c0a13e4135c9"
   }
 ]

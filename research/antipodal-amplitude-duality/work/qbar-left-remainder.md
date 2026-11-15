@@ -2,6 +2,8 @@
 
 The leading maximal symbol of the nonlinear BDS remainder difference vanishes in both left regions identified by the exact tree kernel. This is obtained from the independently published four-point remainder coproduct, without assuming uniform soft factorization or antipodal duality. The result resolves the regional symbol limits; the full contour-matched endpoint integral requires the additional control specified below.
 
+That additional control is developed in the subsequent [global BDS argument](qbar-endpoint-global.md), using normal-crossing divisor charts and a common-cutoff prescription. Its conclusion is conditional on that realization of the combined source and does not establish the separate NMHV endpoint or Ward–kink contribution.
+
 ## Independent coefficient
 
 The input is `R42funcCoTable.m` from [Dixon and Xin, arXiv:2411.01571v3](https://arxiv.org/abs/2411.01571v3), retained in [source](source/README.md). Its nine weight-three functions and lower coproducts reconstruct the maximal symbol of the two-loop four-point remainder. [qbar-left-remainder-export.wl](qbar-left-remainder-export.wl) performs the recursive expansion, omitting only positive-weight constants invisible to the maximal symbol. The result has 5168 nonzero words in 40 active letters of the original 93-letter alphabet, and is stored in [qbar-left-remainder-symbol.json](qbar-left-remainder-symbol.json).

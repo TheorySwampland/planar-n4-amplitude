@@ -1,0 +1,50 @@
+{
+  "scope": "Strict longitudinal conic; no source-function covariance assumed",
+  "external_cycle": "(u,v,w)->(v,w,u)",
+  "C1": "(-u*v - v*x)/(u + v*x + v - 1)",
+  "C2": "(u*v*x + u*v + v**2*x + v**2 - v*x - v)/(u**2 + u*v - u + v*x)",
+  "C3": "(u**2 + u*v - u)/(v*x)",
+  "tau_cycle": "-(1+tau)/tau",
+  "tau_cycle2": "-1/(1+tau)",
+  "common_tau_interval": [
+    [
+      "0",
+      "infinity"
+    ],
+    [
+      "-1",
+      "0"
+    ],
+    [
+      "-infinity",
+      "-1"
+    ]
+  ],
+  "common_x_interval": [
+    [
+      "u*w/v",
+      "w/v"
+    ],
+    [
+      "0",
+      "u*w/v"
+    ],
+    [
+      "-u",
+      "0"
+    ]
+  ],
+  "residual": {
+    "C2": "0",
+    "C3_is_deck": "0",
+    "tau_cycle": "0",
+    "tau_cycle2": "0",
+    "tau_cycle3": "0",
+    "C_at_zero": "0",
+    "C_at_x0": "0",
+    "C2_at_minus_u": "0",
+    "C2_at_zero": "0",
+    "C_jacobian": "0",
+    "C2_jacobian": "0"
+  }
+}

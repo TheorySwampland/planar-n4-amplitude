@@ -1,0 +1,564 @@
+{
+  "scope": "Exact divisor geometry on eps=-h<0, with h>0 and tau>0",
+  "divisor_count": 26,
+  "left_front_T_factor": [
+    "T",
+    "T + 1",
+    "T + u + 1",
+    "T*u - T - 1",
+    "T*v + u + v"
+  ],
+  "divisor": [
+    {
+      "divisor": "eps*u + eps*v - u",
+      "front_order": 0,
+      "front_factor": "-u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-u"
+    },
+    {
+      "divisor": "eps**2 - eps + 1",
+      "front_order": 0,
+      "front_factor": "1",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "1",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "1",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "1"
+    },
+    {
+      "divisor": "eps*u + eps*v - tau*v",
+      "front_order": 1,
+      "front_factor": "-T*v - u - v",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "-u - v",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "-v",
+      "positive_pole_corner_order": [
+        1,
+        1
+      ],
+      "positive_pole_corner_unit": "-v"
+    },
+    {
+      "divisor": "eps - tau - 1",
+      "front_order": 0,
+      "front_factor": "-1",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-1",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-1",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-1"
+    },
+    {
+      "divisor": "eps",
+      "front_order": 1,
+      "front_factor": "-1",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "-1",
+      "overlap_order": [
+        1,
+        1
+      ],
+      "overlap_unit": "-1",
+      "positive_pole_corner_order": [
+        1,
+        0
+      ],
+      "positive_pole_corner_unit": "1"
+    },
+    {
+      "divisor": "eps*u - u + 1",
+      "front_order": 0,
+      "front_factor": "1 - u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "1 - u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "1 - u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "1 - u"
+    },
+    {
+      "divisor": "eps**2*tau*u + eps**2*tau*v - eps*tau**2*v - eps*tau*u - eps*tau*v + eps*tau + eps + tau*u - tau",
+      "front_order": 1,
+      "front_factor": "T*u - T - 1",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "-1",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "u - 1",
+      "positive_pole_corner_order": [
+        1,
+        0
+      ],
+      "positive_pole_corner_unit": "u*(u + v - 1)/v"
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**3 - eps**2*tau*v + eps**2*tau - 2*eps**2*u - 2*eps**2*v + 2*eps**2 + eps*tau*v + 2*eps*u + eps*v - eps - u + 1",
+      "front_order": 0,
+      "front_factor": "1 - u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "1 - u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "1 - u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "1 - u"
+    },
+    {
+      "divisor": "tau*u + 1",
+      "front_order": 0,
+      "front_factor": "1",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "1",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "1",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "1"
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v - 2*eps**2*u - 2*eps**2*v + eps*tau*v + eps*tau + 2*eps*u + eps*v + eps - tau - u",
+      "front_order": 0,
+      "front_factor": "-u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-u"
+    },
+    {
+      "divisor": "eps + tau*u - tau",
+      "front_order": 1,
+      "front_factor": "T*u - T - 1",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "-1",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "u - 1",
+      "positive_pole_corner_order": [
+        1,
+        0
+      ],
+      "positive_pole_corner_unit": "u*(u + v - 1)/v"
+    },
+    {
+      "divisor": "eps + v - 1",
+      "front_order": 0,
+      "front_factor": "v - 1",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "v - 1",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "v - 1",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "v - 1"
+    },
+    {
+      "divisor": "eps*v - eps - v",
+      "front_order": 0,
+      "front_factor": "-v",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-v",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-v",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-v"
+    },
+    {
+      "divisor": "-eps**2*tau + eps**2*u + eps**2*v - eps**2 - eps*tau*v + eps*tau - eps*u - eps*v + u",
+      "front_order": 0,
+      "front_factor": "u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "u"
+    },
+    {
+      "divisor": "tau",
+      "front_order": 1,
+      "front_factor": "T",
+      "left_corner_order": [
+        1,
+        1
+      ],
+      "left_corner_unit": "1",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "1",
+      "positive_pole_corner_order": [
+        1,
+        0
+      ],
+      "positive_pole_corner_unit": "(u + v)/v"
+    },
+    {
+      "divisor": "eps**2 + v",
+      "front_order": 0,
+      "front_factor": "v",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "v",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "v",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "v"
+    },
+    {
+      "divisor": "eps*tau + 1",
+      "front_order": 0,
+      "front_factor": "1",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "1",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "1",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "1"
+    },
+    {
+      "divisor": "eps*u + v",
+      "front_order": 0,
+      "front_factor": "v",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "v",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "v",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "v"
+    },
+    {
+      "divisor": "eps**2*tau - eps**2*u - eps**2*v + eps**2 + eps*tau*v - eps*tau + eps*u + eps*v - u",
+      "front_order": 0,
+      "front_factor": "-u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-u"
+    },
+    {
+      "divisor": "eps*tau + eps - tau",
+      "front_order": 1,
+      "front_factor": "-T - 1",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "-1",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "-1",
+      "positive_pole_corner_order": [
+        1,
+        0
+      ],
+      "positive_pole_corner_unit": "-u/v"
+    },
+    {
+      "divisor": "-eps*u - eps*v + tau*v",
+      "front_order": 1,
+      "front_factor": "T*v + u + v",
+      "left_corner_order": [
+        1,
+        0
+      ],
+      "left_corner_unit": "u + v",
+      "overlap_order": [
+        0,
+        1
+      ],
+      "overlap_unit": "v",
+      "positive_pole_corner_order": [
+        1,
+        1
+      ],
+      "positive_pole_corner_unit": "v"
+    },
+    {
+      "divisor": "eps**2*u**2 + 2*eps**2*u*v - 2*eps**2*u + eps**2*v**2 - 2*eps**2*v + eps**2 - 2*eps*tau*u*v + 2*eps*tau*u - 2*eps*tau*v**2 + 4*eps*tau*v - 2*eps*tau - 2*eps*u**2 - 4*eps*u*v + 2*eps*u - 2*eps*v**2 + 2*eps*v + tau**2*v**2 - 2*tau**2*v + tau**2 + 2*tau*u*v + 2*tau*u + 2*tau*v**2 - 2*tau*v + u**2 + 2*u*v + v**2",
+      "front_order": 0,
+      "front_factor": "(u + v)**2",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "(u + v)**2",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "(u + v)**2",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "(u + v)**2"
+    },
+    {
+      "divisor": "eps**4*u**2 + 2*eps**4*u*v + eps**4*v**2 - 2*eps**3*u**2 - 4*eps**3*u*v + 2*eps**3*u - 2*eps**3*v**2 + 2*eps**3*v + 3*eps**2*u**2 + 4*eps**2*u*v - 4*eps**2*u + eps**2*v**2 + eps**2 - 2*eps*u**2 - 2*eps*u*v + 4*eps*u + 2*eps*v - 2*eps + u**2 - 2*u + 1",
+      "front_order": 0,
+      "front_factor": "(u - 1)**2",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "(u - 1)**2",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "(u - 1)**2",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "(u - 1)**2"
+    },
+    {
+      "divisor": "-4*eps**3*tau*u - 4*eps**3*tau*v - 4*eps**3*u - 4*eps**3*v + eps**2*tau**2*v**2 + 2*eps**2*tau**2*v + eps**2*tau**2 - 2*eps**2*tau*u*v + 6*eps**2*tau*u + 6*eps**2*tau*v + 2*eps**2*tau + eps**2*u**2 + 2*eps**2*u + eps**2 - 2*eps*tau**2*v - 2*eps*tau**2 - 2*eps*tau*u - 2*eps*tau + tau**2",
+      "front_order": 2,
+      "front_factor": "(T + u + 1)**2",
+      "left_corner_order": [
+        2,
+        0
+      ],
+      "left_corner_unit": "(u + 1)**2",
+      "overlap_order": [
+        0,
+        2
+      ],
+      "overlap_unit": "1",
+      "positive_pole_corner_order": [
+        2,
+        0
+      ],
+      "positive_pole_corner_unit": "u**2*(v - 1)**2/v**2"
+    },
+    {
+      "divisor": "-eps**4*tau**2*u**2 + 4*eps**4*tau*u**3 + 8*eps**4*tau*u**2*v - 4*eps**4*tau*u**2 + 4*eps**4*tau*u*v**2 - 4*eps**4*tau*u*v - 2*eps**3*tau**2*u**2*v - 2*eps**3*tau**2*u*v**2 - 2*eps**3*tau*u**3 + 2*eps**3*tau*u**2*v + 8*eps**3*tau*u*v**2 - 4*eps**3*tau*u*v + 4*eps**3*tau*v**3 - 4*eps**3*tau*v**2 + 4*eps**3*u**3 + 8*eps**3*u**2*v - 4*eps**3*u**2 + 4*eps**3*u*v**2 - 4*eps**3*u*v - eps**2*tau**2*u**2*v**2 - 2*eps**2*tau**2*u*v**3 - eps**2*tau**2*v**4 + 2*eps**2*tau*u**3*v + 4*eps**2*tau*u**2*v**2 - 8*eps**2*tau*u**2*v + 2*eps**2*tau*u*v**3 - 8*eps**2*tau*u*v**2 + 2*eps**2*tau*u*v - eps**2*u**4 - 2*eps**2*u**3*v - eps**2*u**2*v**2 + 4*eps**2*u**2*v + 8*eps**2*u*v**2 - 4*eps**2*u*v + 4*eps**2*v**3 - 4*eps**2*v**2 - 2*eps*tau*u*v**2 - 2*eps*tau*v**3 - 2*eps*u**2*v - 2*eps*u*v**2 - v**2",
+      "front_order": 0,
+      "front_factor": "-v**2",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "-v**2",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "-v**2",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "-v**2"
+    },
+    {
+      "divisor": "-tau*v + u",
+      "front_order": 0,
+      "front_factor": "u",
+      "left_corner_order": [
+        0,
+        0
+      ],
+      "left_corner_unit": "u",
+      "overlap_order": [
+        0,
+        0
+      ],
+      "overlap_unit": "u",
+      "positive_pole_corner_order": [
+        0,
+        0
+      ],
+      "positive_pole_corner_unit": "u"
+    }
+  ],
+  "negative_tree_numerator_tau_coefficient": {
+    "0": "h**5*u**3 + 2*h**5*u**2*v + h**5*u*v**2 + h**4*u**3 + 2*h**4*u**2*v + h**4*u**2 + h**4*u*v**2 + 2*h**4*u*v + h**4*v**2 + h**3*u**3*v + h**3*u**3 + 2*h**3*u**2*v**2 + 2*h**3*u**2*v + 2*h**3*u**2 + h**3*u*v**3 + 2*h**3*u*v**2 + 3*h**3*u*v + h**3*v**3 + h**3*v**2 + h**2*u**3*v + 2*h**2*u**2*v**2 + 3*h**2*u**2*v + h**2*u**2 + h**2*u*v**3 + 5*h**2*u*v**2 + h**2*u*v + 2*h**2*v**3 + h*u**3*v + h*u**2*v**2 + 3*h*u**2*v + 3*h*u*v**2 + u**2*v",
+    "1": "2*h**4*u**2*v + 2*h**4*u*v**2 + h**3*u**3*v + h**3*u**3 + 2*h**3*u**2*v**2 + 3*h**3*u**2*v + h**3*u*v**3 + 2*h**3*u*v**2 + h**3*u*v + h**3*v**2 + 2*h**2*u**3*v + h**2*u**3 + 5*h**2*u**2*v**2 + 2*h**2*u**2*v + 3*h**2*u*v**3 + h**2*u*v**2 + 2*h**2*u*v + h**2*v**3 + h**2*v**2 + 2*h*u**3*v + 3*h*u**2*v**2 + h*u*v**3 + 2*h*u*v**2 + h*u*v + h*v**3 + u**3*v + u**2*v**2 + u*v**2",
+    "2": "h*u*v*(h + 1)*(h*v + u*v + u + v**2)"
+  },
+  "negative_tree_denominator_factor": [
+    [
+      "h**2 + v",
+      1
+    ],
+    [
+      "u + v - 1",
+      1
+    ],
+    [
+      "h*u + h*v + tau*v",
+      1
+    ],
+    [
+      "h*u + h*v + u",
+      1
+    ],
+    [
+      "h**3*u + h**3*v + h**2*tau*v + 2*h**2*u + 2*h**2*v + h*tau*v + h*tau + 2*h*u + h*v + h + tau + u",
+      1
+    ],
+    [
+      "tau*u + 1",
+      1
+    ]
+  ]
+}

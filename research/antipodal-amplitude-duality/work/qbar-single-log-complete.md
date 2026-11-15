@@ -121,7 +121,7 @@ After multiplication by \(\log\epsilon\), (2) gives zero maximal length-five sym
 
 ## Physical limit still required
 
-The computation first expands at fixed longitudinal parameter, then integrates with a common cutoff. The periodic equation instead requires the prescribed regulated integral and transverse residue. Boundary regions can distinguish these operations. The separate [left-remainder calculation](qbar-left-remainder.md) addresses leading regional BDS data, but a full contour-matched endpoint analysis and the finite weight-five source remain distinct tasks.
+The computation first expands at fixed longitudinal parameter, then integrates with a common cutoff. The periodic equation instead requires the prescribed regulated integral and transverse residue. Boundary regions can distinguish these operations. The separate [global BDS argument](qbar-endpoint-global.md) now controls the displayed nonlinear remainder term under a common-cutoff realization. The NMHV endpoint contribution, finite Ward–kink matching, and finite weight-five source remain distinct tasks.
 
 The result is a nontrivial consistency condition for the proposed physical source, not a proof of its all-loop Ward identity or the amplitude–form-factor duality. It supplies a complete finite-order regulator cancellation that the earlier alphabet and prefactor calculations could not establish on their own.
 

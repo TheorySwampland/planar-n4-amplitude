@@ -62,6 +62,24 @@ def logarithm(expression):
     return clean(result)
 
 
+@cache
+def asymptotic_logarithm(expression):
+    """Leading delta letter map, retaining its logarithmic valuation."""
+    expression = sp.cancel(expression)
+    if expression == 0:
+        raise ValueError("An identically zero letter needs a separate prescription")
+    numerator,denominator = sp.fraction(expression)
+    def leading(polynomial):
+        terms = sp.Poly(polynomial,delta)
+        order = min(monomial[0] for monomial,_ in terms.terms())
+        return order,terms.coeff_monomial(delta**order)
+    n_order,n_coefficient = leading(numerator)
+    d_order,d_coefficient = leading(denominator)
+    result = defaultdict(Fraction,logarithm(n_coefficient/d_coefficient))
+    result[delta] += n_order-d_order
+    return clean(result)
+
+
 def append(tensor, letter):
     result = defaultdict(Fraction)
     for word, coefficient in tensor.items():
@@ -89,31 +107,40 @@ class LinearIntegrator:
         self.lower = lower
         self.upper = upper
 
+    letter = staticmethod(logarithm)
+
+    def append(self,tensor,letter):
+        result = defaultdict(Fraction)
+        for word,coefficient in tensor.items():
+            for factor,power in self.letter(letter).items():
+                result[word+(factor,)] += coefficient*power
+        return clean(result)
+
     @cache
     def boundary_word(self, word, endpoint):
         images = {}
         for index in set(word):
             kappa, root = self.letters[index]
             value = kappa if root is None else kappa*(endpoint-root)
-            images[index] = logarithm(value)
+            images[index] = self.letter(value)
         return substitute({word: Fraction(1)},images)
 
     @cache
     def word_integral(self, pole, word):
         if not word:
             return {(letter,): coefficient for letter, coefficient in
-                    logarithm((self.upper-pole)/(self.lower-pole)).items()}
+                    self.letter((self.upper-pole)/(self.lower-pole)).items()}
         result = add(
-            (1,append(self.boundary_word(word,self.upper),self.upper-pole)),
-            (-1,append(self.boundary_word(word,self.lower),self.lower-pole)),
+            (1,self.append(self.boundary_word(word,self.upper),self.upper-pole)),
+            (-1,self.append(self.boundary_word(word,self.lower),self.lower-pole)),
         )
         tail, last = word[:-1], word[-1]
         kappa, root = self.letters[last]
-        result = add((1,result),(1,append(self.word_integral(pole,tail),kappa)))
+        result = add((1,result),(1,self.append(self.word_integral(pole,tail),kappa)))
         if root is not None and sp.cancel(pole-root) != 0:
             difference = add((1,self.word_integral(pole,tail)),
                              (-1,self.word_integral(root,tail)))
-            result = add((1,result),(1,append(difference,pole-root)))
+            result = add((1,result),(1,self.append(difference,pole-root)))
         return result
 
     def integrate(self, tensor, pole):
@@ -122,6 +149,12 @@ class LinearIntegrator:
             for output, value in self.word_integral(pole,word).items():
                 result[output] += coefficient*value
         return clean(result)
+
+
+class EndpointIntegrator(LinearIntegrator):
+    """Push the endpoint letter homomorphism through the exact recursion."""
+
+    letter = staticmethod(asymptotic_logarithm)
 
 
 @cache

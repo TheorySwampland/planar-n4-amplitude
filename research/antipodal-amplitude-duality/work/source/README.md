@@ -6,6 +6,7 @@ This directory stores selected reference text and machine-readable research data
 | --- | --- | --- |
 | `arxiv-2605.28955v2` | [arXiv source](https://arxiv.org/src/2605.28955v2) | Two-loop NMHV ratio and hard-function symbols, ancillary format description, main and supplemental text, bibliography |
 | `arxiv-2411.01571v3` | [arXiv source](https://arxiv.org/src/2411.01571v3) | Four-point MHV remainder coproduct table, 93-letter alphabet, paper text and bibliography |
+| `arxiv-2012.12286v2` | [Version-locked ancillary file](https://arxiv.org/src/2012.12286v2/anc/cEandRsymbols.txt) | Pre-duality three-point BDS-like and remainder symbols; only loop orders one through three are used for the target |
 
 [manifest.json](manifest.json) records the original source URL, byte size, and SHA-256 hash of every retained file. Original files are unchanged. Archives and unneeded figures/styles were not retained here.
 
