@@ -1,6 +1,6 @@
 # Normal derivative family
 
-Status: the second normal derivative family is now proved at every tangential derivative order. An exact recurrence valid for every normal order reduces the remaining problem to finite-weight HPL moments and a finite tensor-product principal part. A uniform proof for all normal orders has not been obtained. The new derivations await independent review.
+Status: this note proves the second normal derivative family at every tangential order and derives the exact all-normal-order recurrence. The subsequent [uniform face proof](face-uniform.md) establishes the complete mixed face theorem by bounding the full radial combination. The [principal tensor proof](principal-uniform.md) also resolves the finite principal-part positivity problem below. The new derivations await independent review.
 
 ## Definition and result
 
@@ -198,7 +198,7 @@ $$
 
 its part that depends nontrivially on $x$ is a sum of just **53 tensor products of ordinary one-variable HPLs**, listed in [top-normal-tensor.json](top-normal-tensor.json). Proving coefficient positivity of this fixed tensor expression would control the principal part for every normal order simultaneously.
 
-This finite tensor problem is not yet solved. The product-HPL cone tested in [top-search.py](top-search.py), including convergent-tail bounds and harmonic-square inequalities, was insufficient. There is also a lower-polynomial remainder $D_j=h_j-x^jA_j$ whose coefficient positivity must be controlled uniformly. The first two orders have such proofs, but their fixed constants do not establish the general case.
+The product-HPL cone tested in [top-search.py](top-search.py), including convergent-tail bounds and harmonic-square inequalities, was insufficient. The later [principal tensor proof](principal-uniform.md) resolves this finite problem with a uniform positive reserve. Separate coefficient positivity of the lower-polynomial remainder $D_j=h_j-x^jA_j$ is still not established at every order; the full [uniform face proof](face-uniform.md) avoids that extra requirement by controlling the complete combination.
 
 One explicit reason to retain the parameter dependence is the principal coefficient of $H_{111}$ after its standard tail subtraction:
 
@@ -218,4 +218,4 @@ uv run --with sympy research/six-point-complete-monotonicity/work/three-loop-fac
 
 The second command checks the exact principal-term identity, all scalar signs with rigorous rational zeta bounds, the finite initial coefficients of $D$, and the positive infinite-tail constant. It does not use the earlier bivariate scan. The third command establishes the all-$j$ harmonic-sum identity and its finite tensor generating function.
 
-The full face theorem still requires positivity for every $g_j$ at every tangential derivative order. This batch proves $j=2$ and reduces the principal part of the uniform problem to a fixed finite tensor expression, but leaves the uniform tensor and remainder inequalities unresolved.
+This batch proves $j=2$ and reduces the principal generating function to a fixed finite tensor expression. The subsequent [uniform face proof](face-uniform.md) supplies all mixed derivative orders without requiring the lower-polynomial remainders to be positive separately.

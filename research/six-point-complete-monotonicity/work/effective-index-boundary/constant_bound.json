@@ -1,0 +1,9 @@
+{
+  "scope": "Lower-bound formulas at 000; this does not assert a negative actual coefficient",
+  "pi_bound_source": "../amplitude-kernel/effective-scope.py, previously proved Machin bounds",
+  "elementary_moment_bound_expression": "(63*zeta4-52*zeta2+12)/32",
+  "elementary_bound_certified_upper": "-130614501866313/781250000000000",
+  "two_term_geometric_bound_expression": "(63*zeta4-25*zeta2-27)/32",
+  "geometric_bound_certified_lower": "188553436340451012181/96000000000000000000000",
+  "geometric_bound_lower_exceeds": "1/1000"
+}

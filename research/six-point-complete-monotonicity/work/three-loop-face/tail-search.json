@@ -1,6 +1,6 @@
 {
   "success": false,
   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
-  "word_count": 342,
-  "edge_count": 789
+  "word_count": 328,
+  "edge_count": 671
 }

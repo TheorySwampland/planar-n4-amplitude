@@ -41,7 +41,7 @@ def dominance(a,b):
 for word in list(words):
     for cut in range(1,len(word)):
         prefix,tail=word[:cut],word[cut:]
-        if tail[0]!='0' or not set(tail)-{'0'}<=set(prefix):continue
+        if '0' in prefix or tail[0]!='0' or not set(tail)-{'0'}<=set(prefix):continue
         canonical=tail.replace('2','1')
         if canonical in M:edge({prefix:M[canonical],word:-1},'covered-tail')
 

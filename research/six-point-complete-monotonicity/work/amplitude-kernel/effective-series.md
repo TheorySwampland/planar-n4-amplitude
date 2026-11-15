@@ -1,6 +1,6 @@
 # Effective-counterterm coefficient reduction
 
-Research date: 2026-11-15. This note reduces complete monotonicity of \(F=-C_{\rm eff}\) on the unit cube to an explicit arithmetic inequality for its Taylor coefficients. The inequality is not proved here. The result is a concrete finite coefficient formula, not a sign conclusion for the full effective counterterm.
+Research date: 2026-11-15. This note gives the exact arithmetic coefficient criterion for complete monotonicity of \(F=-C_{\rm eff}\) on the unit cube. [The completed theorem](effective-cm.md) proves the inequality for every index using uniform analytic bounds and thirty exact finite certificates. The formulas and implementation below supply that proof's exact coefficients; the derivation awaits independent review.
 
 Use the exact definitions in [amplitude-kernel.md](../amplitude-kernel.md): \(C_{\rm eff}=C+C_{\rm b}+C_{\rm R}\), \(G=I_W+3I_m\), and the original coupling convention. Put
 
@@ -18,7 +18,7 @@ F\text{ is CM on }(0,1)^3
 e_{ijk}\ge0\text{ for every }i,j,k.
 \]
 
-The forward implication follows by continuity of the signed derivatives at \((1,1,1)\); the reverse implication follows by termwise differentiation of the convergent nonnegative power series. This cube statement would imply the desired property on \(S\). A negative coefficient at this reference point, however, would refute only the cube extension, because \((1,1,1)\notin S\).
+The forward implication follows by continuity of the signed derivatives at \((1,1,1)\); the reverse implication follows by termwise differentiation of the convergent nonnegative power series. The proved cube statement implies the desired property on \(S\). The distinction between these domains still matters: a hypothetical negative coefficient at this reference point would refute only the cube extension, because \((1,1,1)\notin S\).
 
 ## Pairwise contribution
 
@@ -110,14 +110,14 @@ B_{ijk}:={}&[z^iy^jt^k]16(C+C_{\rm b})\\
 \end{aligned}
 \]
 
-Consequently the unresolved cube-CM question is precisely
+Consequently the exact cube-CM criterion is
 
 \[
 \boxed{16e_{ijk}=A_{ij}+A_{jk}+A_{ki}-B_{ijk}\ \ge0
 \qquad\text{for all }i,j,k\ge0.}
 \]
 
-This formula retains every normalization and scalar-hexagon contribution. Positivity of \(g_{mn}\), \(f_{jk}\), and \(v_i\) separately does not prove the inequality.
+This formula retains every normalization and scalar-hexagon contribution. Positivity of \(g_{mn}\), \(f_{jk}\), and \(v_i\) separately does not prove the inequality; [the completed proof](effective-cm.md) establishes strict positivity of their full combination for every index.
 
 ## Finite scalar-hexagon recurrence
 
@@ -234,7 +234,7 @@ All \(n_{rs}\) are explicit finite harmonic expressions. The univariate coeffici
 
 and powers of \(L(y)-L(z)\) are obtained by finite convolution, using \([z^n]L(z)^p=p!\left[{n\atop p}\right]/n!\), with unsigned Stirling numbers of the first kind. Finally \(g_{ij}=g^W_{ij}+3g^m_{ij}\). This makes every coefficient \(e_{ijk}\) a rational linear combination of \(\zeta_4,\zeta_2,1\).
 
-## Exact calculation and remaining inequality
+## Exact calculation and completed inequality
 
 [effective_series.py](effective_series.py) implements these formulas using only exact rational arithmetic and the three symbolic basis elements \(\zeta_4,\zeta_2,1\). Run, for example,
 
@@ -252,5 +252,4 @@ e_{100}=\frac{35}{8}\zeta_4-\frac32\zeta_2-\frac{55}{32}.
 
 Both are positive, agreeing with the separately obtained reference-point formulas. No broad coefficient scan is part of this derivation, and no finite collection of positive coefficients is taken as proof of the infinite inequality.
 
-The concrete remaining task is to prove or refute
-\(A_{ij}+A_{jk}+A_{ki}\ge B_{ijk}\) for arbitrary nonnegative indices. The positive compact moment formulas retain information lost by treating the subtractions separately; the finite harmonic formulas make each individual inequality exact and reproducible. A uniform inequality has not yet been obtained.
+The inequality \(A_{ij}+A_{jk}+A_{ki}>B_{ijk}\) is now proved for arbitrary nonnegative indices. The positive compact moment formulas retain the physical and Mellin compensation, while the finite harmonic formulas make each individual coefficient exact and reproducible. [effective-cm.md](effective-cm.md) records the exhaustive analytic partition and the thirty exact finite certificates. Together with the established integral term, this gives all three-variable derivative signs used in [the full three-loop theorem](../three-loop-cm.md).

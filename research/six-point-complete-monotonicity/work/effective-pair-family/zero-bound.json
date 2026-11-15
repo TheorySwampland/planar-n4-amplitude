@@ -1,0 +1,49 @@
+{
+  "input": "Strong-axis unspecialized zero-slab lower formula, with Ck<=5/4,xi_k>=0,Tjk<=1/j+(j/(j+1))/K",
+  "zeta2_bounds": [
+    "3/2",
+    "5/3"
+  ],
+  "result": [
+    {
+      "j": 1,
+      "K": 5,
+      "slope": "-2*c**2 - c/2 + 2*f - q + 15/2",
+      "constant": "5*c**2 - 5*c*f/2 - 4*c*q + 5*c - 8*f - 181*q/20 + 25/2",
+      "slope_lower": "205/36",
+      "constant_lower": "-2303/432",
+      "endpoint_lower": "1657/216",
+      "success": true
+    },
+    {
+      "j": 2,
+      "K": 5,
+      "slope": "-2*c**2 - 5*c/3 + 2*f - q + 175/18",
+      "constant": "17*c**2/3 - 5*c*f/2 - 4*c*q + 47*c/9 - 26*f/3 - 123*q/20 + 961/72",
+      "slope_lower": "139/18",
+      "constant_lower": "95/432",
+      "endpoint_lower": "38561/2160",
+      "success": true
+    },
+    {
+      "j": 3,
+      "K": 5,
+      "slope": "-2*c**2 - 29*c/12 + 2*f - q + 811/72",
+      "constant": "37*c**2/6 - 5*c*f/2 - 4*c*q + 191*c/36 - 55*f/6 - 193*q/40 + 1309/96",
+      "slope_lower": "329/36",
+      "constant_lower": "2263/864",
+      "endpoint_lower": "101461/4320",
+      "success": true
+    },
+    {
+      "j": 4,
+      "K": 5,
+      "slope": "-2*c**2 - 89*c/30 + 2*f - q + 22369/1800",
+      "constant": "197*c**2/30 - 5*c*f/2 - 4*c*q + 9619*c/1800 - 287*f/30 - 801*q/200 + 12407/900",
+      "slope_lower": "18379/1800",
+      "constant_lower": "43829/10800",
+      "endpoint_lower": "2956213/108000",
+      "success": true
+    }
+  ]
+}

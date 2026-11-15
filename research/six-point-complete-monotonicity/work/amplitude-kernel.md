@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15. This note derives an exact common-parameter representation for the full even-ladder combination in [the cancellation analysis](three-loop-cancellation.md). It keeps all lower-weight counterterms and does not replace the amplitude by a positive component.
 
-The resulting representation is a concrete reduction of the remaining sign problem, but is not yet an amplitude positivity certificate. Its raw cyclic density is negative near one parameter boundary. Integrating its rational part exactly produces a more informative regrouping: several leading logarithmic counterterms cancel. The entire remaining integral $\mathcal I_\eta$ is now proved CM on the unit cube by combining the physical-weight argument with a positive Laplace representation of the complete Mellin contribution. The effective counterterm still requires control. The new derivations remain pending independent review.
+The representation now proves CM of the full amplitude triple derivative on the unit cube. Its raw cyclic density is signed, so its rational part is first integrated exactly. Both resulting terms, $\mathcal I_\eta$ and $-C_{\rm eff}$, have complete CM proofs: the first uses a combined Mellin Laplace density, and the second uses uniform cyclic moment domination with exact finite remainder certificates. The [full three-loop theorem](three-loop-cm.md) adds the face and line results and the value bound. The new derivations remain pending independent review.
 
 ## Full-function derivative target
 
@@ -383,7 +383,7 @@ In the remaining elementary terms, the squared logarithms from \(C\) and \(C_{\r
 \frac12\sum_{\rm cyc}(1+3u)\ell(u)\log^2(v/w)
 \]
 
-inside the common numerator \(16uvwC_{\rm eff}\). The other boundary terms are \(3\sum_u u\Phi_6(1,1,u)\). These formulas keep the full primitive, rational piece, and counterterm together. The later positive-piece argument proves CM of \(-C_{\rm R}\); the sign and complete monotonicity of the effective combination remain unsettled.
+inside the common numerator \(16uvwC_{\rm eff}\). The other boundary terms are \(3\sum_u u\Phi_6(1,1,u)\). These formulas keep the full primitive, rational piece, and counterterm together. The later positive-piece argument proves CM of \(-C_{\rm R}\), and the separate [effective-counterterm theorem](amplitude-kernel/effective-cm.md) controls the complete combination on the cube.
 
 ## Improved origin organization
 
@@ -415,7 +415,7 @@ The boundary term \(C_{\rm b}\), multiplied by \(uvw\), is power suppressed at t
 \quad}
 \]
 
-In particular, the sign-adjusted effective counterterm \(-C_{\rm eff}\) has the correct positive leading term on every fixed anisotropic origin ray \((u,v,w)=(x^a,x^b,x^c)\) with positive \(a,b,c\). This statement retains the compensation lost by a constant comparison of separate ladders. These asymptotics alone do not establish either part's global CM signs. The integral has since acquired the separate proof below; the effective counterterm remains open.
+In particular, the sign-adjusted effective counterterm \(-C_{\rm eff}\) has the correct positive leading term on every fixed anisotropic origin ray \((u,v,w)=(x^a,x^b,x^c)\) with positive \(a,b,c\). This statement retains the compensation lost by a constant comparison of separate ladders. These asymptotics alone do not establish either part's global CM signs; the completed proofs use the independent positive-density and coefficient arguments below.
 
 As a bounded diagnostic of the new full-function organization, a two-parameter quadrature at \((0.1,0.1,0.1)\) gives
 
@@ -499,7 +499,7 @@ whose Taylor coefficients at \(1-w=0\) are nonnegative. The remaining cross-rati
 
 These facts alone do not assert that a difference of the resulting CM functions is CM. The next result handles the complete Mellin contribution without separating its compensating terms. The effective counterterm is still not controlled by CM of its separate summands.
 
-An additional [parameter integration-by-parts organization](amplitude-kernel/parameter-ibp.md) moves all \(u,v\) derivatives onto the shared weights. It cancels the explicit mixed second derivative of the Mellin weight and leaves elementary weights multiplying \(k\) and \(k_w\). Its boundary terms are controlled, but positivity of the resulting full cyclic density remains open.
+An additional [parameter integration-by-parts organization](amplitude-kernel/parameter-ibp.md) moves all \(u,v\) derivatives onto the shared weights. It cancels the explicit mixed second derivative of the Mellin weight and leaves elementary weights multiplying \(k\) and \(k_w\). Its boundary terms are controlled. The completed proof does not require pointwise positivity of that alternative cyclic density.
 
 ## Complete Mellin contribution
 
@@ -533,7 +533,14 @@ Together with the physical-weight argument, this proves
 
 The independent [Mellin line theorem](amplitude-kernel/mellin-line.md) covers every even Mellin moment on $(1,1,w)$; the global density theorem above proves the particular second moment needed for this three-loop integral. Neither statement is an all-loop amplitude theorem.
 
-The [effective-counterterm reduction](amplitude-kernel/effective-counterterm.md) now supplies an explicit exact all-index Taylor inequality for the remaining sufficient claim that $-C_{\rm eff}$ is CM on the cube. Its numerator without the $(uvw)^{-1}$ prefactor fails CM, so that factor is retained. The effective counterterm also becomes negative on the large diagonal outside the cube, excluding a bare positive Laplace measure even when initially asserted locally; a bounded-domain proof needs to encode its domain. Simple monotone-index induction of its Taylor coefficients is also excluded. The [targeted separation test](amplitude-separation-scan.md) found 120 positive finite coefficients of the two pieces at three interior points, with uncertified quadrature errors; the integral's theorem rests on its positive representation, not those tests.
+The [effective-counterterm theorem](amplitude-kernel/effective-cm.md) proves $-C_{\rm eff}$ is CM on the cube by an exhaustive coefficient argument. Uniform physical-plus-Mellin moment inequalities cover every infinite index family, and 30 exact certificates cover the finite remainder. Its numerator without the $(uvw)^{-1}$ prefactor fails CM, and the full function becomes negative on the large diagonal outside the cube. Thus a bare positive Laplace measure and simple monotone-index induction remain excluded; the successful coefficient proof retains the bounded domain and full cyclic compensation. The prior [targeted separation test](amplitude-separation-scan.md) is numerical evidence only and is not used in this theorem.
+
+Consequently the exact regrouping gives
+
+\[
+\boxed{\mathcal E^{(3)}_{uvw}=\mathcal I_\eta+(-C_{\rm eff})
+\text{ is CM on }(0,1)^3.}
+\]
 
 ## Scope and continuation
 
@@ -541,9 +548,9 @@ The new full indexed homogeneous identity and the mixed-numerator reduction remo
 
 Derivative interchange in the shared measure follows from the existing Mellin and rung convergence bounds: on a compact positive kinematic set, absolute logarithmic moments are finite and derivatives of the positive Laplace kernel are dominated by the same kernel at a smaller positive point. Rational prefactors in \(\mathscr R\) are bounded on such compact sets. This justifies the fixed finite differentiations used here.
 
-No claim of three-loop complete monotonicity follows yet. The remaining sufficient bulk problem is CM of $-C_{\rm eff}$; a direct compensation inequality with the now-proved positive $\mathcal I_\eta$ remains possible if that separation fails. The exact coefficient formulation keeps its full dependence on every derivative index. The common projective measure in [hexagon-weight.md](hexagon-weight.md) also remains available, but its direct cyclic density has an interior negative region and needs a further integration or rearrangement. The full face mixed theorem is a separate missing premise of the cube-to-simplex transport strategy.
+The bulk derivative theorem above, the [full mixed-face theorem](three-loop-face/face-uniform.md), and the established pure-line theorem give every nonzero three-loop derivative sign on the cube by boundary integration. The finite value bound completes [three-loop CM on the simplex](three-loop-cm.md). The common projective measure in [hexagon-weight.md](hexagon-weight.md) remains a useful alternative organization, although its raw density is signed. The all-loop amplitude proposition remains unresolved beyond these fixed-loop results.
 
-One exact next substitution keeps only an integrated scalar hexagon and explicit bivariate functions in \(G\):
+An additional exact substitution keeps only an integrated scalar hexagon and explicit bivariate functions in \(G\):
 
 \[
 G=\frac1c\left[\int_0^1\Phi_6(u,v,t)\,dt+Q(u,v)\right],

@@ -1,0 +1,129 @@
+{
+  "source_sha256": "afa7aafbb63a89ca939b33ab9600bb430dec9f98254ba00acf24b0c8b8b666da",
+  "claim": "every mixed Taylor coefficient of the 53-term principal tensor expression is strictly positive",
+  "normalization": "P_ij = i*j*[x^i*y^j] principal, with i,j>=1",
+  "core_identity": "A*B*C/2 + A*B*D/2 - A*B*z2/4 + A*E/8 - A*F/4 - A*K/4 + 3*A*X/8 - B*E/4 + B*F/4 - B*J/4 + 3*B*V/8 - 3*C*U/8 - 3*C*W/8 - 3*C*z2/4 - 3*D*U/8 - 3*D*W/8 - 3*D*z2/4 - 3*G/8 - 3*J4/8 + M/8 + N/4 + 3*U*z2/4 + 3*W*z2/4 + 21*z2**2/10",
+  "negative_rational": "-A*ri**2*rj/8 - ri**3*rj/8 - ri*rj*z2/4",
+  "positive_rational_term": [
+    {
+      "x": "11",
+      "y": "01",
+      "coefficient": "z2/2"
+    },
+    {
+      "x": "01",
+      "y": "11",
+      "coefficient": "z2/2"
+    },
+    {
+      "x": "11",
+      "y": "0001",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "11",
+      "y": "0011",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "01",
+      "y": "0101",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "11",
+      "y": "0101",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "1111",
+      "y": "01",
+      "coefficient": "3/8"
+    },
+    {
+      "x": "001",
+      "y": "011",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "011",
+      "y": "011",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "11",
+      "y": "0111",
+      "coefficient": "3/8"
+    },
+    {
+      "x": "001",
+      "y": "001",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "011",
+      "y": "001",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "0101",
+      "y": "01",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "1101",
+      "y": "01",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "01",
+      "y": "1001",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "01",
+      "y": "1011",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "0001",
+      "y": "11",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "0011",
+      "y": "11",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "0101",
+      "y": "11",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "0111",
+      "y": "11",
+      "coefficient": "3/8"
+    },
+    {
+      "x": "01",
+      "y": "1101",
+      "coefficient": "1/8"
+    },
+    {
+      "x": "01",
+      "y": "1111",
+      "coefficient": "3/8"
+    }
+  ],
+  "bulk": {
+    "range": "i,j>=2",
+    "lower_bound": "3*z2**2/10 - 5*z2/16 - z3 + 173/128",
+    "elementary_rational_lower_bound": "16739/48000"
+  },
+  "boundary": {
+    "range": "i=1 or j=1",
+    "lower_bound": "6*z2**2/5 - z2/4 - 5/32",
+    "elementary_rational_lower_bound": "29989/12000"
+  }
+}

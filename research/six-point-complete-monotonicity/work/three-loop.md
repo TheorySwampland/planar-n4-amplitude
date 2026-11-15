@@ -1,6 +1,6 @@
 # Three-loop derivative exploration
 
-Research date: 2026-11-15. This note explores extending [the complete two-loop proof](two-loop.md) to three loops. It supplies an exact derivative decomposition and an obstruction to one narrow kernel ansatz. It does not prove or disprove three-loop complete monotonicity.
+Research date: 2026-11-15. This note supplies the exact three-loop derivative decomposition and an obstruction to one narrow kernel ansatz. The subsequent [complete three-loop proof](three-loop-cm.md) uses the larger ladder representation, the combined Mellin kernel, full counterterm domination, and boundary transport. The derivations remain pending independent review.
 
 ## Exact input
 

@@ -1,6 +1,6 @@
-# Conditional three-loop value bound
+# Three-loop value bound
 
-Research date: 2026-11-15. This note removes a possible final value-sign hurdle from the cube-to-simplex strategy. It is a conditional reduction, not a proof of three-loop CM: the required bulk and face mixed-derivative inequalities remain open. The new argument has not been independently reviewed.
+Research date: 2026-11-15. This finite Taylor argument proves $-\mathcal E^{(3)}>779/1000$ on the positive simplex. Its derivative premise has now been established by the bulk, face, and line theorems assembled in [the complete three-loop proof](three-loop-cm.md). The argument below is retained in its reusable conditional form. The new results have not been independently reviewed.
 
 ## Claim
 
@@ -87,13 +87,15 @@ P\ge K+\frac{c_3}{3}+\left(D-\frac{c_3}{3}\right)p_2
 
 Equality for the polynomial occurs at permutations of $(z_1,z_2,z_3)=(1,1,0)$. The strict inequality in the open target simplex follows by its strict coordinate monotonicity. [The arithmetic certificate](three-loop-value/certificate.json) encloses every scalar inequality by rational zeta bounds and proves $B>779/1000$. Its [generator](three-loop-value/certificate.py) derives the coefficients from the retained exact boundary restrictions.
 
-## Remaining derivative hypothesis
+## Established derivative premise
 
-The established line theorem and the following two missing cube statements would imply the nonzero-derivative hypothesis:
+The established line theorem and the following two cube statements imply the nonzero-derivative hypothesis:
 
-* $\mathcal E^{(3)}_{uvw}$ is CM on $(0,1)^3$.
-* On each face with the third coordinate equal to one, $-\partial_u\partial_v\mathcal E^{(3)}(u,v,1)$ is CM in the two remaining coordinates.
+* $\mathcal E^{(3)}_{uvw}$ is CM on $(0,1)^3$. This follows from CM of both terms in the exact regrouping, including the [effective-counterterm theorem](amplitude-kernel/effective-cm.md).
+* On each face with the third coordinate equal to one, $-\partial_u\partial_v\mathcal E^{(3)}(u,v,1)$ is CM in the two remaining coordinates. This is now proved by the uniform face argument and permutation symmetry.
 
 In $z$ coordinates these say that the full-support third derivative and the boundary mixed second derivative are absolutely monotone. For any derivative with support two, integrate its third-coordinate derivative from that face. Its boundary value and its integral are both nonnegative. Then integrate the support-two derivatives from the established positive pure derivatives on the boundary line. This proves every nonzero derivative sign by the fundamental theorem of calculus.
 
-The first and second normal boundary families proved so far do not supply the entire face statement. A bulk theorem only on the smaller simplex would also not authorize this cube transport from the faces at coordinate one. These domain requirements are part of the conditional reduction.
+The uniform face proof combines an all-index analytic bound, the first normal family, and a directed-integer certificate for precisely the remaining 7,185 index pairs. Thus the earlier normal-family gap is closed. A bulk theorem only on the smaller simplex would still not authorize this cube transport from the faces at coordinate one.
+
+The exact identity $\mathcal E^{(3)}_{uvw}=\mathcal I_\eta-C_{\rm eff}$ now has both terms CM on the cube. The full cyclic coefficient inequality for $-C_{\rm eff}$ is proved by uniform moment bounds and an exhaustive finite remainder certificate. All premises above are therefore established, and the value bound applies to the actual amplitude. The all-loop goal is broader than this completed three-loop case.

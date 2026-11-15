@@ -6,7 +6,7 @@ Research date: 2026-11-15. The sign-adjusted effective counterterm
 F=-C_{\rm eff}=-C-C_{\rm b}-C_{\rm R}
 \]
 
-is the present target of this route. Its global complete monotonicity on \(S\), or on the problem's smaller domain \(P\), remains unproved. No counterexample to \(F\)'s own derivative signs was obtained. The results below supply exact boundary signs, a finite arithmetic formulation of a stronger cube theorem, and an analytic obstruction to discarding the factor \((uvw)^{-1}\).
+is now proved strictly completely monotone on \((0,1)^3\), hence on \(S\) and the problem's smaller domain \(P\). [The completed theorem](effective-cm.md) combines uniform bounds for every infinite coefficient family with thirty exact finite certificates. This note preserves the boundary formulas, exact coefficient formulation, and obstructions to stronger shortcuts that led to that proof. The derivation awaits independent review.
 
 The definitions and normalizations are those of [amplitude-kernel.md](../amplitude-kernel.md). In particular,
 
@@ -47,7 +47,7 @@ Therefore
 
 For an elementary exact lower bound, \(\zeta_4>27/25\) and \(\zeta_2<5/3\) give \(F(1,1,1)>1/600\). These zeta bounds follow from a finite positive partial sum and the integral test, respectively. The value is approximately \(0.03493090493\).
 
-This point lies outside \(S\). Its role is to fix the boundary datum for a possible cube Taylor argument, not to provide a lower bound throughout \(S\) before derivative signs are proved.
+This point lies outside \(S\). It fixes the reference datum used in the completed cube Taylor argument; the global sign conclusion follows from that argument's all-index coefficient theorem.
 
 ## Controlled small-variable limit
 
@@ -76,7 +76,7 @@ D_1=B(u)+B(v)-2\zeta_2
 +t_ut_v\left[\frac{1+3u}{1-u}+\frac{1+3v}{1-v}\right].
 \]
 
-The coefficient \(D_1/(uv)\) is CM on the unit square. The proof remains controlled toward a compact portion of the collinear face \(u+v=1\). These statements imply the required eventual signs at each fixed derivative order in their specified limiting regimes. They neither produce a common neighborhood valid for all derivative orders nor establish the interior theorem.
+The coefficient \(D_1/(uv)\) is CM on the unit square. The proof remains controlled toward a compact portion of the collinear face \(u+v=1\). These statements imply the required eventual signs at each fixed derivative order in their specified limiting regimes. They do not produce a common neighborhood valid for all derivative orders. The interior theorem is established separately by [the complete coefficient proof](effective-cm.md).
 
 ## Why the prefactor must remain
 
@@ -118,11 +118,11 @@ J_{uvw}(1/5,1/5,1/5)>0,
 
 contradicting the CM requirement \(-J_{uvw}\ge0\). This point lies in \(P\), since \(\Delta=(1-x)^2(1-4x)>0\) at \(x=1/5\).
 
-This is an auxiliary obstruction only. Multiplication by \(uvw\) does not preserve CM, and the factor \((uvw)^{-1}\) may supply essential compensation in \(F\). The full effective counterterm, including that prefactor, remains the candidate under investigation.
+This is an auxiliary obstruction only. Multiplication by \(uvw\) does not preserve CM. The completed theorem proves CM of the full effective counterterm with its \((uvw)^{-1}\) prefactor retained, so the distinction is essential.
 
 ## Global coefficient formulation
 
-The functions entering \(F\) are analytic in the polydisk \(|1-u|,|1-v|,|1-w|<1\), on the fixed Euclidean branches. The positive integral formulas for \(G\) and \(\Phi_6\), together with the elementary/HPL formulas, make this domain explicit. Thus nonnegative Taylor coefficients at \((1,1,1)\) would prove CM of \(F\) on the full unit cube, a sufficient stronger result for \(S\).
+The functions entering \(F\) are analytic in the polydisk \(|1-u|,|1-v|,|1-w|<1\), on the fixed Euclidean branches. The positive integral formulas for \(G\) and \(\Phi_6\), together with the elementary/HPL formulas, make this domain explicit. The now-proved positive Taylor coefficients at \((1,1,1)\) establish CM of \(F\) on the full unit cube, a sufficient stronger result for \(S\).
 
 Write
 
@@ -160,7 +160,7 @@ Its \(s^2\) coefficient is the positive moment for \(I_m\), with density
 \log^2\frac{1-\alpha}{1-\beta}.
 \]
 
-The remaining global problem is a definite coefficient-domination inequality between these bivariate moments, the physical rung moments, and the displayed harmonic/scalar-hexagon counterterms. That inequality has not been proved here. Positivity of its summands before subtraction is insufficient; the established coefficient formula retains the complete combination.
+The global proof is a coefficient-domination inequality between these bivariate moments, the physical rung moments, and the displayed harmonic/scalar-hexagon counterterms. [The completed proof](effective-cm.md) retains the full cyclic combination. Positivity of the separate summands before subtraction would be insufficient.
 
 ## Obstruction to a positive Laplace measure
 
@@ -215,9 +215,9 @@ The inequality follows from \((1+xA)(1+xB)\ge x(A+B)\). Finiteness follows from 
 
 This excludes a representation \(F(x)=\int_{[0,\infty)^3}e^{-x\cdot\lambda}\,d\mu(\lambda)\) with a nonnegative measure on nonnegative rates on the entire positive octant. It also excludes such a measure representing \(F\) merely on an open cube or simplex neighborhood. A positive measure convergent there converges on every componentwise larger point, and its Laplace transform is analytic in the interior of that upward convergence domain. Equality with the real-analytic \(F\) continues to large diagonal points, contradicting their negative values. Thus a bounded-domain proof must retain factors such as \(1-u\), use a positive Taylor representation, or otherwise encode the domain; restricting the stated domain of the same bare positive Laplace formula would not resolve the obstruction.
 
-## Next coefficient lemma
+## Cyclic coefficient theorem
 
-The exact all-index coefficient inequality is therefore a better immediate target than a full-octant positive density. A naive monotone-index induction is also too strong. The exact coefficient formula gives
+The completed proof uses the exact all-index coefficient inequality. A naive monotone-index induction would have been too strong. The exact coefficient formula gives
 
 \[
 e_{144}-e_{044}
@@ -227,7 +227,7 @@ e_{144}-e_{044}
 
 [effective-scope.py](effective-scope.py) certifies this single diagnostic with rational arithmetic and elementary Machin bounds for \(\pi\); it obtains an upper bound below \(-59/1000\). It does not scan coefficient boxes. This disproves the proposed shortcut \(e_{i+1,j,k}\ge e_{ijk}\), not nonnegativity of the original coefficients.
 
-The concrete remaining lemma is the full cyclic domination inequality from [effective-series.md](effective-series.md):
+The full cyclic domination inequality derived in [effective-series.md](effective-series.md) is now established:
 
 \[
 \boxed{\sum_{\rm cyc}A^W_{ij}
@@ -237,8 +237,8 @@ The concrete remaining lemma is the full cyclic domination inequality from [effe
 
 where \(A^W\) and \(A^m\) are the same cumulative moment expressions applied separately to \(I_W\) and \(I_m\). Their positive square and triangle measures are explicit. This statement retains the scalar-hexagon cumulative face term in \(B\), and is exactly the original coefficient inequality rather than a stronger coordinatewise monotonicity condition.
 
-The highest-value next move is a bound on these complete gamma-shaped or ordered moments, with the physical and Mellin contributions retained together. The new Mellin variance argument suggests tools for the normalized logarithmic moments, but supplies no direct inequality for the subtraction above. A uniform weighted recurrence or a positive remainder identity for this precise lemma would prove the cube theorem. No such remainder identity has been established in this batch.
+The proof combines the physical moment bound with the retained Mellin variance and exact axis compensation, then controls the scalar-hexagon cumulative term. Uniform harmonic bounds cover every infinite index family; thirty rational certificates cover the finite complement. [effective-cm.md](effective-cm.md) gives the exhaustive partition and proof dependencies. This establishes the cube theorem without a full-octant positive density or monotone-index induction.
 
 ## Current conclusion
 
-The original effective counterterm has positive analytic boundary data and passes the controlled leading-coefficient tests. A stronger numerator-CM shortcut is rigorously excluded. The exact Taylor formulation is a global route to the full function, but its all-index inequality remains open. The finite positive jets recorded separately in [the separation scan](../amplitude-separation-scan.md) remain numerical evidence at their stated points and derivative orders.
+The original effective counterterm is strictly CM on the unit cube, including every mixed derivative and the value. The stronger numerator-CM, full-octant, and monotone-index shortcuts remain excluded. The completed counterterm theorem supplies the bulk derivative input to [the full three-loop synthesis](../three-loop-cm.md). The finite positive jets recorded separately in [the separation scan](../amplitude-separation-scan.md) remain numerical evidence at their stated points and derivative orders; they are not used as a substitute for the all-index proof.
