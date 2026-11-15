@@ -1,0 +1,12 @@
+{
+	"complement":"2*x^3 + 3*x^2*y - 3*x*y^2 - 2*y^3",
+	"cyclic_residual":0,
+	"odd_parameter_transposition_residual":0,
+	"old_cubic_rank":3,
+	"rank_with_complement":4,
+	"large_diagonal_prefactor":"Pi^3\/2",
+	"normalized_log_gamma_through_degree_three":"(Pi^2*s^2)\/3 + (Pi^2*s*t)\/3 + (Pi^2*t^2)\/3 - 8*s^2*t*Zeta[3] - 8*s*t^2*Zeta[3]",
+	"joint_coefficient_21_relative_to_Phi6":"-8*Zeta[3]",
+	"normalized_p_relative_to_Phi6":"96*Zeta[3]",
+	"raw_p_relative_to_Phi6":"84*Zeta[3]"
+}

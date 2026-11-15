@@ -1,0 +1,7364 @@
+{
+  "definition": "B_p,j=M_j B_p0,j+W_j B_p1,j+M_j sum_(0<=k<j) B_p2,k+V_j C_p,j; C_p,j=A_p1,j-D_1 A_p,j; B_p,0=0",
+  "source_term": "coefficient*j^(-power)*H_(j-1)(harmonic)*H_word(x), strict finite harmonic sums, j>=1",
+  "scope": "Physical mixed E4; apply f(x)->f(x)-f(0) at the root and symmetrize x,y to obtain normal-family-remainder.json",
+  "radial_sha256": "673516bb16843360cf013852d3147df9bbb4e902877a00b57471affd452fdff0",
+  "raw_state_count": 5804,
+  "state_count": 42,
+  "nonzero_source_count": 42,
+  "source_term_count": 892,
+  "root_source_j1_x0": {
+    "exact": "21*z2**2/20 + z2",
+    "lower": "8973859568877615480845772884290437911087411986811441173255089111809101/2000400020000000000000000000000000000000000000000000000000000000000000",
+    "upper": "89720651552220590475359474914263494142923013937165953219569101/20000000000000000000000000000000000000000000000000000000000000"
+  },
+  "deepest_source_multiple": {
+    "0111": "1/8",
+    "0112": "-1/8",
+    "0121": "-1/4",
+    "0122": "1/4",
+    "0211": "-1/4",
+    "0212": "1/4",
+    "0221": "1/8",
+    "0222": "-1/8",
+    "1121": "-1/8",
+    "1122": "1/8",
+    "1211": "-1/8",
+    "1212": "1/8",
+    "1221": "1/8",
+    "1222": "-1/8",
+    "2111": "1/8",
+    "2112": "-1/8",
+    "2121": "-1/8",
+    "2122": "1/8",
+    "2211": "-1/8",
+    "2212": "1/8"
+  },
+  "deepest_source_template": "(2*z2-H_(j-1)(2)-Li2(x))/j",
+  "deepest_after_V_coefficient": "(2*z2-H_(j-1)(2)-H_n(2))/(j*(n+j)), n>=0,j>=1",
+  "depth_three_basis": [
+    "h*delta/j",
+    "H_1(x)*delta/j",
+    "delta/j^2",
+    "Li3(x)/j",
+    "H_011(x)/j"
+  ],
+  "depth_three_coefficient": {
+    "011": [
+      "-3/8",
+      "1/8",
+      "0",
+      "-1/4",
+      "0"
+    ],
+    "012": [
+      "3/8",
+      "0",
+      "1/8",
+      "1/4",
+      "1/4"
+    ],
+    "021": [
+      "1/4",
+      "-1/8",
+      "0",
+      "3/8",
+      "1/8"
+    ],
+    "022": [
+      "-1/4",
+      "1/4",
+      "1/8",
+      "-3/8",
+      "1/8"
+    ],
+    "111": [
+      "-5/16",
+      "1/16",
+      "-1/16",
+      "-1/16",
+      "1/16"
+    ],
+    "112": [
+      "5/16",
+      "1/16",
+      "3/16",
+      "1/16",
+      "3/16"
+    ],
+    "121": [
+      "3/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "3/16"
+    ],
+    "122": [
+      "-3/16",
+      "-1/16",
+      "-1/16",
+      "-1/16",
+      "-3/16"
+    ],
+    "211": [
+      "-1/16",
+      "1/16",
+      "1/16",
+      "-3/16",
+      "-1/16"
+    ],
+    "212": [
+      "1/16",
+      "-1/16",
+      "-1/16",
+      "3/16",
+      "1/16"
+    ],
+    "221": [
+      "1/16",
+      "-3/16",
+      "-1/16",
+      "5/16",
+      "-1/16"
+    ],
+    "222": [
+      "-1/16",
+      "5/16",
+      "3/16",
+      "-5/16",
+      "5/16"
+    ]
+  },
+  "deepest_symmetric_first_mixed_layer": {
+    "1,3": "z2/128",
+    "2,2": "-5*z2/384",
+    "3,1": "z2/128"
+  },
+  "state": {
+    "": {
+      "child": {
+        "0": "0",
+        "1": "1",
+        "2": "2"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2*z3 - 5*z5/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "coefficient": "-11/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            4
+          ],
+          "coefficient": "-11/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-11/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            3
+          ],
+          "coefficient": "-11/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-11/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3,
+            2
+          ],
+          "coefficient": "-13/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            4,
+            1
+          ],
+          "coefficient": "-7/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            5
+          ],
+          "coefficient": "-7/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-7/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            3
+          ],
+          "coefficient": "-7/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2,
+            2
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            3,
+            1
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            4
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1,
+            2
+          ],
+          "coefficient": "-7/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            2,
+            1
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            3
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4,
+            1,
+            1
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4,
+            2
+          ],
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            5,
+            1
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            6
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            3
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2,
+            2
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            3,
+            1
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            4
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            3
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3,
+            2
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            4,
+            1
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            5
+          ],
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "",
+          "power": 5,
+          "harmonic": [],
+          "coefficient": "z2"
+        },
+        {
+          "word": "",
+          "power": 5,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "000001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/4"
+        },
+        {
+          "word": "00001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "000011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/4"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "0001",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0001",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "000101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "00011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "000111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "9/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "001",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "001001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "00101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "0011",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0011",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "00111",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "001111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-7/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 4,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "01",
+          "power": 5,
+          "harmonic": [],
+          "coefficient": "-1/2"
+        },
+        {
+          "word": "010001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "010011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "0101",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "010101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "01011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "011011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "0111",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "0111",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "011101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2*z3 + 5*z5/2"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            4,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            5
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "1",
+          "power": 4,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "100001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "10001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "10001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "100011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1001",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1001",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "100101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "7/16"
+        },
+        {
+          "word": "10011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "10011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "100111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "10101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "101011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1011",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1011",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "10111",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "10111",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "110001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "11001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "110011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1101",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1101",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "110101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "110111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "111",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "111",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "1111",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "111101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        }
+      ]
+    },
+    "0": {
+      "child": {
+        "1": "01",
+        "2": "02"
+      },
+      "source": [
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "10001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "10011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "10101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "10111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "11011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "11101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "1": {
+      "child": {
+        "1": "11",
+        "2": "12"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3*z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            3
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            4
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            3
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            5
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "00001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "0001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "00011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "00101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "0011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "00111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "0111",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "01111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-21*z2**2/20"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "10001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "7/16"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "10011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "7/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "10101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/8"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "10111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "11001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "7/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "11011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "7/16"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/2"
+        },
+        {
+          "word": "11101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/2"
+        }
+      ]
+    },
+    "2": {
+      "child": {
+        "1": "21",
+        "2": "22"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            3
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            4
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            3
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            5
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 4,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "00001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "0001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "00011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "00101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "0011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "00111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 4,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0111",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "21*z2**2/20"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "10001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "10011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "10101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "10111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "111",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "11101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        }
+      ]
+    },
+    "01": {
+      "child": {
+        "1": "011",
+        "2": "012"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "02": {
+      "child": {
+        "1": "021",
+        "2": "022"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        }
+      ]
+    },
+    "11": {
+      "child": {
+        "1": "111",
+        "2": "112"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        }
+      ]
+    },
+    "12": {
+      "child": {
+        "1": "121",
+        "2": "122"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0111",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        }
+      ]
+    },
+    "21": {
+      "child": {
+        "1": "211",
+        "2": "212"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/16"
+        }
+      ]
+    },
+    "22": {
+      "child": {
+        "1": "221",
+        "2": "222"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            1,
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            4
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 3,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "001",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "0011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1,
+            1
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 3,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "0101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "011",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "101",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "11",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        }
+      ]
+    },
+    "011": {
+      "child": {
+        "1": "0111",
+        "2": "0112"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3*z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "012": {
+      "child": {
+        "1": "0121",
+        "2": "0122"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3*z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        }
+      ]
+    },
+    "021": {
+      "child": {
+        "1": "0211",
+        "2": "0212"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "022": {
+      "child": {
+        "1": "0221",
+        "2": "0222"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        }
+      ]
+    },
+    "111": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        }
+      ]
+    },
+    "112": {
+      "child": {
+        "1": "1121",
+        "2": "1122"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        }
+      ]
+    },
+    "121": {
+      "child": {
+        "1": "1211",
+        "2": "1212"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        }
+      ]
+    },
+    "122": {
+      "child": {
+        "1": "1221",
+        "2": "1222"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        }
+      ]
+    },
+    "211": {
+      "child": {
+        "1": "2111",
+        "2": "2112"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/16"
+        }
+      ]
+    },
+    "212": {
+      "child": {
+        "1": "2121",
+        "2": "2122"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/16"
+        }
+      ]
+    },
+    "221": {
+      "child": {
+        "1": "2211",
+        "2": "2212"
+      },
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-3*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "3/16"
+        }
+      ]
+    },
+    "222": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            1,
+            2
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2,
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            3
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "3*z2/8"
+        },
+        {
+          "word": "",
+          "power": 2,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "001",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [
+            1
+          ],
+          "coefficient": "1/16"
+        },
+        {
+          "word": "01",
+          "power": 2,
+          "harmonic": [],
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "011",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "5*z2/8"
+        },
+        {
+          "word": "1",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-5/16"
+        },
+        {
+          "word": "101",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-5/16"
+        }
+      ]
+    },
+    "0111": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "0112": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "0121": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        }
+      ]
+    },
+    "0122": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        }
+      ]
+    },
+    "0211": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/4"
+        }
+      ]
+    },
+    "0212": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/2"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/4"
+        }
+      ]
+    },
+    "0221": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "0222": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "1121": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "1122": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "1211": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "1212": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "1221": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "1222": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "2111": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "2112": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "2121": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "2122": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    },
+    "2211": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "1/8"
+        }
+      ]
+    },
+    "2212": {
+      "child": {},
+      "source": [
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "z2/4"
+        },
+        {
+          "word": "",
+          "power": 1,
+          "harmonic": [
+            2
+          ],
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "01",
+          "power": 1,
+          "harmonic": [],
+          "coefficient": "-1/8"
+        }
+      ]
+    }
+  }
+}

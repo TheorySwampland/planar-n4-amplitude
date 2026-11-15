@@ -1,0 +1,112 @@
+{
+  "source_sha256": {
+    "four-loop-scan/system-exact.json": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+    "joint-mellin/cubic-ladder.json": "cc7db66571587e08e21ffd9c396968fa8fd188959eaecd4a04e2f65554a69f17"
+  },
+  "commutator_convention": "Right nested; [A,B]=AB-BA; operators act from the right",
+  "commutators": [
+    {
+      "coefficient": 1,
+      "word": [
+        "u",
+        "v",
+        "yu",
+        "1-u",
+        "u",
+        "w"
+      ]
+    },
+    {
+      "coefficient": 1,
+      "word": [
+        "w",
+        "u",
+        "yu",
+        "v",
+        "w",
+        "1-w"
+      ]
+    },
+    {
+      "coefficient": 2,
+      "word": [
+        "u",
+        "1-v",
+        "1-u",
+        "v",
+        "v",
+        "yw"
+      ]
+    },
+    {
+      "coefficient": 1,
+      "word": [
+        "u",
+        "1-u",
+        "1-v",
+        "1-u",
+        "v",
+        "yw"
+      ]
+    },
+    {
+      "coefficient": -1,
+      "word": [
+        "w",
+        "yw",
+        "yw",
+        "1-u",
+        "yu",
+        "v"
+      ]
+    }
+  ],
+  "odd_indices": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "functional": [
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "10",
+    "12",
+    "18",
+    "10",
+    "12",
+    "18",
+    "20"
+  ],
+  "ladder_values": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "candidate_order": [
+    "T03",
+    "T12"
+  ],
+  "candidate_values": [
+    "0",
+    "-5/8"
+  ],
+  "value_on_G6112": "20",
+  "scope": "Pure Horn candidates; physical joint-integral identification is separate"
+}

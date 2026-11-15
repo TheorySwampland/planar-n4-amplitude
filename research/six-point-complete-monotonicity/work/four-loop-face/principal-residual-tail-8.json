@@ -1,0 +1,91 @@
+{
+  "minimum_index": 8,
+  "negative_tail_words": 2866,
+  "product_lower": [
+    {
+      "x_depth": 1,
+      "y_depth": 1,
+      "coefficient": "-943*z2**3/240 - 2513*z2**2/40960 - 15*z2*z3/32 - 227*z2/524288 - 31*z3**2/64 - 327*z3/32768 - 345*z5/512 - 7/8388608"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 2,
+      "coefficient": "-2423*z2**2/5120 - 63*z2*z3/32 - 455*z2/131072 - 63*z3/1024 - 575*z5/64 - 2193/16777216"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 1,
+      "coefficient": "-2423*z2**2/5120 - 63*z2*z3/32 - 455*z2/131072 - 63*z3/1024 - 575*z5/64 - 2193/16777216"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 3,
+      "coefficient": "-107*z2**2/80 - 35*z2/4096 - 51*z3/256 - 5/524288"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 2,
+      "coefficient": "-393*z2**2/320 - 7*z2/256 - 31*z3/64 - 581/1048576"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 1,
+      "coefficient": "-107*z2**2/80 - 35*z2/4096 - 51*z3/256 - 5/524288"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 4,
+      "coefficient": "-11*z2/256 - 11*z3/8 - 13/16384"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 3,
+      "coefficient": "-29*z2/128 - 35*z3/16 - 655/131072"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 2,
+      "coefficient": "-29*z2/128 - 35*z3/16 - 655/131072"
+    },
+    {
+      "x_depth": 4,
+      "y_depth": 1,
+      "coefficient": "-11*z2/256 - 11*z3/8 - 13/16384"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 5,
+      "coefficient": "-z2/4 - 9/4096"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 4,
+      "coefficient": "-225/4096"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 3,
+      "coefficient": "-25/4096"
+    },
+    {
+      "x_depth": 4,
+      "y_depth": 2,
+      "coefficient": "-225/4096"
+    },
+    {
+      "x_depth": 5,
+      "y_depth": 1,
+      "coefficient": "-z2/4 - 9/4096"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 5,
+      "coefficient": "-1/32"
+    },
+    {
+      "x_depth": 5,
+      "y_depth": 2,
+      "coefficient": "-1/32"
+    }
+  ]
+}

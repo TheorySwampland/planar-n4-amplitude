@@ -1,6 +1,14 @@
-# Four-loop face exploration
+# Four-loop mixed face theorem
 
-Status: an exact representation of the actual four-loop face is available, its first two mixed normal derivative families are proved at every tangential order, and an analytic bound confines every possible remaining mixed Taylor-coefficient defect to a finite region. The full face mixed-derivative theorem remains open. The separate pure-line failure does not refute the amplitude conjecture on $P$. The new derivations await independent review.
+Status: every mixed Taylor coefficient of the actual four-loop face is strictly positive. Infinite harmonic-region proofs and a rigorous certificate of their complete finite complement establish
+
+$$
+\boxed{(-1)^{a+b}\partial_u^a\partial_v^b
+\mathcal E^{(4)}(u,v,1)>0
+\qquad(a,b\ge1,\ 0<u,v<1).}
+$$
+
+The result also holds on the cyclically related faces. It includes every derivative order. The [assembled proof](four-loop-face/face-uniform.md) gives the exhaustive index coverage, certificate, and provenance. The separate pure-line failure remains, and the three-variable mixed bulk signs are not established here. The new proof awaits independent review.
 
 ## Exact normalization and face
 
@@ -61,41 +69,64 @@ Its exact 204-term HPL form has an analytic coefficient tail for every degree $n
 
 ## Analytic mixed tail
 
-The [tail argument](four-loop-face/tail.md) applies covered-tail MZV bounds to the complete mixed radial combination. Its positive highest-degree product terms are
+The full 422-term principal tensor from the all-normal-order recurrence is now uniformly controlled. Its [principal theorem](four-loop-face/principal-uniform-new.md) proves
 
 $$
-\frac{15}{16}\bigl[H_{11}(x)H_{1^6}(y)+H_{1^6}(x)H_{11}(y)\bigr]
-+\frac9{16}H_{1^4}(x)H_{1^4}(y).
+S_4(x,y)\succeq\frac{10691}{500}H_1(x)H_1(y),
 $$
 
-The negative product terms have smaller total depth and are retained explicitly. Exact elementary-harmonic estimates prove
+and retains explicit positive harmonic-polynomial lower bounds on every infinite index region. Finite harmonic tails remain symbolic until the necessary cancellations have been made; they are not replaced by their endpoint zeta values.
+
+Subtract the symmetrized principal tensor exactly from the full mixed face, and apply covered-tail MZV and index-aware zero-removal bounds to the remainder. Combining that residual with the full principal polynomial gives the [uniform bulk region](four-loop-face/principal-residual.md)
 
 $$
-c_{ij}>0\quad\text{if }H_{i-1},H_{j-1}\ge7,
+\boxed{c_{ij}>0\qquad(i,j\ge90).}
 $$
 
-and
+The precise harmonic threshold is $H_{i-1},H_{j-1}\ge81/16$. All 24 coefficients of the shifted lower polynomial have positive exact rational enclosures. The [refined directional proof](four-loop-face/refined-tail.md) separately controls the remaining infinite strips. For example, the exact fixed normal indices $j=3,4,5,6,7$ require respectively
 
 $$
-c_{ij}>0\quad\text{if }\min(i,j)\ge3,
-\quad\max(H_{i-1},H_{j-1})\ge12.
+H_{i-1}\ge\frac{67}{8},\ \frac{33}{4},\ \frac{33}{4},\ \frac{65}{8},\ 8,
 $$
 
-The first two normal theorems supply $\min(i,j)\le2$. Consequently every possible remaining mixed-coefficient defect satisfies $i,j\ge3$, maximum harmonic number below 12, and minimum harmonic number below 7. The current bound still leaves a large finite set; no arbitrary or oversized coefficient box has been evaluated. Banded analytic thresholds improve this description and are recorded in the tail note.
+and finite normal-index bands have progressively smaller sufficient thresholds. The first two normal theorems already cover $\min(i,j)\le2$. Every possible remaining mixed coefficient defect therefore lies in a finite, explicitly specified complement. The [exact coverage manifest](four-loop-face/certificate-engine-principal-core.json) leaves 41,391 unordered pairs, requiring 52,701 downward-closed recurrence cells; the larger index is at most 2,435 and the smaller at most 89. The following finite certificate completes this analytic partition.
 
-The exact all-normal-order recurrence reduces its principal generating function to 422 tensor products of ordinary HPLs. The [principal harmonic structure](four-loop-face/principal-structure.md) proves positivity of the highest harmonic layers while retaining finite harmonic tails; the degree-five layer vanishes. The degree-at-most-three core, 257 terms with leading zeros, and the lower normal remainder are not yet controlled uniformly. Replacing finite sums by endpoint zeta values destroys necessary cutoff correlations. This finite functional representation retains information lost by coarse endpoint replacement and is recorded in the normal-family note.
+Two subsidiary bounds are preserved. The original [direct radial tail](four-loop-face/tail.md) already established eventual positivity but left a large finite region. A [compensated five-product allocation](four-loop-face/product-regroup.md), sharpened by finite inner-index retention in the refined note, keeps useful positive zero-containing words. It gives constructive lower polynomials but is weaker than the completed principal-residual combination. These auxiliary bounds alone do not cover the finite complement.
+
+The alternative [uniform remainder recurrence](four-loop-face/remainder-uniform.md) reduces the physical source graph to 42 nonzero sources and preserves positive joint harmonic-tail kernels. Some grouped layers and intermediate states are negative, so this representation does not permit discarding every remainder contribution separately. The principal-residual proof above supplies the required compensation at the level of the complete amplitude.
+
+## Finite certificate and derivative theorem
+
+The [complete finite certificate](four-loop-face/certificate-engine/certificate.json) encloses every one of the 41,391 prescribed coefficients strictly above zero, with no negative or uncertain cases. It uses 128-bit Arb arithmetic in FLINT 3.6.0, and every target retains at least 107 relative accuracy bits. The smallest certified coefficient occurs at $(i,j)=(227,89)$ and exceeds $0.07216$. The [engine proof and reproduction guide](four-loop-face/certificate-engine.md) records the exact recurrence, analytic coverage, and input provenance.
+
+The partition is exhaustive: the first two normal families cover $\min(i,j)\le2$; the principal-residual bulk covers $i,j\ge90$; the directional harmonic bounds cover the infinite parts of all remaining strips; and the interval certificate covers precisely the remaining unordered pairs. Exchange symmetry supplies the other orientation. Therefore
+
+$$
+c_{ij}>0\qquad\text{for every }i,j\ge1.
+$$
+
+The exact colored-word expression is analytic in the open bidisk. Its Taylor series and every fixed derivative converge locally uniformly there. Termwise differentiation gives, for $a,b\ge1$ and $0<x,y<1$,
+
+$$
+\partial_x^a\partial_y^bF(x,y)
+=\sum_{i\ge a,\,j\ge b}
+c_{ij}\frac{i!}{(i-a)!}\frac{j!}{(j-b)!}
+x^{i-a}y^{j-b}>0.
+$$
+
+Substituting $x=1-u$, $y=1-v$ proves the stated mixed face theorem. This reasoning concerns the complete Taylor series; the finite computation serves only the explicitly bounded complement of the analytic proof.
 
 ## Relation to the pure-line obstruction
 
 The [pure-line calculation](four-loop-line.md) finds negative coefficients at degrees two through eight in $\mathcal E^{(4)}(1-x,1,1)$. Hence the three-loop strategy of proving every nonzero derivative sign on the entire cube cannot be transplanted unchanged.
 
-The present first-normal result remains positive and provides a possible compensation for those finitely many pure-line defects on the smaller simplex or $P$. Such a repair must retain quantitative mixed terms and the domain constraint. It is not established by positivity of the first normal family alone, nor by the presently incomplete full face theorem.
+The positive mixed face coefficients provide quantitative compensation for the finitely many pure-line defects on the smaller simplex. Such a repair must retain those mixed terms and the domain constraint; it does not follow merely by discarding the negative pure-line coefficients.
 
-The subsequent [conditional simplex repair](four-loop-simplex.md) makes that compensation precise: the seven pure-line defects and the amplitude value have positive finite allocations, conditional on the remaining full face and bulk mixed inequalities. This closes the finite-defect bookkeeping under those hypotheses; it does not supply the missing mixed inequalities.
+The [conditional simplex repair](four-loop-simplex.md) makes that compensation precise: the seven pure-line defects and the amplitude value have positive finite allocations. Its mixed face hypothesis is now proved. Its remaining three-variable bulk hypothesis is not supplied by this face theorem.
 
 ## Continuation
 
-The strongest available face input is the first two mixed normal theorems plus the analytic mixed tail. A simple catalog of positive zero-containing shuffle products yields only products whose two factors start with zero, so it does not provide the needed nondecaying harmonic lower terms; the tail note records this bounded failure. More general regrouping or uniform all-normal-family inequalities may reduce the remaining region to a tractable certificate. Any sign-changing mixed coefficients would need to be distinguished from a counterexample on $P$, since this face is outside the target domain.
+The mixed face task is complete. The next four-loop requirement is control of the genuinely three-variable mixed sector, to combine with the proved face inequalities and the finite pure-line repair. The face result alone does not prove four-loop complete monotonicity on $P$.
 
 Reproduce the exact face by
 

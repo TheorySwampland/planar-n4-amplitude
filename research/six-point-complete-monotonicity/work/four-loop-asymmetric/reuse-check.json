@@ -1,0 +1,98 @@
+{
+  "success": true,
+  "scope": "Exact adapter QA for reusing existing lower-weight numerical basis values in nonconstant E4 derivatives; no transport or amplitude evaluation performed.",
+  "source_point": [
+    "0.8",
+    "0.1",
+    "0.005"
+  ],
+  "source_point_digits": 90,
+  "source_point_basis_length": 470,
+  "source_point_max_imaginary_part_reported": "6.26570485478e-56",
+  "source_point_delta_exact": "297/40000",
+  "target_lower_weights": [
+    0,
+    7
+  ],
+  "target_lower_basis_count": 441,
+  "source_mapping_key": "original_flat_index",
+  "mapping_orientation": "Source reduced basis index -> original flat index; invert to gather target lower basis values.",
+  "target_lower_index_to_source_point_basis_index": {
+    "encoding": "identity",
+    "inclusive_range": [
+      0,
+      440
+    ]
+  },
+  "all_required_lower_basis_states_retained": true,
+  "matrix_comparison": [
+    {
+      "letter": "1-u",
+      "exact_rational_nonzero_entries": 3064,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "1-v",
+      "exact_rational_nonzero_entries": 3086,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "1-w",
+      "exact_rational_nonzero_entries": 3047,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "u",
+      "exact_rational_nonzero_entries": 4040,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "v",
+      "exact_rational_nonzero_entries": 3273,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "w",
+      "exact_rational_nonzero_entries": 2849,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "yu",
+      "exact_rational_nonzero_entries": 2796,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "yv",
+      "exact_rational_nonzero_entries": 2786,
+      "exact_equality_after_mapping": true
+    },
+    {
+      "letter": "yw",
+      "exact_rational_nonzero_entries": 2783,
+      "exact_equality_after_mapping": true
+    }
+  ],
+  "all_nine_lower_weight_letter_matrices_equal_exactly": true,
+  "boundary_comparison": {
+    "count": 441,
+    "fields": [
+      "weight",
+      "index",
+      "exact"
+    ],
+    "all_equal": true
+  },
+  "derivative_justification": "The first differential of the weight-eight E4 state depends only on weights at most seven. Every further derivative uses rational letter factors and the same lower-weight system. The additive weight-eight constant drops out of every nonconstant derivative, including H=-partial_u partial_v partial_w E4.",
+  "adapter_instruction": "Use source_point.basis[0:441] as the target lower basis. If a 442-entry container is required, append a dummy zero for the weight-eight E4 value and use it only for nonconstant derivatives.",
+  "limitation": "This does not reconstruct E4 itself and does not improve or certify the numerical error of the previously transported basis.",
+  "file": {
+    "source_system": "research/six-point-complete-monotonicity/work/five-loop-asymmetric/system.json",
+    "source_point": "research/six-point-complete-monotonicity/work/five-loop-asymmetric/point.json",
+    "target_system": "research/six-point-complete-monotonicity/work/four-loop-scan/system.json"
+  },
+  "sha256": {
+    "source_system": "b836ee05d84765e39a374d58d580a2ba478416285428f87e828208e66fad8883",
+    "source_point": "bb5b54d549b446d88ff661d5174b19a9b7d2715e59b62ca18817e7665619b299",
+    "target_system": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c"
+  }
+}

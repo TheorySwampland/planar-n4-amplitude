@@ -1,0 +1,64 @@
+Installed 1 package in 2ms
+{"weight": 1, "elapsed": 0.0014387918636202812}
+{"weight": 2, "elapsed": 0.005275749834254384}
+{"weight": 3, "elapsed": 0.026270374888554215}
+{"weight": 4, "elapsed": 0.11720079183578491}
+{"weight": 5, "elapsed": 0.3748458328191191}
+{"weight": 6, "elapsed": 1.232601874973625}
+{"weight": 7, "elapsed": 5.289375207852572}
+{
+  "point": [
+    "0.8",
+    "0.1",
+    "0.005"
+  ],
+  "system_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-scan/system.json",
+  "digits": 90,
+  "extra_order": 3,
+  "internal_amplitude_jet_order": 6,
+  "system_dimensions": [
+    1,
+    3,
+    6,
+    13,
+    27,
+    54,
+    112,
+    225,
+    1
+  ],
+  "function": "H=-partial_u partial_v partial_w E4",
+  "scaling": "H_alpha=prod(alpha_i+1)*c_E4[alpha+(1,1,1)]/(u0*v0*w0)",
+  "coefficient_definition": "[s^i t^j r^k] H(u0*(1-s),v0*(1-t),w0*(1-r))",
+  "domain": "Open unit cube, excluding Delta=0",
+  "in_original_target_P": true,
+  "in_simplex_S": true,
+  "scope": "Actual four-loop full-support amplitude derivative test at one asymmetric point in P; finite numerical evidence only",
+  "discriminant": "0.007425",
+  "sqrt_delta_branch": "positive real",
+  "coefficient_count": 20,
+  "seconds": 5.492499457905069,
+  "max_imaginary_H": "3.221219019e-53",
+  "source_point_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/five-loop-asymmetric/point.json",
+  "reuse": "All441weight-zero-through-seven author-basis values reused; no new transport or boundary-constant evaluation",
+  "unused_top_constant": "Set to zero; valid for nonconstant coefficients only; no E4 value claim",
+  "physical_coupling": "E4=euvw[4]/16 in the task coupling a",
+  "signed_derivative_definition": "H_alpha=(-1)^|alpha| prod(center_i^alpha_i/alpha_i!) partial^alpha(-E4_uvw)",
+  "minimum_H": {
+    "degree": [
+      1,
+      0,
+      0
+    ],
+    "H": "387621.419749221790917407822248486780551435397",
+    "imaginary": "4.985819187e-56",
+    "amplitude_degree": [
+      2,
+      1,
+      1
+    ]
+  },
+  "new_coordinate_transport": false,
+  "negative_H_count": 0,
+  "zero_H_count": 0
+}

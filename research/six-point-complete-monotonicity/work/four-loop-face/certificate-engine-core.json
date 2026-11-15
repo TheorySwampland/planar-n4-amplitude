@@ -1,0 +1,423 @@
+{
+  "scope": "Exact feasibility counts only; no amplitude coefficients or core-certificate grid were evaluated.",
+  "proof_input": {
+    "tail_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-face/tail.md",
+    "tail_sha256": "fa10d043f41ac7a80c9c8068b3720692c32428a555ac66d3943cdc38272962b7",
+    "band_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-face/banded-threshold.json",
+    "band_sha256": "3e51aee07c2b7c43e3124939e8cc50a6295906cc1ecd9f8c190e64daa023a3cf",
+    "covered_normal_families": [
+      1,
+      2
+    ],
+    "square_harmonic_threshold": 7,
+    "interpretation": "Unordered remaining pairs have i>=j>=3, j<threshold_i(7), and i<threshold_i(T_j)."
+  },
+  "harmonic_bound_method": {
+    "scale_digits": 40,
+    "scale": "10000000000000000000000000000000000000000",
+    "lower": "L_n=sum_(k=1)^n floor(scale/k); L_n/scale<=H_n",
+    "upper": "H_n<=(L_n+n)/scale",
+    "minimality": "The first certified lower crossing is accepted only if the preceding upper bound is strictly below the threshold.",
+    "arithmetic": "Streamed integer division/addition; no floating harmonic sum or huge Fraction denominator."
+  },
+  "harmonic_threshold": [
+    {
+      "harmonic_threshold": 7,
+      "least_harmonic_subscript_n": 616,
+      "least_index_i": 617,
+      "previous_harmonic_subscript": 615,
+      "previous_lower_numerator": "69996507205107837581104455563995684514588",
+      "previous_upper_numerator": "69996507205107837581104455563995684515203",
+      "current_lower_numerator": "70012740971341603814870689330229450748354",
+      "current_upper_numerator": "70012740971341603814870689330229450748970",
+      "common_denominator": "10000000000000000000000000000000000000000",
+      "previous_upper_decimal": "6.9996507205107837581104455563995684515203",
+      "current_lower_decimal": "7.0012740971341603814870689330229450748354",
+      "previous_strictly_below_margin_lower": "0.0003492794892162418895544436004315484797",
+      "current_at_least_threshold_margin_lower": "0.0012740971341603814870689330229450748354",
+      "minimality_certified": true
+    },
+    {
+      "harmonic_threshold": 9,
+      "least_harmonic_subscript_n": 4550,
+      "least_index_i": 4551,
+      "previous_harmonic_subscript": 4549,
+      "previous_lower_numerator": "89999882827113601193839597210491484042685",
+      "previous_upper_numerator": "89999882827113601193839597210491484047234",
+      "current_lower_numerator": "90002080629311403391641795012689286240487",
+      "current_upper_numerator": "90002080629311403391641795012689286245037",
+      "common_denominator": "10000000000000000000000000000000000000000",
+      "previous_upper_decimal": "8.9999882827113601193839597210491484047234",
+      "current_lower_decimal": "9.0002080629311403391641795012689286240487",
+      "previous_strictly_below_margin_lower": "0.0000117172886398806160402789508515952766",
+      "current_at_least_threshold_margin_lower": "0.0002080629311403391641795012689286240487",
+      "minimality_certified": true
+    },
+    {
+      "harmonic_threshold": 10,
+      "least_harmonic_subscript_n": 12367,
+      "least_index_i": 12368,
+      "previous_harmonic_subscript": 12366,
+      "previous_lower_numerator": "99999621479216393434493785676119551548414",
+      "previous_upper_numerator": "99999621479216393434493785676119551560780",
+      "current_lower_numerator": "100000430082758076947067570749298172070771",
+      "current_upper_numerator": "100000430082758076947067570749298172083138",
+      "common_denominator": "10000000000000000000000000000000000000000",
+      "previous_upper_decimal": "9.999962147921639343449378567611955156078",
+      "current_lower_decimal": "10.0000430082758076947067570749298172070771",
+      "previous_strictly_below_margin_lower": "0.000037852078360656550621432388044843922",
+      "current_at_least_threshold_margin_lower": "0.0000430082758076947067570749298172070771",
+      "minimality_certified": true
+    },
+    {
+      "harmonic_threshold": 11,
+      "least_harmonic_subscript_n": 33617,
+      "least_index_i": 33618,
+      "previous_harmonic_subscript": 33616,
+      "previous_lower_numerator": "109999879617821564278450207216656792768357",
+      "previous_upper_numerator": "109999879617821564278450207216656792801973",
+      "current_lower_numerator": "110000177086364265887755023232363131823001",
+      "current_upper_numerator": "110000177086364265887755023232363131856618",
+      "common_denominator": "10000000000000000000000000000000000000000",
+      "previous_upper_decimal": "10.9999879617821564278450207216656792801973",
+      "current_lower_decimal": "11.0000177086364265887755023232363131823001",
+      "previous_strictly_below_margin_lower": "0.0000120382178435721549792783343207198027",
+      "current_at_least_threshold_margin_lower": "0.0000177086364265887755023232363131823001",
+      "minimality_certified": true
+    },
+    {
+      "harmonic_threshold": 12,
+      "least_harmonic_subscript_n": 91380,
+      "least_index_i": 91381,
+      "previous_harmonic_subscript": 91379,
+      "previous_lower_numerator": "119999921083519979957040229073198451549365",
+      "previous_upper_numerator": "119999921083519979957040229073198451640744",
+      "current_lower_numerator": "120000030516656333644936924192480570174884",
+      "current_upper_numerator": "120000030516656333644936924192480570266264",
+      "common_denominator": "10000000000000000000000000000000000000000",
+      "previous_upper_decimal": "11.9999921083519979957040229073198451640744",
+      "current_lower_decimal": "12.0000030516656333644936924192480570174884",
+      "previous_strictly_below_margin_lower": "0.0000078916480020042959770926801548359256",
+      "current_at_least_threshold_margin_lower": "0.0000030516656333644936924192480570174884",
+      "minimality_certified": true
+    }
+  ],
+  "source_band_count": [
+    {
+      "source_normal_index_band": [
+        3,
+        3
+      ],
+      "effective_normal_index_band": [
+        3,
+        3
+      ],
+      "harmonic_threshold": 11,
+      "first_excluded_i": 33618,
+      "maximum_remaining_i": 33617,
+      "unordered_pair_count": 33615
+    },
+    {
+      "source_normal_index_band": [
+        4,
+        7
+      ],
+      "effective_normal_index_band": [
+        4,
+        7
+      ],
+      "harmonic_threshold": 12,
+      "first_excluded_i": 91381,
+      "maximum_remaining_i": 91380,
+      "unordered_pair_count": 365502
+    },
+    {
+      "source_normal_index_band": [
+        8,
+        15
+      ],
+      "effective_normal_index_band": [
+        8,
+        15
+      ],
+      "harmonic_threshold": 11,
+      "first_excluded_i": 33618,
+      "maximum_remaining_i": 33617,
+      "unordered_pair_count": 268852
+    },
+    {
+      "source_normal_index_band": [
+        16,
+        31
+      ],
+      "effective_normal_index_band": [
+        16,
+        31
+      ],
+      "harmonic_threshold": 10,
+      "first_excluded_i": 12368,
+      "maximum_remaining_i": 12367,
+      "unordered_pair_count": 197512
+    },
+    {
+      "source_normal_index_band": [
+        32,
+        63
+      ],
+      "effective_normal_index_band": [
+        32,
+        63
+      ],
+      "harmonic_threshold": 10,
+      "first_excluded_i": 12368,
+      "maximum_remaining_i": 12367,
+      "unordered_pair_count": 394256
+    },
+    {
+      "source_normal_index_band": [
+        64,
+        127
+      ],
+      "effective_normal_index_band": [
+        64,
+        127
+      ],
+      "harmonic_threshold": 10,
+      "first_excluded_i": 12368,
+      "maximum_remaining_i": 12367,
+      "unordered_pair_count": 785440
+    },
+    {
+      "source_normal_index_band": [
+        128,
+        255
+      ],
+      "effective_normal_index_band": [
+        128,
+        255
+      ],
+      "harmonic_threshold": 9,
+      "first_excluded_i": 4551,
+      "maximum_remaining_i": 4550,
+      "unordered_pair_count": 558016
+    },
+    {
+      "source_normal_index_band": [
+        256,
+        639
+      ],
+      "effective_normal_index_band": [
+        256,
+        616
+      ],
+      "harmonic_threshold": 9,
+      "first_excluded_i": 4551,
+      "maximum_remaining_i": 4550,
+      "unordered_pair_count": 1485515
+    }
+  ],
+  "merged_band_count": [
+    {
+      "normal_index_band": [
+        3,
+        3
+      ],
+      "harmonic_threshold": 11,
+      "first_excluded_i": 33618,
+      "maximum_remaining_i": 33617,
+      "unordered_pair_count": 33615
+    },
+    {
+      "normal_index_band": [
+        4,
+        7
+      ],
+      "harmonic_threshold": 12,
+      "first_excluded_i": 91381,
+      "maximum_remaining_i": 91380,
+      "unordered_pair_count": 365502
+    },
+    {
+      "normal_index_band": [
+        8,
+        15
+      ],
+      "harmonic_threshold": 11,
+      "first_excluded_i": 33618,
+      "maximum_remaining_i": 33617,
+      "unordered_pair_count": 268852
+    },
+    {
+      "normal_index_band": [
+        16,
+        127
+      ],
+      "harmonic_threshold": 10,
+      "first_excluded_i": 12368,
+      "maximum_remaining_i": 12367,
+      "unordered_pair_count": 1377208
+    },
+    {
+      "normal_index_band": [
+        128,
+        616
+      ],
+      "harmonic_threshold": 9,
+      "first_excluded_i": 4551,
+      "maximum_remaining_i": 4550,
+      "unordered_pair_count": 2043531
+    }
+  ],
+  "remaining_unordered_pair_count": 4088708,
+  "maximum_remaining_i": 91380,
+  "maximum_remaining_j": 616,
+  "downclosed_envelope": {
+    "definition": "Column j=0,...,Jmax retains i=0,...,max_(k>=max(j,3),k<=Jmax)(threshold_i(T_k)-1).",
+    "band": [
+      {
+        "normal_column_band": [
+          0,
+          7
+        ],
+        "retained_i_range": [
+          0,
+          91380
+        ],
+        "cell_count": 731048
+      },
+      {
+        "normal_column_band": [
+          8,
+          15
+        ],
+        "retained_i_range": [
+          0,
+          33617
+        ],
+        "cell_count": 268944
+      },
+      {
+        "normal_column_band": [
+          16,
+          127
+        ],
+        "retained_i_range": [
+          0,
+          12367
+        ],
+        "cell_count": 1385216
+      },
+      {
+        "normal_column_band": [
+          128,
+          616
+        ],
+        "retained_i_range": [
+          0,
+          4550
+        ],
+        "cell_count": 2225439
+      }
+    ],
+    "cell_count": 4610647,
+    "bounding_rectangle_cell_count": 56382077
+  },
+  "memory": {
+    "lower_function_states": 441,
+    "word_states": 3527,
+    "streamed_one_slice_lower_functions": {
+      "entries": 272097,
+      "payload": [
+        {
+          "bytes_per_entry": 32,
+          "bytes": 8707104,
+          "MiB": "8.303741455078125",
+          "GiB": "0.0081091225147247314453125"
+        },
+        {
+          "bytes_per_entry": 48,
+          "bytes": 13060656,
+          "MiB": "12.4556121826171875",
+          "GiB": "0.01216368377208709716796875"
+        },
+        {
+          "bytes_per_entry": 64,
+          "bytes": 17414208,
+          "MiB": "16.60748291015625",
+          "GiB": "0.016218245029449462890625"
+        }
+      ]
+    },
+    "unstreamed_lower_functions_envelope": {
+      "entries": 2033295327,
+      "payload": [
+        {
+          "bytes_per_entry": 32,
+          "bytes": 65065450464,
+          "MiB": "62051.248992919921875",
+          "GiB": "60.5969228446483612060546875"
+        },
+        {
+          "bytes_per_entry": 48,
+          "bytes": 97598175696,
+          "MiB": "93076.8734893798828125",
+          "GiB": "90.89538426697254180908203125"
+        },
+        {
+          "bytes_per_entry": 64,
+          "bytes": 130130900928,
+          "MiB": "124102.49798583984375",
+          "GiB": "121.193845689296722412109375"
+        }
+      ]
+    },
+    "unstreamed_words_envelope": {
+      "entries": 16261751969,
+      "payload": [
+        {
+          "bytes_per_entry": 32,
+          "bytes": 520376063008,
+          "MiB": "496269.286163330078125",
+          "GiB": "484.6379747688770294189453125"
+        },
+        {
+          "bytes_per_entry": 48,
+          "bytes": 780564094512,
+          "MiB": "744403.9292449951171875",
+          "GiB": "726.95696215331554412841796875"
+        },
+        {
+          "bytes_per_entry": 64,
+          "bytes": 1040752126016,
+          "MiB": "992538.57232666015625",
+          "GiB": "969.275949537754058837890625"
+        }
+      ]
+    },
+    "unstreamed_words_bounding_rectangle": {
+      "entries": 198859585579,
+      "payload": [
+        {
+          "bytes_per_entry": 32,
+          "bytes": 6363506738528,
+          "MiB": "6068712.938812255859375",
+          "GiB": "5926.4774793088436126708984375"
+        },
+        {
+          "bytes_per_entry": 48,
+          "bytes": 9545260107792,
+          "MiB": "9103069.4082183837890625",
+          "GiB": "8889.71621896326541900634765625"
+        },
+        {
+          "bytes_per_entry": 64,
+          "bytes": 12727013477056,
+          "MiB": "12137425.87762451171875",
+          "GiB": "11852.954958617687225341796875"
+        }
+      ]
+    },
+    "limitation": "Payload estimates only; exclude pointers, allocation overhead, additional recurrence generations, work buffers, and precision-dependent storage beyond the assumed entry size."
+  },
+  "seconds": 0.021752249915152788
+}

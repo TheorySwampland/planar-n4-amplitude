@@ -218,3 +218,17 @@ The sign of (8) is not a derivative sign of the amplitude. It shows that the hig
 Equation (1), with (4) and (5), is an exact finite starting point for a new kernel representation: three cyclic residuals \(-R_i/\sqrt\Delta\), known ladder combinations, and the explicit lower-weight term \(B_u\). The [all-order combined Mellin theorem](combined-mellin-family.md) proves CM of every correctly normalized combined even moment, including the fourth moment relevant to a weight-seven ladder sector. It cannot remove the new primitive sector detected by (6)–(8).
 
 The next bulk task is a representation or differential recursion for these explicit residual classes, retaining their compensation with \(B_u\). Extending the three-loop ladder coefficients and multiplying positive lower-loop kernels cannot span the required pure functions. The residual is fully specified by the supplied coproducts and boundary values; its positivity and a suitable integral representation remain open.
+
+The proposed two-parameter Mellin insertion on the three odd projective parameters has now been [excluded as a source of the missing classes](joint-mellin/identification.md): all three primitive witnesses vanish on its entire quartic family, including the raw positive representatives, while remaining nonzero on the amplitude. This exclusion includes arbitrary lower-weight products and uses the physical branch, not just a parameter-level dimension count.
+
+The [conditional simplex repair](four-loop-simplex.md) shows why the separate pure-derivative cube failure does not obstruct the bulk strategy. It absorbs the finite bad boundary coefficients using the simplex condition. A successful representation of the actual bulk derivative would therefore address the remaining four-loop condition without imposing the false stronger pure-derivative cube theorem.
+
+A concrete next candidate retains a physical rung together with a quadratic logarithmic insertion. Using the common measure of [hexagon-weight.md](hexagon-weight.md), let \(W_i\) be the three cyclic copies of the nonnegative physical weight \(W_1\), and let \(\ell_j\) be the three cyclic log ratios \(\log(\alpha_3/\alpha_5)\), \(\log(\alpha_1/\alpha_3)\), and \(\log(\alpha_5/\alpha_1)\). The nine raw kernels
+
+\[
+\mathcal K_{ij}=2\int d\mu_\alpha\,
+\frac{W_i(\alpha)\,\ell_j(\alpha)^2}{F(\alpha;u,v,w)^3},
+\qquad i,j=1,2,3,
+\]
+
+are CM scalar functions by the positive measure and affine denominator. Their expected pure weight is seven, but purity and their primitive images still require derivation. The physical weight supplies additional differential source terms, making the fixed witnesses above a useful first test before attempting an amplitude reconstruction. No dimension match or amplitude identification is asserted for this family.

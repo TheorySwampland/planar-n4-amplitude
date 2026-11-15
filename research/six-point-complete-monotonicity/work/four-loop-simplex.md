@@ -1,6 +1,6 @@
 # Four-loop simplex repair
 
-Research date: 2026-11-15. This note proves a conditional reduction for the actual four-loop amplitude. The finite wrong-sign pure-line coefficients can be absorbed by known positive mixed coefficients on the simplex. Thus their failure on the cube does not obstruct the earlier bulk-plus-face strategy on the target domain. The mixed bulk and full face hypotheses remain open; no four-loop CM theorem is asserted. The new argument awaits independent review.
+Research date: 2026-11-15. This note proves a conditional reduction for the actual four-loop amplitude. The finite wrong-sign pure-line coefficients can be absorbed by known positive mixed coefficients on the simplex. The [full mixed-face theorem](four-loop-face/face-uniform.md) has now been proved, so only the bulk hypothesis remains open. No four-loop CM theorem is asserted. The new argument awaits independent review.
 
 ## Conditional theorem
 
@@ -14,7 +14,7 @@ H(x,y,z)=\mathcal E^{(4)}(1-x,1-y,1-z),
 The target simplex $S$ is carried to $T$. Suppose the following two statements hold:
 
 * $-\mathcal E^{(4)}_{uvw}$ is CM on the unit cube.
-* Every mixed derivative of $\mathcal E^{(4)}(u,v,1)$ has the CM sign on $0<u,v<1$, and likewise for its permutations.
+* Every mixed derivative of $\mathcal E^{(4)}(u,v,1)$ has the CM sign on $0<u,v<1$, and likewise for its permutations. This premise is now established by the full mixed-face theorem.
 
 Then $\mathcal E^{(4)}$ is CM on $S$, including its value, and
 
@@ -22,7 +22,7 @@ Then $\mathcal E^{(4)}$ is CM on $S$, including its value, and
 \boxed{\mathcal E^{(4)}(u,v,w)>6\qquad((u,v,w)\in S).}
 \]
 
-These are mixed-sector hypotheses only. The stronger claim that every nonzero pure derivative has the correct sign on the cube is false and is not a premise.
+These are mixed-sector premises only, and the first is the sole remaining unproved one. The stronger claim that every nonzero pure derivative has the correct sign on the cube is false and is not a premise.
 
 ## Exact finite defect
 
@@ -116,4 +116,4 @@ The mechanism is not specific to loop four. Suppose a function analytic in the c
 
 Only finitely many polynomial derivative checks are needed. Let $D$ be the finite set of negative monomial exponents. For a multiindex outside the downward closure $\bigcup_{\beta\in D}\{\alpha:0\le\alpha\le\beta\}$, differentiation kills every negative monomial, leaving a polynomial with nonnegative coefficients. For the remaining finite set, positivity on the closed simplex can be certified directly or by nonnegative Bernstein coefficients in its barycentric coordinates. Such a certificate is sufficient; failure of a particular polynomial certificate does not imply failure of CM.
 
-The four-loop repair above is especially simple: its negative nonconstant coefficients are pure powers, and a first-normal coefficient supplies the positive multiplier $y+z-1$. It removes the pure-sector obstacle while leaving the genuinely new four-loop mixed bulk sector and the full mixed face theorem as the outstanding requirements.
+The four-loop repair above is especially simple: its negative nonconstant coefficients are pure powers, and a first-normal coefficient supplies the positive multiplier $y+z-1$. The full face proof has now removed the other boundary requirement. Complete monotonicity of the genuinely new four-loop bulk combination $-\mathcal E^{(4)}_{uvw}$ on the cube is the sole remaining sufficient premise for this route.

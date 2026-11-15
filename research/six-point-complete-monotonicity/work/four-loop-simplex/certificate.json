@@ -1,6 +1,6 @@
 {
   "claim": "conditional finite polynomial repair on the positive simplex",
-  "open_premise": "four-loop mixed face and full-support bulk cube CM signs",
+  "open_premise": "four-loop full-support bulk cube CM signs; mixed face theorem proved separately",
   "source_sha256": {
     "four-loop-line/certificate.json": "c5422e4cbeb1dc5ad74def05ef9ccc0a29169f87487785fb71363f17cc4ca30e",
     "four-loop-line/hpl.json": "251e7e061f41f2d64eb5caa198691fbb203fac1f6d912cf319dd85e26c91c8f6",

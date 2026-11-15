@@ -1,6 +1,6 @@
 # Joint Mellin candidate
 
-Research date: 2026-11-15. This is a controlled candidate construction for the new four-loop odd sector, not an identification with an amplitude function. The parameter family and its raw positive moments are well defined. A two-dimensional quotient of quartic parameter weights has the same cyclic representation type as the detected new amplitude classes. Whether their function-level images match those classes remains open. The deductions await independent review.
+Research date: 2026-11-15. This controlled candidate construction has now undergone an exact primitive test: its quartic family cannot supply the required new four-loop amplitude classes, even after adding cyclic ladders and all lower-weight products. The raw positive kernels and exact parameter family remain valid subsidiary results. The parameter-level cyclic dimension did not identify the required function classes. The deductions await independent review.
 
 ## Joint family
 
@@ -19,7 +19,7 @@ The exponent sum is zero, so the weight is projectively invariant. On each of th
 
 The family converges absolutely and is analytic near $(s,t)=(0,0)$. Indeed its weight is a product of two positive parameter ratios raised to small complex powers. The elementary bound on a product by the sum of its squares reduces absolute convergence in a sufficiently small joint strip to the already established one-ratio Mellin bounds. The same comparison, with a slightly larger strip, controls every fixed logarithmic moment and every fixed external derivative on compact positive kinematic sets.
 
-This choice of gamma normalization is compatible with all three old rays. Compatibility is not a proof that every joint coefficient, multiplied by $\sqrt\Delta$, is a pure hexagon function of the expected weight. That identification, and its final-entry relations, still need to be derived.
+This choice of gamma normalization is compatible with all three old rays. Compatibility alone does not prove purity. The subsequent [exact differential identification](joint-mellin/identification.md) constructs pure Horn-system solutions through degree four; [branch classification](joint-mellin/branch-class.md) transfers their primitive images to the actual integral, while retaining possible period-product corrections in a full-function identity.
 
 ## Quartic parameter quotient
 
@@ -47,7 +47,7 @@ p=x^3y-xy^3,
 
 The five displayed polynomials are linearly independent. At quadratic degree, in contrast, the three cyclic squares already span the entire three-dimensional space. This parameter-level distinction is consistent with the need for a new sector at weight seven, but does not prove it: integration or integration-by-parts identities may identify different parameter weights.
 
-The exact [four-loop primitive witness](four-loop-kernel.md) detects at least two new cyclic classes beyond all cyclic ladders and lower-weight products. Its cyclic matrix has rank two and annihilates the sum of the three orientations. The quartic plane above is therefore a specific candidate with the correct elementary cyclic structure, rather than a dimension count for actual amplitude functions.
+The exact [four-loop primitive witness](four-loop-kernel.md) detects at least two new cyclic classes beyond all cyclic ladders and lower-weight products. Its cyclic matrix has rank two and annihilates the sum of the three orientations. The quartic plane above supplied a specific candidate with the correct elementary cyclic structure. The completed functional test below shows that this parameter observation was insufficient.
 
 ## Positive representatives
 
@@ -78,8 +78,10 @@ The cyclic sum of the $K_i$ is already expressible in the old one-ratio quartic 
 
 The gamma normalization only adds lower-degree logarithmic moments multiplied by zeta constants at total Mellin degree four. If the expected weight and pure-function identifications hold, those additions are lower-weight products and are invisible to the degree-seven primitive coproduct witness. This observation does not replace the missing purity proof.
 
-## Exact reduced integral and next test
+## Exact reduced integral and completed test
 
 [The reduced-integral assessment](joint-mellin/assessment.md) integrates three projective parameters explicitly and gives a positive-domain three-parameter representation of $\mathcal J(s,t)$. Its additional logarithm is independent of the one-ratio logarithm, and its one-parameter restriction reproduces the established family exactly. It also records the cyclic sign obstruction above.
 
-The decisive next step is to determine the joint coefficients' differential or coproduct system, including finite constants, and evaluate the existing primitive witness on their weight-seven images. A diagonal value comparison cannot perform that test: both candidate complementary directions and the detected bulk obstruction vanish there. No span identification, new amplitude decomposition, or four-loop sign theorem follows from the present construction alone.
+The [Horn equations](joint-mellin/differential.md), [physical Mellin–Barnes branch](joint-mellin/mellin-barnes.md), and [homogeneous branch classification](joint-mellin/branch-class.md) now make the primitive test exact. All three cyclic degree-seven witnesses annihilate all five quartic joint moments, while their matrix on the amplitude's odd first coproducts has rank two. The [quartic comparison](joint-mellin/quartic-comparison.md) therefore excludes the entire quartic joint family, together with cyclic ladders and all lower products, as a span for the required amplitude sector. The same conclusion applies to the raw positive quartic representatives because gamma normalization changes only lower-product terms.
+
+The family is not functionally trivial: its cubic mixed moment has a nonzero degree-six primitive image outside the old rays. It simply occupies the wrong quartic subspace for this amplitude. No CM counterexample follows, and the full four-loop bulk theorem remains open. A different kernel must preserve more structure than quartic logarithmic insertions in this one-loop hexagon measure.

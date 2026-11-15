@@ -1,0 +1,62 @@
+(* Shared exact differential algebra for the joint Mellin identification. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"..","three-loop","hexagon_coproducts_5loops.m"}]];
+heads={MGu,MGv,MGw,MGomu,MGomv,MGomw,MGyu,MGyv,MGyw};
+coordinates={u,v,w};
+epsilon=1-u-v-w;
+delta=epsilon^2-4*u*v*w;
+dlog={
+    {1/u,0,0,-1/(1-u),0,0,
+        epsilon/(u*r),(epsilon+2*w)/((1-u)*r),(epsilon+2*v)/((1-u)*r)},
+    {0,1/v,0,0,-1/(1-v),0,
+        (epsilon+2*w)/((1-v)*r),epsilon/(v*r),(epsilon+2*u)/((1-v)*r)},
+    {0,0,1/w,0,0,-1/(1-w),
+        (epsilon+2*v)/((1-w)*r),(epsilon+2*u)/((1-w)*r),epsilon/(w*r)}
+};
+odd[3]={13};
+odd[4]={26,27};
+odd[5]=Range[49,54];
+odd[6]=Range[100,112];
+odd[7]=Range[196,225];
+oddQ[weight_,index_]:=MemberQ[odd[weight],index];
+odd[0]=odd[1]=odd[2]={};
+basisDerivative[weight_,index_,direction_]:=
+    basisDerivative[weight,index,direction]=Expand[Sum[
+        Coefficient[heads[[letter]][weight],g[index]]*dlog[[direction,letter]],
+        {letter,1,9}
+    ]];
+reduceCoefficient[coefficient_,parityOdd_]:=Module[{expression},
+    expression=Expand[coefficient*If[parityOdd,r,1]];
+    expression=ReplaceAll[expression,
+        Power[r,n_Integer]/;EvenQ[n]:>delta^(n/2)];
+    If[!FreeQ[expression,r],Print["ROOT REDUCTION FAILURE"];Abort[]];
+    Together[expression]/If[parityOdd,r,1]
+];
+canonical[expression_]:=Module[{expanded,functions},
+    expanded=Expand[expression];
+    functions=Sort[DeleteDuplicates[Cases[expanded,G[_,_],{0,Infinity}]]];
+    Total[Map[
+        Function[fun,fun*reduceCoefficient[
+            Coefficient[expanded,fun],oddQ[fun[[1]],fun[[2]]]]],functions
+    ]]
+];
+partial[expression_,direction_]:=Module[{variable,functions,lower},
+    variable=coordinates[[direction]];
+    functions=DeleteDuplicates[Cases[expression,G[_,_],{0,Infinity}]];
+    lower=Total[Map[
+        Function[fun,Coefficient[expression,fun]*
+            basisDerivative[fun[[1]],fun[[2]],direction]],functions
+    ]];
+    canonical[D[expression,variable]+D[delta,variable]*D[expression,r]/(2*r)+lower]
+];
+theta[expression_,direction_]:=canonical[coordinates[[direction]]*partial[expression,direction]];
+shifted[expression_,directions_]:=canonical[
+    expression+Total[Map[theta[expression,#]&,directions]]
+];
+horn[expression_,direction_]:=Module[{other},
+    other=DeleteCases[Range[3],direction];
+    canonical[theta[theta[expression,direction],direction]-coordinates[[direction]]*
+        shifted[shifted[expression,{direction,other[[2]]}],{direction,other[[1]]}]]
+];
+hornBasis[weight_,index_,direction_]:=
+    hornBasis[weight,index,direction]=horn[G[weight,index]/r,direction];

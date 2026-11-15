@@ -1,0 +1,15 @@
+i=0 cells=90 checked=0 positive=0 negative=0 uncertain=0 seconds=0.0536395
+i=200 cells=18090 checked=13485 positive=13485 negative=0 uncertain=0 seconds=14.7199
+i=400 cells=29304 checked=24099 positive=24099 negative=0 uncertain=0 seconds=23.4643
+i=600 cells=35112 checked=29307 positive=29307 negative=0 uncertain=0 seconds=28.5961
+i=800 cells=39096 checked=32691 positive=32691 negative=0 uncertain=0 seconds=31.9426
+i=1000 cells=41880 checked=34875 positive=34875 negative=0 uncertain=0 seconds=33.9056
+i=1200 cells=44280 checked=36675 positive=36675 negative=0 uncertain=0 seconds=35.8009
+i=1400 cells=46292 checked=38087 positive=38087 negative=0 uncertain=0 seconds=37.8334
+i=1600 cells=47892 checked=39087 positive=39087 negative=0 uncertain=0 seconds=39.3934
+i=1800 cells=49366 checked=39961 positive=39961 negative=0 uncertain=0 seconds=40.6008
+i=2000 cells=50663 checked=40658 positive=40658 negative=0 uncertain=0 seconds=41.8131
+i=2200 cells=51761 checked=41156 positive=41156 negative=0 uncertain=0 seconds=42.8805
+i=2400 cells=52561 checked=41356 positive=41356 negative=0 uncertain=0 seconds=43.7371
+i=2435 cells=52701 checked=41391 positive=41391 negative=0 uncertain=0 seconds=43.8334
+Output research/six-point-complete-monotonicity/work/four-loop-face/certificate-engine/certificate.json; 41391 coefficients; 41391 positive; 43.8336 seconds

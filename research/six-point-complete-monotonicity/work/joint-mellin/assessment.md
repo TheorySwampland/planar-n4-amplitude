@@ -1,6 +1,6 @@
 # Joint Mellin kernel assessment
 
-Research date: 2026-11-15. The proposed two-parameter lift has an exact three-parameter reduction and contains all three established one-ratio families on its boundary rays. Nonnegative quartic parameter weights give genuine globally CM scalar kernels. These facts do not establish purity, a new primitive function class, or membership in the actual four-loop odd sector. The cyclic zero-sum complement itself cannot supply individually nonnegative kernels; positive representatives must retain an old-family component.
+Research date: 2026-11-15. The proposed two-parameter lift has an exact three-parameter reduction and contains all three established one-ratio families on its boundary rays. Its nonnegative quartic parameter weights give globally CM scalar kernels. The completed [exact identification](identification.md), [branch comparison](branch-class.md), and [quartic certificate](quartic-comparison.md) nevertheless exclude the entire quartic family from supplying the required four-loop amplitude classes, even after cyclic ladders and all lower-weight products are added. Full-function boundary constants remain separate from this primitive exclusion. The cyclic zero-sum complement itself cannot supply individually nonnegative kernels; positive representatives must retain an old-family component. The derivations await independent review.
 
 ## Exact reduction
 
@@ -77,7 +77,7 @@ Equation (2) makes the new parameter dependence concrete: its independent logari
 \log\frac{x}{(1+x+y)\eta},\qquad\log\frac xy.
 \]
 
-The first contains the remaining Stieltjes integration parameter and cannot be removed merely by declaring the two original logarithmic weights independent. Whether its image is independent after integration is a separate functional question.
+The first contains the remaining Stieltjes integration parameter and cannot be removed merely by declaring the two original logarithmic weights independent. The completed differential and primitive calculations below determine the relevant function-level comparison; parameter independence alone would not do so.
 
 ## Positive representative and a sign obstruction
 
@@ -136,16 +136,28 @@ Their parameter classes modulo the old three-dimensional quartic span have rank 
 
 Small-strip Mellin domination proves finiteness of the quartic logarithmic weights. On a compact positive kinematic box, each inserted ratio such as $\alpha_4\alpha_6/F$ is bounded by $1/u$, which justifies all independent derivatives.
 
-This supplies actual positive scalar kernels with potential new primitive images. It does not show that those images are nonzero. Positivity is a property of the chosen full representative, not of its equivalence class modulo old kernels: subtracting the old component in (4) can destroy it.
+This supplies actual positive scalar kernels. The later primitive comparison shows that their images cannot supply the missing amplitude directions. It does not assert that every joint quartic function is an old ladder or a lower-weight product. Positivity is a property of the chosen full representative, not of its equivalence class modulo old kernels: subtracting the old component in (4) can destroy it.
 
-## Purity and final-entry gap
+## Pure representative and primitive exclusion
 
-The shared Feynman polynomial fixes the denominator geometry, and the exact one-ratio restrictions fix three directions in parameter space. Neither fact proves that $\sqrt\Delta\,K_{P_i}$ is a pure weight-seven function in the supplied hexagon-function space. In particular, projective homogeneity is not a proof of uniform transcendental weight or of the final-entry conditions $C_a=C_b=C_c=0$.
+The shared Feynman polynomial and one-ratio restrictions alone would not establish purity or the final-entry conditions $C_a=C_b=C_c=0$. The subsequent [hyperlogarithm argument](purity.md) proves uniform weight in an algebraic MPL algebra. The [exact Horn calculation](identification.md) then constructs all four cubic and all five quartic coefficient representatives in the supplied odd pure-function basis, with zero residual in all three differential equations. This is an exact coefficient calculation, not a numerical dimension fit.
 
-There is no immediate final-entry obstruction established for the joint lift. The new logarithm in (2) is a concrete way in which differentiating the joint family can differ from differentiating a one-ratio ladder. A differential or coproduct derivation is still required to determine whether that difference survives as a new primitive function, becomes a lower-weight product, or lies outside the desired pure space.
+The [branch-class theorem](branch-class.md) compares these representatives with the physical gamma-normalized integral. At cubic degree the difference is a constant combination of lower-weight scalar-hexagon monodromies. At quartic degree one also propagates the cubic difference through the known degree-one family. After multiplication by $\sqrt\Delta$, every correction is a lower-weight product, so it vanishes under the relevant primitive derivations. Thus the primitive images of the exact representatives are those of the physical integral.
 
-The symmetric gamma normalization changes the degree-four coefficient by combinations of $\zeta_2$ times degree-two moments, $\zeta_3$ times degree-one moments, and $\zeta_4\Phi_6$. If the expected purity and weight assignments are established, those corrections are lower-weight products and vanish under the seven-step primitive commutator used in [the four-loop obstruction](../four-loop-kernel.md). Consequently the first primitive-span test can use the raw quartic lifts. That conclusion is conditional on purity; the commutator is an operator on the graded pure-function algebra, not an ordinary differential operator that can be applied indiscriminately to a parametric integral.
+The cubic joint direction does survive integration modulo the old ladders and all lower products: [its degree-six witness](cubic-primitive.md) gives $-5/8$ on $\sqrt\Delta[s t^2]\mathcal J$. The quartic family, however, has zero image under each of the three fixed witnesses that detect the amplitude's missing weight-seven classes. Writing $\Lambda_i$ for those cyclic witnesses, the complete [quartic comparison](quartic-comparison.md) proves
 
-The next decisive calculation is therefore a controlled pure differential system or coproduct for one of the positive representatives, followed by the existing primitive commutator. A nonzero commutator image would show that the parameter complement survives functionally. Matching its cyclic image to the actual residual would then require the full-function normalization and boundary constants. The dimension-two parameter count alone performs neither test.
+\[
+\boxed{\Lambda_i\bigl(\sqrt\Delta[s^pt^q]\mathcal J\bigr)=0
+\qquad(p+q=4,\ i=u,v,w),}
+\]
 
-The assessment is therefore favorable at the level of existence and positive scalar representatives, with a rigorous warning against isolated zero-sum complement positivity. No identification with the new four-loop odd classes, and no final-entry or primitive-image claim, is made here.
+whereas their matrix on the amplitude coproducts $(C_{y_u}\mathcal E^{(4)},C_{y_v}\mathcal E^{(4)},C_{y_w}\mathcal E^{(4)})$ is
+
+\[
+\frac1{256}
+\begin{pmatrix}-1&1&0\\0&-1&1\\1&0&-1\end{pmatrix}.
+\]
+
+Every witness also annihilates the cyclic ladder space and all lower-weight products. Hence adding those functions cannot repair the mismatch. The symmetric gamma normalization changes the quartic coefficient only by zeta-valued lower moments, so the same exclusion applies to the raw positive quartic representatives $K_{P_i}$.
+
+This completes the primitive-span test for the actual integral. It does not fix all homogeneous boundary constants or identify the exact full-function lower-product corrections. Those constants remain necessary for any normalized full-function equality, although they cannot affect this exclusion. No all-order nine-letter alphabet theorem or four-loop CM counterexample is claimed. The positive kernels remain valid; their quartic primitive directions do not contain the required amplitude sector.

@@ -1,6 +1,6 @@
 """Exact finite coefficients for conditional four-loop simplex repair.
 
-The mixed bulk and full face CM hypotheses are not tested or assumed proved.
+The remaining mixed bulk CM hypothesis is not tested or assumed proved.
 """
 
 import hashlib
@@ -45,7 +45,7 @@ for label, expression in quantities.items():
 
 report = {
     "claim": "conditional finite polynomial repair on the positive simplex",
-    "open_premise": "four-loop mixed face and full-support bulk cube CM signs",
+    "open_premise": "four-loop full-support bulk cube CM signs; mixed face theorem proved separately",
     "source_sha256": {
         str(path.relative_to(WORK)): hashlib.sha256(path.read_bytes()).hexdigest()
         for path in [line_path, boundary_path, normal_path]

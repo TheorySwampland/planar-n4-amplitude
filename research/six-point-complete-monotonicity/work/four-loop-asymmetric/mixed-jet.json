@@ -1,0 +1,346 @@
+{
+  "point": [
+    "0.8",
+    "0.1",
+    "0.005"
+  ],
+  "system_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-scan/system.json",
+  "digits": 90,
+  "extra_order": 3,
+  "internal_amplitude_jet_order": 6,
+  "system_dimensions": [
+    1,
+    3,
+    6,
+    13,
+    27,
+    54,
+    112,
+    225,
+    1
+  ],
+  "function": "H=-partial_u partial_v partial_w E4",
+  "scaling": "H_alpha=prod(alpha_i+1)*c_E4[alpha+(1,1,1)]/(u0*v0*w0)",
+  "coefficient_definition": "[s^i t^j r^k] H(u0*(1-s),v0*(1-t),w0*(1-r))",
+  "domain": "Open unit cube, excluding Delta=0",
+  "in_original_target_P": true,
+  "in_simplex_S": true,
+  "scope": "Actual four-loop full-support amplitude derivative test at one asymmetric point in P; finite numerical evidence only",
+  "discriminant": "0.007425",
+  "sqrt_delta_branch": "positive real",
+  "coefficient_count": 20,
+  "seconds": 5.492499457905069,
+  "negative_H": [],
+  "max_imaginary_H": "3.221219019e-53",
+  "coefficient": [
+    {
+      "degree": [
+        0,
+        0,
+        0
+      ],
+      "H": "563927.970955168659662049758007847587100557644",
+      "imaginary": "-1.166274978e-57",
+      "amplitude_degree": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "degree": [
+        0,
+        0,
+        1
+      ],
+      "H": "762092.628822972730871587280201774118946331855",
+      "imaginary": "1.135649146e-57",
+      "amplitude_degree": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "degree": [
+        0,
+        1,
+        0
+      ],
+      "H": "692218.726327715615857371094885750611724874326",
+      "imaginary": "7.434382593e-57",
+      "amplitude_degree": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": [
+        1,
+        0,
+        0
+      ],
+      "H": "387621.419749221790917407822248486780551435397",
+      "imaginary": "4.985819187e-56",
+      "amplitude_degree": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "degree": [
+        0,
+        0,
+        2
+      ],
+      "H": "892211.719055885805107704959619694532478589349",
+      "imaginary": "-4.99664729e-58",
+      "amplitude_degree": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "degree": [
+        0,
+        1,
+        1
+      ],
+      "H": "918824.273618339180011127205274388612163591127",
+      "imaginary": "-9.754843633e-57",
+      "amplitude_degree": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "degree": [
+        0,
+        2,
+        0
+      ],
+      "H": "789563.243383405748655009569693107651362305628",
+      "imaginary": "-3.020844684e-56",
+      "amplitude_degree": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "degree": [
+        1,
+        0,
+        1
+      ],
+      "H": "519720.061653523682886047083123285413625617567",
+      "imaginary": "-6.349977895e-56",
+      "amplitude_degree": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "degree": [
+        1,
+        1,
+        0
+      ],
+      "H": "453267.437625774377850920383922299668068999932",
+      "imaginary": "-4.126197555e-55",
+      "amplitude_degree": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": [
+        2,
+        0,
+        0
+      ],
+      "H": "390649.059442720620525508760701255105419884027",
+      "imaginary": "-1.38928508e-54",
+      "amplitude_degree": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "degree": [
+        0,
+        0,
+        3
+      ],
+      "H": "991692.083418597902765440814077678078586772892",
+      "imaginary": "4.429635938e-58",
+      "amplitude_degree": [
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "degree": [
+        0,
+        1,
+        2
+      ],
+      "H": "1065242.21275001197652336813502033552291199172",
+      "imaginary": "7.377811844e-57",
+      "amplitude_degree": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": [
+        0,
+        2,
+        1
+      ],
+      "H": "1038664.04464015056177006031514897054193647313",
+      "imaginary": "5.292001523e-56",
+      "amplitude_degree": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": [
+        0,
+        3,
+        0
+      ],
+      "H": "864650.884975146576318906598695091589249916552",
+      "imaginary": "1.011575617e-55",
+      "amplitude_degree": [
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "degree": [
+        1,
+        0,
+        2
+      ],
+      "H": "606328.318677476678061009337796488655276285366",
+      "imaginary": "4.667890338e-56",
+      "amplitude_degree": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "degree": [
+        1,
+        1,
+        1
+      ],
+      "H": "597272.449029388414844538203446569297290166092",
+      "imaginary": "7.023574157e-55",
+      "amplitude_degree": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "degree": [
+        1,
+        2,
+        0
+      ],
+      "H": "515886.061715351337140160687351724777623380503",
+      "imaginary": "2.094508744e-54",
+      "amplitude_degree": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "degree": [
+        2,
+        0,
+        1
+      ],
+      "H": "518702.278739267350242056003074956155662381246",
+      "imaginary": "2.300031974e-54",
+      "amplitude_degree": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "degree": [
+        2,
+        1,
+        0
+      ],
+      "H": "448461.150458293027762270988283526766630374959",
+      "imaginary": "1.430798482e-53",
+      "amplitude_degree": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": [
+        3,
+        0,
+        0
+      ],
+      "H": "409354.970696237909673597285599680856750862752",
+      "imaginary": "3.221219019e-53",
+      "amplitude_degree": [
+        4,
+        1,
+        1
+      ]
+    }
+  ],
+  "source_point_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/five-loop-asymmetric/point.json",
+  "source_sha256": {
+    "five-loop-asymmetric/point.json": "bb5b54d549b446d88ff661d5174b19a9b7d2715e59b62ca18817e7665619b299",
+    "five-loop-asymmetric/system.json": "b836ee05d84765e39a374d58d580a2ba478416285428f87e828208e66fad8883",
+    "four-loop-scan/system.json": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c",
+    "four-loop-cube/mixed_jet.py": "456d8788907c53d582ca4f3a80eee2986f5991fbedbb4004b16fd0e245da8e9b",
+    "four-loop-scan/diagonal.py": "ef83d344c8b89b5cefbc41a801ff62c010215519be278d6ad76e14a3972bcd41",
+    "two_loop_scan.py": "325e31a3c3c2eb0a85afc3ec86f1248b639535c7b07ae2f4d3c74f27f77fa78d"
+  },
+  "reuse": "All441weight-zero-through-seven author-basis values reused; no new transport or boundary-constant evaluation",
+  "unused_top_constant": "Set to zero; valid for nonconstant coefficients only; no E4 value claim",
+  "physical_coupling": "E4=euvw[4]/16 in the task coupling a",
+  "signed_derivative_definition": "H_alpha=(-1)^|alpha| prod(center_i^alpha_i/alpha_i!) partial^alpha(-E4_uvw)",
+  "zero_H": [],
+  "minimum_H": {
+    "degree": [
+      1,
+      0,
+      0
+    ],
+    "H": "387621.419749221790917407822248486780551435397",
+    "imaginary": "4.985819187e-56",
+    "amplitude_degree": [
+      2,
+      1,
+      1
+    ]
+  },
+  "new_coordinate_transport": false
+}
