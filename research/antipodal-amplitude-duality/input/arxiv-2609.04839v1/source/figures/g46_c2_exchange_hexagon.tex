@@ -1,0 +1,41 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,scale=0.85,transform shape]
+  \tikzset{c2cluster/.style={draw=black!65,rounded corners=2pt,
+      fill=black!2,inner xsep=5pt,inner ysep=4pt,font=\small}}
+  \coordinate (h0) at (0, 2.75);
+  \coordinate (h1) at (3.10, 1.1);
+  \coordinate (h2) at (3.10,-1.1);
+  \coordinate (h3) at (0,-2.75);
+  \coordinate (h4) at (-3.10,-1.1);
+  \coordinate (h5) at (-3.10, 1.1);
+
+  \draw[semithick,black!65]
+    (h0)--(h1)--(h2)--(h3)--(h4)--(h5)--cycle;
+  \node[c2cluster] at (h0)
+    {$\displaystyle\left\{\frac{vw}{u},\frac{1-w}{w}\right\}$};
+  \node[c2cluster] at (h1)
+    {$\displaystyle\left\{\frac{u}{vw},\frac{v}{1-v}\right\}$};
+  \node[c2cluster] at (h2)
+    {$\displaystyle\left\{\frac{uv}{w},\frac{1-v}{v}\right\}$};
+  \node[c2cluster] at (h3)
+    {$\displaystyle\left\{\frac{w}{uv},\frac{u}{1-u}\right\}$};
+  \node[c2cluster] at (h4)
+    {$\displaystyle\left\{\frac{uw}{v},\frac{1-u}{u}\right\}$};
+  \node[c2cluster] at (h5)
+    {$\displaystyle\left\{\frac{v}{uw},\frac{w}{1-w}\right\}$};
+
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (1.6,1.9) {$\mu_1$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (3.10,0) {$\mu_2$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (1.6,-1.9) {$\mu_1$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (-1.6,-1.9) {$\mu_2$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (-3.10,0) {$\mu_1$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (-1.6,1.9) {$\mu_2$};
+  \node[font=\large] at (0,0) {$C_2$};
+\end{tikzpicture}
+\caption{The $C_2$ exchange graph associated with the three-point form factor
+alphabet.  Its six vertices represent the six clusters and are labelled by
+the corresponding $\mathcal X$-coordinates in terms of $\{u,v,w\}$; the edge
+labels indicate the mutations relating adjacent clusters.}
+\label{fig:g46-c2-exchange-hexagon}
+\end{figure}

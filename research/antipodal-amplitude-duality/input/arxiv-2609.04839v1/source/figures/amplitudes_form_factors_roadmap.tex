@@ -1,0 +1,160 @@
+\pgfdeclarehorizontalshading{periodfadewestmask}{100bp}{
+  color(0bp)=(pgftransparent!100);
+  color(45bp)=(pgftransparent!60);
+  color(75bp)=(pgftransparent!0);
+  color(100bp)=(pgftransparent!0)}
+\pgfdeclarehorizontalshading{periodfadeeastmask}{100bp}{
+  color(0bp)=(pgftransparent!0);
+  color(25bp)=(pgftransparent!0);
+  color(55bp)=(pgftransparent!60);
+  color(100bp)=(pgftransparent!100)}
+\pgfdeclarefading{period fade west}{%
+  \pgfuseshading{periodfadewestmask}}
+\pgfdeclarefading{period fade east}{%
+  \pgfuseshading{periodfadeeastmask}}
+\definecolor{roadmapedge}{HTML}{355F7C}
+\definecolor{roadmaplimit}{HTML}{73797E}
+\definecolor{roadmapanti}{HTML}{D28A55}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  x=1cm,y=1cm,scale=0.91,transform shape,
+  amptext/.style={align=center,text width=27mm,font=\footnotesize,inner sep=0pt},
+  amppolygon/.style={draw=roadmapedge,fill=white,line width=0.90pt,
+    line join=round},
+  periodcontour/.style={draw=accentgreen!82!black,line width=0.9pt,
+    line cap=round,line join=round},
+  periodgradient/.style={shade,top color=white,middle color=white,
+    bottom color=periodone},
+  periodlowergradient/.style={shade,top color=white,
+    bottom color=periodone},
+  limitarrow/.style={-{Stealth[length=2.5mm]},line width=0.85pt,
+    draw=roadmaplimit},
+  arrowlabel/.style={inner sep=1pt,font=\scriptsize,text=roadmaplimit}
+]
+  % Background bands establish the two parallel constructions.
+  \path[draw=accentblue!40,fill=mutblue!38,rounded corners=5pt]
+    (-2.87,0.18) rectangle (12.97,3.82);
+  \path[draw=accentgreen!45,fill=periodone,rounded corners=5pt]
+    (-0.65,-3.58) rectangle (10.85,-0.62);
+
+  \node[font=\small\bfseries,text=accentblue!85!black,anchor=east]
+    at (12.05,4.00) {Amplitudes};
+  \node[font=\small\bfseries,text=accentgreen!75!black,anchor=east]
+    at (10.65,-0.28) {Form Factors};
+
+  % Amplitude row, enlarged about its central polygon.
+  \begin{scope}[cm={1.10,0,0,1.10,(-0.505,0.02)},transform shape]
+  % Regular polygons with comparable circumradii.
+  \begin{scope}[shift={(0,1.80)}]
+    \path[amppolygon] (0:1.55)
+      \foreach \a in {60,120,180,240,300} {--(\a:1.55)} --cycle;
+  \end{scope}
+  \begin{scope}[shift={(5.05,1.80)}]
+    \path[amppolygon] (0:1.45)
+      \foreach \a in {51.4286,102.8571,154.2857,205.7143,
+        257.1429,308.5714} {--(\a:1.45)} --cycle;
+  \end{scope}
+  \begin{scope}[shift={(10.10,1.80)}]
+    \path[amppolygon] (0:1.45)
+      \foreach \a in {45,90,135,180,225,270,315} {--(\a:1.45)} --cycle;
+  \end{scope}
+
+  \draw[limitarrow] (8.48,1.80)--
+    node[arrowlabel,pos=.50,above=2pt]{double}
+    node[arrowlabel,pos=.50,below=2pt]{collinear}
+    (6.67,1.80);
+  \draw[limitarrow] (3.58,1.80)--
+    node[arrowlabel,pos=.50,above=2pt]{double}
+    node[arrowlabel,pos=.50,below=2pt]{collinear}
+    (1.72,1.80);
+  \end{scope}
+
+  \node[amptext] (a6) at (-0.505,2.00)
+    {$\Gr(4,6)\simeq A_3$\\[2pt]9-letter alphabet};
+  \node[amptext] (a7) at (5.05,1.98)
+    {$\Gr(4,7)\simeq E_6$\\[2pt]42-letter alphabet};
+  \node[amptext,text width=29mm] (a8) at (10.605,2.00)
+    {$\Gr(4,8)\simeq E_7^{(1,1)}$\\[2pt]infinite type};
+
+  % One period of the three- and four-point periodic boundaries.
+  \begin{scope}[cm={1.08,0,0,1,(-0.1504,0)}]
+  \coordinate (f3prev) at (-0.38,-2.58);
+  \coordinate (f3z1) at (-0.11,-3.13);
+  \coordinate (f3z2) at (0.32,-1.34);
+  \coordinate (f3z3) at (3.42,-0.98);
+  \coordinate (f3z1p) at (3.77,-3.13);
+  \coordinate (f3next) at (4.05,-2.58);
+  \path[periodgradient,path fading=period fade west,fit fading=true]
+    (f3prev)--(f3z1)--(-0.38,-3.13)--cycle;
+  \begin{scope}
+    \clip (f3z1)--(f3z2)--(f3z3)--(f3z1p)--cycle;
+    \path[periodlowergradient]
+      (-0.11,-3.13) rectangle (3.77,-1.86);
+    \path[fill=white]
+      (-0.11,-1.86) rectangle (3.77,-0.90);
+  \end{scope}
+  \path[periodgradient,path fading=period fade east,fit fading=true]
+    (f3z1p)--(f3next)--(4.05,-3.13)--cycle;
+  \draw[periodcontour]
+    (f3prev)--(f3z1)--(f3z2)--(f3z3)--(f3z1p)--(f3next);
+  \end{scope}
+
+  \begin{scope}[cm={1.08,0,0,1,(-0.6464,0)}]
+  \coordinate (f4prev) at (5.55,-2.73);
+  \coordinate (f4z1) at (5.88,-3.18);
+  \coordinate (f4z2) at (6.37,-1.78);
+  \coordinate (f4z3) at (7.85,-1.02);
+  \coordinate (f4z4) at (9.78,-1.50);
+  \coordinate (f4z1p) at (10.27,-3.18);
+  \coordinate (f4next) at (10.60,-2.62);
+  \path[periodgradient,path fading=period fade west,fit fading=true]
+    (f4prev)--(f4z1)--(5.55,-3.18)--cycle;
+  \begin{scope}
+    \clip (f4z1)--(f4z2)--(f4z3)--(f4z4)--(f4z1p)--cycle;
+    \path[periodlowergradient]
+      (5.88,-3.18) rectangle (10.27,-1.86);
+    \path[fill=white]
+      (5.88,-1.86) rectangle (10.27,-0.90);
+  \end{scope}
+  \path[periodgradient,path fading=period fade east,fit fading=true]
+    (f4z1p)--(f4next)--(10.60,-3.18)--cycle;
+  \draw[periodcontour]
+    (f4prev)--(f4z1)--(f4z2)--(f4z3)--(f4z4)--(f4z1p)--(f4next);
+  \end{scope}
+
+  \draw[limitarrow] (5.68,-2.22)--
+    node[arrowlabel,pos=.50,above=2pt]{double}
+    node[arrowlabel,pos=.50,below=2pt]{collinear}
+    (3.98,-2.22);
+  \draw[limitarrow] (6.32,-1.66)
+    .. controls (5.10,-1.25) and (2.60,0.75) ..
+    node[arrowlabel,pos=.52,above=2pt,sloped]{triple}
+    node[arrowlabel,pos=.52,below=2pt,sloped]{collinear}
+    (1.33,1.09);
+  \draw[{Stealth[length=2.3mm]}-{Stealth[length=2.3mm]},thick,
+    roadmapanti] (-1.28,1.00)
+    .. controls (-1.62,0.60) and (-1.45,-1.80) ..
+    node[inner sep=1pt,font=\scriptsize,pos=.53,above=2pt,sloped,
+      text=roadmapanti!90!black]{antipodal}
+    (-0.30,-2.40);
+  \draw[{Stealth[length=2.3mm]}-{Stealth[length=2.3mm]},thick,roadmapanti]
+    (10.96,-1.62)
+    .. controls (11.82,-1.62) and (11.82,-2.82) ..
+    (10.96,-2.82);
+  \node[inner sep=0pt,font=\scriptsize,align=left,anchor=west,
+    text=roadmapanti!90!black] at (11.68,-2.22)
+    {self\\antipodal};
+
+  % Draw all labels last so that the shaded regions never cover the text.
+  \node[font=\footnotesize] at (1.88,-1.92)
+    {two-period $\Gr(4,6)\!\to C_2$};
+  \node[font=\small] at (1.88,-2.67) {6-letter alphabet};
+  \node[font=\footnotesize] at (8.08,-1.92)
+    {two-period $\Gr(4,8)\!\to\widetilde{\mathrm{VI}}$};
+  \node[font=\small] at (8.08,-2.67) {infinite type};
+\end{tikzpicture}
+\caption{Cluster algebras for amplitude and form factor alphabets.  The arrows
+indicate collinear limits and antipodal relations.}
+\label{fig:amplitudes-form-factors-roadmap}
+\end{figure}

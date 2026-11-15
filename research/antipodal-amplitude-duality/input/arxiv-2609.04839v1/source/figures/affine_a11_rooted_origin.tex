@@ -1,0 +1,30 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.90,transform shape]
+  \node (w) at (-2.15,0) {$w_0$};
+  \node (z) at ( 2.15,0) {$z_0$};
+  \node (b) at (0,1.70) {$b$};
+  \node[draw,rectangle] (fw) at (-2.15,-1.45) {$f_w$};
+  \node[draw,rectangle] (fz) at ( 2.15,-1.45) {$f_z$};
+
+  % The A_1^(1) pair has the same orientation and style as in Fig. 8.
+  \draw[-{Stealth[length=2.4mm]},thick,accentblue]
+    ([yshift=4pt]w.east) to[bend left=15] ([yshift=4pt]z.west);
+  \draw[-{Stealth[length=2.4mm]},thick,accentblue]
+    ([yshift=-4pt]w.east) to[bend right=15] ([yshift=-4pt]z.west);
+  \node[font=\scriptsize,accentblue,fill=white,inner sep=1.5pt]
+    at (0,0) {$A_1^{(1)}$};
+
+  % Offset the endpoints to keep the arrows clear of the A_1^(1) pair.
+  \draw[qarrow]
+    ([xshift=-3pt]b.south west)--([xshift=2pt,yshift=5pt]w.north east);
+  \draw[qarrow]
+    ([xshift=-2pt,yshift=5pt]z.north west)--([xshift=3pt]b.south east);
+  \draw[qarrow,draw=gray!65,shorten >=2pt] (w)--(fw);
+  \draw[qarrow,draw=gray!65,shorten <=2pt] (fz)--(z);
+\end{tikzpicture}
+\caption{A schematic $A_1^{(1)}$ configuration.  The remaining mutable
+coordinates contribute the common monomial $b$, while the boxed quantities
+$f_w$ and $f_z$ collect the frozen-coordinate contributions.}
+\label{fig:a11-rooted-origin}
+\end{figure}

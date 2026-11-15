@@ -1,0 +1,63 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.85,transform shape]
+  % Mutable nodes, arranged as in the periodic \Gr(4,8) quiver.
+  \node (m1) at (0,0) {$1:\br{1235}$};
+  \node (m2) at (2.5,0) {$2:\br{1236}$};
+  \node (m3) at (5,0) {$3:\br{2456}$};
+  \node (m4) at (0,-1.5) {$4:\br{1245}$};
+  \node (m5) at (2.5,-1.5) {$5:\br{1256}$};
+  \node (m6) at (5,-1.5) {$6:\br{1245}$};
+  \node (m7) at (0,-3) {$7:\br{2456}$};
+  \node (m8) at (2.5,-3) {$8:\br{1236}$};
+  \node (m9) at (5,-3) {$9:\br{1235}$};
+
+  % Frozen nodes from the two periods.
+  \node[draw,rectangle,fill=periodone] (f10) at (-2,1.5)
+    {$\br{1234}$};
+  \node[draw,rectangle,fill=periodone] (f17) at (-2,-2.25)
+    {$\br{2345}$};
+  \node[draw,rectangle,fill=periodone] (f16) at (-2,-4.5)
+    {$\br{3456}$};
+  \node[draw,rectangle,fill=periodone] (f15) at (1.25,-4.5)
+    {$\br{4567}$};
+  \node[draw,rectangle,fill=periodtwo] (f14) at (7,-4.5)
+    {$\br{1234}$};
+  \node[draw,rectangle,fill=periodtwo] (f13) at (7,-0.75)
+    {$\br{2345}$};
+  \node[draw,rectangle,fill=periodtwo] (f12) at (7,1.5)
+    {$\br{3456}$};
+  \node[draw,rectangle,fill=periodtwo] (f11) at (3.75,1.5)
+    {$\br{4567}$};
+
+  % Mutable arrows.
+  \draw[qarrow] (m1)--(m2); \draw[qarrow] (m3)--(m2);
+  \draw[qarrow] (m4)--(m5); \draw[qarrow] (m6)--(m5);
+  \draw[qarrow] (m7)--(m8); \draw[qarrow] (m9)--(m8);
+  \draw[qarrow] (m1)--(m4); \draw[qarrow] (m7)--(m4);
+  \draw[qarrow] (m2)--(m5); \draw[qarrow] (m8)--(m5);
+  \draw[qarrow] (m3)--(m6); \draw[qarrow] (m9)--(m6);
+  \draw[qarrow] (m5)--(m1); \draw[qarrow] (m5)--(m3);
+  \draw[qarrow] (m5)--(m7); \draw[qarrow] (m5)--(m9);
+
+  % Frozen incidences.
+  \draw[qarrow,shorten <=2pt] (f10)--(m1);
+  \draw[qarrow,shorten >=2pt] (m4)--(f17);
+  \draw[qarrow,shorten <=2pt] (f17)--(m7);
+  \draw[qarrow,shorten >=2pt] (m7)--(f16);
+  \draw[qarrow,shorten <=2pt] (f15)--(m7);
+  \draw[qarrow,shorten >=2pt] (m8)--(f15);
+  \draw[qarrow,shorten <=2pt] (f14)--(m9);
+  \draw[qarrow,shorten >=2pt] (m6)--(f13);
+  \draw[qarrow,shorten <=2pt] (f13)--(m3);
+  \draw[qarrow,shorten >=2pt] (m3)--(f12);
+  \draw[qarrow,shorten <=2pt] (f11)--(m3);
+  \draw[qarrow,shorten >=2pt] (m2)--(f11);
+\end{tikzpicture}
+\caption{The quiver obtained from Fig.~\ref{fig:g48-extended-seed} by
+successively mutating nodes $3$, $6$, $7$ and $8$.  It is symmetric under
+$1\leftrightarrow9$, $2\leftrightarrow8$, $3\leftrightarrow7$ and
+$4\leftrightarrow6$, with node $5$ fixed.  The symmetry also exchanges the
+boxed frozen nodes between the two colored periods.}
+\label{fig:g48-foldable-extended-quiver}
+\end{figure}

@@ -1,0 +1,61 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.85,transform shape]
+  % Mutable nodes.
+  \node (m1) at (0,0) {$1:\br{1235}$};
+  \node (m2) at (2.5,0) {$2:\br{1236}$};
+  \node (m3) at (5,0) {$3:\br{1237}$};
+  \node (m4) at (0,-1.5) {$4:\br{1245}$};
+  \node (m5) at (2.5,-1.5) {$5:\br{1256}$};
+  \node (m6) at (5,-1.5) {$6:\br{2356}$};
+  \node (m7) at (0,-3) {$7:\br{1345}$};
+  \node (m8) at (2.5,-3) {$8:\br{1456}$};
+  \node (m9) at (5,-3) {$9:\br{1567}$};
+
+  % Frozen nodes from the two periods.
+  \node[draw,rectangle,fill=periodone] (f10) at (-2,1)
+    {$\br{1234}$};
+  \node[draw,rectangle,fill=periodone] (f17) at (0,-4.5)
+    {$\br{2345}$};
+  \node[draw,rectangle,fill=periodone] (f16) at (2.5,-4.5)
+    {$\br{3456}$};
+  \node[draw,rectangle,fill=periodone] (f15) at (5,-4.5)
+    {$\br{4567}$};
+  \node[draw,rectangle,fill=periodtwo] (f14) at (7.5,-4.5)
+    {$\br{1234}$};
+  \node[draw,rectangle,fill=periodtwo] (f13) at (7.5,-3)
+    {$\br{2345}$};
+  \node[draw,rectangle,fill=periodtwo] (f12) at (7.5,-1.5)
+    {$\br{3456}$};
+  \node[draw,rectangle,fill=periodtwo] (f11) at (7.5,0)
+    {$\br{4567}$};
+
+  % Mutable arrows.
+  \draw[qarrow] (m1)--(m2); \draw[qarrow] (m1)--(m4);
+  \draw[qarrow] (m2)--(m3); \draw[qarrow] (m2)--(m5);
+  \draw[qarrow] (m3)--(m6); \draw[qarrow] (m4)--(m5);
+  \draw[qarrow] (m4)--(m7); \draw[qarrow] (m5)--(m6);
+  \draw[qarrow] (m5)--(m8); \draw[qarrow] (m6)--(m9);
+  \draw[qarrow] (m7)--(m8); \draw[qarrow] (m8)--(m9);
+  \draw[qarrow] (m5)--(m1); \draw[qarrow] (m6)--(m2);
+  \draw[qarrow] (m8)--(m4); \draw[qarrow] (m9)--(m5);
+
+  % Frozen incidences.
+  \draw[qarrow,shorten <=2pt] (f10)--(m1);
+  \draw[qarrow,shorten >=2pt] (m7)--(f17);
+  \draw[qarrow,shorten <=2pt] (f16)--(m7);
+  \draw[qarrow,shorten >=2pt] (m8)--(f16);
+  \draw[qarrow,shorten <=2pt] (f15)--(m8);
+  \draw[qarrow,shorten >=2pt] (m9)--(f15);
+  \draw[qarrow,shorten <=2pt] (f14)--(m9);
+  \draw[qarrow,shorten <=2pt] (f13)--(m6);
+  \draw[qarrow,shorten >=2pt] (m9)--(f13);
+  \draw[qarrow,shorten <=2pt] (f12)--(m3);
+  \draw[qarrow,shorten >=2pt] (m6)--(f12);
+  \draw[qarrow,shorten >=2pt] (m3)--(f11);
+\end{tikzpicture}
+\caption{A two-period $\Gr(4,8)$ quiver whose coordinates are evaluated on
+four-point periodic momentum twistor kinematics.  Mutable nodes are labelled by their $\mathcal A$-coordinates.
+Boxed nodes are frozen; the two colors indicate the two periods.}
+\label{fig:g48-extended-seed}
+\end{figure}

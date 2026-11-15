@@ -1,0 +1,40 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.92,transform shape,baseline=(current bounding box.center)]
+  % Folded mutable nodes, ordered as {1}, {2,4}, {3}, {5}.
+  \node (a1) at (0,1.55) {$\bar x_1$};
+  \node (a2) at (0,-1.55) {$\bar x_2$};
+  \node (a3) at (-2.55,0) {$\bar x_3$};
+  \node (a4) at (2.55,0) {$\bar x_4$};
+
+  % Two ordinary parallel arrows from {2,4} to {1}.
+  \draw[qarrow]
+    ([xshift=-4pt]a2.north) to[bend left=7]
+    ([xshift=-4pt]a1.south);
+  \draw[qarrow]
+    ([xshift=4pt]a2.north) to[bend right=7]
+    ([xshift=4pt]a1.south);
+
+  % Valued C_2-type arrows.
+  \draw[double,double distance=2pt,line width=0.8pt,-Latex] (a1)--(a3);
+  \draw[double,double distance=2pt,line width=0.8pt,-Latex] (a1)--(a4);
+  \draw[double,double distance=2pt,line width=0.8pt,-Latex] (a3)--(a2);
+  \draw[double,double distance=2pt,line width=0.8pt,-Latex] (a4)--(a2);
+\end{tikzpicture}
+\hspace{1.2cm}
+$
+\overline B_{\rm p}=
+\begin{pmatrix}
+ 0&-2& 2& 2\\
+ 2& 0&-2&-2\\
+-1& 1& 0& 0\\
+-1& 1& 0& 0
+\end{pmatrix}
+$
+\caption{The folded quiver on the parity-preserving surface and its
+principal exchange matrix, written in the coordinate order
+$\{\bar x_1,\bar x_2,\bar x_3,\bar x_4\}$.  The two parallel arrows from
+$\bar x_2$ to $\bar x_1$ represent two ordinary arrows, while the remaining
+double-line arrows denote $C_2$-type valued edges.}
+\label{fig:antipodal-folded-quiver}
+\end{figure}

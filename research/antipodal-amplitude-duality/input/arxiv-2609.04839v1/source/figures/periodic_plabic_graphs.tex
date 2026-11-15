@@ -1,0 +1,373 @@
+% Symmetric Gr(4,8) bipartite network and its annular quotient.
+
+\begin{figure}[h]
+\centering
+\begin{minipage}[c]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[
+  scale=1.02,
+  plabicedge/.style={draw=black,line width=1.15pt,line cap=round},
+  plblack/.style={circle,draw=black,line width=0.9pt,fill={rgb,255:red,143;green,137;blue,204},
+    minimum size=3.0mm,inner sep=0pt},
+  plwhite/.style={circle,draw=black,line width=0.95pt,fill=white,
+    minimum size=3.0mm,inner sep=0pt},
+  orientation/.style={draw=black,line width=0.82pt,
+    -{Stealth[length=1.75mm,width=1.25mm]}},
+  annularcut/.style={draw=red!85!orange,line width=1.00pt,
+    dash pattern=on 4.0pt off 2.3pt,line cap=round,
+    preaction={draw=white,line width=2.35pt,line cap=round}},
+  faceback/.style={line width=0.90pt,line join=round,line cap=round},
+  facexone/.style={faceback,draw={rgb,255:red,184;green,116;blue,129},
+    fill={rgb,255:red,249;green,230;blue,233}},
+  facextwo/.style={faceback,draw={rgb,255:red,102;green,143;blue,183},
+    fill={rgb,255:red,226;green,238;blue,249}},
+  facexthree/.style={faceback,draw={rgb,255:red,105;green,153;blue,118},
+    fill={rgb,255:red,230;green,244;blue,232}},
+  facexfour/.style={faceback,draw={rgb,255:red,191;green,137;blue,82},
+    fill={rgb,255:red,250;green,237;blue,220}},
+  facexfive/.style={faceback,draw={rgb,255:red,139;green,116;blue,177},
+    fill={rgb,255:red,239;green,232;blue,248}},
+  facelabel/.style={font=\small,inner sep=0.5pt},
+  xlabel/.style={font=\small,inner sep=0.5pt}
+]
+  \begin{scope}[rotate=22.5]
+
+  \coordinate (W0) at (1.280,1.530);
+  \coordinate (W1) at (0.153,1.075);
+  \coordinate (W2) at (0.902,0.098);
+  \coordinate (W3) at (2.179,-0.236);
+  \coordinate (W4) at (-0.153,-1.075);
+  \coordinate (W5) at (0.902,-1.512);
+  \coordinate (W6) at (-0.902,1.512);
+  \coordinate (W7) at (-0.902,-0.098);
+  \coordinate (W8) at (-2.179,0.236);
+  \coordinate (W9) at (-1.280,-1.530);
+  \coordinate (B10) at (0.177,1.987);
+  \coordinate (B11) at (0.652,0.868);
+  \coordinate (B12) at (1.707,0.431);
+  \coordinate (B13) at (-0.569,0.707);
+  \coordinate (B14) at (-0.652,-0.868);
+  \coordinate (B15) at (0.569,-0.707);
+  \coordinate (B16) at (1.707,-1.374);
+  \coordinate (B17) at (-0.177,-1.987);
+  \coordinate (B18) at (-1.707,1.374);
+  \coordinate (B19) at (-1.707,-0.431);
+  \coordinate (d0) at (1.889,1.889);
+  \coordinate (d1) at (0,2.67);
+  \coordinate (d2) at (2.67,0);
+  \coordinate (d3) at (1.889,-1.889);
+  \coordinate (d4) at (0,-2.67);
+  \coordinate (d5) at (-1.889,1.889);
+  \coordinate (d6) at (-2.67,0);
+  \coordinate (d7) at (-1.889,-1.889);
+
+  % Each face panel consists of straight segments parallel to the network
+  % edges, joined by circular arcs around the black and white vertices.
+  \coordinate (C1) at (0.586,1.414);
+  \coordinate (C2) at (1.160,0.743);
+  \coordinate (C3) at (1.358,-0.563);
+  \coordinate (C4) at (-0.295,1.346);
+  \coordinate (C5) at (0,0);
+  \coordinate (C6) at (0.295,-1.346);
+  \coordinate (C7) at (-1.358,0.563);
+  \coordinate (C8) at (-1.160,-0.743);
+  \coordinate (C9) at (-0.586,-1.414);
+  \path[facexfour,scale around={0.96:(C1)}] (1.0769,1.5579)--(0.3403,1.8631)
+    arc[start angle=-37.20,end angle=-76.81,radius=0.205]--(0.2102,1.2719)
+    arc[start angle=73.80,end angle=-7.84,radius=0.205]--(0.4888,0.9920)
+    arc[start angle=142.78,end angle=61.20,radius=0.205]--(1.1058,1.4219)
+    arc[start angle=-148.18,end angle=-187.81,radius=0.205]--cycle;
+  \path[facexthree,scale around={0.96:(C2)}] (1.1813,1.3504)--(0.8262,0.9761)
+    arc[start angle=31.82,end angle=-57.32,radius=0.205]--(0.8902,0.3027)
+    arc[start angle=93.29,end angle=37.17,radius=0.205]--(1.5039,0.4033)
+    arc[start angle=-172.22,end angle=-234.07,radius=0.205]--(1.3033,1.3263)
+    arc[start angle=-83.46,end angle=-118.80,radius=0.205]--cycle;
+  \path[facextwo,scale around={0.96:(C3)}] (0.8743,-0.1051)--(0.6928,-0.5436)
+    arc[start angle=52.83,end angle=-52.83,radius=0.205]--(0.8743,-1.3089)
+    arc[start angle=97.78,end angle=24.42,radius=0.205]--(1.5028,-1.3563)
+    arc[start angle=175.03,end angle=82.17,radius=0.205]--(2.0550,-0.3992)
+    arc[start angle=-127.22,end angle=-220.02,radius=0.205]--(1.7791,0.2391)
+    arc[start angle=-69.41,end angle=-142.83,radius=0.205]--(1.1051,0.1257)
+    arc[start angle=7.78,end angle=-97.78,radius=0.205]--cycle;
+  \path[facexfive,scale around={0.96:(C4)}] (0.1062,1.2746)--(0.1198,1.7901)
+    arc[start angle=-106.20,end angle=-141.55,radius=0.205]--(-0.6996,1.5443)
+    arc[start angle=9.07,end angle=-52.83,radius=0.205]--(-0.5967,0.9101)
+    arc[start angle=97.78,end angle=41.70,radius=0.205]--(-0.0473,1.0313)
+    arc[start angle=-167.69,end angle=-256.81,radius=0.205]--cycle;
+  \path[facexone,scale around={0.96:(C5)}] (-0.0001,0.9386)--(-0.3687,0.7507)
+    arc[start angle=12.31,end angle=-97.78,radius=0.205]--(-0.7782,0.0654)
+    arc[start angle=52.83,end angle=-57.32,radius=0.205]--(-0.6638,-0.6633)
+    arc[start angle=93.29,end angle=-7.84,radius=0.205]--(-0.3162,-0.9510)
+    arc[start angle=142.78,end angle=41.70,radius=0.205]--(0.3687,-0.7507)
+    arc[start angle=-167.69,end angle=-277.78,radius=0.205]--(0.7782,-0.0654)
+    arc[start angle=-127.17,end angle=-237.32,radius=0.205]--(0.6638,0.6633)
+    arc[start angle=-86.71,end angle=-187.84,radius=0.205]--(0.3162,0.9510)
+    arc[start angle=-37.22,end angle=-138.30,radius=0.205]--cycle;
+  \path[facexfive,scale around={0.96:(C6)}] (-0.1062,-1.2746)--(-0.1198,-1.7901)
+    arc[start angle=73.80,end angle=38.45,radius=0.205]--(0.6996,-1.5443)
+    arc[start angle=-170.93,end angle=-232.83,radius=0.205]--(0.5967,-0.9101)
+    arc[start angle=-82.22,end angle=-138.30,radius=0.205]--(0.0473,-1.0313)
+    arc[start angle=12.31,end angle=-76.81,radius=0.205]--cycle;
+  \path[facextwo,scale around={0.96:(C7)}] (-1.0887,1.4272)--(-1.5028,1.3563)
+    arc[start angle=-4.97,end angle=-97.83,radius=0.205]--(-2.0550,0.3992)
+    arc[start angle=52.78,end angle=-40.02,radius=0.205]--(-1.7791,-0.2391)
+    arc[start angle=110.59,end angle=37.17,radius=0.205]--(-1.1051,-0.1257)
+    arc[start angle=-172.22,end angle=-277.78,radius=0.205]--(-0.6928,0.5436)
+    arc[start angle=-127.17,end angle=-232.83,radius=0.205]--(-0.8743,1.3089)
+    arc[start angle=-82.22,end angle=-155.58,radius=0.205]--cycle;
+  \path[facexthree,scale around={0.96:(C8)}] (-1.0654,-0.2218)--(-1.5039,-0.4033)
+    arc[start angle=7.78,end angle=-54.07,radius=0.205]--(-1.3033,-1.3263)
+    arc[start angle=96.54,end angle=61.20,radius=0.205]--(-0.8262,-0.9761)
+    arc[start angle=-148.18,end angle=-237.32,radius=0.205]--(-0.8902,-0.3027)
+    arc[start angle=-86.71,end angle=-142.83,radius=0.205]--cycle;
+  \path[facexfour,scale around={0.96:(C9)}] (-0.3561,-1.0471)--(-0.4888,-0.9920)
+    arc[start angle=-37.22,end angle=-118.80,radius=0.205]--(-1.1058,-1.4219)
+    arc[start angle=31.82,end angle=-7.81,radius=0.205]--(-0.3403,-1.8631)
+    arc[start angle=142.80,end angle=103.19,radius=0.205]--(-0.2102,-1.2719)
+    arc[start angle=-106.20,end angle=-187.84,radius=0.205]--cycle;
+
+  \foreach \a/\b in {
+    W0/B10,W0/B11,W0/B12,W0/d0,
+    W1/B10,W1/B13,W1/B11,
+    W2/B11,W2/B15,W2/B12,
+    W3/B12,W3/B16,W3/d2,
+    W4/B14,W4/B17,W4/B15,
+    W5/B15,W5/B17,W5/B16,
+    W6/B10,W6/B18,W6/B13,
+    W7/B13,W7/B19,W7/B14,
+    W8/B18,W8/d6,W8/B19,
+    W9/B14,W9/B19,W9/d7,W9/B17,
+    B10/d1,B16/d3,B17/d4,B18/d5}
+    \draw[plabicedge] (\a)--(\b);
+
+  \foreach \n in {W0,W1,W2,W3,W4,W5,W6,W7,W8,W9}
+    \node[plwhite] at (\n) {};
+  \foreach \n in {B10,B11,B12,B13,B14,B15,B16,B17,B18,B19}
+    \node[plblack] at (\n) {};
+
+  % The five quotient face coordinates.  The four non-central faces occur
+  % in half-turn pairs, while the central face is fixed.
+  \node[xlabel] at (0,0) {$x_1$};
+  \node[xlabel] at (1.358,-0.563) {$x_2$};
+  \node[xlabel] at (-1.358,0.563) {$x_2$};
+  \node[xlabel] at (1.160,0.743) {$x_3$};
+  \node[xlabel] at (-1.160,-0.743) {$x_3$};
+  \node[xlabel] at (0.586,1.414) {$x_4$};
+  \node[xlabel] at (-0.586,-1.414) {$x_4$};
+  \node[xlabel] at (-0.295,1.346) {$x_5$};
+  \node[xlabel] at (0.295,-1.346) {$x_5$};
+
+  % Boundary legs, numbered clockwise.
+  \node[facelabel] at (0,2.94) {$3$};
+  \node[facelabel] at (2.079,2.079) {$2$};
+  \node[facelabel] at (2.94,0) {$1$};
+  \node[facelabel] at (2.079,-2.079) {$4$};
+  \node[facelabel] at (0,-2.94) {$3$};
+  \node[facelabel] at (-2.079,-2.079) {$2$};
+  \node[facelabel] at (-2.94,0) {$1$};
+  \node[facelabel] at (-2.079,2.079) {$4$};
+  \end{scope}
+
+  % Draw the disk boundary last so that it remains visually continuous.
+  \draw[black,line width=1.55pt] (0,0) circle[radius=2.67];
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[
+  scale=1.02,
+  plabicedge/.style={draw=black,line width=1.15pt,line cap=round},
+  plblack/.style={circle,draw=black,line width=0.9pt,fill={rgb,255:red,143;green,137;blue,204},
+    minimum size=3.0mm,inner sep=0pt},
+  plwhite/.style={circle,draw=black,line width=0.95pt,fill=white,
+    minimum size=3.0mm,inner sep=0pt},
+  orientation/.style={draw=black,line width=0.82pt,
+    -{Stealth[length=1.75mm,width=1.25mm]}},
+  annularcut/.style={draw=red!85!orange,line width=1.00pt,
+    dash pattern=on 4.0pt off 2.3pt,line cap=round,
+    preaction={draw=white,line width=2.35pt,line cap=round}},
+  faceback/.style={line width=0.90pt,line join=round,line cap=round},
+  facexone/.style={faceback,draw={rgb,255:red,184;green,116;blue,129},
+    fill={rgb,255:red,249;green,230;blue,233}},
+  facextwo/.style={faceback,draw={rgb,255:red,102;green,143;blue,183},
+    fill={rgb,255:red,226;green,238;blue,249}},
+  facexthree/.style={faceback,draw={rgb,255:red,105;green,153;blue,118},
+    fill={rgb,255:red,230;green,244;blue,232}},
+  facexfour/.style={faceback,draw={rgb,255:red,191;green,137;blue,82},
+    fill={rgb,255:red,250;green,237;blue,220}},
+  facexfive/.style={faceback,draw={rgb,255:red,139;green,116;blue,177},
+    fill={rgb,255:red,239;green,232;blue,248}},
+  facelabel/.style={font=\small,inner sep=0.5pt},
+  boundarylabel/.style={font=\small,inner sep=0pt},
+  edgelabel/.style={font=\tiny,inner sep=0.35pt},
+  externaledgelabel/.style={font=\tiny,inner sep=0.35pt}
+]
+  \begin{scope}[rotate=-45]
+  % A compact annular embedding.  The four vertices W1,B1,W2,B3 form
+  % the inner face surrounding the puncture; the other faces open outward.
+  % The six outer internal vertices form a regular hexagon after rotation.
+  \coordinate (W0) at (-0.544,2.030);
+  \coordinate (W1) at (-0.92,0);
+  \coordinate (W2) at (0.92,0);
+  \coordinate (W3) at (2.030,-0.544);
+  \coordinate (W4) at (-1.485,-1.485);
+  \coordinate (B0) at (-2.030,0.544);
+  \coordinate (B1) at (0,0.92);
+  \coordinate (B2) at (1.485,1.485);
+  \coordinate (B3) at (0,-0.92);
+  \coordinate (B4) at (0.544,-2.030);
+  \coordinate (dT) at (-0.691,2.579);
+  \coordinate (dL) at (-2.579,0.691);
+  \coordinate (dR) at (2.579,-0.691);
+  \coordinate (dB) at (0.691,-2.579);
+
+  % The same five face colors are used in the disk cover above.
+  \coordinate (C1q) at (0,0);
+  \coordinate (C2q) at (0.582,-0.582);
+  \coordinate (C3q) at (0.95,0.95);
+  \coordinate (C4q) at (-0.98,0.98);
+  \coordinate (C5q) at (-0.95,-0.95);
+  % Each circular cut-out is drawn directly in the final coordinates with
+  % its centre at the corresponding black or white network vertex.  No
+  % subsequent face-centred scaling is applied.
+  \path[facexone,even odd rule] (-0.7280,0.0718)
+    --(-0.0718,0.7280) arc[start angle=-110.50,end angle=-69.50,radius=0.205]
+    --(0.7280,0.0718) arc[start angle=159.50,end angle=200.50,radius=0.205]
+    --(0.0718,-0.7280) arc[start angle=69.50,end angle=110.50,radius=0.205]
+    --(-0.7280,-0.0718) arc[start angle=-20.50,end angle=20.50,radius=0.205]--cycle
+    (0,0) circle[radius=0.255];
+  \path[facextwo] (0.1920,-0.8482)
+    --(0.8482,-0.1920) arc[start angle=-110.50,end angle=44.67,radius=0.205]
+    --(1.4710,1.2093)
+    --(1.8995,-0.3859) arc[start angle=129.53,end angle=200.50,radius=0.205]
+    --(0.6158,-1.8380) arc[start angle=69.50,end angle=140.47,radius=0.205]
+    --(-1.2093,-1.4710)
+    --(-0.1441,-1.0658) arc[start angle=-134.67,end angle=20.50,radius=0.205]--cycle;
+  \path[facexthree] (-0.3856,1.8999)
+    --(-0.0058,1.1249) arc[start angle=91.61,end angle=-20.50,radius=0.205]
+    --(0.8482,0.1920) arc[start angle=110.50,end angle=93.67,radius=0.205]
+    --(1.3392,1.3409) arc[start angle=-135.33,end angle=-170.54,radius=0.205]
+    --(-0.3859,1.8995) arc[start angle=-39.53,end angle=-39.39,radius=0.205]--cycle;
+  \path[facexfour] (-0.6158,1.8380)
+    --(-1.8380,0.6158) arc[start angle=20.50,end angle=-1.61,radius=0.205]
+    --(-1.0501,0.1584) arc[start angle=129.39,end angle=69.50,radius=0.205]
+    --(-0.1920,0.8482) arc[start angle=-159.50,end angle=-219.39,radius=0.205]
+    --(-0.5382,1.8251) arc[start angle=-88.39,end angle=-110.50,radius=0.205]--cycle;
+  \path[facexfive] (-1.8999,0.3856)
+    --(-1.1249,0.0058) arc[start angle=178.39,end angle=290.50,radius=0.205]
+    --(-0.1920,-0.8482) arc[start angle=159.50,end angle=176.33,radius=0.205]
+    --(-1.3409,-1.3392) arc[start angle=45.33,end angle=80.54,radius=0.205]
+    --(-1.8995,0.3859) arc[start angle=-50.47,end angle=-50.61,radius=0.205]--cycle;
+
+  \foreach \a/\b in {
+    W0/B0,W0/B1,W0/B2,W0/dT,
+    W1/B0,W1/B1,W1/B3,
+    W2/B1,W2/B2,W2/B3,
+    W3/B2,W3/B4,W3/dR,
+    W4/B0,W4/B3,W4/B4,
+    B0/dL,B4/dB}
+    \draw[plabicedge] (\a)--(\b);
+
+  % Perfect orientation: matched edges point black-to-white and all other
+  % internal edges point white-to-black.  Only a short central arrow segment
+  % is drawn so that the bipartite vertices remain unobstructed.
+  \foreach \a/\b in {
+    W0/B0,W0/B1,W0/B2,dT/W0,
+    W1/B0,B1/W1,W1/B3,
+    W2/B1,B2/W2,W2/B3,
+    W3/B2,dR/W3,
+    W4/B0,B3/W4,W4/B4,
+    B0/dL,B4/dB}
+    \draw[orientation] ($(\a)!0.39!(\b)$)--($(\a)!0.61!(\b)$);
+
+  % Move the arrow on the lower boundary of x_2 towards its right endpoint,
+  % away from the annular cut.
+  \draw[orientation] ($(W3)!0.20!(B4)$)--($(W3)!0.43!(B4)$);
+
+  \foreach \n in {W0,W1,W2,W3,W4}
+    \node[plwhite] at (\n) {};
+  \foreach \n in {B0,B1,B2,B3,B4}
+    \node[plblack] at (\n) {};
+
+  % Geometric face weights in the quotient are ordered as
+  % (Q1,Q2,Q3,Q4,Q5) = (x1,x4,x3,x2,x5).
+  \node[facelabel] at (0.46,-0.106) {$x_1$};
+  \node[facelabel] at (1.10,-0.78) {$x_2$};
+  \node[facelabel] at (0.693,1.047) {$x_3$};
+  \node[facelabel] at (-0.860,0.860) {$x_4$};
+  \node[facelabel] at (-1.047,-0.693) {$x_5$};
+
+  % Physical boundary order: (d2,d0,d1,d3)=(1,2,3,4).
+  \node[boundarylabel] at (-0.745,2.780) {$2$};
+  \node[boundarylabel] at (-2.780,0.745) {$3$};
+  \node[boundarylabel] at (2.780,-0.745) {$1$};
+  \node[boundarylabel] at (0.745,-2.780) {$4$};
+  \end{scope}
+
+  % Edge weights, in the deterministic order used in the boundary
+  % measurement.  Labels are placed away from the central arrow segments.
+  \path (W0)--(B0) node[edgelabel,pos=0.50,sloped,above=1.8pt] {$\alpha_1$};
+  \coordinate (alphatwomid) at ($(W0)!0.50!(B1)$);
+  \node[font=\tiny,inner sep=0.35pt,rotate=67.5]
+    at ([xshift=5.5pt,yshift=-2.0pt]alphatwomid) {$\alpha_2$};
+  \path (W0)--(B2) node[edgelabel,pos=0.50,sloped,above=1.8pt] {$\alpha_3$};
+  \path (W0)--(dT) node[externaledgelabel,pos=0.72,left=2.0pt] {$\alpha_4$};
+  \coordinate (alphafivemid) at ($(W1)!0.50!(B0)$);
+  \node[font=\tiny,inner sep=0.35pt,rotate=-67.5]
+    at ([xshift=-5.5pt,yshift=-2.0pt]alphafivemid) {$\alpha_5$};
+  \coordinate (alphasixmid) at ($(W1)!0.50!(B3)$);
+  \node[edgelabel,rotate=90]
+    at ([xshift=-5.3pt]alphasixmid) {$\alpha_6$};
+  \coordinate (alphasevenmid) at ($(W1)!0.50!(B1)$);
+  \node[font=\tiny,inner sep=0.35pt]
+    at ([yshift=6.8pt]alphasevenmid) {$\alpha_7$};
+  \coordinate (alphaeightmid) at ($(W2)!0.50!(B1)$);
+  \node[edgelabel,rotate=90]
+    at ([xshift=5.3pt]alphaeightmid) {$\alpha_8$};
+  \coordinate (alphaninemid) at ($(W2)!0.50!(B3)$);
+  \node[edgelabel]
+    at ([xshift=1.0pt,yshift=-5.5pt]alphaninemid) {$\alpha_9$};
+  \coordinate (alphatenmid) at ($(W2)!0.50!(B2)$);
+  \node[edgelabel,rotate=22.5]
+    at ([xshift=-4.0pt,yshift=-8.0pt]alphatenmid) {$\alpha_{10}$};
+  \coordinate (alphaelevenmid) at ($(W3)!0.50!(B2)$);
+  \node[edgelabel,rotate=67.5]
+    at ([xshift=5.0pt,yshift=-2.1pt]alphaelevenmid) {$\alpha_{11}$};
+  \path (W3)--(B4) node[edgelabel,pos=0.35,sloped,below=1.8pt] {$\alpha_{12}$};
+  \path (W3)--(dR) node[externaledgelabel,pos=0.72,left=2.0pt] {$\alpha_{13}$};
+  \coordinate (alphafourteenmid) at ($(W4)!0.50!(B3)$);
+  \node[edgelabel,rotate=-22.5]
+    at ([xshift=4.0pt,yshift=-8.0pt]alphafourteenmid) {$\alpha_{14}$};
+  \path (W4)--(B0) node[edgelabel,pos=0.50,sloped,above=1.8pt] {$\alpha_{15}$};
+  \coordinate (alphasixteenmid) at ($(W4)!0.50!(B4)$);
+  \node[edgelabel,rotate=-67.5]
+    at ([xshift=-5.0pt,yshift=-2.1pt]alphasixteenmid) {$\alpha_{16}$};
+  \path (B0)--(dL) node[externaledgelabel,pos=0.72,right=2.0pt] {$\alpha_{17}$};
+  \path (B4)--(dB) node[externaledgelabel,pos=0.72,right=2.0pt] {$\alpha_{18}$};
+
+  % Draw the annular cut above the network and face layers.
+  \begin{scope}[rotate=-45]
+    \coordinate (cutend) at (1.531,-2.187);
+    \draw[annularcut] (0,0)
+      .. controls (0.248,-0.389) and (0.233,-0.969) .. (0.707,-1.131)
+      .. controls (1.181,-1.294) and (1.379,-1.732) .. (cutend);
+    \node[font=\scriptsize,text=red!85!orange,inner sep=0.5pt]
+      at (0.61,-1.30) {$\lambda$};
+  \end{scope}
+
+  % Draw the puncture and annulus boundaries last, above the cut.
+  \fill[white] (0,0) circle[radius=0.17];
+  \draw[black,line width=1.55pt] (0,0) circle[radius=0.17];
+  \draw[black,line width=1.55pt] (0,0) circle[radius=2.67];
+\end{tikzpicture}
+\end{minipage}
+\caption{Network realization of the positive $\mathcal X$-coordinate
+parametrization.  Left: the
+disk network associated with the symmetric $\Gr(4,8)$ quiver; faces related
+by the folding carry the same color and the same variable.  Right: its
+annular quotient, with the induced perfect orientation.  The red dashed cut
+records winding around the puncture, and a path crossing it acquires a factor
+of $\lambda$.}
+\label{fig:periodic-bipartite-networks}
+\end{figure}
