@@ -104,6 +104,10 @@ uv run --with mpmath research/six-point-complete-monotonicity/work/higher-loop/s
 
 [series-scan.json](higher-loop/series-scan.json) contains the result for all 90 supplied assignments, grouped as 4, 9, 16, 25, and 36 assignments at loop orders 1 through 5. This count includes the extraneous three-loop zero described above. For every assignment, the coefficients of \(z^q\), \(0\le q\le400\), had no value below \(-10^{-65}\), at 80 decimal digits of working precision. This is numerical evidence, not an interval certificate and not a proof for \(q>400\). It suggests pursuing finite symbolic domination certificates at four and five loops.
 
+### Exact extension
+
+The follow-up [HPL coefficient certificate](hpl-certificate.md) establishes complete monotonicity of every supplied four- and five-loop coefficient function by finite symbolic decompositions and rigorous zeta enclosures. Together with the handwritten proof above, this extends the boundary-model result through five loops. That proof has no Taylor-order cutoff; the scan is retained as the exploratory calculation that led to it. The full-amplitude limitation concerning omitted power corrections remains unchanged.
+
 ## Origin route
 
 [origin.md](origin.md) records a separate all-loop origin model involving the octagon and hexagon anomalous dimensions. It gives an exact octagon sign proof, positive scalar signs in 25-loop author data, and a conditional complete-monotonicity argument for the exponentiated model. The source's all-loop origin formula and the remaining scalar inequalities are not proved by that calculation. Its power corrections are again essential for some mixed derivatives.

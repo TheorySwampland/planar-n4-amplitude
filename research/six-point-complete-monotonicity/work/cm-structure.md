@@ -120,6 +120,8 @@ f_L=\sum_{m_1+2m_2+\cdots+Lm_L=L}
 
 Products and nonnegative sums preserve all mixed derivative signs by the multivariate Leibniz rule. This is a coefficientwise formal identity and requires no coupling-series convergence. It is only a sufficient criterion: complete monotonicity of the amplitude does not imply this stronger condition on its logarithm. It must not replace the stated target.
 
+The exploration has now proved this stronger condition for the first two logarithmic coefficients on the larger simplex: see [one loop](one-loop.md) and [the two-loop logarithm](two-loop-log.md). The first unproved coefficient in this sufficient route is $h_3$.
+
 A second sufficient mechanism is a representation of each \(f_L\) as a nonnegative sum or convergent positive integral of products of kernels
 
 \[
