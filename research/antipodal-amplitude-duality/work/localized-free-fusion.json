@@ -1,0 +1,57 @@
+{
+  "scope": "Formal weak-coupling fusion of normalized localized densities after R=I; away from rapidity cuts and poles; contour contacts not fixed",
+  "source": "https://arxiv.org/abs/1402.3307v1",
+  "scalar_source_convention": "https://arxiv.org/abs/2112.10569v2",
+  "source_mean": {
+    "j=1": "K_scalar_mean=kappa_psi; T_scalar_mean=Pi tilde_kappa_psi",
+    "j=2": "K_scalar_mean=-kappa_F; T_scalar_mean=Pi tilde_kappa_F"
+  },
+  "elementary_integrand_identities": {
+    "fermion_extra": true,
+    "gluon_even_extra": true,
+    "gluon_odd_extra": true,
+    "fermion_elementary": true,
+    "gluon_elementary": true
+  },
+  "normalized_Zhukowski_prefactor": {
+    "fermion": "q**2/x**2",
+    "gluon": "(4*q**2 + 1)**2/(16*xm**2*xp**2)"
+  },
+  "elementary_log_integral": "FP integral_0^infty (J0(2gt)-1)cos(qt)dt/t=log(q/x(q))",
+  "log_integral_checked_through_g_power": 8,
+  "Laplace_parity_checks": [
+    {
+      "mode": 1,
+      "terms": 4,
+      "parity": -1
+    },
+    {
+      "mode": 2,
+      "terms": 4,
+      "parity": 1
+    },
+    {
+      "mode": 3,
+      "terms": 4,
+      "parity": -1
+    },
+    {
+      "mode": 4,
+      "terms": 4,
+      "parity": 1
+    },
+    {
+      "mode": 5,
+      "terms": 4,
+      "parity": -1
+    },
+    {
+      "mode": 6,
+      "terms": 4,
+      "parity": 1
+    }
+  ],
+  "CDD": "Selected scalar source coefficients are i-periodic; their differences vanish at j=1,2",
+  "full_resolvent_limitation": "Parity reflection of tilde source changes QR to Q Pi R Pi; free equality must not be promoted to full function equality",
+  "result": "Z_psi(q)=Z_scalar(q+i/2,q-i/2), Z_F(q)=Z_scalar(q+i,q-i), coefficientwise in free-resolvent representation"
+}

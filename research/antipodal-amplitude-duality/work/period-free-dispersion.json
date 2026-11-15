@@ -1,0 +1,121 @@
+{
+  "scope": "Formal period-free one-body dispersion; no measure, terminal, or contour sewing theorem",
+  "source": [
+    "https://arxiv.org/abs/1010.5237v2",
+    "https://arxiv.org/html/1407.3766v2#S4.SS1"
+  ],
+  "vacuum": "gamma_1=2g, gamma_n=0 for n>1, gamma_-=4g J1(2gt), gamma_+=0",
+  "Bessel_operator": "B_g=sum_n g^(2n) partial_r^(2n)/(n!(n+1)!)",
+  "energy": "(E_s-bare)/(4g^2) == B_g H0_s modulo explicit positive-weight periods",
+  "scalar_momentum": "p-2r=g^2 B_g[-2 pi tanh(pi r)]",
+  "large_fermion_momentum": "p-2r=g^2 B_g[2i(psi(1+ir)-psi(1-ir))-2/r]",
+  "word_energy": "sum_n (-1)^n Catalan_n g^(2n) L_(2n)",
+  "Catalan": [
+    1,
+    1,
+    2,
+    5,
+    14,
+    42,
+    132,
+    429,
+    1430
+  ],
+  "word_time": "Theta=t*(sqrt(1+4g^2 X^2)-1)/(2g^2 X)",
+  "word_momentum": "-2i g^2 left((sqrt(1+4g^2 X^2)-1)/(2g^2 X)) on the pure scalar module",
+  "chiral_word_map": {
+    "plus": "P_(m,+)=(-1)^m m! (L_m-left(X^(m+1))/2)",
+    "minus": "P_(m,-)=m! (L_m+left(X^(m+1))/2)",
+    "proof": "Common-cutoff Cauchy recursion gives C_w=Xw; spectral commutators supply all derivatives",
+    "commutativity": "All L_m and left(X) commute"
+  },
+  "BFKL_coordinate": "nu_DDP=[x(r+ic)+x(r-ic)]/2, c=|m|/2",
+  "Zhukowski": "x(z)=(z+sqrt(z^2-4g^2))/2, branch x(z)~z",
+  "BFKL_energy": "-omega=2g^2 B_g E_LO(r,m) modulo explicit periods",
+  "E1_fixed_nu": "E_r*r/(2*c**2 + 2*r**2) + E_rr/4",
+  "E2_fixed_nu": "-E_r*c**2*r/(2*(c**2 + r**2)**3) + E_rr*r**2/((c**2 + r**2)*(8*c**2 + 8*r**2)) + E_rrr*r/(8*c**2 + 8*r**2) + E_rrrr/48",
+  "exact_inversion_check": true,
+  "spectral_coefficient_check": [
+    {
+      "n": 0,
+      "s": "0.5",
+      "error": "0.0"
+    },
+    {
+      "n": 0,
+      "s": "1.0",
+      "error": "8.7581154e-47"
+    },
+    {
+      "n": 0,
+      "s": "1.5",
+      "error": "0.0"
+    },
+    {
+      "n": 1,
+      "s": "0.5",
+      "error": "1.4012985e-45"
+    },
+    {
+      "n": 1,
+      "s": "1.0",
+      "error": "3.5032462e-46"
+    },
+    {
+      "n": 1,
+      "s": "1.5",
+      "error": "3.5032462e-46"
+    },
+    {
+      "n": 2,
+      "s": "0.5",
+      "error": "0.0"
+    },
+    {
+      "n": 2,
+      "s": "1.0",
+      "error": "0.0"
+    },
+    {
+      "n": 2,
+      "s": "1.5",
+      "error": "7.0064923e-46"
+    },
+    {
+      "n": 3,
+      "s": "0.5",
+      "error": "0.0"
+    },
+    {
+      "n": 3,
+      "s": "1.0",
+      "error": "0.0"
+    },
+    {
+      "n": 3,
+      "s": "1.5",
+      "error": "0.0"
+    }
+  ],
+  "Zhukowski_Laplace_check": [
+    {
+      "g": "0.2",
+      "c": "0.5",
+      "r": "0.7",
+      "error": "0.0"
+    },
+    {
+      "g": "0.3",
+      "c": "1.0",
+      "r": "0.4",
+      "error": "0.0"
+    },
+    {
+      "g": "0.15",
+      "c": "1.5",
+      "r": "1.1",
+      "error": "3.5032462e-46"
+    }
+  ],
+  "qualification": "The period projection is coefficientwise, not a finite-coupling physical truncation; zero-spin contours and rational-prefactor action remain separate."
+}

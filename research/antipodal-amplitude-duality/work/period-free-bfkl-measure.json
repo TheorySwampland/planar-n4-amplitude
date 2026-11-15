@@ -1,0 +1,52 @@
+{
+  "scope": "Formal period-free BFKL measure at fixed source rapidity and DDP Fourier coordinate; zero-mode contour is separate",
+  "source": "https://arxiv.org/html/1407.3766v2#A1.SS4",
+  "field": {
+    "E": "BFKL leading eigenvalue at source rapidity r",
+    "W": "r/(r^2+c^2)=-iV",
+    "c": "|m|/2",
+    "q": "g^2"
+  },
+  "mode_operator": "O_j=partial_r^(j-1) sum_a q^a partial_r^(2a)/(a!(j+a)!)",
+  "source_exponent": "sum_j j q^j[(O_j W)^2-(O_j E)^2]",
+  "closed_kernel": "K_g(D1,D2)=g[I0(2gD1)I1(2gD2)+I1(2gD1)I0(2gD2)]/(D1+D2)",
+  "formal_kernel_check": [
+    {
+      "q_power": 1,
+      "kernel": "1"
+    },
+    {
+      "q_power": 2,
+      "kernel": "d1**2/2 + d1*d2/2 + d2**2/2"
+    },
+    {
+      "q_power": 3,
+      "kernel": "d1**4/12 + d1**3*d2/6 + d1**2*d2**2/3 + d1*d2**3/6 + d2**4/12"
+    },
+    {
+      "q_power": 4,
+      "kernel": "d1**6/144 + d1**5*d2/48 + d1**4*d2**2/16 + d1**3*d2**3/16 + d1**2*d2**4/16 + d1*d2**5/48 + d2**6/144"
+    },
+    {
+      "q_power": 5,
+      "kernel": "d1**8/2880 + d1**7*d2/720 + d1**6*d2**2/180 + d1**5*d2**3/120 + d1**4*d2**4/80 + d1**3*d2**5/120 + d1**2*d2**6/180 + d1*d2**7/720 + d2**8/2880"
+    },
+    {
+      "q_power": 6,
+      "kernel": "d1**10/86400 + d1**9*d2/17280 + d1**8*d2**2/3456 + d1**7*d2**3/1728 + d1**6*d2**4/864 + d1**5*d2**5/864 + d1**4*d2**6/864 + d1**3*d2**7/1728 + d1**2*d2**8/3456 + d1*d2**9/17280 + d2**10/86400"
+    }
+  ],
+  "rational_source_log": "-log[(1-q/x_+^2)(1-q/x_-^2)]/4-log[1-q/(x_+x_-)]/2",
+  "geometric_identity_through_mode": 8,
+  "measure": "mu=q/p sqrt(1-q/p) R^(-3/4) exp[-K_g E(r1)E(r2)|diagonal], p=x_+x_-, R=(1-q/x_+^2)(1-q/x_-^2)",
+  "DDP_impact": "Phi=(nu^2+c^2) mu/(q nu'), nu=(x_++x_-)/2",
+  "fixed_nu_log_algebraic": [
+    "-3*c**2/(c**2 + r**2)**2",
+    "-5*c**2*(-c + r)*(c + r)/(c**2 + r**2)**4"
+  ],
+  "Phi1": "-(E**2*c**4 + 2*E**2*c**2*r**2 + E**2*r**4 + 3*c**2)/(2*(c**2 + r**2)**2)",
+  "Phi2": "-E*(E_prime*r/(2*c**2 + 2*r**2) + E_second/4) - E_prime**2/8 + 5*c**2*(4*c**2/(c**2 + r**2)**2 - 4*r**2/(c**2 + r**2)**2)/(16*(c**2 + r**2)**2) + (-E**2/2 - 3*c**2/(2*(c**2 + r**2)**2))**2/2",
+  "NLL_NNLL_match": true,
+  "zero_spin_algebraic_factor": 1,
+  "qualification": "All equalities discard explicit positive-weight periods coefficientwise; the BFKL impact factor is not inferred from a form-factor fit."
+}

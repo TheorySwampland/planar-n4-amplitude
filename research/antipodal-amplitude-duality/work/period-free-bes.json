@@ -1,0 +1,100 @@
+{
+  "scope": "Maximal allowed iterated length of the specified first-power three-pair ansatz; no full-function or physical-completeness claim",
+  "source": [
+    "https://arxiv.org/abs/2112.10569v2",
+    "https://arxiv.org/abs/1306.2058v2",
+    "https://arxiv.org/abs/1402.3307v1"
+  ],
+  "kernel_coefficient": "[g^w]K_ij = rational * zeta(w), w=i+j+2a+2b>=2",
+  "kernel_examples_rational_coefficients": {
+    "1,1": {
+      "2": "2",
+      "4": "-12",
+      "6": "100",
+      "8": "-980"
+    },
+    "1,2": {
+      "3": "4",
+      "5": "-40",
+      "7": "420"
+    },
+    "1,3": {
+      "4": "6",
+      "6": "-90",
+      "8": "1176"
+    },
+    "2,1": {
+      "3": "-2",
+      "5": "20",
+      "7": "-210"
+    },
+    "2,2": {
+      "4": "6",
+      "6": "-80",
+      "8": "980"
+    },
+    "2,3": {
+      "5": "-12",
+      "7": "210"
+    },
+    "3,1": {
+      "4": "2",
+      "6": "-30",
+      "8": "392"
+    },
+    "3,2": {
+      "5": "8",
+      "7": "-140"
+    },
+    "3,3": {
+      "6": "20",
+      "8": "-420"
+    }
+  },
+  "Bessel_sum": "sum_(n>=1) n I_n(x) I_n(y)=xy*(I_0(x)I_1(y)+I_1(x)I_0(y))/(2*(x+y))",
+  "Bessel_identity_checked_total_degree": 12,
+  "thermal_variable": "r=tanh(pi rapidity_r), s=tanh(pi rapidity_s)",
+  "free_log_G": {
+    "1": "pi**2*(r - s)**2/2",
+    "2": "pi**4*(r - s)**2*(5*r**2 + 6*r*s + 5*s**2 - 4)/4",
+    "3": "pi**6*(r - s)**2*(11*r**4 + 16*r**3*s + 18*r**2*s**2 - 18*r**2 + 16*r*s**3 - 22*r*s + 11*s**4 - 18*s**2 + 6)/3"
+  },
+  "published_minus_free_log_G": {
+    "1": "0",
+    "2": "-pi**4*(r - s)**2/3",
+    "3": "-2*pi**6*(r - s)**2*(15*r**2 + 15*r*s + 15*s**2 - 23)/45"
+  },
+  "maximal_thermal_degree_matches_through_relative_order": 3,
+  "free_minus_physical_NLO_scalar_density": "-2*pi^2/3",
+  "word_zeta": "zeta(X)=(sqrt(1+4g^2 X^2)-1)/(2gX)=gX C(-g^2X^2)",
+  "elementary_measure_word_operator": "log(1-zeta(X)^2)",
+  "thermal_mode_word_operator": "i^(-n) left(zeta(X)^n)/(2n)",
+  "thermal_mode_checks": [
+    {
+      "mode": 1,
+      "Taylor_terms": 5,
+      "passed": true
+    },
+    {
+      "mode": 2,
+      "Taylor_terms": 5,
+      "passed": true
+    },
+    {
+      "mode": 3,
+      "Taylor_terms": 5,
+      "passed": true
+    },
+    {
+      "mode": 4,
+      "Taylor_terms": 5,
+      "passed": true
+    }
+  ],
+  "normal_ordered_zero_mode": {
+    "identity": "sum_j g^j M_X^j[zeta(X)^j X(1-zeta^2)^2/(1+zeta^2)]/j! = X",
+    "relative_orders_checked": 4,
+    "all_order_proof": "period-free-zero-mode.md: exact Lagrange-Buermann inversion"
+  },
+  "qualification": "The all-order conclusions follow from the filtration, telescoping Bessel identity, and Lagrange inversion in the note; finite coefficients check conventions only"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "All-log maximal-length BFKL word primitive equals the independently derived FF coordinate operator",
+  "source": [
+    "period-free-bfkl-measure.md",
+    "period-free-dispersion.md",
+    "bfkl-nnll-symbol-generator.md",
+    "period-free-sewing-operator.md"
+  ],
+  "universal_map": "D_r^s E -> (-1)^s s! partial_s; ordinary_r_derivative^s E -> (-i)^s s! partial_s",
+  "marked_cancellation": {
+    "Q X^r Q": "1/2",
+    "X^(r+2)": "-1/2"
+  },
+  "Bessel_source": "O_j E -> (-i)^(j-1) Delta_j/(j g^j)",
+  "energy_trajectory": "t_(2a)=t*(-1)^a*Catalan_a*q^a; odd times zero",
+  "algebraic_measure": "(1-z_L\u00b2)(1-z_R\u00b2)*sqrt(1+z_L*z_R)/((1+z_L\u00b2)(1+z_R\u00b2))^(3/4)",
+  "phase": "sum_j (g/2)^j M_X^j (z_L+z_R)^j/j!, shuffle multiplication outermost",
+  "operator_identity": "P_BFKL=P_g F_g H_g Q|trajectory=P_FF",
+  "coupling": "q=g\u00b2; a_BFKL=2q; t=a_BFKL*log(v)",
+  "relative_order_identity": "[q^m] P_FF=2^m W_BFKL^(m) for every m",
+  "zero_mode": "P_g F_g X=X by an exact coefficient-residue change; no new positive-order pure-X polynomial",
+  "exact_certificate": {
+    "arbitrary_order_marked_cancellation": true,
+    "symbolic_Lagrange_coefficient": true,
+    "Zhukowski_measure_factor": true,
+    "Zhukowski_phase_shift": true,
+    "all_order_pure_X_residue_Jacobian": true
+  },
+  "qualification": [
+    "Formal coefficientwise maximal-length statement with inherited DDP prescription",
+    "Not a proof of finite-coupling BCHS contour deformation",
+    "Physical FF terminal ansatz, localized fusion, endpoint/contact, and ambient cut/restriction remain separate",
+    "No claim for higher collinear powers or the full two-variable all-loop identity"
+  ]
+}

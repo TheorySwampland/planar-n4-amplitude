@@ -1,0 +1,59 @@
+{
+  "scope": "All-order maximal-length NNLL word endpoint; no physical contour assignment",
+  "normalization": "w_k=partial_t^k W(0); ordinary coefficient is w_k/k!",
+  "monotone_quotient": "B U=0, U=[[z,z],[0,0]], B=[[0,0],[0,w]]",
+  "raising_operator": "R=z^2 partial_z+w^2 partial_w+z+w",
+  "normal_map": "E_(lambda,ell)(z^a w^b)=(lambda-ell)^a(lambda+ell)^b/(a! b!)",
+  "all_polynomial_identity": "E R=2 lambda E",
+  "NNLL_preimage": "z w exp(t(z+w)/2)*[(3(z^2+w^2)+4 z w)/16+t(z+w)(z^2+w^2)/32]",
+  "NNLL_quotient": "W_12=R(NNLL_preimage)",
+  "moment_preimage": "F_k=2^(-k-4) z w (z+w)^k[(k+3)(z^2+w^2)+4 z w]",
+  "complete_endpoint": "T_k=2 lambda E_(lambda,ell)(F_k)",
+  "all_order_finite_part": "0 for every k>=0",
+  "NLL_companion": "P_12=-R[z w exp(t(z+w)/2)]/2",
+  "higher_accuracy": "R-image is an exact endpoint-zero criterion; no uncomputed higher-accuracy generator is asserted to satisfy it",
+  "finite_implementation_check": [
+    {
+      "k": 0,
+      "weight": 5,
+      "moment_preimage": "w*z*(3*w**2 + 4*w*z + 3*z**2)/16",
+      "moment_endpoint": "-lambda**3*(ell - lambda)*(ell + lambda)/4",
+      "finite_part": "0"
+    },
+    {
+      "k": 1,
+      "weight": 6,
+      "moment_preimage": "w*z*(w + z)*(w**2 + w*z + z**2)/8",
+      "moment_endpoint": "lambda**2*(ell - lambda)*(ell + lambda)*(ell**2 - 5*lambda**2)/48",
+      "finite_part": "0"
+    },
+    {
+      "k": 2,
+      "weight": 7,
+      "moment_preimage": "w*z*(w + z)**2*(5*w**2 + 4*w*z + 5*z**2)/64",
+      "moment_endpoint": "lambda**3*(ell - lambda)*(ell + lambda)*(3*ell**2 - 7*lambda**2)/192",
+      "finite_part": "0"
+    },
+    {
+      "k": 3,
+      "weight": 8,
+      "moment_preimage": "w*z*(w + z)**3*(3*w**2 + 2*w*z + 3*z**2)/64",
+      "moment_endpoint": "-lambda**2*(ell - lambda)*(ell + lambda)*(ell**4 - 14*ell**2*lambda**2 + 21*lambda**4)/1920",
+      "finite_part": "0"
+    },
+    {
+      "k": 4,
+      "weight": 9,
+      "moment_preimage": "w*z*(w + z)**4*(7*w**2 + 4*w*z + 7*z**2)/256",
+      "moment_endpoint": "-lambda**3*(ell - lambda)*(ell + lambda)*(5*ell**4 - 30*ell**2*lambda**2 + 33*lambda**4)/11520",
+      "finite_part": "0"
+    },
+    {
+      "k": 5,
+      "weight": 10,
+      "moment_preimage": "w*z*(w + z)**5*(2*w**2 + w*z + 2*z**2)/128",
+      "moment_endpoint": "lambda**2*(ell - lambda)*(ell + lambda)*(5*ell**6 - 135*ell**4*lambda**2 + 495*ell**2*lambda**4 - 429*lambda**6)/645120",
+      "finite_part": "0"
+    }
+  ]
+}

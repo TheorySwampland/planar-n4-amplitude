@@ -1,0 +1,53 @@
+{
+  "scope": "Two independently normalized localized seeds; scalar overall creation convention unresolved",
+  "scalar_residue_shape": "5*(r + s)**2/(2*(r - s)**2 + 18) - I*(r + s) - 1/2",
+  "relative_partial_fraction": "-3/(10*(d**2 + 9)) + 4/(5*(d**2 + 4)) - 1/(2*(d**2 + 1))",
+  "diagonal_Green_seed": {
+    "1": "A*(-A*(-log(A) + log(A + 1)) + log(A + 1)/A)/(1 - A**2)",
+    "2": "A*(A**2*(-log(A) + log(A + 1)) - A + 1/A - log(A + 1)/A**2)/(2 - 2*A**2)",
+    "3": "A*(-A**3*(-log(A) + log(A + 1)) + A**2 - A/2 + 1/(2*A) - 1/A**2 + log(A + 1)/A**3)/(3 - 3*A**2)"
+  },
+  "scalar_seed": "-S0/2 - D(S0) - 5 D^2(S9)/2",
+  "aggregate_for_scalar_plus_residue": "0",
+  "aggregate_for_opposite_scalar_sign": "-2 D_phi",
+  "scalar_closed_contour": [
+    {
+      "r": "0.4",
+      "s": "-0.7",
+      "radius": "4.0",
+      "absolute_error": "5.739718509874450722503596373155496473724e-42"
+    },
+    {
+      "r": "0.4",
+      "s": "-0.7",
+      "radius": "8.0",
+      "absolute_error": "3.443831105924670433502157823893297884234e-41"
+    }
+  ],
+  "normalization_at_A1": {
+    "bound_pair": "1/12",
+    "gluon_attachment": "1/3",
+    "fermion_attachment": "-7/12",
+    "scalar_candidate": "8 log(2)-16/3",
+    "aggregate": "8 log(2)-11/2"
+  },
+  "exact_assertion_count": 5,
+  "source": [
+    {
+      "path": "source/arxiv-2105.13367v2/paperII.tex",
+      "sha256": "d8580dfa11af9cb8fa1bc94037a2554616ce5e2c551c0eddbe071f5e340240c3"
+    },
+    {
+      "path": "source/arxiv-2112.10569v2/paperIII.tex",
+      "sha256": "fe4deb824dfe4df03f34136c2f086b4f49ad62088d86f966f7dc6c85d7d298a0"
+    },
+    {
+      "path": "source/arxiv-1402.3307v1/2pt.tex",
+      "sha256": "02818a71adbc76acfb73bcf9393f7411123f7121d1cc32257dd6577c689e2b74"
+    },
+    {
+      "path": "source/arxiv-1607.06555v3/tensorP.tex",
+      "sha256": "c9a24fe1bcf115f017850ae0a534fb16db1d08e710587c59c1444fe6d39ff90e"
+    }
+  ]
+}

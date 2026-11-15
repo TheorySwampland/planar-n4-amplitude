@@ -1,0 +1,37 @@
+{
+  "scope": "Born psi_L psi_S barpsi_S barpsi_L in the published factorized terminal representation",
+  "matrix_contraction": "2*(2*r**2 - 4*r*t + 2*t**2 + 11)/((r - t - 2*I)*(r - t - I)*(r - t + I)*(r - t + 2*I))",
+  "i_residue_sum": "-36*(5*r**2/72 - I*r/9 - 1/36)",
+  "normalized_multiplier": "5*r**2/4 - 2*I*r - 1/2",
+  "physical_seed": "-(A**4*log(A) + A**4 - 9*A**2*log(A) + 3*A**2 - 2*log(A) - 4)/((A - 1)**3*(A + 1)**3)",
+  "physical_minus_finitepart_contact": "-log(A)-2",
+  "exact_assertions": 7,
+  "contour_fourier_check": [
+    {
+      "A": "1.0",
+      "absolute_error": "1.1408506604933741758413378975992226497e-46"
+    },
+    {
+      "A": "2.0",
+      "absolute_error": "3.5237514602808063447407451343219531624e-47"
+    },
+    {
+      "A": "3.0",
+      "absolute_error": "5.9549572945861028911171438330046298511e-47"
+    }
+  ],
+  "source": [
+    {
+      "path": "source/arxiv-2112.10569v2/paperIII.tex",
+      "sha256": "fe4deb824dfe4df03f34136c2f086b4f49ad62088d86f966f7dc6c85d7d298a0"
+    },
+    {
+      "path": "source/arxiv-1402.3307v1/2pt.tex",
+      "sha256": "02818a71adbc76acfb73bcf9393f7411123f7121d1cc32257dd6577c689e2b74"
+    },
+    {
+      "path": "source/arxiv-1607.06555v3/tensorP.tex",
+      "sha256": "c9a24fe1bcf115f017850ae0a534fb16db1d08e710587c59c1444fe6d39ff90e"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "scope": "Genuine graph94 heptacut family with fixed generic spectator momenta; not an observable-level non-MPL proof",
+  "external": {
+    "s12": "1",
+    "s13": "3",
+    "s23": "B",
+    "q2": "B+4"
+  },
+  "spectator": {
+    "b": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "d": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "active_momentum": {
+    "a": [
+      [
+        "-(3*B*z - 7*B - 3*z + 12)/(2*B*z**2 - 7*B*z + 5*B - z**2 + 8*z - 12)",
+        "-(4*B*z - 10*B - 5*z + 16)/(2*B*z**2 - 7*B*z + 5*B - z**2 + 8*z - 12)"
+      ],
+      [
+        "-z*(3*B*z - 7*B - 3*z + 12)/(2*B*z**2 - 7*B*z + 5*B - z**2 + 8*z - 12)",
+        "-z*(4*B*z - 10*B - 5*z + 16)/(2*B*z**2 - 7*B*z + 5*B - z**2 + 8*z - 12)"
+      ]
+    ],
+    "c": [
+      [
+        "-2*B*(2*t - 1)/(B*t**2 - 6*B*t + 5*B - 6*t**2 + 20*t - 16) + 1",
+        "(B*t - 5*B - 18*t + 24)/(B*t**2 - 6*B*t + 5*B - 6*t**2 + 20*t - 16)"
+      ],
+      [
+        "-2*B*t*(2*t - 1)/(B*t**2 - 6*B*t + 5*B - 6*t**2 + 20*t - 16)",
+        "t*(B*t - 5*B - 18*t + 24)/(B*t**2 - 6*B*t + 5*B - 6*t**2 + 20*t - 16)"
+      ]
+    ]
+  },
+  "triple_Jacobian": [
+    "2*B*z**2 - 7*B*z + 5*B - z**2 + 8*z - 12",
+    "B*t**2 - 6*B*t + 5*B - 6*t**2 + 20*t - 16"
+  ],
+  "family_curve": "6*B**2*t**2*z**2 + 2*B**2*t**2*z - 42*B**2*t**2 - 53*B**2*t*z**2 + 119*B**2*t*z + 30*B**2*t + 43*B**2*z**2 - 105*B**2*z - 66*B*t**2*z**2 + 133*B*t**2*z + 100*B*t**2 + 240*B*t*z**2 - 609*B*t*z - 80*B*t - 186*B*z**2 + 500*B*z + 48*t**2*z**2 - 186*t**2*z - 178*t*z**2 + 656*t*z + 152*z**2 - 544*z",
+  "sample_B": 2,
+  "sample_curve_F0": "30*t**2*z**2 - 44*t**2*z - 16*t**2 - 45*t*z**2 + 43*t*z + 20*t + 24*z**2 - 18*z",
+  "quartic": "3856*t**4 - 9064*t**3 + 8569*t**2 - 3468*t + 324",
+  "quartic_discriminant": "-73572149792887013376",
+  "smooth_genus": 1,
+  "j_invariant_family": "-(53106625*B**8 - 612712020*B**7 + 2926460182*B**6 - 7710226164*B**5 + 12720587313*B**4 - 13792170240*B**3 + 9227622400*B**2 - 3293184000*B + 655360000)**3/(1296*B**4*(B + 4)**2*(2*B - 3)**2*(3*B - 10)**2*(255963795000*B**14 - 974001673750*B**13 - 54814731270375*B**12 + 895001357384500*B**11 - 7093001160616250*B**10 + 36039244511758430*B**9 - 128516932700837711*B**8 + 334333677742749356*B**7 - 644928533629784304*B**6 + 924914746040224000*B**5 - 973826600434649600*B**4 + 724919239059968000*B**3 - 354009802096640000*B**2 + 102184058880000000*B - 16096690176000000))",
+  "nonisotrivial": true,
+  "physical_differential_coefficient_R": "(6*t**2 + 5*t - 7)*(288*t**2 - 576*t + 432)/(t*(t + 1)*(4*t - 5)*(8*t - 7))",
+  "residue_point": [
+    {
+      "t": "0",
+      "Y": "18",
+      "residue": "-24/5",
+      "integer_weight": -4664
+    },
+    {
+      "t": "7/8",
+      "Y": "99/16",
+      "residue": "-12/5",
+      "integer_weight": -2332
+    },
+    {
+      "t": "-1",
+      "Y": "159",
+      "residue": "96/265",
+      "integer_weight": 352
+    },
+    {
+      "t": "5/4",
+      "Y": "33",
+      "residue": "69/55",
+      "integer_weight": 1219
+    }
+  ],
+  "residue_divisor_normalization": "2915/3",
+  "finite_reduction": [
+    {
+      "prime": 7,
+      "cardinality": 9,
+      "branch_root": 1,
+      "weierstrass_a2_a4_a6": [
+        5,
+        6,
+        3
+      ],
+      "pole_point": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "divisor_point": [
+        2,
+        1
+      ],
+      "divisor_order": 3,
+      "known_principal_reference_zero": true
+    },
+    {
+      "prime": 11,
+      "cardinality": 10,
+      "branch_root": null
+    },
+    {
+      "prime": 13,
+      "cardinality": 19,
+      "branch_root": 2,
+      "weierstrass_a2_a4_a6": [
+        7,
+        12,
+        7
+      ],
+      "pole_point": [
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "divisor_point": [
+        4,
+        7
+      ],
+      "divisor_order": 19,
+      "known_principal_reference_zero": true
+    },
+    {
+      "prime": 17,
+      "cardinality": 20,
+      "branch_root": null
+    },
+    {
+      "prime": 19,
+      "cardinality": 16,
+      "branch_root": null
+    },
+    {
+      "prime": 23,
+      "cardinality": 32,
+      "branch_root": null
+    },
+    {
+      "prime": 29,
+      "cardinality": 33,
+      "branch_root": 21,
+      "weierstrass_a2_a4_a6": [
+        14,
+        2,
+        24
+      ],
+      "pole_point": [
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          22
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          20,
+          11
+        ]
+      ],
+      "divisor_point": [
+        0,
+        13
+      ],
+      "divisor_order": 33,
+      "known_principal_reference_zero": true
+    },
+    {
+      "prime": 37,
+      "cardinality": 38,
+      "branch_root": null
+    },
+    {
+      "prime": 41,
+      "cardinality": 36,
+      "branch_root": null
+    },
+    {
+      "prime": 43,
+      "cardinality": 48,
+      "branch_root": null
+    }
+  ],
+  "rational_torsion_order_bound": 1,
+  "non_torsion_witness": {
+    "prime": 7,
+    "cardinality": 9,
+    "branch_root": 1,
+    "weierstrass_a2_a4_a6": [
+      5,
+      6,
+      3
+    ],
+    "pole_point": [
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "divisor_point": [
+      2,
+      1
+    ],
+    "divisor_order": 3,
+    "known_principal_reference_zero": true
+  },
+  "residue_divisor_non_torsion": true,
+  "no_algebraic_exact_plus_logs": true,
+  "physical_normalization": {
+    "leading_color": -2,
+    "symmetry_factor": 2,
+    "passive_denominator_product": -96,
+    "oriented_fiber_form": "R(t)*dt/(192*Y), up to common loop/cut normalization"
+  },
+  "alternative_routing": {
+    "new_variable": [
+      "a",
+      "h=a+b",
+      "y=c-p1",
+      "k=d+p1-c"
+    ],
+    "constant_loop_Jacobian": 1,
+    "all13_routed_propagators_verified": true,
+    "cut": [
+      "a^2",
+      "(a-p1-y)^2",
+      "h^2",
+      "(q-h)^2",
+      "y^2",
+      "(y-p2-p3)^2",
+      "k^2"
+    ],
+    "remaining": [
+      "(h-a)^2",
+      "(p1+y)^2",
+      "(a+p2+p3-h-y)^2",
+      "(k+y)^2",
+      "(k+y-p2-p3)^2",
+      "(k+y-p2)^2"
+    ],
+    "a_subintegrand": "two-cut one-mass box",
+    "k_subintegrand": "one-cut zero-mass box",
+    "caution": "Elliptic fixed-spectator fiber does not prove a non-MPL full pushforward"
+  }
+}

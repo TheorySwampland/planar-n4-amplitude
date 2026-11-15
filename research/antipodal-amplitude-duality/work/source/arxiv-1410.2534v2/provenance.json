@@ -1,0 +1,9 @@
+{
+  "source": "https://arxiv.org/src/1410.2534v2",
+  "retrieved": "2026-11-15",
+  "scope": "Original-convention gluon-fermion pentagons, creation inverse, and small-sheet contour",
+  "sha256": "3b3a5eaef12b8fe56e0c43f097381c0d3aa69e0c9f2cc44b022fd06f77ea68da",
+  "extracted": {
+    "fermionicnmhv.tex": "15a4595aa4cb27685802c9e75c7c4dd80bd1ccde9c533aab4350c45b194280aa"
+  }
+}

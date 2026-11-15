@@ -1,0 +1,385 @@
+{
+  "scope": "Conditional finite-space diagnostic, not an all-loop injectivity theorem or physical symbol-space completeness claim",
+  "input": "cluster-dimension.json",
+  "input_sha256": "d635951cfaa64427467405ec249296502350aa487dac805c068c036452772392",
+  "saved_constraints": "integrability, first abc, final def, S3, no distinct def neighbors, no ad/be/cf in either order",
+  "boundary_alphabet": [
+    "U=log(u)",
+    "B=log(1-u)",
+    "L=log(v)"
+  ],
+  "normal_map": [
+    {
+      "0": 1,
+      "1": -1,
+      "2": -1
+    },
+    {
+      "0": -1,
+      "1": -1,
+      "2": 1
+    },
+    {
+      "0": -1,
+      "1": 1,
+      "2": -1
+    },
+    {
+      "0": -1,
+      "1": 1
+    },
+    {
+      "2": -1
+    },
+    {
+      "0": 1,
+      "1": -1
+    }
+  ],
+  "first_jet": "J=-N(F^e)+N(F^f)/(u(1-u))",
+  "leading_map": "N(F)=(D-F) tensor (B-U)-E tensor L",
+  "matrix_field": "QQ, with all tensor and rational-prefactor coefficients retained",
+  "weight": {
+    "2": {
+      "source_dimension": 1,
+      "leading_rank": 1,
+      "leading_kernel_dimension": 0,
+      "first_jet_rank": 1,
+      "joint_rank": 1,
+      "first_jet_kernel_dimension": 0,
+      "jet_rank_on_leading_zero_space": 0,
+      "kernel_basis_coordinates": [],
+      "kernel_basis_orbit_coefficient": [],
+      "matrix_row_count": {
+        "leading": 5,
+        "first_jet": 2
+      },
+      "swap_covariance_check": true
+    },
+    "4": {
+      "source_dimension": 8,
+      "leading_rank": 7,
+      "leading_kernel_dimension": 1,
+      "first_jet_rank": 8,
+      "joint_rank": 8,
+      "first_jet_kernel_dimension": 0,
+      "jet_rank_on_leading_zero_space": 1,
+      "kernel_basis_coordinates": [],
+      "kernel_basis_orbit_coefficient": [],
+      "matrix_row_count": {
+        "leading": 73,
+        "first_jet": 48
+      },
+      "swap_covariance_check": true
+    },
+    "6": {
+      "source_dimension": 51,
+      "leading_rank": 31,
+      "leading_kernel_dimension": 20,
+      "first_jet_rank": 48,
+      "joint_rank": 48,
+      "first_jet_kernel_dimension": 3,
+      "jet_rank_on_leading_zero_space": 17,
+      "kernel_basis_coordinates": [
+        [
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "kernel_basis_orbit_coefficient": [
+        {
+          "aaaeae": 1,
+          "aaaeaf": 1,
+          "aaeaae": -1,
+          "aaeaaf": -1
+        },
+        {
+          "aaaeae": 1,
+          "aaaeaf": 1,
+          "aeaaae": -1,
+          "aeaaaf": -1
+        },
+        {
+          "aaaeae": 1,
+          "aaaeaf": 1,
+          "aeaeae": -1,
+          "aeaeaf": -1,
+          "aeafae": -1,
+          "aeafaf": -1
+        }
+      ],
+      "matrix_row_count": {
+        "leading": 717,
+        "first_jet": 476
+      },
+      "swap_covariance_check": true
+    }
+  },
+  "all_weight_family": {
+    "letters": "A=a_i, T=1+a_i; T_a=e+f, T_b=d+f, T_c=d+e in logarithmic notation",
+    "pattern": "First A, last T, no adjacent T, at least two T",
+    "symbol": "S_W=sum_i W(a_i,1+a_i)",
+    "dimension_bound": "dim ker(first maximal jet) >= Fibonacci(n-1)-2 for n>=5",
+    "common_normal_tails": {
+      "d": "gamma^(n-1)",
+      "e": "alpha^(n-1)+gamma^(n-1)",
+      "f": "alpha^(n-1)",
+      "alpha": "U-B-L",
+      "gamma": "-U+B-L"
+    },
+    "independence": "Distinct A/T slot patterns have disjoint ABC/DEF word support",
+    "MPL_lift": "Sum_i H_W(a_i), with last-letter recursion dH_(VA)=H_V dx/x and dH_(VT)=H_V dx/(1+x), tangential base point 0",
+    "finite_family_checks": [
+      {
+        "weight": 5,
+        "candidate_patterns": [
+          "AATAT",
+          "ATAAT"
+        ],
+        "independent_difference_count": 1,
+        "normal_tail_equality": true
+      },
+      {
+        "weight": 6,
+        "candidate_patterns": [
+          "AAATAT",
+          "AATAAT",
+          "ATAAAT",
+          "ATATAT"
+        ],
+        "independent_difference_count": 3,
+        "normal_tail_equality": true
+      },
+      {
+        "weight": 7,
+        "candidate_patterns": [
+          "AAAATAT",
+          "AAATAAT",
+          "AATAAAT",
+          "AATATAT",
+          "ATAAAAT",
+          "ATAATAT",
+          "ATATAAT"
+        ],
+        "independent_difference_count": 6,
+        "normal_tail_equality": true
+      },
+      {
+        "weight": 8,
+        "candidate_patterns": [
+          "AAAAATAT",
+          "AAAATAAT",
+          "AAATAAAT",
+          "AAATATAT",
+          "AATAAAAT",
+          "AATAATAT",
+          "AATATAAT",
+          "ATAAAAAT",
+          "ATAAATAT",
+          "ATAATAAT",
+          "ATATAAAT",
+          "ATATATAT"
+        ],
+        "independent_difference_count": 11,
+        "normal_tail_equality": true
+      }
+    ],
+    "weight_six_exact_kernel_family": [
+      {
+        "aaaeae": 1,
+        "aaaeaf": 1,
+        "aaeaae": -1,
+        "aaeaaf": -1
+      },
+      {
+        "aaaeae": 1,
+        "aaaeaf": 1,
+        "aeaaae": -1,
+        "aeaaaf": -1
+      },
+      {
+        "aaaeae": 1,
+        "aaaeaf": 1,
+        "aeaeae": -1,
+        "aeaeaf": -1,
+        "aeafae": -1,
+        "aeafaf": -1
+      }
+    ],
+    "even_weight_lower_bound": {
+      "6": 3,
+      "8": 11,
+      "10": 32,
+      "12": 87,
+      "14": 231,
+      "16": 608
+    },
+    "qualification": "Vanishing maximal-length first jet does not imply vanishing lower-length first-power terms or full O(v^2) behavior.",
+    "shorter_length_visibility": {
+      "recurrence": "(d/dlog_x-1) P_(V A)=P_V; (d/dlog_x-1) P_(V T)=P_V-log_x^len(V)/len(V)!",
+      "weight_six_difference_polynomial": [
+        "log_x**3/6 + 2*log_x**2 + 10*log_x + 20",
+        "log_x**3/6 + 3*log_x**2/2 + 5*log_x + 5",
+        "-log_x - 5"
+      ],
+      "polynomial_rank": 3,
+      "first_v_coefficient_mod_positive_periods": "(1-u)/u P(-log(v)+log(u)-log(1-u)) + u/(1-u) P(-log(v)-log(u)+log(1-u))",
+      "meaning": "The three maximal-jet ambiguities are detected by these lower-length first-power terms for the displayed MPL lifts."
+    }
+  }
+}

@@ -4,6 +4,8 @@ The actual next collinear power is a finite four-channel Born problem. It consis
 
 This note establishes the resulting **seed-class closure** and gives the independently normalized bound-pair contribution. It does not claim a fully normalized four-channel moment or a twist-four antipodal intertwiner: the three attachment seeds below retain their physical residue definitions, and their absolute relative normalization and small-sheet endpoint prescription have not been reduced to an independently checked closed formula. The full all-loop two-variable proposition remains open.
 
+The subsequent [normalization calculation](next-twist-normalization.md) supplies explicit attachment seeds and derives both localized normalizations and the closed small-sheet contour. The scalar candidate is fixed by the independent one-loop aggregate, with its remaining source-convention sign discrepancy kept explicit. That follow-up narrows the missing input without changing the seed-class closure proved here.
+
 ## Source and state
 
 The primary input is the discussion section of [the Born FFOPE paper, arXiv:2105.13367v2](https://arxiv.org/abs/2105.13367v2), followed by section 4 and appendix E of [the finite-coupling FFOPE paper, arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2). The latter source is essential: the former explicitly calls its twist-four construction a conjecture and warns that its naive finite-coupling factorization fails the mirror axiom. The later paper provides a distributional crossing interpretation and the multi-particle factorized bootstrap, still described as a conjectural physical representation.

@@ -1,0 +1,61 @@
+{
+  "scope": "All-order maximal-length endpoint of the period-free FF source primitive; physical contour and amplitude identification remain separate",
+  "coupling": "q=g^2",
+  "normalization": "Moment k is partial_t^k P_FF(g,t) at t=0",
+  "source_eigen_off_diagonal": "2 z w G exp(t(chi(z)+chi(w))/2)/(z+w)",
+  "G": "(1-q r^2)(1-q s^2)(1-q r s)/[(1+q r^2)(1+q s^2)], r=chi(z),s=chi(w)",
+  "mixed_shuffle": "M_X=-z^2 partial_z+w^2 partial_w-z+w",
+  "endpoint_shuffle": "E_0 M_X=2 ell E_0",
+  "normal_ordered_momentum_at_endpoint": "exp[q ell(s-r)]",
+  "inverse_coordinate": "z=r/(1-q r^2), w=s/(1-q s^2)",
+  "source_jacobian_identity": "c G dz/z dw/w=2 dr ds/(r+s)",
+  "exponent_identity": "-ell/z+ell/w+q ell(s-r)=-ell/r+ell/s",
+  "positive_moment_endpoint": "2^(1-k) Res_(r=s=0) (r+s)^(k-1) exp(-ell/r+ell/s) dr ds; independent of q",
+  "zeroth_moment": "Reversal and U/B-exchange invariance imply symmetric block coefficients at odd total weight, hence zero finite part",
+  "all_positive_source_order": "FP[q^m partial_t^k P_FF]=0 for every m>=1 and k>=0",
+  "born_endpoint_retained": "FP[q^0 partial_t^k P_FF]=T_k(0,ell), including T_0=0",
+  "exact_rational_identity": true,
+  "finite_implementation_check": [
+    {
+      "moment": 1,
+      "source_order": 0,
+      "finite_part": "-ell**2"
+    },
+    {
+      "moment": 1,
+      "source_order": 1,
+      "finite_part": "0"
+    },
+    {
+      "moment": 1,
+      "source_order": 2,
+      "finite_part": "0"
+    },
+    {
+      "moment": 1,
+      "source_order": 3,
+      "finite_part": "0"
+    },
+    {
+      "moment": 3,
+      "source_order": 0,
+      "finite_part": "ell**4/24"
+    },
+    {
+      "moment": 3,
+      "source_order": 1,
+      "finite_part": "0"
+    },
+    {
+      "moment": 3,
+      "source_order": 2,
+      "finite_part": "0"
+    },
+    {
+      "moment": 3,
+      "source_order": 3,
+      "finite_part": "0"
+    }
+  ],
+  "proof": "Formal residue substitution and symmetry proof in all-log-endpoint.md"
+}

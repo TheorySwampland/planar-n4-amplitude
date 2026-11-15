@@ -1,0 +1,49 @@
+{
+  "scope": "Highest-length homogeneous physical pair contact at every positive relative coupling order, within the period-free terminal/fusion representation",
+  "coupling": "eta=g^2",
+  "source": [
+    "period-free-bes.md",
+    "period-free-dispersion.md",
+    "localized-free-fusion.md"
+  ],
+  "local_coordinate": "a=q-i epsilon, b=q+i epsilon, x(z)+eta/x(z)=z",
+  "relative_density": "(1+wminus^2)(1+wplus^2)(1-wminus*wplus)/[(1-wminus^2)(1-wplus^2)]",
+  "density_with_Born_factor_divided_by_4": "(xminus*xplus-eta)/[(xminus^2-eta)(xplus^2-eta)]",
+  "momentum": "2(xminus+xplus)",
+  "energy": "i/2*(1/xminus-1/xplus)",
+  "forward_coordinate": {
+    "q": "Q*(1+eta/(Q^2+E^2))",
+    "epsilon": "E*(1-eta/(Q^2+E^2))"
+  },
+  "all_order_correction": "[eta^m](rho H^k dq/4)=epsilon/m! * partial_epsilon^m[(-1)^k epsilon^(k+m-1)/(Q^2+epsilon^2)^(k+m+1)] dQ, m>=1",
+  "NNLL_correction": "epsilon/2 * partial_epsilon^2[(-1)^k epsilon^(k+1)/(Q^2+epsilon^2)^(k+3)] dQ",
+  "maximal_length": "k+2m+1; k+5 at NNLL",
+  "contact": "zero at maximal length for every k>=0 and m>=1",
+  "NNLL_density_coefficient": "(22*epsilon**4 - 64*epsilon**2*q**2 + 10*q**4)/(epsilon**2 + q**2)**4",
+  "NNLL_pushforward_ratio": "epsilon**4*(k + 4)*(2*k + 6)/(epsilon**2 + q**2)**4 - epsilon**2*(k + 3)*(2*k + 3)/(epsilon**2 + q**2)**3 + k*(k + 1)/(2*(epsilon**2 + q**2)**2)",
+  "symbolic_NNLL_pushforward": "passed for arbitrary k",
+  "integer_fermion_measure": "dq/(x(q)^2-eta)=dx/x^2",
+  "finite_Lagrange_check": [
+    {
+      "relative_order": 1,
+      "moments": "0..3",
+      "Euler_derivative_form": true
+    },
+    {
+      "relative_order": 2,
+      "moments": "0..3",
+      "Euler_derivative_form": true
+    },
+    {
+      "relative_order": 3,
+      "moments": "0..3",
+      "Euler_derivative_form": true
+    },
+    {
+      "relative_order": 4,
+      "moments": "0..3",
+      "Euler_derivative_form": true
+    }
+  ],
+  "endpoint": "NNLL endpoint independently zero, see nnll-endpoint.md"
+}

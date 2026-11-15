@@ -1,0 +1,47 @@
+{
+  "status": "Exact primary spectral-polynomial reduction, no finite-loop fit",
+  "source": "https://arxiv.org/html/1512.04963v1#S2, equation (2.12)",
+  "convention": "D=-i partial_nu; chi_minus inserts -X on left, chi_plus -X on right",
+  "marked_derivation": "delta_m Q=(Q+X)X^(m-1)(Q-X)/2; delta_m X=0",
+  "differentiated_E_operator": "A_r=(-1)^r r! delta_(r+1)+(-1)^(r+1)r!(L^(r+1)-R^(r+1))/2",
+  "E1_operator": "-A_2/4+V A_1/2",
+  "E2_operator": "A_4/48-V A_3/8+V^2 A_2/8-V N^2 A_1/8",
+  "V_operator": "-(L+R)/2",
+  "N_operator": "L-R",
+  "E1": {
+    "QXQX": "1/8",
+    "QXXQ": "-1/4",
+    "XQXQ": "1/8"
+  },
+  "E2": {
+    "QXQXXX": "-1/32",
+    "QXXQXX": "1/32",
+    "QXXXQX": "-3/16",
+    "QXXXXQ": "1/4",
+    "XQXQXX": "1/32",
+    "XQXXQX": "1/16",
+    "XQXXXQ": "-3/16",
+    "XXQXQX": "1/32",
+    "XXQXXQ": "1/32",
+    "XXXQXQ": "-1/32"
+  },
+  "E1_squared": {
+    "QXQXQXX": "1/32",
+    "QXQXXQX": "-1/16",
+    "QXXQXQX": "-1/16",
+    "QXXQXXQ": "1/8",
+    "QXXXXXX": "-1/64",
+    "XQXQXQX": "1/16",
+    "XQXQXXQ": "-1/16",
+    "XQXXQXQ": "-1/16",
+    "XQXXXXX": "1/32",
+    "XXQXQXQ": "1/32",
+    "XXQXXXX": "-1/64",
+    "XXXXQXX": "-1/64",
+    "XXXXXQX": "1/32",
+    "XXXXXXQ": "-1/64"
+  },
+  "E2_compact": "32 K=-ad_X^2 ac_X(QXQ)+ac_X^2(QX^2Q)-6 ac_X(QX^3Q)+8 QX^4Q",
+  "E1_squared_compact": "64 H=2 ac_X^2(QXQXQ)-4 ac_X(QX{X,Q}XQ)+8 QX^2QX^2Q-ad_X^2({X^4,Q})",
+  "pure_X_specialization": "zero"
+}
