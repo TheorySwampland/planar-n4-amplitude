@@ -6,6 +6,7 @@ The exploration began on 2026-11-15 after a full reading of [ENTRY.md](ENTRY.md)
 
 | Route | Established within the stated assumptions | Missing physical input |
 | --- | --- | --- |
+| [Euclidean regularity](work/euclidean-regularity.md) | All-loop finite restriction from an explicit all-negative-invariant lift, local parametric analyticity, and generic infrared cancellation | Standard perturbative Feynman and BDS-like finiteness assumptions; argument awaits independent review |
 | [Cluster geometry](work/cluster-route.md) | Rational inverse of the positive discriminant map; compatible integrable-symbol spaces; explicit coefficient ambiguity at every loop above one | A principle selecting the coefficients of the independently defined observables |
 | [Differential equation](work/differential-route.md) | Exact equivalence to three first-entry/final-entry tail identities; independent two-loop source data and regulated collinear setup | Completed source integration and a relation to reversed amplitude discontinuities, with controlled endpoint terms |
 | [Dual connection](work/connection-route.md) | Minus-transpose criterion; explicit two-loop pairing from independent integrated formulas | Identification of the scalar pairing with physical dual loop forms at arbitrary order |
@@ -34,11 +35,12 @@ and its cyclic versions, with no other final entries. This is an exact algebraic
 
 ## Scope still open
 
-* Finite Euclidean restriction of the physical amplitude at every loop.
 * Weight-\(2L\) MPL representability of both specified coefficients after restriction.
 * Equality of their maximal symbols for every \(L\), derived from their independent QFT definitions.
 
-All three remain requirements of the original task. The regularity of the kinematic map does not settle the first two. Matching an allowed alphabet, solving a finite ansatz, or using duality as boundary data does not settle the third. The [source update](work/source-update.md) records recent references and distinguishes reported finite-order evidence from an all-loop theorem.
+The finite-restriction requirement is now covered by the [Euclidean regularity argument](work/euclidean-regularity.md), within the standard perturbative and infrared-finiteness framework. It constructs an actual rank-four momentum Gram matrix with all consecutive nonzero channel invariants negative. Planar two-forest positivity gives locally holomorphic Laurent coefficients through a uniform sector-decomposition argument, and generic BDS-like pole cancellation extends to the target surface. The same reasoning establishes three-point form-factor Euclidean regularity. This goes beyond coordinate-map regularity and does not assume MPLs; it awaits independent review.
+
+The two remaining requirements are unchanged. Matching an allowed alphabet, solving a finite ansatz, or using duality as boundary data does not establish them. The [source update](work/source-update.md) records recent references and distinguishes reported finite-order evidence from an all-loop theorem.
 
 ## Source calculation
 
@@ -53,9 +55,15 @@ The [three-point subtraction](work/three-point-source.md) is available explicitl
 
 The [five-kernel source assembly](work/qbar-source-assembly.md), excluding the nonlinear BDS term and endpoint regions, has 20,831 words. Regulator dependence survives pointwise in 4,796 words. An exact shuffle decomposition extracts the smaller coefficients of \(\log\epsilon\) and \(\log^2\epsilon\). The [highest-logarithm coefficient](work/qbar-leading-log.md) reduces further to elementary logarithms and dilogarithms in the four-letter alphabet \(u,\tau,\tau+u,1+u\tau\).
 
+The [highest-logarithm integral](work/qbar-leading-integral.md) has now been evaluated with common finite endpoints. Its maximal weight-three symbol vanishes as the endpoints tend to zero and infinity. An explicit primitive proves the cancellation; its chosen function representatives retain only \(\zeta_2\log\) terms. This establishes the corresponding fixed-longitudinal contribution's vanishing length-five symbol after multiplication by \(\log^2\epsilon/2\), without asserting full function-level or endpoint-region cancellation.
+
+The [linear-letter integration engine](work/qbar-linear-integration.md) also integrates two complete even components of the single-logarithm coefficient. In the original \(\tau\) cutoff their finite parts reduce to \(\operatorname{Li}_4(u)\) and products of ordinary logarithms; their cutoff polynomials are retained explicitly. In the second triangle component, the [Gram-dependent symbol is precisely sixteen times a known weight-three triangle function](work/qbar-triangle-q3.md), appearing in the first dimensional-regulator correction to a one-loop three-mass triangle. Subtracting it leaves only linear longitudinal letters. That entire remainder has also been integrated, and the two even pieces have been evaluated using the same moving \(x\) cutoff so the residual data can be combined consistently.
+
 ## Continuation
 
-First evaluate the weight-two highest-logarithm source integral, then the weight-three logarithm coefficient, using a common endpoint cutoff. This is a smaller test of the required integrated regulator cancellation. All five kernels are logarithmic in the rational coordinate; the [recursive symbol integration](work/source-integration.md) gives a route to the full weight-five calculation. Establish whether endpoint regions and the nonlinear BDS term contribute beyond the fixed-longitudinal expansion. A sign convention in the displayed boundary leading singularity must remain explicit when pairing the coefficient data with the projected kernels.
+Complete the remaining single-logarithm integrals, especially the coupled conic terms and the identified triangle function, using a common endpoint cutoff. Combine them with the completed even pieces before asserting integrated cancellation. All five kernels are logarithmic in the rational coordinate, and the [recursive symbol integration](work/source-integration.md) gives a route to the full weight-five calculation.
+
+The [endpoint-region analysis](work/qbar-endpoint-region.md) identifies an unsuppressed left soft region and a nested soft-collinear region for the nonlinear BDS term; the corresponding right tree measure is suppressed, although individual NMHV terms need not be. Regional remainder limits and a contour prescription near moving poles remain to be evaluated. Fixed-longitudinal cancellation cannot substitute for this calculation. The leading-singularity sign convention remains explicit in the source setup.
 
 The integrated result must be compared with amplitude discontinuities, because the antipode exchanges the two ends of the symbol. A derivative-to-derivative comparison would not prove the required relation. The connection and OPE routes remain alternatives for deriving the all-order physical identification; their notes specify concrete tests and the extra data needed. Completing this three-loop source calculation would provide a mechanism test, not settle the original all-loop proposition.
 
@@ -70,5 +78,7 @@ The exact computations are deliberately small and address research questions rat
 * [three-point-source.py](work/three-point-source.py) constructs the two-loop logarithmic remainder and checks its regulated leading collinear symbol.
 * [collinear-root.py](work/collinear-root.py), the linked Wolfram source scripts, and [qbar-symbol-pullback.py](work/qbar-symbol-pullback.py) provide the exact collinear kinematics, root rationalization, alphabet matrix, and coefficient pullback.
 * [qbar-source-assembly.py](work/qbar-source-assembly.py) assembles the five kernels and decomposes regulator logarithms; [qbar-leading-log.py](work/qbar-leading-log.py) reconstructs the highest-logarithm tensors in a four-letter basis.
+* [qbar-leading-integral.py](work/qbar-leading-integral.py) records the exact highest-logarithm primitive and one direct finite-cutoff quadrature. [qbar_linear_integration.py](work/qbar_linear_integration.py) computes finite-cutoff symbols and their endpoint logarithmic decomposition, matching that primitive exactly at finite cutoff.
+* [euclidean-lift.py](work/euclidean-lift.py) verifies the explicit invariant lift; the analytic argument and its perturbative assumptions are in the regularity note.
 
 Each script has been executed successfully. Reproduction commands and assumptions are in the linked route notes. No claim of physical all-loop completion follows from these calculations.

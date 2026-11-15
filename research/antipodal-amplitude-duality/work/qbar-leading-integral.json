@@ -1,0 +1,14 @@
+{
+  "scope": "Chosen maximal-symbol representatives on finite tau cutoffs",
+  "u": "1/5",
+  "v": "1/3",
+  "a": "1e-5",
+  "b": "1e5",
+  "precision_digits": 60,
+  "original_kernel_quadrature": "-498.33065972048719512533364648980054595141467716398",
+  "primitive_endpoint_value": "-498.33065972048719512533364648980054595141467716398",
+  "absolute_difference": "3.982729778e-59",
+  "asymptotic_polynomial": "-498.32331038195940573694726683902653100719002665663",
+  "finite_cutoff_remainder": "-0.007349338527789388386379651",
+  "maximal_weight_three_endpoint_symbol": "0"
+}

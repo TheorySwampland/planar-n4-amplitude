@@ -1,0 +1,726 @@
+{
+  "scope": "Pure symbols multiplying 1/[(1-u)v] and 1/[(1-u)w]",
+  "cutoff": "delta < tau < 1/delta",
+  "sector": {
+    "A": {
+      "finite_cutoff_primitive_match": true,
+      "finite_cutoff_word_count": 44,
+      "endpoint_word_count": 0,
+      "finite_cutoff_symbol": [
+        {
+          "word": [
+            "delta",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta",
+            "u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "u"
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "-32"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "delta"
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "32"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "delta"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "u"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "4"
+        }
+      ],
+      "endpoint_symbol": []
+    },
+    "B": {
+      "finite_cutoff_primitive_match": true,
+      "finite_cutoff_word_count": 44,
+      "endpoint_word_count": 0,
+      "finite_cutoff_symbol": [
+        {
+          "word": [
+            "delta",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta",
+            "u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "12"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta",
+            "u",
+            "u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta",
+            "u"
+          ],
+          "coefficient": "12"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "32"
+        },
+        {
+          "word": [
+            "delta + u",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "delta"
+          ],
+          "coefficient": "12"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "delta + u",
+            "u",
+            "u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta",
+            "u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "-32"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "delta"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "delta*u + 1",
+            "u",
+            "u"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta + u"
+          ],
+          "coefficient": "12"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "delta*u + 1"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "u",
+            "delta",
+            "u"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "delta"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "delta + u"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "u",
+            "delta + u",
+            "u"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "delta"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "delta*u + 1"
+          ],
+          "coefficient": "16"
+        },
+        {
+          "word": [
+            "u",
+            "delta*u + 1",
+            "u"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta + u"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "u",
+            "u",
+            "delta*u + 1"
+          ],
+          "coefficient": "-4"
+        }
+      ],
+      "endpoint_symbol": []
+    }
+  }
+}

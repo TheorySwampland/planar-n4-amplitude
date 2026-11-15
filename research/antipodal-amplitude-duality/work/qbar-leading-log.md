@@ -76,7 +76,7 @@ The contribution of this sector to the fixed-longitudinal source is
 
 using the kernels already recorded. The second triangle component vanishes at this symbol weight. Thus its integral can be computed using only ordinary rational kernels and dilogarithms of \(-\tau/u\) and \(-u\tau\), before attempting the more complicated weight-three and weight-four sectors.
 
-No integration is asserted here. Common endpoint cutoffs, the order of the transverse residue and longitudinal integral, and any nonlinear BDS-conversion contribution must still be controlled. A positive-weight constant omitted from (1) cannot change the maximal weight-five symbol after multiplying by \(\log^2\epsilon\) and integrating once, but it can affect numerical function values and lower-length data.
+The subsequent [integration calculation](qbar-leading-integral.md) gives an explicit primitive and proves cancellation of this fixed-longitudinal sector's maximal symbol. The order of the transverse residue and longitudinal integral, and any nonlinear BDS-conversion contribution, still require control. A positive-weight constant omitted from (1) cannot change the maximal weight-five symbol after multiplying by \(\log^2\epsilon\) and integrating once, but it can affect numerical function values and lower-length data.
 
 ## Reproduction
 

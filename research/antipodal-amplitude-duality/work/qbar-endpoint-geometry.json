@@ -1,0 +1,1179 @@
+{
+  "exact_tree": "(eps**5*u**3 + 2*eps**5*u**2*v + eps**5*u*v**2 - 2*eps**4*tau*u**2*v - 2*eps**4*tau*u*v**2 - eps**4*u**3 - 2*eps**4*u**2*v - eps**4*u**2 - eps**4*u*v**2 - 2*eps**4*u*v - eps**4*v**2 + eps**3*tau**2*u*v**2 + eps**3*tau*u**3*v + eps**3*tau*u**3 + 2*eps**3*tau*u**2*v**2 + 3*eps**3*tau*u**2*v + eps**3*tau*u*v**3 + 2*eps**3*tau*u*v**2 + eps**3*tau*u*v + eps**3*tau*v**2 + eps**3*u**3*v + eps**3*u**3 + 2*eps**3*u**2*v**2 + 2*eps**3*u**2*v + 2*eps**3*u**2 + eps**3*u*v**3 + 2*eps**3*u*v**2 + 3*eps**3*u*v + eps**3*v**3 + eps**3*v**2 - eps**2*tau**2*u**2*v**2 - eps**2*tau**2*u**2*v - eps**2*tau**2*u*v**3 - eps**2*tau**2*u*v**2 - 2*eps**2*tau*u**3*v - eps**2*tau*u**3 - 5*eps**2*tau*u**2*v**2 - 2*eps**2*tau*u**2*v - 3*eps**2*tau*u*v**3 - eps**2*tau*u*v**2 - 2*eps**2*tau*u*v - eps**2*tau*v**3 - eps**2*tau*v**2 - eps**2*u**3*v - 2*eps**2*u**2*v**2 - 3*eps**2*u**2*v - eps**2*u**2 - eps**2*u*v**3 - 5*eps**2*u*v**2 - eps**2*u*v - 2*eps**2*v**3 + eps*tau**2*u**2*v**2 + eps*tau**2*u**2*v + eps*tau**2*u*v**3 + 2*eps*tau*u**3*v + 3*eps*tau*u**2*v**2 + eps*tau*u*v**3 + 2*eps*tau*u*v**2 + eps*tau*u*v + eps*tau*v**3 + eps*u**3*v + eps*u**2*v**2 + 3*eps*u**2*v + 3*eps*u*v**2 - tau*u**3*v - tau*u**2*v**2 - tau*u*v**2 - u**2*v)/((eps**2 + v)*(tau*u + 1)*(u + v - 1)*(eps*u + eps*v - u)*(eps*u + eps*v - tau*v)*(eps**3*u + eps**3*v - eps**2*tau*v - 2*eps**2*u - 2*eps**2*v + eps*tau*v + eps*tau + 2*eps*u + eps*v + eps - tau - u))",
+  "region": {
+    "tau=eps^-3*T": {
+      "path": "T/eps**3",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 3,
+          "coefficient": "-(u + v - 1)/T"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "1"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "u"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "-1/(T*v*(u - 1))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u - 1))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "tree": {
+          "power": 1,
+          "coefficient": "-(u*v + u + v**2)/(T*u*v*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 0,
+          "coefficient": "1/(T*(u + v - 1))"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "(v - 1)/(T*v*(u + v - 1))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 1,
+          "coefficient": "v"
+        },
+        "1-v4": {
+          "power": 0,
+          "coefficient": "1 - u"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 3,
+              "coefficient": "-(u + v - 1)/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 3,
+              "coefficient": "-v/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^-2*T": {
+      "path": "T/eps**2",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 2,
+          "coefficient": "-(u + v - 1)/T"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "1"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "u"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "-1/(T*v*(u - 1))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u - 1))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "tree": {
+          "power": 1,
+          "coefficient": "-(u*v + u + v**2)/(T*u*v*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 0,
+          "coefficient": "1/(T*(u + v - 1))"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "(v - 1)/(T*v*(u + v - 1))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 1,
+          "coefficient": "v"
+        },
+        "1-v4": {
+          "power": 0,
+          "coefficient": "1 - u"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 2,
+              "coefficient": "-(u + v - 1)/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 2,
+              "coefficient": "-v/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^-1*T": {
+      "path": "T/eps",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 1,
+          "coefficient": "-(u + v - 1)/T"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "1"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "u"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "-1/(T*v*(u - 1))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u - 1))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "tree": {
+          "power": 1,
+          "coefficient": "(-T*u*v - T*u - T*v**2 + u**2 + u*v + v)/(T**2*u*v*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 0,
+          "coefficient": "1/(T*(u + v - 1))"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "(v - 1)/(T*v*(u + v - 1))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 1,
+          "coefficient": "-(-T*v + u - 1)/T"
+        },
+        "1-v4": {
+          "power": 0,
+          "coefficient": "1 - u"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 1,
+              "coefficient": "-(u + v - 1)/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "(T + 1)*(u + v - 1)/T"
+            }
+          ],
+          [
+            {
+              "power": 1,
+              "coefficient": "-v/T"
+            },
+            {
+              "power": 1,
+              "coefficient": "v*(T + 1)/T"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^0*T": {
+      "path": "T",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 0,
+          "coefficient": "T*v/(T + 1)"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 0,
+          "coefficient": "-(u + v - 1)/(T + 1)"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "(T + u)/(T + 1)"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "(T*u + 1)/(T + 1)"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "(-T + u)/(T*v*(T + u)*(u - 1))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 0,
+          "coefficient": "(T*u - 1)/(T*(u - 1)*(T*u + 1)*(u + v - 1))"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u - 1))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 0,
+          "coefficient": "1/(T*(u - 1)*(u + v - 1))"
+        },
+        "tree": {
+          "power": 0,
+          "coefficient": "(T*u**2 + T*u*v + T*v + u)/(T*v*(T + u)*(T*u + 1)*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 0,
+          "coefficient": "1/(T*(u + v - 1))"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "(T*v - T + u + v)/(T*v*(T + 1)*(u + v - 1))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 0,
+          "coefficient": "-(u - 1)/(T + 1)"
+        },
+        "1-v4": {
+          "power": 0,
+          "coefficient": "-T*(u - 1)/(T + 1)"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-T*(u + v - 1)/(T + 1)"
+            },
+            {
+              "power": 0,
+              "coefficient": "T*(u + v - 1)/(T + 1)"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-T*v/(T + 1)"
+            },
+            {
+              "power": 0,
+              "coefficient": "T*v/(T + 1)"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-(u + v - 1)/(T + 1)"
+            },
+            {
+              "power": 0,
+              "coefficient": "(u + v - 1)/(T + 1)"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v/(T + 1)"
+            },
+            {
+              "power": 0,
+              "coefficient": "v/(T + 1)"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^1*T": {
+      "path": "T*eps",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 1,
+          "coefficient": "T*v - u - v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "1"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "-(T - 1)/((T*u - T + 1)*(-T*v + u + v))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "-1/((u + v - 1)*(-T*v + u + v))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 0,
+          "coefficient": "-1/((u + v - 1)*(T*u - T + 1))"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "-(T - 1)/((T*u - T + 1)*(-T*v + u + v))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "-1/((u + v - 1)*(-T*v + u + v))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 0,
+          "coefficient": "1/((u + v - 1)*(T*u - T + 1))"
+        },
+        "tree": {
+          "power": 0,
+          "coefficient": "-1/((u + v - 1)*(-T*v + u + v))"
+        },
+        "triangle1_trace": {
+          "power": 0,
+          "coefficient": "(u - 1)/((u + v - 1)*(T*u - T + 1))"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "-(u + v)/((u + v - 1)*(-T*v + u + v))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 0,
+          "coefficient": "1 - u"
+        },
+        "1-v4": {
+          "power": 1,
+          "coefficient": "-T*u + T - 1"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 1,
+              "coefficient": "-T*(u + v - 1)"
+            },
+            {
+              "power": 1,
+              "coefficient": "T*(u + v - 1)"
+            }
+          ],
+          [
+            {
+              "power": 1,
+              "coefficient": "-T*v + 1"
+            },
+            {
+              "power": 1,
+              "coefficient": "T*v - 1"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^2*T": {
+      "path": "T*eps**2",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 1,
+          "coefficient": "-u - v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "1"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 1,
+          "coefficient": "1/(u + v)"
+        },
+        "even2": {
+          "power": 1,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 1,
+          "coefficient": "-1/(u + v - 1)"
+        },
+        "odd1": {
+          "power": 1,
+          "coefficient": "1/(u + v)"
+        },
+        "odd2": {
+          "power": 1,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 1,
+          "coefficient": "1/(u + v - 1)"
+        },
+        "tree": {
+          "power": 1,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 1,
+          "coefficient": "(u - 1)/(u + v - 1)"
+        },
+        "triangle2_trace": {
+          "power": 1,
+          "coefficient": "-1/(u + v - 1)"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 0,
+          "coefficient": "1 - u"
+        },
+        "1-v4": {
+          "power": 1,
+          "coefficient": "-1"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 2,
+              "coefficient": "-T*(u + v - 1)"
+            },
+            {
+              "power": 2,
+              "coefficient": "T*(u + v - 1)"
+            }
+          ],
+          [
+            {
+              "power": 1,
+              "coefficient": "1"
+            },
+            {
+              "power": 1,
+              "coefficient": "-1"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    },
+    "tau=eps^3*T": {
+      "path": "T*eps**3",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 1,
+          "coefficient": "-u - v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "1"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 2,
+          "coefficient": "1/(u + v)"
+        },
+        "even2": {
+          "power": 2,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 2,
+          "coefficient": "-1/(u + v - 1)"
+        },
+        "odd1": {
+          "power": 2,
+          "coefficient": "1/(u + v)"
+        },
+        "odd2": {
+          "power": 2,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 2,
+          "coefficient": "1/(u + v - 1)"
+        },
+        "tree": {
+          "power": 2,
+          "coefficient": "-1/((u + v)*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 2,
+          "coefficient": "(u - 1)/(u + v - 1)"
+        },
+        "triangle2_trace": {
+          "power": 2,
+          "coefficient": "-1/(u + v - 1)"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 0,
+          "coefficient": "1 - u"
+        },
+        "1-v4": {
+          "power": 1,
+          "coefficient": "-1"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 3,
+              "coefficient": "-T*(u + v - 1)"
+            },
+            {
+              "power": 3,
+              "coefficient": "T*(u + v - 1)"
+            }
+          ],
+          [
+            {
+              "power": 1,
+              "coefficient": "1"
+            },
+            {
+              "power": 1,
+              "coefficient": "-1"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    },
+    "left_balanced_adjacent": {
+      "path": "T*eps**2 + eps*(u + v)/v",
+      "kinematic": {
+        "u1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "u2": {
+          "power": 2,
+          "coefficient": "T*v"
+        },
+        "u3": {
+          "power": 2,
+          "coefficient": "-u - v + 1"
+        },
+        "u4": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v1": {
+          "power": 0,
+          "coefficient": "u"
+        },
+        "v2": {
+          "power": 0,
+          "coefficient": "v"
+        },
+        "v3": {
+          "power": 0,
+          "coefficient": "-u - v + 1"
+        },
+        "v4": {
+          "power": 0,
+          "coefficient": "1"
+        }
+      },
+      "normalized_prefactor_measure": {
+        "even1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "even3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "even4": {
+          "power": 1,
+          "coefficient": "-v/(u*(u + v - 1)**2)"
+        },
+        "odd1": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd2": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "odd3": {
+          "power": null,
+          "coefficient": "0"
+        },
+        "odd4": {
+          "power": 1,
+          "coefficient": "v/(u*(u + v - 1)**2)"
+        },
+        "tree": {
+          "power": 0,
+          "coefficient": "1/(T*v*(u + v - 1))"
+        },
+        "triangle1_trace": {
+          "power": 1,
+          "coefficient": "v*(u - 1)/(u*(u + v - 1)**2)"
+        },
+        "triangle2_trace": {
+          "power": 0,
+          "coefficient": "(u + v)/(T*v*(u + v - 1))"
+        }
+      },
+      "soft_distance": {
+        "1-v1": {
+          "power": 0,
+          "coefficient": "1 - u"
+        },
+        "1-v4": {
+          "power": 1,
+          "coefficient": "-u*(u + v - 1)/v"
+        }
+      },
+      "momentum": {
+        "p3": [
+          [
+            {
+              "power": 1,
+              "coefficient": "-(u + v)*(u + v - 1)/v"
+            },
+            {
+              "power": 1,
+              "coefficient": "(u + v)*(u + v - 1)/v"
+            }
+          ],
+          [
+            {
+              "power": 1,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 1,
+              "coefficient": "u + v - 1"
+            }
+          ]
+        ],
+        "p4": [
+          [
+            {
+              "power": 0,
+              "coefficient": "-u - v + 1"
+            },
+            {
+              "power": 0,
+              "coefficient": "u + v - 1"
+            }
+          ],
+          [
+            {
+              "power": 0,
+              "coefficient": "-v"
+            },
+            {
+              "power": 0,
+              "coefficient": "v"
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "newton_balance": {
+    "u1": [],
+    "u2": [
+      "0",
+      "1"
+    ],
+    "u3": [],
+    "u4": [
+      "0"
+    ],
+    "v1": [
+      "0"
+    ],
+    "v2": [],
+    "v3": [],
+    "v4": [
+      "0"
+    ],
+    "even1": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "even2": [
+      "-1",
+      "1"
+    ],
+    "even3": [],
+    "even4": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "odd1": [
+      "-1",
+      "1"
+    ],
+    "odd2": [
+      "-1",
+      "1"
+    ],
+    "odd3": [],
+    "odd4": [
+      "-1",
+      "1"
+    ],
+    "tree": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "triangle1_trace": [
+      "-1",
+      "1"
+    ],
+    "triangle2_trace": [
+      "-1",
+      "0",
+      "1"
+    ]
+  },
+  "additional_prefactor_four_bracket_2340": "-eps*(eps - (1-u)*tau + eps*(1-u-v)*tau + eps**2*(u+v)*tau - eps*v*tau**2)"
+}
