@@ -1,0 +1,178 @@
+{
+  "point": [
+    "0.9",
+    "0.9",
+    "0.9"
+  ],
+  "system_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-scan/system.json",
+  "digits": 90,
+  "extra_order": 2,
+  "internal_amplitude_jet_order": 5,
+  "system_dimensions": [
+    1,
+    3,
+    6,
+    13,
+    27,
+    54,
+    112,
+    225,
+    1
+  ],
+  "function": "H=-partial_u partial_v partial_w E4",
+  "scaling": "H_alpha=prod(alpha_i+1)*c_E4[alpha+(1,1,1)]/(u0*v0*w0)",
+  "coefficient_definition": "[s^i t^j r^k] H(u0*(1-s),v0*(1-t),w0*(1-r))",
+  "domain": "Open unit cube, excluding Delta=0",
+  "in_original_target_P": false,
+  "in_simplex_S": false,
+  "scope": "Cube-extension diagnostic of H only; points outside P or S do not test their amplitude propositions.",
+  "discriminant": "-0.0259999999999999999999999999999999999999999999999999999999999999999999999999999999999999991",
+  "sqrt_delta_branch": "positive imaginary",
+  "coefficient_count": 10,
+  "seconds": 3.461326457792893,
+  "negative_H": [],
+  "max_imaginary_H": "3.868654161e-85",
+  "coefficient": [
+    {
+      "degree": [
+        0,
+        0,
+        0
+      ],
+      "H": "34.4177541727188115950664912410002260397469915",
+      "imaginary": "1.204534461e-87",
+      "amplitude_degree": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "degree": [
+        0,
+        0,
+        1
+      ],
+      "H": "38.9915343110439478944556269247052735228675501",
+      "imaginary": "-1.388952479e-87",
+      "amplitude_degree": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "degree": [
+        0,
+        1,
+        0
+      ],
+      "H": "38.9915343110439478944556269247052735228675501",
+      "imaginary": "-1.388952479e-87",
+      "amplitude_degree": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": [
+        1,
+        0,
+        0
+      ],
+      "H": "38.9915343110439478944556269247052735228675501",
+      "imaginary": "-1.388952479e-87",
+      "amplitude_degree": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "degree": [
+        0,
+        0,
+        2
+      ],
+      "H": "46.5001982730927543745785630014833993730428365",
+      "imaginary": "-3.868654161e-85",
+      "amplitude_degree": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "degree": [
+        0,
+        1,
+        1
+      ],
+      "H": "39.7083733361697425814108002099539211603416305",
+      "imaginary": "-1.377460251e-85",
+      "amplitude_degree": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "degree": [
+        0,
+        2,
+        0
+      ],
+      "H": "46.5001982730927543745785630014833993730428365",
+      "imaginary": "-3.868654161e-85",
+      "amplitude_degree": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "degree": [
+        1,
+        0,
+        1
+      ],
+      "H": "39.7083733361697425814108002099539211603416305",
+      "imaginary": "-1.377460251e-85",
+      "amplitude_degree": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "degree": [
+        1,
+        1,
+        0
+      ],
+      "H": "39.7083733361697425814108002099539211603416305",
+      "imaginary": "-1.377460251e-85",
+      "amplitude_degree": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": [
+        2,
+        0,
+        0
+      ],
+      "H": "46.5001982730927543745785630014833993730428365",
+      "imaginary": "-3.868654161e-85",
+      "amplitude_degree": [
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "source_point_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-cube/point.json"
+}

@@ -211,7 +211,7 @@ The proof is newly derived and has not undergone independent review.
 
 ## Scope and complementary result
 
-The density proof uses the variance bound for a quadratic logarithmic moment and a derivative estimate specific to its second coefficient. It does not establish a corresponding bulk theorem for every higher even Mellin moment. The independent [boundary-line theorem](mellin-line.md) does cover every even Mellin coefficient and every signed third-variable derivative on \((1,1,w)\), \(0<w<1\); that stronger index range has a different proof.
+The density proof here uses a variance bound for a quadratic logarithmic moment. The subsequent [all-even-moment theorem](../combined-mellin-family.md) supplies the missing uniform estimates by a positive Volterra recurrence and proves the full bulk result for every $M_{2r}$. The independent [boundary-line theorem](mellin-line.md) retains an explicit coefficient formula on $(1,1,w)$ for all even moments.
 
 The [auxiliary obstruction](mellin-auxiliary-obstruction.md) explains why splitting the combined kernel into individually CM \(U_2\) and \(V_2\) would fail. The positive density above proves the required combination directly and resolves that earlier sufficient-route gap.
 

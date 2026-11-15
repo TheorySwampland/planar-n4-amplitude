@@ -1,6 +1,6 @@
 # Complete Mellin combination on the boundary line
 
-Research date: 2026-11-15. Every even Mellin coefficient of the combined logarithmic kernel below is CM in $w$ on the line $u=v=1$, $0<w<1$. This gives a broader Mellin-index range than the separate [positive-density proof](mellin-log.md), which now proves the physical second moment CM on the full positive octant. The line argument itself does not prove general bulk mixed signs for higher moments. The new derivation has not been independently reviewed.
+Research date: 2026-11-15. Every even Mellin coefficient of the combined logarithmic kernel below is CM in $w$ on the line $u=v=1$, $0<w<1$. The separate [all-even-moment theorem](../combined-mellin-family.md) now proves the full bulk statement as well. This note retains its explicit line formula and finite corner recurrence. The new derivations have not been independently reviewed.
 
 ## Combined generator
 
@@ -161,7 +161,7 @@ For the actual three-loop moment $r=1$, an explicit form is
 
 where $T_4(k)=\sum_{j>k}j^{-4}$. This formula includes the full normalization subtraction.
 
-## Missing bulk coefficient
+## General corner coefficient
 
 For $D_{m,n,k}=(-1)^{m+n+k}\partial_u^m\partial_v^n\partial_w^k$, the exact corner relation is
 
@@ -171,7 +171,7 @@ D_{m,n,k}M_s(1,1,1)
 +(n+1)D_{m,n,k}U_s(1,1,1).
 \]
 
-The result above treats $m=n=0$ and all $k$ and even Mellin moments. For the second moment, the separate [positive-density theorem](mellin-log.md) has now resolved every bulk index. For higher moments, proving the appropriate even coefficient nonnegative for every $m,n,k$ would provide a Taylor-series route to bulk CM, with the required multivariate analyticity retained. The separate $U_s,V_s$ moments cannot be substituted for this weighted combination. No all-index theorem for those higher moments is asserted here.
+The line result above treats $m=n=0$ and all $k$ and even Mellin moments. The separate [positive-density theorem for all moments](../combined-mellin-family.md) now resolves every bulk index. The following exact recurrence remains available for coefficient calculations. The separate $U_s,V_s$ moments cannot be substituted for their compensated combination.
 
 There is a finite exact recurrence for this remaining question. Write
 
@@ -209,4 +209,4 @@ v_{mnk}=\sum_{b=0}^n
 \left[(m+k+1)h_{m,b,k}-(m+1)h_{m+1,b,k}-i_{m,b}\right].
 \]
 
-Finally $[x^my^nz^k]M_s=(m+1)v_{mnk}+(n+1)u_{mnk}$. The source and rational moment are explicit in the centered Mellin derivation. Thus each fixed Mellin coefficient and multiindex can be computed exactly with a finite truncation. The independent second-moment theorem supplies the required signs for the physical case. An extension to higher moments still needs a uniform sign bound for this complete weighted combination; neither the recurrence's finite depth nor positivity of $H_s$'s even moments supplies that bound automatically.
+Finally $[x^my^nz^k]M_s=(m+1)v_{mnk}+(n+1)u_{mnk}$. The source and rational moment are explicit in the centered Mellin derivation. Thus each fixed Mellin coefficient and multiindex can be computed exactly with a finite truncation. The all-moment theorem proves its signs by a uniform Volterra and Laplace argument, not merely by this recurrence's finite depth.

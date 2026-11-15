@@ -531,7 +531,7 @@ Together with the physical-weight argument, this proves
 \boxed{\mathcal I_\eta\text{ is CM on }(0,1)^3.}
 \]
 
-The independent [Mellin line theorem](amplitude-kernel/mellin-line.md) covers every even Mellin moment on $(1,1,w)$; the global density theorem above proves the particular second moment needed for this three-loop integral. Neither statement is an all-loop amplitude theorem.
+The independent [Mellin line theorem](amplitude-kernel/mellin-line.md) gives explicit coefficients for every even moment on $(1,1,w)$. The subsequent [all-moment Volterra theorem](combined-mellin-family.md) extends the global positive-density result to every even Mellin coefficient. These are kernel-family statements, not an all-loop amplitude theorem; the actual four-loop bulk sector contains new functions outside the cyclic ladder and lower-product span.
 
 The [effective-counterterm theorem](amplitude-kernel/effective-cm.md) proves $-C_{\rm eff}$ is CM on the cube by an exhaustive coefficient argument. Uniform physical-plus-Mellin moment inequalities cover every infinite index family, and 30 exact certificates cover the finite remainder. Its numerator without the $(uvw)^{-1}$ prefactor fails CM, and the full function becomes negative on the large diagonal outside the cube. Thus a bare positive Laplace measure and simple monotone-index induction remain excluded; the successful coefficient proof retains the bounded domain and full cyclic compensation. The prior [targeted separation test](amplitude-separation-scan.md) is numerical evidence only and is not used in this theorem.
 

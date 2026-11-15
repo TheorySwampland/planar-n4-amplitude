@@ -1,0 +1,42 @@
+{
+  "scope": "Symmetrized product of two single-variable HPLs, totalweight8, containingzeros; every shuffle word must already have a strictly positive source coefficient",
+  "eligible": [
+    {
+      "left": "011",
+      "right": "00011",
+      "maximum_coefficient": "1/8"
+    },
+    {
+      "left": "011",
+      "right": "00101",
+      "maximum_coefficient": "1/24"
+    },
+    {
+      "left": "011",
+      "right": "01001",
+      "maximum_coefficient": "3/16"
+    },
+    {
+      "left": "011",
+      "right": "01111",
+      "maximum_coefficient": "3/8"
+    },
+    {
+      "left": "0011",
+      "right": "0011",
+      "maximum_coefficient": "1/6"
+    },
+    {
+      "left": "0011",
+      "right": "0101",
+      "maximum_coefficient": "1/24"
+    },
+    {
+      "left": "0101",
+      "right": "0101",
+      "maximum_coefficient": "1/16"
+    }
+  ],
+  "candidate_count": 0,
+  "status": "No candidate with positive selected edge/bulk lower-score; no packing or amplitude coefficient box performed"
+}

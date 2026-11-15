@@ -1,0 +1,107 @@
+(* Exact odd-ladder subspace in the supplied weight-seven hexagon basis. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"..","three-loop","hexagon_coproducts_5loops.m"}]];
+heads={MGu,MGv,MGw,MGomu,MGomv,MGomw,MGyu,MGyv,MGyw};
+count[0]=1;
+parity[0]={1};
+Do[
+    count[weight]=Max[Cases[
+        Join[Table[heads[[a]][weight],{a,1,9}],{G111[weight]}],
+        g[n_]:>n,Infinity
+    ]];
+    lower=Table[G[weight-1,n],{n,1,count[weight-1]}];
+    matrix[weight]=Table[
+        expressions=Table[Coefficient[heads[[a]][weight],g[n]],{n,1,count[weight]}];
+        arrays=CoefficientArrays[expressions,lower];
+        If[Length[arrays]<2,
+            ConstantArray[0,{count[weight-1],count[weight]}],
+            Transpose[Normal[arrays[[2]]]]],
+        {a,1,9}
+    ];
+    parity[weight]=Table[
+        signs=Flatten[Table[
+            positions=Flatten[Position[matrix[weight][[a,All,n]],x_/;x!=0]];
+            If[a<=6,1,-1]*Part[parity[weight-1],positions],
+            {a,1,9}
+        ]]//DeleteDuplicates;
+        If[Length[signs]>1,Print["MIXED PARITY ",weight," ",n];Abort[]];
+        If[signs==={},1,First[signs]],
+        {n,1,count[weight]}
+    ];
+    odd[weight]=Flatten[Position[parity[weight],-1]];
+    Print["WEIGHT ",weight," TOTAL ",count[weight]," ODD ",odd[weight]],
+    {weight,1,7}
+];
+
+orientation={};
+rotations={{1,2,3},{2,3,1},{3,1,2}};
+Do[
+    {i,j,k}=rotation;
+    constraints=Join[
+        matrix[7][[i]]+matrix[7][[i+3]],
+        matrix[7][[j]]+matrix[7][[j+3]],
+        matrix[7][[k]]+matrix[7][[k+3]],
+        matrix[7][[k+3]],
+        matrix[7][[i+3]]+matrix[7][[j+3]]
+    ][[All,odd[7]]];
+    kernel=NullSpace[constraints];
+    AppendTo[orientation,kernel];
+    Print["ORIENTATION ",rotation," DIM ",Length[kernel]],
+    {rotation,rotations}
+];
+span=Apply[Join,orientation];
+rank=MatrixRank[span];
+Print["CYCLIC FIRST-ENTRY CANDIDATE RANK ",rank];
+Do[
+    newMatrix[weight]=Join[
+        Table[-(matrix[weight][[Mod[a,3]+1]]+matrix[weight][[Mod[a,3]+4]]+
+            matrix[weight][[Mod[a+1,3]+1]]+matrix[weight][[Mod[a+1,3]+4]])/2,
+            {a,1,3}],
+        matrix[weight][[4;;9]]
+    ],
+    {weight,6,7}
+];
+unit=IdentityMatrix[9];
+pair[x_,y_]:=Outer[Times,x,y]//Flatten;
+pairOrientation={};
+Do[
+    {i,j,k}=rotations[[orientationIndex]];
+    {aa,bb,cc,mu,mv,mw,yu,yv,yw}=unit[[{i,j,k,i+3,j+3,k+3,i+6,j+6,k+6}]];
+    mm=mu-mv;
+    yy=yu+yv;
+    allowed={
+        pair[mm,mm]+pair[yy,yy],
+        2*pair[yy,yy]+pair[yy,yw]+pair[yw,yy],
+        pair[mm,yw]+pair[yw,mm],
+        pair[mm,yy]+pair[yy,mm],
+        2*pair[mu+mv,yw]+2*pair[mw,yy]+pair[mu+mv,yy]+pair[yu-yv,mm],
+        pair[aa,yv]+pair[aa,yw]+pair[mu,yw]-pair[mw,yw]-pair[yv,mu]+pair[yv,mv],
+        pair[bb,yu]+pair[bb,yw]+pair[mv,yw]-pair[mw,yw]+pair[yu,mu]-pair[yu,mv],
+        pair[cc,yy]-pair[mu+mv,yy]-pair[mu+mv,yw]
+    };
+    forbidden=NullSpace[allowed];
+    candidates=Transpose[orientation[[orientationIndex]]];
+    doubles=Table[
+        newMatrix[6][[a]].newMatrix[7][[b,All,odd[7]]].candidates,
+        {a,1,9},{b,1,9}
+    ];
+    doubles=Transpose[Flatten[doubles,1],{2,1,3}];
+    constraints=Map[forbidden.#&,doubles]//Flatten[#,1]&;
+    reduced=NullSpace[constraints].Transpose[candidates];
+    AppendTo[pairOrientation,reduced];
+    Print["PAIR ORIENTATION ",{i,j,k}," DIM ",Length[reduced]],
+    {orientationIndex,1,3}
+];
+pairSpan=Apply[Join,pairOrientation];
+pairRank=MatrixRank[pairSpan];
+Print["CYCLIC PAIR CANDIDATE RANK ",pairRank];
+result=<|"odd_indices"->odd[7],"first_entry_orientation"->orientation,
+    "first_entry_cyclic_rank"->rank,"pair_orientation"->pairOrientation,
+    "pair_cyclic_rank"->pairRank|>;
+Put[result,
+    FileNameJoin[{base,"ladder-span.m"}]
+];
+Export[FileNameJoin[{base,"ladder-span.json"}],
+    result,
+    "RawJSON"
+];

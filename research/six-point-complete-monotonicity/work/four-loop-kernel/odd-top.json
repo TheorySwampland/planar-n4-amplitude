@@ -1,0 +1,6 @@
+{
+	"target":"pure weight-seven sector of -E4_uvw; algebraic prefactors held fixed",
+	"r":"positive sqrt(Delta) on P",
+	"projection":"((-u + v)*(2*u*v*w + (1 - u - v - w)*(1 - u - v + 2*w)))\/(64*r*((1 - u - v - w)^2 - 4*u*v*w)^2)",
+	"identity_residual":"0"
+}

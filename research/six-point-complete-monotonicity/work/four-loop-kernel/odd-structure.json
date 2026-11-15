@@ -1,0 +1,303 @@
+{
+  "convention": "E4=euvw[4]/16; a=2g^2; no cosmic normalization",
+  "source_sha256": {
+    "four-loop-scan/system-exact.json": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+    "four-loop-kernel/first-coproduct.json": "3d123f47bf17a6a1a9e51123ff4408898ef2a8d725ccb7d56d89a088f3295e12",
+    "four-loop-kernel/ladder-span.json": "7b99ff0b49368f07c0e8a43e9c08b0f9ee3b9c71e9b841a2c9356ee03cd4d61e"
+  },
+  "alphabet": {
+    "a": "u/(v*w)",
+    "b": "v/(u*w)",
+    "c": "w/(u*v)",
+    "m_u": "(1-u)/u"
+  },
+  "invariant_coproducts": {
+    "a": [],
+    "b": [
+      {
+        "weight": 6,
+        "index": 100,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 101,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 102,
+        "coefficient": "1/512"
+      },
+      {
+        "weight": 6,
+        "index": 103,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 104,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 105,
+        "coefficient": "1/512"
+      },
+      {
+        "weight": 6,
+        "index": 106,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 107,
+        "coefficient": "1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 108,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 109,
+        "coefficient": "1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 110,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 111,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 112,
+        "coefficient": "1/1024"
+      }
+    ],
+    "c": [
+      {
+        "weight": 6,
+        "index": 100,
+        "coefficient": "1/512"
+      },
+      {
+        "weight": 6,
+        "index": 101,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 102,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 103,
+        "coefficient": "1/512"
+      },
+      {
+        "weight": 6,
+        "index": 104,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 105,
+        "coefficient": "-1/512"
+      },
+      {
+        "weight": 6,
+        "index": 106,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 107,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 108,
+        "coefficient": "1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 109,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 110,
+        "coefficient": "1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 111,
+        "coefficient": "-1/1024"
+      },
+      {
+        "weight": 6,
+        "index": 112,
+        "coefficient": "1/1024"
+      }
+    ],
+    "mu+mv+mw": []
+  },
+  "repeated_yu_on_Fu": {
+    "2": [
+      {
+        "weight": 5,
+        "index": 49,
+        "coefficient": "-1/32"
+      },
+      {
+        "weight": 5,
+        "index": 50,
+        "coefficient": "-3/128"
+      },
+      {
+        "weight": 5,
+        "index": 51,
+        "coefficient": "-1/32"
+      },
+      {
+        "weight": 5,
+        "index": 52,
+        "coefficient": "-15/256"
+      },
+      {
+        "weight": 5,
+        "index": 53,
+        "coefficient": "-21/256"
+      },
+      {
+        "weight": 5,
+        "index": 54,
+        "coefficient": "-15/256"
+      }
+    ],
+    "4": [
+      {
+        "weight": 3,
+        "index": 13,
+        "coefficient": "-25/64"
+      }
+    ],
+    "5": [
+      {
+        "weight": 2,
+        "index": 1,
+        "coefficient": "-25/64"
+      },
+      {
+        "weight": 2,
+        "index": 2,
+        "coefficient": "-25/64"
+      },
+      {
+        "weight": 2,
+        "index": 4,
+        "coefficient": "-25/64"
+      },
+      {
+        "weight": 2,
+        "index": 6,
+        "coefficient": "-25/64"
+      }
+    ],
+    "6": []
+  },
+  "right_nested_commutator": [
+    "u",
+    "1-u",
+    "1-v",
+    "1-u",
+    "v",
+    "v",
+    "yw"
+  ],
+  "commutator_convention": "[A,B]=AB-BA; operators act on the target from the right",
+  "odd_functional": [
+    {
+      "weight": 7,
+      "index": 209,
+      "coefficient": "4"
+    },
+    {
+      "weight": 7,
+      "index": 210,
+      "coefficient": "-2"
+    },
+    {
+      "weight": 7,
+      "index": 212,
+      "coefficient": "-4"
+    },
+    {
+      "weight": 7,
+      "index": 213,
+      "coefficient": "2"
+    },
+    {
+      "weight": 7,
+      "index": 216,
+      "coefficient": "-4"
+    },
+    {
+      "weight": 7,
+      "index": 220,
+      "coefficient": "4"
+    },
+    {
+      "weight": 7,
+      "index": 221,
+      "coefficient": "-4"
+    },
+    {
+      "weight": 7,
+      "index": 222,
+      "coefficient": "8"
+    },
+    {
+      "weight": 7,
+      "index": 223,
+      "coefficient": "-4"
+    },
+    {
+      "weight": 7,
+      "index": 224,
+      "coefficient": "-4"
+    },
+    {
+      "weight": 7,
+      "index": 225,
+      "coefficient": "8"
+    }
+  ],
+  "functional_on_first_coproduct": {
+    "yu": "-1/256",
+    "yv": "1/256",
+    "yw": "0"
+  },
+  "functional_on_ladder_generators": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "cyclic_quotient_rank_lower_bound": 2
+}

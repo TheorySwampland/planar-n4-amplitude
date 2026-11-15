@@ -1,0 +1,973 @@
+{
+  "source_sha256": "0b3c4c61ad3ef207b16060735721080901dccc83c040083c0cdb4da8dc90b789",
+  "claim": "g1=[y]E4(1-x,1-y,1) has strictly positive Taylor coefficients for every degree n>=0",
+  "decomposition": {
+    "C": {
+      "pure_one_lower": {
+        "2": "-9*z2*z3/8 - z3/4 + 5*z5/2",
+        "1": "-13*z2**3/140 + 17*z2**2/20 + z2",
+        "3": "z2**2/8 + 5*z2/16"
+      },
+      "gap": [
+        {
+          "word": "11101",
+          "coefficient": "5/16 - z2/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "11001",
+          "coefficient": "z2/8 + 1/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "10001",
+          "coefficient": "1/4 - z2/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "0001",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "10011",
+          "coefficient": "1/4 - z2/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "0011",
+          "endpoint_upper": "z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "10101",
+          "coefficient": "3*z2/8 + 1/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "0101",
+          "endpoint_upper": "3*z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011101",
+          "coefficient": "3/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011101",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        }
+      ],
+      "dropped_positive": [
+        {
+          "word": "101",
+          "coefficient": "21*z2**2/20 - z2/8 - 1/2"
+        },
+        {
+          "word": "11011",
+          "coefficient": "3*z2/8 - 1/4"
+        },
+        {
+          "word": "10111",
+          "coefficient": "3*z2/8 - 5/16"
+        },
+        {
+          "word": "1111001",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1111011",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1110001",
+          "coefficient": "11/16"
+        },
+        {
+          "word": "1110011",
+          "coefficient": "11/16"
+        },
+        {
+          "word": "1110101",
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1110111",
+          "coefficient": "5/16"
+        },
+        {
+          "word": "1100001",
+          "coefficient": "7/8"
+        },
+        {
+          "word": "1100011",
+          "coefficient": "7/8"
+        },
+        {
+          "word": "1100101",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "1100111",
+          "coefficient": "11/16"
+        },
+        {
+          "word": "1101001",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1101011",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1101101",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1101111",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1000101",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "1000111",
+          "coefficient": "9/16"
+        },
+        {
+          "word": "1001001",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "1001011",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "1001101",
+          "coefficient": "5/16"
+        },
+        {
+          "word": "1001111",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "1010001",
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1010011",
+          "coefficient": "1/4"
+        },
+        {
+          "word": "1010101",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1011001",
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1011011",
+          "coefficient": "1/16"
+        },
+        {
+          "word": "1000001",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "1000011",
+          "coefficient": "3/4"
+        }
+      ]
+    },
+    "B": {
+      "pure_one_lower": {
+        "0": "577*z2**3/210 - z2**2/20 - z3**2/2 + 15/2",
+        "1": "397*z2**3/140 - 247*z2**2/160 - 5*z2/8 - 3*z3/2 - 3*z5/2 - 5/4",
+        "2": "243*z2**2/160 - z2*z3/4 - 7*z2/16 + z3/4 - 51*z5/8 - 5/4",
+        "3": "79*z2**2/40 - z2/4 - 9/16",
+        "4": "9*z2/8 - 3*z3/2 - 3/8",
+        "5": "15*z2/16",
+        "6": "15/16"
+      },
+      "gap": [
+        {
+          "word": "01",
+          "coefficient": "21*z2**2/20",
+          "leading_zero_count": 1,
+          "one_prefix_length": 1,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "101",
+          "coefficient": "13*z2**2/5 + z2/4 - 1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "0111",
+          "coefficient": "z2/8 + 1/4",
+          "leading_zero_count": 1,
+          "one_prefix_length": 3,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "0001",
+          "coefficient": "z2/8 + 1/2",
+          "leading_zero_count": 3,
+          "one_prefix_length": 1,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "0011",
+          "coefficient": "z2/8 + 1/2",
+          "leading_zero_count": 2,
+          "one_prefix_length": 2,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "10111",
+          "coefficient": "7*z2/8 - 5/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "0111",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "11001",
+          "coefficient": "z2/4 - 5/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "11011",
+          "coefficient": "z2/2 - 5/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "011",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "11101",
+          "coefficient": "7*z2/8 - 1/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "010001",
+          "coefficient": "3/8",
+          "leading_zero_count": 1,
+          "one_prefix_length": 1,
+          "tail": "0001",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "010011",
+          "coefficient": "3/8",
+          "leading_zero_count": 1,
+          "one_prefix_length": 1,
+          "tail": "0011",
+          "endpoint_upper": "z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "010101",
+          "coefficient": "7/16",
+          "leading_zero_count": 1,
+          "one_prefix_length": 1,
+          "tail": "0101",
+          "endpoint_upper": "3*z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "010111",
+          "coefficient": "1/8",
+          "leading_zero_count": 1,
+          "one_prefix_length": 1,
+          "tail": "0111",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "011001",
+          "coefficient": "3/16",
+          "leading_zero_count": 1,
+          "one_prefix_length": 2,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "011011",
+          "coefficient": "3/16",
+          "leading_zero_count": 1,
+          "one_prefix_length": 2,
+          "tail": "011",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "100001",
+          "coefficient": "3/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "00001",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "100011",
+          "coefficient": "3/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "00011",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "100101",
+          "coefficient": "3/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "00101",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "100111",
+          "coefficient": "3/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "00111",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "101001",
+          "coefficient": "3/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "01001",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "101011",
+          "coefficient": "3/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "01011",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "110001",
+          "coefficient": "1/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "0001",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "110011",
+          "coefficient": "1/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "0011",
+          "endpoint_upper": "z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "000101",
+          "coefficient": "1/2",
+          "leading_zero_count": 3,
+          "one_prefix_length": 1,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "000111",
+          "coefficient": "9/16",
+          "leading_zero_count": 3,
+          "one_prefix_length": 3,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "001001",
+          "coefficient": "1/2",
+          "leading_zero_count": 2,
+          "one_prefix_length": 1,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "001011",
+          "coefficient": "1/2",
+          "leading_zero_count": 2,
+          "one_prefix_length": 1,
+          "tail": "011",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "001101",
+          "coefficient": "5/16",
+          "leading_zero_count": 2,
+          "one_prefix_length": 2,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "001111",
+          "coefficient": "3/8",
+          "leading_zero_count": 2,
+          "one_prefix_length": 4,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1000001",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "000001",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "000001",
+          "coefficient": "3/4",
+          "leading_zero_count": 5,
+          "one_prefix_length": 1,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1000011",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "000011",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "000011",
+          "coefficient": "3/4",
+          "leading_zero_count": 4,
+          "one_prefix_length": 2,
+          "tail": "",
+          "endpoint_upper": "1",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1000101",
+          "coefficient": "5/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "000101",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1000111",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "000111",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1001001",
+          "coefficient": "5/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "001001",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1001011",
+          "coefficient": "5/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "001011",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1001101",
+          "coefficient": "5/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "001101",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1001111",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "001111",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1010001",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "010001",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1010011",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "010011",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1010101",
+          "coefficient": "1",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "010101",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1010111",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "010111",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011001",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011001",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011011",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011011",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011101",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011101",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011111",
+          "coefficient": "15/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011111",
+          "endpoint_upper": "8*z2**3/35",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1100001",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "00001",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1100011",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "00011",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1100101",
+          "coefficient": "5/8",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "00101",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1100111",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "00111",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1101001",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "01001",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1001",
+          "coefficient": "1/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1101011",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "01011",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1011",
+          "coefficient": "1/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 1,
+          "tail": "011",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1101101",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "01101",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1101111",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 2,
+          "tail": "01111",
+          "endpoint_upper": "z5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1110001",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "0001",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1110011",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "0011",
+          "endpoint_upper": "z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1110101",
+          "coefficient": "1/2",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "0101",
+          "endpoint_upper": "3*z2**2/10",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1110111",
+          "coefficient": "15/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 3,
+          "tail": "0111",
+          "endpoint_upper": "2*z2**2/5",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1111001",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 4,
+          "tail": "001",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1111011",
+          "coefficient": "3/4",
+          "leading_zero_count": 0,
+          "one_prefix_length": 4,
+          "tail": "011",
+          "endpoint_upper": "z3",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        },
+        {
+          "word": "1111101",
+          "coefficient": "15/16",
+          "leading_zero_count": 0,
+          "one_prefix_length": 5,
+          "tail": "01",
+          "endpoint_upper": "z2",
+          "rule": "delete leading zeros; convergent tail; MZV sum formula if not explicit"
+        }
+      ],
+      "dropped_positive": [
+        {
+          "word": "001",
+          "coefficient": "z2/8 + 1/2"
+        },
+        {
+          "word": "011",
+          "coefficient": "z2/8 + 1/2"
+        },
+        {
+          "word": "0101",
+          "coefficient": "5*z2/8 - 1/4"
+        },
+        {
+          "word": "10001",
+          "coefficient": "1/2 - z2/4"
+        },
+        {
+          "word": "10011",
+          "coefficient": "1/2 - z2/4"
+        },
+        {
+          "word": "10101",
+          "coefficient": "z2 + 7/16"
+        },
+        {
+          "word": "00001",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "00011",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "00101",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "00111",
+          "coefficient": "9/16"
+        },
+        {
+          "word": "01001",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "01011",
+          "coefficient": "1/2"
+        },
+        {
+          "word": "01101",
+          "coefficient": "5/16"
+        },
+        {
+          "word": "011101",
+          "coefficient": "1/16"
+        },
+        {
+          "word": "110101",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "110111",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "111001",
+          "coefficient": "1/8"
+        },
+        {
+          "word": "111011",
+          "coefficient": "1/8"
+        },
+        {
+          "word": "01111",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "111101",
+          "coefficient": "3/8"
+        }
+      ]
+    }
+  },
+  "tail": {
+    "range": "n>=12",
+    "H_definition": "H_(n-1)>=H11>3",
+    "lower_polynomial": "5*H**4*z2/128 + 3*H**3*z2/16 - H**3*z3/4 - H**3/16 + 241*H**2*z2**2/320 - H**2*z2/8 - 9*H**2/32 + 243*H*z2**2/160 - H*z2*z3/4 - 7*H*z2/16 + H*z3/4 - 51*H*z5/8 - 5*H/4 + 393*z2**3/224 - 227*z2**2/160 - 11*z2/32 - 3*z3/2 - 3*z5/2 - 5/4",
+    "positive_shift_at3": [
+      {
+        "power": 4,
+        "coefficient": "5*z2/128",
+        "lower_bound": "16450985552552445757830624364918309/256025600000000000000000000000000000",
+        "upper_bound": "1644934071848059769806081838309/25600000000000000000000000000000"
+      },
+      {
+        "power": 3,
+        "coefficient": "21*z2/32 - z3/4 - 1/16",
+        "lower_bound": "229294527895568539328380853765925353/320032000000000000000000000000000000",
+        "upper_bound": "2293174594486481001823136947518819745353/3200640032000000000000000000000000000000"
+      },
+      {
+        "power": 2,
+        "coefficient": "241*z2**2/320 + 235*z2/64 - 9*z3/4 - 27/32",
+        "lower_bound": "144970619449821945471535672756560836303820061372455110607356022664094921/32006400320000000000000000000000000000000000000000000000000000000000000",
+        "upper_bound": "144970621417948955114563560972392751846755743488443951016339446813474921/32006400320000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "power": 1,
+        "coefficient": "483*z2**2/80 - z2*z3/4 + 259*z2/32 - 13*z3/2 - 51*z5/8 - 37/8",
+        "lower_bound": "80871298825672239693666752388984000144528304942666283185062192906156763/8001600080000000000000000000000000000000000000000000000000000000000000",
+        "upper_bound": "8088747615543134478212071088910177514911212058726649731820838471550723346556763/800320048003200080000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "power": 0,
+        "coefficient": "393*z2**3/224 + 3173*z2**2/320 - 3*z2*z3/4 + 697*z2/128 - 15*z3/2 - 165*z5/8 - 295/32",
+        "lower_bound": "558391358630388132888652802527243233509003891437037471518405488223371634183588403913643578363915981808197/224067206720224000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "upper_bound": "5584473169936625223198636165736017263035799218229138515799487403944911424233734054782369380617160900644768197/2240896134408960224000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  "finite_initial": [
+    {
+      "degree": 0,
+      "coefficient": "577*z2**3/210 + z2**2 + z2 - z3**2/2 + 15/2",
+      "lower_bound": "4906564106966635813329652634920096213610143543018137032296897894682595139389256511598402912763306670491933/210063006300210000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "49070548192406015453556878325748193053744510050520114997328535862202821247349077854731366749659292212905931933/2100840126008400210000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 1,
+      "coefficient": "286*z2**3/35 - z2*z3/2 + 5*z5/4",
+      "lower_bound": "6421134100426103846370187798907864478832276564853776389761957664622296212828439151242417221608411943946870947/175070010500700017500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "642049216837551967198097133577438359392523800336549981335419613549576786508757364857376557873030510890947/17505250525017500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 2,
+      "coefficient": "143*z2**3/35 - z2*z3/4 + z2/16 + 5*z5/8 - 1/32",
+      "lower_bound": "6446189552704919346331371327386092735848620101779713889761957664622296212828439151242417221608411943946870947/350140021001400035000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "644554511557843051242082962864216258616823226274049981335419613549576786508757364857376557873030510890947/35010501050035000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 3,
+      "coefficient": "286*z2**3/105 + 787*z2**2/960 - 5*z2*z3/24 + 389*z2/4608 + 25*z5/48 - 73/2304",
+      "lower_bound": "22967713711740003331239039957482981727489395145156009513404671727362572566954809383414751664825235831840612841/1575630094506300157500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "2296541756609193422513204456458133532011700434467762819778297523326818169565076782072129673619091532672841/157547254725157500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 4,
+      "coefficient": "143*z2**3/70 + 8687*z2**2/7200 - 3*z2*z3/16 + 967*z2/11520 + 15*z5/32 - 69061/2488320",
+      "lower_bound": "2141186244472904868805632895216765828910659821670041915178896818695556066538255614789407384850844102379089640121/170168050206680417010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "214097218275053978018757718115096223554943547300857408820392520943189986309154077160342503563146414146500121/17015103510317010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 5,
+      "coefficient": "286*z2**3/175 + 4443*z2**2/3200 - 31*z2*z3/180 + 524267*z2/4976640 + 31*z5/72 - 2927053/119439360",
+      "lower_bound": "7201648482106819574882207413658524712020589573023669772274990630469971177138755998556503404552532307137268920363/638130188275051563787500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "720092850504214817983210167078274127168826331839005123208314439743003955306436732262277510689439242439500363/63806638163688787500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 6,
+      "coefficient": "143*z2**3/105 + 158981*z2**2/108000 - 23*z2*z3/144 + 150339433*z2/1088640000 + 115*z5/288 - 939441403/41472000000",
+      "lower_bound": "125772247057224780840119205512510542072645578071652377108529971249461288601572745043483684992897338208528078101/12154860729048601215000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "88031771143558427173285222083367496251961667127430146211814207263977648722365900303447501187715471382166707/8507551755158505000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 7,
+      "coefficient": "286*z2**3/245 + 866957*z2**2/576000 - 167*z2*z3/1120 + 337447477*z2/1935360000 + 167*z5/448 - 4052798977/186624000000",
+      "lower_bound": "8598907028363922692621800042902067438529611920966230539660672737934147804973673713754667467052532307137268920363/893382263585072189302500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "859804735566741833304832352478846081548992400002246974597130606141022424215136696051340010689439242439500363/89329293429164302500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 8,
+      "coefficient": "143*z2**3/140 + 6396317*z2**2/4233600 - 403*z2*z3/2880 + 376857133999*z2/1792336896000 + 403*z5/1152 - 16812616167045739/790420571136000000",
+      "lower_bound": "1396911248015654706193950677021330234335140641688022162075148225632050071254456479946902244014079694374504708700868469/154440778670478599509101780000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "139677159192060415906276673856664334376252649589732578563788493613799687186149062939870914349416648129126143408469/15442533613686491301780000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 9,
+      "coefficient": "286*z2**3/315 + 1906676581*z2**2/1270080000 - 277*z2*z3/2100 + 87504399816739*z2/358467379200000 + 277*z5/840 - 887405348390465899/42155763793920000000",
+      "lower_bound": "55114467785857568932392729214580817835932664272857203157486918409069893280953375122117726534375636828685359581513647/6435032444603274979545907500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "5510895770800221856843426227308373329197618657364737576798022774785837105750520623787368644885801782560227533647/643438900570270470907500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 10,
+      "coefficient": "143*z2**3/175 + 1294842943*z2**2/873180000 - 699*z2*z3/5600 + 814063045376969*z2/2957355878400000 + 699*z5/2240 - 71398619749000617131/3414616867307520000000",
+      "lower_bound": "42523145929374079907945408659476510964454800279310672450561317051670665409507415488815380620880151748111627134923448663/5212376280128652733432185075000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "46770784128250983837507489830219794003737725708621847049542191022213661346711927894824519061776744494350464592315293/5733040604081109895785825000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "degree": 11,
+      "coefficient": "26*z2**3/35 + 1631462957*z2**2/1117670400 - 7885*z2*z3/66528 + 2585920020019957*z2/8517184929792000 + 39425*z5/133056 - 187234099737222868613/9014588529691852800000",
+      "lower_bound": "134296877195551844886757853063606171681837806605036294367122485717545078773521839522653710590628736494334881404770345989/17200841724424554020326210747500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper_bound": "13428345079025972947426236420716168135169770180851027898809352624432423466898119606880439863083998498459217616085989/1719912181224332968735747500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

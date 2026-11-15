@@ -1,0 +1,146 @@
+(* Source-normalized recursive Omega basis, arXiv:1806.01361v2 section 5.5. *)
+base=DirectoryName[$InputFileName];
+Get[FileNameJoin[{base,"ladder-span.wl"}]];
+
+coefficient[k_,l_]:=Which[
+    {k,l}==={1,-1},-1,
+    {k,l}==={0,0},1/2,
+    k<0||l<1,0,
+    True,2^(k-1)*Binomial[k+l-1,k]
+];
+value["K",0]={1};
+value["KT",0]={-1};
+value["Om",0,0]={1};
+get[key_,weight_]:=Module[{result=Apply[value,key]},
+    If[Head[result]===value,ConstantArray[0,count[weight]],result]
+];
+zetaEven[n_]:=Switch[n,2,Z[2],4,2*Z[2]^2/5,6,8*Z[2]^3/35];
+toOld[cp_]:={
+    cp[[1]]-cp[[2]]-cp[[3]]-cp[[4]],
+    cp[[2]]-cp[[3]]-cp[[1]]-cp[[5]],
+    cp[[3]]-cp[[1]]-cp[[2]]-cp[[6]],
+    cp[[4]],cp[[5]],cp[[6]],cp[[7]],cp[[8]],cp[[9]]
+};
+Do[
+    keys=Join[
+        {{"K",weight},{"KT",weight}},
+        Table[{"W",l,weight+1-2*l},{l,1,Floor[(weight+1)/2]}],
+        Table[{"Om",l,weight-2*l},{l,1,Floor[weight/2]}],
+        Table[{"T",l,weight-2*l},{l,1,Floor[weight/2]}],
+        Table[{"O",l,weight-1-2*l},{l,1,Floor[(weight-1)/2]}]
+    ];
+    boundary=Table[Coefficient[G111[weight],g[n]],{n,1,count[weight]}];
+    boundaryVariables=Variables[boundary];
+    powers=Flatten[Map[First,Map[CoefficientRules[#,boundaryVariables]&,boundary],{2}],1]//DeleteDuplicates;
+    boundaryRows=Table[
+        Map[Function[expr,Fold[Coefficient[#1,#2[[1]],#2[[2]]]&,expr,
+            Transpose[{boundaryVariables,power}]]],boundary],
+        {power,powers}
+    ];
+    lhs=Join[Flatten[matrix[weight],1],boundaryRows];
+    rhs=Table[
+        cp=ConstantArray[0,{9,count[weight-1]}];
+        kk=get[{"K",weight-1},weight-1];
+        kt=get[{"KT",weight-1},weight-1];
+        If[Length[key]==3,{family,l,k}=key,{family,k}=key];
+        Switch[family,
+            "K",cp[[1]]=kk;cp[[6]]=-(kk+kt)/2,
+            "KT",cp[[2]]=-kt;cp[[6]]=(kk+kt)/2,
+            "W",
+                previous=get[{"W",l,k-1},weight-1];
+                common=2*get[{"Om",l,k-2},weight-1]-get[{"T",l-1,k},weight-1];
+                cp[[4]]=-previous+common+coefficient[k,l-2]*kt;
+                cp[[5]]=previous+common-coefficient[k,l-2]*kk;
+                cp[[3]]=get[{"Om",l-1,k},weight-1],
+            "Om",
+                previous=get[{"Om",l,k-1},weight-1];
+                common=get[{"W",l,k},weight-1]/2;
+                cp[[4]]=-previous+common+coefficient[k,l-1]*kt;
+                cp[[5]]=previous+common+coefficient[k,l-1]*kk;
+                cp[[7]]=cp[[8]]=get[{"O",l-1,k},weight-1]/2,
+            "T",
+                previous=get[{"T",l,k-1},weight-1];
+                cp[[4]]=-previous+coefficient[k-1,l]*kt;
+                cp[[5]]=previous+coefficient[k-1,l]*kk;
+                cp[[3]]=-get[{"W",l,k},weight-1]/2;
+                cp[[6]]=coefficient[k,l-1]*(kk+kt)/2;
+                cp[[7]]=cp[[8]]=get[{"O",l-1,k},weight-1]/2+get[{"O",l,k-2},weight-1];
+                cp[[9]]=get[{"O",l-1,k},weight-1]/2,
+            "O",
+                cp[[4]]=-get[{"O",l,k-1},weight-1];
+                cp[[5]]=-cp[[4]];
+                common=get[{"Om",l,k},weight-1]+get[{"T",l,k},weight-1];
+                cp[[7]]=common+coefficient[k,l]*kt;
+                cp[[8]]=common-coefficient[k,l]*kk;
+                cp[[9]]=get[{"Om",l,k},weight-1]-coefficient[k,l]*(kk-kt)
+        ];
+        boundaryTarget=If[OddQ[weight],0,Switch[family,
+            "K",(2*weight-2)*zetaEven[weight],
+            "KT",-(2*weight-2)*zetaEven[weight],
+            "Om",-(2*weight-2)*zetaEven[weight]*coefficient[k+1,l-1],
+            "T",-(2*weight-2)*zetaEven[weight]*coefficient[k,l],
+            _,0
+        ]];
+        Join[Flatten[toOld[cp]],Table[
+            Fold[Coefficient[#1,#2[[1]],#2[[2]]]&,boundaryTarget,
+                Transpose[{boundaryVariables,power}]],{power,powers}]],
+        {key,keys}
+    ]//Transpose;
+    solved=LinearSolve[lhs,rhs];
+    If[!MatrixQ[solved],Print["RECURSION FAILURE WEIGHT ",weight,
+        " KEYS ",keys," RHS ",InputForm[rhs]," LHS ",InputForm[lhs]];Abort[]];
+    Do[With[{left=Apply[value,keys[[n]]],right=solved[[All,n]]},left=right],
+        {n,1,Length[keys]}];
+    Print["RECURSION WEIGHT ",weight," FUNCTIONS ",Length[keys]],
+    {weight,1,7}
+];
+oddLadders=Table[get[{"O",l,6-2*l},7],{l,1,3}];
+Put[oddLadders,FileNameJoin[{base,"ladder-map.m"}]];
+rotation6=Get[FileNameJoin[{base,"..","three-loop-cancellation","rotation-6.m"}]];
+letterPermutation={2,3,1,5,6,4,8,9,7};
+inversePermutation=Ordering[letterPermutation];
+oddLeft=Flatten[matrix[7][[All,All,odd[7]]],1];
+rotateOdd[vectors_]:=Module[{target},
+    target=Flatten[Table[
+        rotation6.matrix[7][[inversePermutation[[a]],All,odd[7]]].Transpose[vectors],
+        {a,1,9}
+    ],1];
+    LinearSolve[oddLeft,target]//Transpose
+];
+cyclicLadders={oddLadders[[All,odd[7]]]};
+AppendTo[cyclicLadders,rotateOdd[Last[cyclicLadders]]];
+AppendTo[cyclicLadders,rotateOdd[Last[cyclicLadders]]];
+ladderRows=Apply[Join,cyclicLadders];
+ladderRank=MatrixRank[ladderRows];
+Print["SOURCE-NORMALIZED CYCLIC ODD RANK ",ladderRank];
+firstOdd=Table[
+    Coefficient[MGyu[8],g[n]],{n,1,Max[Cases[euvw[4],G[8,n_]:>n,Infinity]]}
+].Table[Coefficient[euvw[4]/16,G[8,n]],
+    {n,1,Max[Cases[euvw[4],G[8,n_]:>n,Infinity]]}]//Expand;
+targetVector=Table[Coefficient[firstOdd,G[7,n]],{n,odd[7]}];
+echelon=RowReduce[ladderRows];
+pivots=Map[First[Flatten[Position[#,x_/;x!=0]]]&,echelon];
+coordinates=LinearSolve[Transpose[ladderRows[[All,pivots]]],targetVector[[pivots]]];
+residual=targetVector-coordinates.ladderRows;
+Print["RESIDUAL NONZERO ENTRIES ",Count[residual,x_/;x!=0]];
+Print["SOURCE ODD LADDER EXPRESSIONS ",InputForm[
+    oddLadders[[All,odd[7]]].Table[G[7,n],{n,odd[7]}]
+]];
+Print["PROJECTION COORDINATES ",InputForm[coordinates]];
+Print["EXPLICIT RESIDUAL ",InputForm[residual.Table[G[7,n],{n,odd[7]}]]];
+Print["RANK WITH G7196 ",MatrixRank[Append[ladderRows,UnitVector[30,1]]],
+    " PAIR RANK WITH G7196 ",MatrixRank[Append[pairSpan,UnitVector[30,1]]]];
+Put[<|"cyclic_ladders"->cyclicLadders,"target"->targetVector,
+    "coordinates"->coordinates,"residual"->residual|>,
+    FileNameJoin[{base,"ladder-residual.m"}]
+];
+jsonResult=<|"odd_indices"->odd[7],"orientation"->"u,v;w","O1_4"->oddLadders[[1,odd[7]]],
+        "O2_2"->oddLadders[[2,odd[7]]],"O3_0"->oddLadders[[3,odd[7]]],
+        "physical_O3"->(oddLadders[[3]]-oddLadders[[2]]/4+oddLadders[[1]]/8)[[odd[7]]],
+        "cyclic_ladders"->cyclicLadders,"cyclic_rank"->ladderRank,
+        "projection_pivots"->odd[7][[pivots]],"target"->targetVector,
+        "projection_coordinates"->coordinates,"residual"->residual|>;
+Export[FileNameJoin[{base,"ladder-map.json"}],
+    Map[Function[item,ReplaceAll[item,r_Rational:>ToString[r,InputForm]]],jsonResult],
+    "RawJSON"
+];
