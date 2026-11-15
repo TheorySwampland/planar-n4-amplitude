@@ -1,0 +1,278 @@
+{
+  "source_sha256": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+  "signature_convention": "Exact recursively integrated coproduct word and boundary period monomial; product is the Chen shuffle. Equal signatures prove equality of supplied functions. Ranks labelled symbol omit all positive period powers.",
+  "identity": [
+    {
+      "left": "G[2,1]",
+      "right": "2*zeta2+(ell1^2+(ell2-ell3)^2)/2"
+    },
+    {
+      "left": "G[3,1]",
+      "right": "2*zeta2*ell1+ell1^3/6+ell1*(ell2-ell3)^2/2"
+    },
+    {
+      "left": "G[3,2]",
+      "right": "(ell3-ell2)*G[2,2]"
+    },
+    {
+      "left": "G[2,3]",
+      "right": "2*zeta2+(ell2^2+(ell3-ell1)^2)/2"
+    },
+    {
+      "left": "G[3,5]",
+      "right": "2*zeta2*ell2+ell2^3/6+ell2*(ell3-ell1)^2/2"
+    },
+    {
+      "left": "G[3,6]",
+      "right": "(ell1-ell3)*G[2,4]"
+    },
+    {
+      "left": "G[2,5]",
+      "right": "2*zeta2+(ell3^2+(ell1-ell2)^2)/2"
+    },
+    {
+      "left": "G[3,9]",
+      "right": "2*zeta2*ell3+ell3^3/6+ell3*(ell1-ell2)^2/2"
+    },
+    {
+      "left": "G[3,10]",
+      "right": "(ell2-ell1)*G[2,6]"
+    }
+  ],
+  "even2": {
+    "rank": 10,
+    "count": 10,
+    "independent": [
+      "G[2,2]",
+      "G[2,4]",
+      "G[2,6]",
+      "ell1*ell1",
+      "ell1*ell2",
+      "ell1*ell3",
+      "ell2*ell2",
+      "ell2*ell3",
+      "ell3*ell3",
+      "zeta2"
+    ],
+    "relation": []
+  },
+  "even2_symbol": {
+    "rank": 9,
+    "count": 10,
+    "independent": [
+      "G[2,2]",
+      "G[2,4]",
+      "G[2,6]",
+      "ell1*ell1",
+      "ell1*ell2",
+      "ell1*ell3",
+      "ell2*ell2",
+      "ell2*ell3",
+      "ell3*ell3"
+    ],
+    "relation": [
+      {
+        "zeta2": "1"
+      }
+    ]
+  },
+  "even3": {
+    "rank": 29,
+    "count": 29,
+    "independent": [
+      "G[3,3]",
+      "G[3,4]",
+      "G[3,7]",
+      "G[3,8]",
+      "G[3,11]",
+      "G[3,12]",
+      "ell1*G[2,2]",
+      "ell1*G[2,4]",
+      "ell1*G[2,6]",
+      "ell2*G[2,2]",
+      "ell2*G[2,4]",
+      "ell2*G[2,6]",
+      "ell3*G[2,2]",
+      "ell3*G[2,4]",
+      "ell3*G[2,6]",
+      "ell1*ell1*ell1",
+      "ell1*ell1*ell2",
+      "ell1*ell1*ell3",
+      "ell1*ell2*ell2",
+      "ell1*ell2*ell3",
+      "ell1*ell3*ell3",
+      "ell2*ell2*ell2",
+      "ell2*ell2*ell3",
+      "ell2*ell3*ell3",
+      "ell3*ell3*ell3",
+      "zeta2*ell1",
+      "zeta2*ell2",
+      "zeta2*ell3",
+      "zeta3"
+    ],
+    "relation": []
+  },
+  "even3_symbol": {
+    "rank": 25,
+    "count": 29,
+    "independent": [
+      "G[3,3]",
+      "G[3,4]",
+      "G[3,7]",
+      "G[3,8]",
+      "G[3,11]",
+      "G[3,12]",
+      "ell1*G[2,2]",
+      "ell1*G[2,4]",
+      "ell1*G[2,6]",
+      "ell2*G[2,2]",
+      "ell2*G[2,4]",
+      "ell2*G[2,6]",
+      "ell3*G[2,2]",
+      "ell3*G[2,4]",
+      "ell3*G[2,6]",
+      "ell1*ell1*ell1",
+      "ell1*ell1*ell2",
+      "ell1*ell1*ell3",
+      "ell1*ell2*ell2",
+      "ell1*ell2*ell3",
+      "ell1*ell3*ell3",
+      "ell2*ell2*ell2",
+      "ell2*ell2*ell3",
+      "ell2*ell3*ell3",
+      "ell3*ell3*ell3"
+    ],
+    "relation": [
+      {
+        "zeta2*ell1": "1"
+      },
+      {
+        "zeta2*ell2": "1"
+      },
+      {
+        "zeta2*ell3": "1"
+      },
+      {
+        "zeta3": "1"
+      }
+    ]
+  },
+  "odd4_product": {
+    "rank": 3,
+    "count": 3,
+    "independent": [
+      "ell1*G[3,13]",
+      "ell2*G[3,13]",
+      "ell3*G[3,13]"
+    ],
+    "relation": []
+  },
+  "odd4_combined": {
+    "rank": 5,
+    "count": 5,
+    "independent": [
+      "ell1*G[3,13]",
+      "ell2*G[3,13]",
+      "ell3*G[3,13]",
+      "G[4,26]",
+      "G[4,27]"
+    ],
+    "relation": []
+  },
+  "odd4_symbol": {
+    "rank": 5,
+    "count": 5,
+    "independent": [
+      "ell1*G[3,13]",
+      "ell2*G[3,13]",
+      "ell3*G[3,13]",
+      "G[4,26]",
+      "G[4,27]"
+    ],
+    "relation": []
+  },
+  "odd5_product": {
+    "rank": 16,
+    "count": 16,
+    "independent": [
+      "ell1*G[4,26]",
+      "ell1*G[4,27]",
+      "ell2*G[4,26]",
+      "ell2*G[4,27]",
+      "ell3*G[4,26]",
+      "ell3*G[4,27]",
+      "(G[2,2])*G[3,13]",
+      "(G[2,4])*G[3,13]",
+      "(G[2,6])*G[3,13]",
+      "(ell1*ell1)*G[3,13]",
+      "(ell1*ell2)*G[3,13]",
+      "(ell1*ell3)*G[3,13]",
+      "(ell2*ell2)*G[3,13]",
+      "(ell2*ell3)*G[3,13]",
+      "(ell3*ell3)*G[3,13]",
+      "(zeta2)*G[3,13]"
+    ],
+    "relation": []
+  },
+  "odd5_combined": {
+    "rank": 22,
+    "count": 22,
+    "independent": [
+      "ell1*G[4,26]",
+      "ell1*G[4,27]",
+      "ell2*G[4,26]",
+      "ell2*G[4,27]",
+      "ell3*G[4,26]",
+      "ell3*G[4,27]",
+      "(G[2,2])*G[3,13]",
+      "(G[2,4])*G[3,13]",
+      "(G[2,6])*G[3,13]",
+      "(ell1*ell1)*G[3,13]",
+      "(ell1*ell2)*G[3,13]",
+      "(ell1*ell3)*G[3,13]",
+      "(ell2*ell2)*G[3,13]",
+      "(ell2*ell3)*G[3,13]",
+      "(ell3*ell3)*G[3,13]",
+      "(zeta2)*G[3,13]",
+      "G[5,49]",
+      "G[5,50]",
+      "G[5,51]",
+      "G[5,52]",
+      "G[5,53]",
+      "G[5,54]"
+    ],
+    "relation": []
+  },
+  "odd5_symbol": {
+    "rank": 21,
+    "count": 22,
+    "independent": [
+      "ell1*G[4,26]",
+      "ell1*G[4,27]",
+      "ell2*G[4,26]",
+      "ell2*G[4,27]",
+      "ell3*G[4,26]",
+      "ell3*G[4,27]",
+      "(G[2,2])*G[3,13]",
+      "(G[2,4])*G[3,13]",
+      "(G[2,6])*G[3,13]",
+      "(ell1*ell1)*G[3,13]",
+      "(ell1*ell2)*G[3,13]",
+      "(ell1*ell3)*G[3,13]",
+      "(ell2*ell2)*G[3,13]",
+      "(ell2*ell3)*G[3,13]",
+      "(ell3*ell3)*G[3,13]",
+      "G[5,49]",
+      "G[5,50]",
+      "G[5,51]",
+      "G[5,52]",
+      "G[5,53]",
+      "G[5,54]"
+    ],
+    "relation": [
+      {
+        "(zeta2)*G[3,13]": "1"
+      }
+    ]
+  }
+}

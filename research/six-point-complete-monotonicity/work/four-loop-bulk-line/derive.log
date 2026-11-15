@@ -1,0 +1,50 @@
+Installed 3 packages in 19ms
+{"weight": 0, "state_count": 1, "terms": 1, "seconds": 0.05043616611510515}
+{"weight": 1, "state_count": 3, "terms": 3, "seconds": 0.051332166185602546}
+{"weight": 2, "state_count": 6, "terms": 13, "seconds": 0.0530434160027653}
+{"weight": 3, "state_count": 13, "terms": 38, "seconds": 0.05610558297485113}
+{"weight": 4, "state_count": 27, "terms": 160, "seconds": 0.06319475010968745}
+{"weight": 5, "state_count": 54, "terms": 802, "seconds": 0.15207220800220966}
+{"weight": 6, "state_count": 112, "terms": 3769, "seconds": 0.19622795819304883}
+{"weight": 7, "state_count": 225, "terms": 21956, "seconds": 0.4030467909760773}
+{"weight": 8, "state_count": 1, "terms": 752, "seconds": 0.41803229111246765}
+{
+  "function": "B(t)=[a*b] E4(1-a*t,1-b*t,1-t)=t^2 sum_n c_(1,1,n) t^n",
+  "physical_target": "H4(1,1,1-t)=d_t(B(t)/t^2)",
+  "coupling": "E4=euvw[4]/16 in the task coupling a; radial parameters named a,b are unrelated",
+  "branch": "sqrtDelta=t*sqrt((1-a-b)^2-4*a*b*(1-t)), positive near a=b=0,t>0",
+  "kernel_matrix": {
+    "dt/t": {
+      "1-u": 1,
+      "1-v": 1,
+      "1-w": 1
+    },
+    "dt/(1-t)": {
+      "w": -1,
+      "yw": 1
+    },
+    "a*dt": {
+      "u": -1,
+      "yu": -1
+    },
+    "b*dt": {
+      "v": -1,
+      "yv": -1
+    },
+    "a*b*dt": {
+      "yu": -2,
+      "yv": -2,
+      "yw": 2
+    }
+  },
+  "checks": {
+    "zeroth_sector_exact_line_identity": true,
+    "u_v_symmetry": true,
+    "constant_and_linear_transverse_zero": true,
+    "face_c110_match": true
+  },
+  "normalization_coefficient_c110": "286*z2**3/35 - z2*z3/2 + 5*z5/4",
+  "first_bulk_coefficient_c111": "286*z2**3/35 - 4*z2**2 - 3*z2*z3/4 - 7*z2/8 + 15*z5/8 - 1/2",
+  "seconds": 0.49021658301353455
+}
+Polynomial-times-HPL terms: 193

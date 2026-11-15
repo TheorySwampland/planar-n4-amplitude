@@ -1,0 +1,17 @@
+{
+  "target": "c_(1,1,n) of physical E4",
+  "first_n": 1,
+  "last_n": 99999,
+  "count": 99999,
+  "positive": 99999,
+  "negative": 0,
+  "uncertain": 0,
+  "precision_bits": 128,
+  "flint_version": "3.6.0",
+  "word_states": 94,
+  "minimum_n": 99999,
+  "minimum_ball": "[0.01803141002680442789966959 +/- 4.49e-28]",
+  "minimum_relative_accuracy_bits": 107,
+  "c111_reference_overlap": true,
+  "seconds": 1.32907
+}

@@ -1,0 +1,36 @@
+(* Split the explicit period source in the new closed degree-one constraint. *)
+splitBase=DirectoryName[$InputFileName];
+Get[FileNameJoin[{splitBase,"..","joint-mellin","identify-common.wl"}]];
+base=splitBase;
+variables=Array[c,4];
+polynomialEquations[expression_]:=Module[{functions,raw},
+    functions=DeleteDuplicates[Cases[expression,G[_,_],Infinity]];
+    raw=Map[Function[fun,Numerator[Together[Coefficient[Expand[expression],fun]*
+        If[oddQ[fun[[1]],fun[[2]]],r,1]]]],functions];
+    DeleteCases[DeleteDuplicates[Flatten[Map[
+        Function[polynomial,Map[Last,CoefficientRules[polynomial,{u,v,w}]]],raw
+    ]]],0]
+];
+report=<||>;
+Do[
+    data=Get[FileNameJoin[{base,"closed-degree-one-"<>name<>".m"}]];
+    periodFree=ReplaceAll[data["rhs"],Z[2]->0];
+    periodPart=Together[Coefficient[Expand[data["rhs"]],Z[2]]];
+    eqs=polynomialEquations[data["lhs"]-periodFree];
+    arrays=CoefficientArrays[eqs,variables];
+    matrix=Normal[arrays[[2]]];rhs=-Normal[arrays[[1]]];
+    solution=Quiet[LinearSolve[matrix,rhs]];
+    entry=<|"consistent_without_explicit_zeta2"->VectorQ[solution],
+        "rank"->MatrixRank[matrix],
+        "augmented_rank"->MatrixRank[Join[matrix,Transpose[{rhs}],2]],
+        "rhs_basis_weights"->Sort[DeleteDuplicates[Cases[data["rhs"],G[w_,_]:>w,Infinity]]],
+        "period_source"->ToString[periodPart,InputForm]|>;
+    If[VectorQ[solution],
+        entry["solution"]=Map[ToString[#,InputForm]&,solution];
+        entry["residual"]=ToString[canonical[ReplaceAll[data["lhs"],Thread[variables->solution]]-periodFree],InputForm]
+    ];
+    report[name]=entry;
+    Print[name," ",KeyDrop[entry,"period_source"]],
+    {name,{"S10","S01"}}
+];
+Export[FileNameJoin[{base,"degree-one-split.json"}],report,"RawJSON"];

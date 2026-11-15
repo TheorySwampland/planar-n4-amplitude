@@ -1,6 +1,6 @@
 # Physical rung with a logarithmic moment
 
-Research date: 2026-11-15. The physical-rung logarithmic family has an exact inhomogeneous Horn source that is absent from the excluded pure-quartic scalar-hexagon ansatz. Differentiating the rung weight produces rational factors multiplying a logarithm of a parameter sum; its quadratic Mellin coefficient is therefore a concrete cubic-log source candidate. This note does not identify that source with $G[6,112]$, establish purity, or match a four-loop primitive coproduct. It is a bounded construction and first-source calculation for the next bulk-sector candidate.
+Research date: 2026-11-15. The physical-rung logarithmic family has exact inhomogeneous Horn equations, evaluated rational-polygamma source transforms, and a closed third-order equation driven by the known unweighted joint family. Its raw square moments are globally CM. These results do not yet establish purity or match a four-loop primitive coproduct. They give a finite differential identification problem for the next bulk-sector candidate. The new derivations await independent review.
 
 ## Family and normalization
 
@@ -163,14 +163,44 @@ For any of the three rays, if $Q$ denotes either source weight in (6),
 
 Thus (5) and (7) retain the full normalization and provide the first concrete source for all nine proposed raw moments. They also show why the previous homogeneous Horn exclusion for the pure quartic family does not automatically exclude this family.
 
-The complementary [weighted kinematic Mellin transform](physical-log-moment/mellin-transform.md) now fixes the branch independently of a differential ansatz. It equals the unweighted exact gamma product multiplied by the Dirichlet expectation $\mathbb E[W(r/p,r/q)]$, with parameters $(a+s+t,b-t,1-a-b)$. The additional rung factor retains the physical normalization and all branch constants; its endpoint convergence and parameter derivatives are controlled on strict Mellin substrips. This does not yet evaluate the source families in (6)–(7), reduce the Dirichlet factor to polygamma functions, or identify a pure coproduct component.
+## Evaluated source and closed equation
+
+The complementary [weighted kinematic Mellin transform](physical-log-moment/mellin-transform.md) fixes the branch independently of a differential ansatz. It equals the unweighted exact gamma product multiplied by the Dirichlet expectation $\mathbb E[W(r/p,r/q)]$, with parameters $(a+s+t,b-t,1-a-b)$.
+
+The [Dirichlet reduction](physical-log-moment/dirichlet-source.md) now evaluates both source factors exactly. Writing $A=a+s+t$, $B=b-t$, $C=1-a-b$, $T=1+s$, and $\mathfrak D(x,y)=[\psi(y)-\psi(x)]/(y-x)$, it gives
+
+\[
+\widehat{\mathcal J_{E_AW}}=\widehat{\mathcal J}\,C\mathfrak D(B,T),
+\qquad
+\widehat{\mathcal J_{E_BW}}=\widehat{\mathcal J}\,C\mathfrak D(A,T).
+\]
+
+These divided differences have no pole at coincident arguments. The note gives their complete normalized quadratic derivatives and an exact one-dimensional source integral involving only the already identified joint moments of degree at most two. It also evaluates the full rung factor in polygammas at $s=0$ and supplies convergent differentiated series when $s$ varies. No multidimensional source expectation remains unevaluated.
+
+The [auxiliary Horn closure](physical-log-moment/source-horn.md) converts these transforms into a finite differential system. Their difference gives a source identity with the gamma terms retained. [Finite source elimination](physical-log-moment/elimination.md) then removes both unknown sources from the weighted equation. With $U=u\partial_u$, $V=v\partial_v$, $W=w\partial_w$, $X=u(1+U+W)$, and $Y=v(1+V+W)$,
+
+\[
+\boxed{
+(1+s)[(Y-V)L_u+(U-X)L_v]\mathcal J_W
+=(UV-UY-VX)(1+U+V)
+[\partial_t+\psi(1+t)-\psi(1-s-t)]\mathcal J.
+}
+\]
+
+Together with $L_w\mathcal J_W=0$, this supplies finite constraints on all quadratic weighted moments using the unweighted moments through cubic degree. The cancellation of an intermediate Euler factor is proved on the physical branch by a strict Mellin growth bound; it is not a formal division by an operator with an ignored kernel. The [integral reflection](physical-log-moment/reflection.md) supplies further exact symmetry constraints under $(u,v,t)\mapsto(v,u,-s-t)$.
 
 ## Remaining primitive test
 
-The source (6) has the expected logarithmic degree to contribute a weight-six pure source if the physical-log candidate is pure of weight seven after multiplication by $\sqrt\Delta$. Its parameter form is more general than a cubic polynomial in the odd ratio logarithms. It has not been reduced by integration by parts to the normalized joint-cubic family, and no coefficient of $G[6,112]$ has been inferred from its appearance.
+The source (6) has a parameter form more general than a cubic polynomial in the odd ratio logarithms. Its reduction now produces the known joint cubic family in the closed equation, but no coefficient of $G[6,112]$ in the physical weighted kernel has been inferred merely from that appearance. The individual auxiliary source functions already exceed the two old pure weight-four directions at zero Mellin degree; they cannot simply be placed in that restricted basis.
 
 In particular, $L_u,L_v,L_w$ are ordinary kinematic differential operators, whereas $C_a,C_b,C_c$ and the seven-step primitive witness are operators on the graded pure-function coproduct. Equations (5) do not identify a $C_b$ component without the intermediate pure-function representation. Positivity of the raw integral also does not imply that representation.
 
-The next useful calculation is therefore a reduction or pure-basis identification of the explicit source family $\mathcal J_{E_AW}$ and $\mathcal J_{E_BW}$ through quadratic Mellin degree, with the constants in (7) retained. A successful identification could feed the inhomogeneous equations into the same exact primitive test already used for the excluded quartic ansatz. If this source carries the required new degree-six class, that would be concrete evidence for a relevant degree-seven image; if it does not, the failure would give a sharper exclusion of this weighted family.
+The next useful calculation is a controlled function-space identification of the weighted moments from the closed equations and their physical Mellin branch data, including all product and normalization terms. A successful identification can feed the same exact primitive test already used for the excluded quartic ansatz. The closed equations are necessary constraints and do not by themselves fix every homogeneous solution or establish completeness of a chosen pure basis.
 
-No large differential solve, numerical scan, or primitive-image claim is part of the present assessment. The established result is the explicit new source system (5)–(7).
+The first [bounded identification test](physical-log-moment/identification.md) verifies the physical zero moment exactly and exhibits a nonzero cubic primitive projection in the known source combination. Both first moments nevertheless fail the supplied thirteen-dimensional odd weight-six ansatz and its minimal period extension. These failures do not cover general products of kinematic logarithms and lower-weight functions. They therefore do not exclude the weighted family or prove that it is impure; a larger product space and the physical branch comparison remain necessary.
+
+The next [explicit product extension](physical-log-moment/product-space.md) has 67 product slots, in addition to the 13 supplied odd weight-six functions. Exact lower-weight relations make it exhaustive for products generated by the supplied lower functions and relevant periods. The resulting at-most-80-slot ansatz has not been fitted, and its weight-six dependencies and completeness in any larger pure-function space are not asserted.
+
+The [fixed-rung ray theorem](physical-log-moment/ray.md) separately excludes identifying the aligned quadratic moment with any same-orientation indexed weight-seven ladder combination. Its exact Stieltjes density has a different threshold order, even though [the highest origin logarithms](physical-log-moment/aligned.md) match one such combination. The established degree-zero seed is the physical Catalan combination. Higher fixed-rung moments must be determined from their own integral and differential system, without assuming an indexed-ladder normalization.
+
+No primitive-image claim for this weighted family is part of the present assessment. The established result is its positive raw kernel, exact source evaluation, finite auxiliary closure, and source-free third-order equation with controlled physical normalization.

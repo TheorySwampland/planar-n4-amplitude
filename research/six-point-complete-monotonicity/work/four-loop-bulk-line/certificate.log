@@ -1,0 +1,11 @@
+n=10000 positive=10000 negative=0 uncertain=0 seconds=0.133872
+n=20000 positive=20000 negative=0 uncertain=0 seconds=0.268099
+n=30000 positive=30000 negative=0 uncertain=0 seconds=0.401972
+n=40000 positive=40000 negative=0 uncertain=0 seconds=0.535587
+n=50000 positive=50000 negative=0 uncertain=0 seconds=0.672412
+n=60000 positive=60000 negative=0 uncertain=0 seconds=0.802662
+n=70000 positive=70000 negative=0 uncertain=0 seconds=0.932197
+n=80000 positive=80000 negative=0 uncertain=0 seconds=1.06525
+n=90000 positive=90000 negative=0 uncertain=0 seconds=1.19779
+n=99999 positive=99999 negative=0 uncertain=0 seconds=1.32901
+Checked 99999 coefficients in 1.32907 seconds; 99999 positive

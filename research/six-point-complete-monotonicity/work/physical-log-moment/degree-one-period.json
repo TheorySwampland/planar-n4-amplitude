@@ -1,0 +1,15 @@
+{
+	"ansatz":"supplied odd G6 plus zeta2*(a26 G426+a27 G427)\/r; zeta3 Phi is a free homogeneous product",
+	"S10":{
+		"consistent":false,
+		"rank":6,
+		"augmented_rank":7,
+		"equation_count":810
+	},
+	"S01":{
+		"consistent":false,
+		"rank":6,
+		"augmented_rank":7,
+		"equation_count":780
+	}
+}

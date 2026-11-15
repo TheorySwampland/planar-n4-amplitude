@@ -1,0 +1,16 @@
+{
+	"scope":"Closed weighted equations; degree-one test in supplied pure G6 basis only",
+	"physical_zero_residual":"0",
+	"S10":{
+		"consistent":false,
+		"rank":4,
+		"augmented_rank":5,
+		"equation_count":717
+	},
+	"S01":{
+		"consistent":false,
+		"rank":4,
+		"augmented_rank":5,
+		"equation_count":688
+	}
+}
