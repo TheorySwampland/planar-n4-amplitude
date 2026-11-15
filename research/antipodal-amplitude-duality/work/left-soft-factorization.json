@@ -1,0 +1,58 @@
+{
+  "coordinate_convention": "Dixon-Xin OPE variables after cycling labels by two",
+  "invariant_reconstruction_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "T_ope_squared": "(e**2 + v)/(-e - v + 1)",
+  "S_ope_squared": "(e**2 + v)*(-e*(u + v) + u)/(v*(-e - v + 1)*(-u - v + 1))",
+  "T2_squared": "e**2/v",
+  "S2_squared": "(e**2 + v)**2*(-e*(u + v) + u)/(v*(-e*(u + v) + tau*v)*(-e - v + 1)**2)",
+  "F2_plus_inverse_squared": "(2*e*u + 2*e*v - tau*v - u)**2/((e*u + e*v - u)*(e*u + e*v - tau*v))",
+  "region": {
+    "left": {
+      "path": "T*e",
+      "T2_squared": {
+        "epsilon_power": 2,
+        "coefficient": "1/v"
+      },
+      "S2_squared": {
+        "epsilon_power": -1,
+        "coefficient": "-u*v/((v - 1)**2*(-T*v + u + v))"
+      },
+      "F2_plus_inverse_squared": {
+        "epsilon_power": -1,
+        "coefficient": "-u/(-T*v + u + v)"
+      },
+      "chiral_expansion_parameter_squared": {
+        "epsilon_power": 1,
+        "coefficient": "-u/(v*(-T*v + u + v))"
+      }
+    },
+    "nested": {
+      "path": "T*e**2 + e*(u + v)/v",
+      "T2_squared": {
+        "epsilon_power": 2,
+        "coefficient": "1/v"
+      },
+      "S2_squared": {
+        "epsilon_power": -2,
+        "coefficient": "u/(T*(v - 1)**2)"
+      },
+      "F2_plus_inverse_squared": {
+        "epsilon_power": -2,
+        "coefficient": "u/(T*v)"
+      },
+      "chiral_expansion_parameter_squared": {
+        "epsilon_power": 0,
+        "coefficient": "u/(T*v**2)"
+      }
+    }
+  },
+  "spinor_determinant_soft_vs_hard4": "u + v - 1",
+  "spinor_determinant_soft_vs_hard2": "-T*v + u + v"
+}

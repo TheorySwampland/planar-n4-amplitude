@@ -99,7 +99,7 @@ K_{S_2}\,d\tau=
 \frac1{vw}\,d_x\log\frac{a(1-b)}{b(1-a)}.
 \]
 
-The logarithmic argument differs from the previously used rational argument \((x+1)(x+u)/[(vx-uw)(vx-w)]\) only by a factor independent of \(x\). The completed linear-letter integration of \(H\) is recorded in [qbar-linear-triangle-residual.json](qbar-linear-triangle-residual.json) and the [integration note](qbar-linear-integration.md). The even-sector integrals have also been evaluated with the same moving \(x\) cutoff, in [qbar-linear-single-even-x-cutoff.json](qbar-linear-single-even-x-cutoff.json); these should be used when combining the pieces. The remaining special part is the integral of \(16\mathcal Q_3\) against this logarithmic kernel. Identifying \(\mathcal Q_3\) as a known triangle function suggests using its differential system or its next-weight triangle basis; no such integrated identity has yet been established here.
+The logarithmic argument differs from the previously used rational argument \((x+1)(x+u)/[(vx-uw)(vx-w)]\) only by a factor independent of \(x\). The completed linear-letter integration of \(H\) is recorded in [qbar-linear-triangle-residual.json](qbar-linear-triangle-residual.json). The \(\mathcal Q_3\) part has subsequently been integrated on a rational external cover and descended exactly to physical letters; the [complete source calculation](qbar-single-log-complete.md) combines both parts with the same moving cutoff. The [weight-four triangle identity](qbar-triangle-q4.md) additionally supplies a compact boundary-function reduction explaining why this integral can be handled within known triangle functions and linear-letter integrals.
 
 ## Other coefficient
 

@@ -17,7 +17,7 @@ import sys
 
 import sympy as sp
 
-u, v, delta = sp.symbols("u v delta")
+u, v, r, delta = sp.symbols("u v r delta")
 w = 1-u-v
 
 
@@ -56,8 +56,8 @@ def logarithm(expression):
     numerator, denominator = sp.fraction(expression)
     result = defaultdict(Fraction)
     for sign, polynomial in ((1,numerator),(-1,denominator)):
-        for factor, exponent in sp.factor_list(polynomial, u, v, delta)[1]:
-            normalized = sp.Poly(factor,u,v,delta).monic().as_expr()
+        for factor, exponent in sp.factor_list(polynomial, u, v, r, delta)[1]:
+            normalized = sp.Poly(factor,u,v,r,delta).monic().as_expr()
             result[normalized] += sign*exponent
     return clean(result)
 
@@ -293,8 +293,141 @@ def triangle_residual():
            "cutoff_log_counts":{k:len(value) for k,value in logarithms.items()}})
 
 
+def triangle_q3():
+    directory = Path(__file__).resolve().parent
+    data = json.loads((directory/"qbar-triangle-q3.json").read_text())
+    # r^2=-uw/v is rationalized by v=u(1-u)/(u-r^2).
+    # Then x0=-r^2, x1=-r^2/u, and the Gram polynomial splits at x=+-r.
+    letters = {
+        "kv":(u/(u-r*r),None),"kw":(-r*r/(u-r*r),None),
+        "x":(1,sp.Integer(0)),"x+1":(1,sp.Integer(-1)),
+        "x+u":(1,-u),"x+r2":(1,-r*r),"x+r2/u":(1,-r*r/u),
+        "x-r":(1,r),"x+r":(1,-r),
+    }
+    images = {
+        0:{"kv":1,"x+1":1},
+        1:{"kv":1,"x+r2":1,"x":-1},
+        2:{"kv":1,"x+r2/u":1},
+        3:{"kw":1,"x+u":1,"x":-1},
+        4:{"kv":1,"x-r":1,"x+r":1,"x":-1},
+    }
+    original = {tuple(word):Fraction(coefficient) for word,coefficient in data["q3_symbol"]}
+    tensor = substitute(original,images)
+    integrator = LinearIntegrator(letters,-r*r+delta,-r*r/u-delta)
+    integral = add(
+        (1,integrator.integrate(tensor,sp.Integer(-1))),
+        (1,integrator.integrate(tensor,-u)),
+        (-1,integrator.integrate(tensor,-r*r)),
+        (-1,integrator.integrate(tensor,-r*r/u)),
+    )
+    limit = endpoint_limit(integral)
+    logarithms = {}
+    reconstructed = defaultdict(Fraction)
+    for power in range(5):
+        coefficient_tensor = {}
+        for word,coefficient in limit.items():
+            prefix = word if power == 0 else word[:-power]
+            suffix = () if power == 0 else word[-power:]
+            if delta not in prefix and suffix == (delta,)*power:
+                coefficient_tensor[prefix] = coefficient
+                for full_word,multiplicity in shuffle_words((delta,)*power,prefix).items():
+                    reconstructed[full_word] += coefficient*multiplicity
+        if coefficient_tensor:
+            logarithms[str(power)] = serialize(coefficient_tensor)
+    if clean(reconstructed) != limit:
+        raise ValueError("Q3 endpoint logarithms fail reconstruction")
+    result = {
+        "scope":"Pure integral Q3(a,b) dlog R; source factor16/(vw) excluded",
+        "external_parameter":"v=u*(1-u)/(u-r^2), w=-r^2*(1-u)/(u-r^2)",
+        "cutoff":"-r^2+delta < x < -r^2/u-delta",
+        "input_word_count":len(tensor),"finite_cutoff_word_count":len(integral),
+        "endpoint_word_count":len(limit),"cutoff_log_reconstruction":True,
+        "finite_cutoff_symbol":serialize(integral),"endpoint_symbol":serialize(limit),
+        "cutoff_log_coefficient":logarithms,
+    }
+    (directory/"qbar-linear-triangle-q3.json").write_text(json.dumps(result,indent=2)+"\n")
+    print({"input_words":len(tensor),"finite_cutoff_words":len(integral),
+           "endpoint_words":len(limit),
+           "cutoff_log_counts":{k:len(value) for k,value in logarithms.items()}})
+
+
+def middle_even(component):
+    directory = Path(__file__).resolve().parent
+    s = 1-u
+    covered = 4*u*r*r/(s*(1-r*r))
+    if component == 2:
+        vr,wr = covered,s-covered
+        source = json.loads((directory/"qbar-source-assembly.json").read_text())
+        original = {tuple(word):Fraction(coefficient,source["common_denominator"])
+                    for word,coefficient in source["component_log_coefficient"]["even2"]["1"]}
+        quadratic_index = 13
+        roots = (-(1+u)/2-s/(2*r),-(1+u)/2+s/(2*r))
+    else:
+        wr,vr = covered,s-covered
+        source = json.loads((directory/"qbar-cyclic-relation.json").read_text())
+        original = {tuple(word):Fraction(coefficient)
+                    for word,coefficient in source["component"]["1"]["symbol"]}
+        quadratic_index = 14
+        roots = (wr/vr*((1+u)-s/r)/2,wr/vr*((1+u)+s/r)/2)
+    vr,wr = sp.cancel(vr),sp.cancel(wr)
+    roots = tuple(sp.cancel(root) for root in roots)
+    left,right = sp.cancel(u*wr/vr),sp.cancel(wr/vr)
+    letters = {
+        1:(u,None),2:(vr,None),3:(s,None),4:(1-vr,None),5:(1-wr,None),6:(wr,None),
+        7:(1,sp.Integer(0)),8:(1,sp.Integer(-1)),9:(1,-u),
+        10:(vr,right),11:(vr,left),
+        "quadratic-leading":(vr,None),
+        "quadratic-left":(1,roots[0]),"quadratic-right":(1,roots[1]),
+    }
+    images = {index:{index:1} for index in range(1,12)}
+    images[quadratic_index] = {"quadratic-leading":1,"quadratic-left":1,"quadratic-right":1}
+    tensor = substitute(original,images)
+    integrator = LinearIntegrator(letters,left+delta,right-delta)
+    integral = add(
+        (1,integrator.integrate(tensor,left)),
+        (1,integrator.integrate(tensor,sp.Integer(-1))),
+        (-1,integrator.integrate(tensor,right)),
+        (-1,integrator.integrate(tensor,-u)),
+    )
+    limit = endpoint_limit(integral)
+    logarithms = {}
+    reconstructed = defaultdict(Fraction)
+    for power in range(5):
+        piece = {}
+        for word,coefficient in limit.items():
+            prefix = word if power == 0 else word[:-power]
+            suffix = () if power == 0 else word[-power:]
+            if delta not in prefix and suffix == (delta,)*power:
+                piece[prefix] = coefficient
+                for full_word,multiplicity in shuffle_words((delta,)*power,prefix).items():
+                    reconstructed[full_word] += coefficient*multiplicity
+        if piece:
+            logarithms[str(power)] = serialize(piece)
+    if clean(reconstructed) != limit:
+        raise ValueError("Middle even cutoff polynomial fails reconstruction")
+    result = {
+        "scope":f"Pure integral E{component} F1 against positive dlog tau; external source coefficient excluded",
+        "physical_v":str(vr),"physical_w":str(wr),"quadratic_roots":list(map(str,roots)),
+        "cutoff":"u*w/v+delta < x < w/v-delta",
+        "input_word_count":len(tensor),"finite_cutoff_word_count":len(integral),
+        "endpoint_word_count":len(limit),"cutoff_log_reconstruction":True,
+        "finite_cutoff_symbol":serialize(integral),"endpoint_symbol":serialize(limit),
+        "cutoff_log_coefficient":logarithms,
+    }
+    (directory/f"qbar-linear-even{component}-cover.json").write_text(json.dumps(result,indent=2)+"\n")
+    print({"component":component,"input_words":len(tensor),"finite_cutoff_words":len(integral),
+           "endpoint_words":len(limit),
+           "cutoff_log_counts":{k:len(value) for k,value in logarithms.items()}})
+
+
 if __name__ == "__main__":
-    if "--triangle-residual" in sys.argv:
+    if "--even2-cover" in sys.argv:
+        middle_even(2)
+    elif "--even3-cover" in sys.argv:
+        middle_even(3)
+    elif "--triangle-q3" in sys.argv:
+        triangle_q3()
+    elif "--triangle-residual" in sys.argv:
         triangle_residual()
     elif "--single-even-x-cutoff" in sys.argv:
         single_even(True)

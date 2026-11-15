@@ -1,0 +1,13 @@
+{
+  "candidate": [
+    "P3(a,b)",
+    "P3(1-a,1-b)",
+    "T2 log(a/b)",
+    "T2 log[(1-a)/(1-b)]",
+    "T2 log[x^2 v/(u w)]"
+  ],
+  "conic_word_count": 54,
+  "candidate_rank": 5,
+  "augmented_rank": 6,
+  "fit_exists": false
+}

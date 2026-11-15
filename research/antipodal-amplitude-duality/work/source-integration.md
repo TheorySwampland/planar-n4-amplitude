@@ -141,4 +141,4 @@ Two distinct issues remain. First, the triangle and cyclic even coefficients mus
 
 No complete weight-five source integration has been performed in this batch. Equations (1) and (2) give an explicit algorithmic target and specify where additional physical endpoint information enters.
 
-The [highest regulator logarithm](qbar-leading-integral.md) has now been integrated and has zero maximal-symbol endpoint limit. An implementation of the linear-letter recursion, including complete single-logarithm even pieces and the Gram-free second-triangle remainder, is recorded in [qbar-linear-integration.md](qbar-linear-integration.md). The remaining conic function and physical endpoint matching are still required for the full source.
+The [highest regulator logarithm](qbar-leading-integral.md) has zero maximal-symbol endpoint limit. The [complete single-logarithm source](qbar-single-log-complete.md) has also been integrated using linear-letter recursion on rational external covers and exact descent; both independent prefactor sectors vanish. The finite weight-five source and physical endpoint matching remain to be computed.

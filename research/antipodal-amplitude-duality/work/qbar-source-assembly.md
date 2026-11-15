@@ -1,6 +1,6 @@
 # Source assembly
 
-Status: 2026-11-15. The independent two-loop NMHV coefficient data, all five relevant collinear prefactors, and their cyclic alphabet conversion have been assembled at leading power in the transverse regulator and fixed longitudinal parameter. The resulting regulator logarithms survive pointwise. Their integrated cancellation has not yet been tested, and the all-loop proposition remains unresolved.
+The independent two-loop NMHV coefficient data, all five relevant collinear prefactors, and their cyclic alphabet conversion have been assembled at leading power in the transverse regulator and fixed longitudinal parameter. The resulting regulator logarithms survive pointwise. Their subsequent integrated cancellation is established at maximal-symbol level in [qbar-leading-integral.md](qbar-leading-integral.md) and [qbar-single-log-complete.md](qbar-single-log-complete.md). The all-loop proposition remains unresolved.
 
 ## Scope
 
@@ -108,4 +108,4 @@ K_{S_2}d\tau=\frac1{vw}d\log_x
 \frac{(x+1)(x+u)}{(vx-uw)(vx-w)}.
 \]
 
-No finite longitudinal integral has been claimed. The next calculation is the weight-two regulator coefficient with one common endpoint prescription, then the weight-three regulator coefficient and the finite weight-four coefficient. The prefactor sign-convention bridge and possible endpoint contribution of the nonlinear BDS conversion must stay explicit throughout.
+Both regulator-logarithm coefficients have now been integrated with common endpoint prescriptions, and their maximal endpoint symbols vanish. The remaining bulk calculation is the finite weight-four coefficient's weight-five integral. The prefactor sign-convention bridge and possible endpoint contribution of the nonlinear BDS conversion must stay explicit; [qbar-left-remainder.md](qbar-left-remainder.md) records the completed leading regional limits and the remaining uniformity condition.

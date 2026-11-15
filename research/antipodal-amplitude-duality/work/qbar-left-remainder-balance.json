@@ -1,0 +1,227 @@
+{
+  "divisor_count": 26,
+  "divisor": [
+    {
+      "divisor": "eps*u + eps*v - u",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps**2 - eps + 1",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps*u + eps*v - tau*v",
+      "unshifted_balance": [
+        "1"
+      ],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps - tau - 1",
+      "unshifted_balance": [
+        "0"
+      ],
+      "shifted_balance": [
+        "0"
+      ]
+    },
+    {
+      "divisor": "eps",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps*u - u + 1",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps**2*tau*u + eps**2*tau*v - eps*tau**2*v - eps*tau*u - eps*tau*v + eps*tau + eps + tau*u - tau",
+      "unshifted_balance": [
+        "-1",
+        "1"
+      ],
+      "shifted_balance": [
+        "-1",
+        "1"
+      ]
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**3 - eps**2*tau*v + eps**2*tau - 2*eps**2*u - 2*eps**2*v + 2*eps**2 + eps*tau*v + 2*eps*u + eps*v - eps - u + 1",
+      "unshifted_balance": [
+        "-1"
+      ],
+      "shifted_balance": [
+        "-1"
+      ]
+    },
+    {
+      "divisor": "tau*u + 1",
+      "unshifted_balance": [
+        "0"
+      ],
+      "shifted_balance": [
+        "0"
+      ]
+    },
+    {
+      "divisor": "eps**3*u + eps**3*v - eps**2*tau*v - 2*eps**2*u - 2*eps**2*v + eps*tau*v + eps*tau + 2*eps*u + eps*v + eps - tau - u",
+      "unshifted_balance": [
+        "0"
+      ],
+      "shifted_balance": [
+        "0"
+      ]
+    },
+    {
+      "divisor": "eps + tau*u - tau",
+      "unshifted_balance": [
+        "1"
+      ],
+      "shifted_balance": [
+        "1"
+      ]
+    },
+    {
+      "divisor": "eps + v - 1",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps*v - eps - v",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "-eps**2*tau + eps**2*u + eps**2*v - eps**2 - eps*tau*v + eps*tau - eps*u - eps*v + u",
+      "unshifted_balance": [
+        "-1"
+      ],
+      "shifted_balance": [
+        "-1"
+      ]
+    },
+    {
+      "divisor": "tau",
+      "unshifted_balance": [],
+      "shifted_balance": [
+        "1"
+      ]
+    },
+    {
+      "divisor": "eps**2 + v",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps*tau + 1",
+      "unshifted_balance": [
+        "-1"
+      ],
+      "shifted_balance": [
+        "-1"
+      ]
+    },
+    {
+      "divisor": "eps*u + v",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps**2*tau - eps**2*u - eps**2*v + eps**2 + eps*tau*v - eps*tau + eps*u + eps*v - u",
+      "unshifted_balance": [
+        "-1"
+      ],
+      "shifted_balance": [
+        "-1"
+      ]
+    },
+    {
+      "divisor": "eps*tau + eps - tau",
+      "unshifted_balance": [
+        "1"
+      ],
+      "shifted_balance": [
+        "1"
+      ]
+    },
+    {
+      "divisor": "-eps*u - eps*v + tau*v",
+      "unshifted_balance": [
+        "1"
+      ],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "eps**2*u**2 + 2*eps**2*u*v - 2*eps**2*u + eps**2*v**2 - 2*eps**2*v + eps**2 - 2*eps*tau*u*v + 2*eps*tau*u - 2*eps*tau*v**2 + 4*eps*tau*v - 2*eps*tau - 2*eps*u**2 - 4*eps*u*v + 2*eps*u - 2*eps*v**2 + 2*eps*v + tau**2*v**2 - 2*tau**2*v + tau**2 + 2*tau*u*v + 2*tau*u + 2*tau*v**2 - 2*tau*v + u**2 + 2*u*v + v**2",
+      "unshifted_balance": [
+        "0"
+      ],
+      "shifted_balance": [
+        "0"
+      ]
+    },
+    {
+      "divisor": "eps**4*u**2 + 2*eps**4*u*v + eps**4*v**2 - 2*eps**3*u**2 - 4*eps**3*u*v + 2*eps**3*u - 2*eps**3*v**2 + 2*eps**3*v + 3*eps**2*u**2 + 4*eps**2*u*v - 4*eps**2*u + eps**2*v**2 + eps**2 - 2*eps*u**2 - 2*eps*u*v + 4*eps*u + 2*eps*v - 2*eps + u**2 - 2*u + 1",
+      "unshifted_balance": [],
+      "shifted_balance": []
+    },
+    {
+      "divisor": "-4*eps**3*tau*u - 4*eps**3*tau*v - 4*eps**3*u - 4*eps**3*v + eps**2*tau**2*v**2 + 2*eps**2*tau**2*v + eps**2*tau**2 - 2*eps**2*tau*u*v + 6*eps**2*tau*u + 6*eps**2*tau*v + 2*eps**2*tau + eps**2*u**2 + 2*eps**2*u + eps**2 - 2*eps*tau**2*v - 2*eps*tau**2 - 2*eps*tau*u - 2*eps*tau + tau**2",
+      "unshifted_balance": [
+        "1"
+      ],
+      "shifted_balance": [
+        "1"
+      ]
+    },
+    {
+      "divisor": "-eps**4*tau**2*u**2 + 4*eps**4*tau*u**3 + 8*eps**4*tau*u**2*v - 4*eps**4*tau*u**2 + 4*eps**4*tau*u*v**2 - 4*eps**4*tau*u*v - 2*eps**3*tau**2*u**2*v - 2*eps**3*tau**2*u*v**2 - 2*eps**3*tau*u**3 + 2*eps**3*tau*u**2*v + 8*eps**3*tau*u*v**2 - 4*eps**3*tau*u*v + 4*eps**3*tau*v**3 - 4*eps**3*tau*v**2 + 4*eps**3*u**3 + 8*eps**3*u**2*v - 4*eps**3*u**2 + 4*eps**3*u*v**2 - 4*eps**3*u*v - eps**2*tau**2*u**2*v**2 - 2*eps**2*tau**2*u*v**3 - eps**2*tau**2*v**4 + 2*eps**2*tau*u**3*v + 4*eps**2*tau*u**2*v**2 - 8*eps**2*tau*u**2*v + 2*eps**2*tau*u*v**3 - 8*eps**2*tau*u*v**2 + 2*eps**2*tau*u*v - eps**2*u**4 - 2*eps**2*u**3*v - eps**2*u**2*v**2 + 4*eps**2*u**2*v + 8*eps**2*u*v**2 - 4*eps**2*u*v + 4*eps**2*v**3 - 4*eps**2*v**2 - 2*eps*tau*u*v**2 - 2*eps*tau*v**3 - 2*eps*u**2*v - 2*eps*u*v**2 - v**2",
+      "unshifted_balance": [
+        "-1"
+      ],
+      "shifted_balance": [
+        "-1"
+      ]
+    },
+    {
+      "divisor": "-tau*v + u",
+      "unshifted_balance": [
+        "0"
+      ],
+      "shifted_balance": [
+        "0"
+      ]
+    }
+  ],
+  "tree_denominator": [
+    {
+      "factor": "eps**2 + v",
+      "power": 1
+    },
+    {
+      "factor": "u + v - 1",
+      "power": 1
+    },
+    {
+      "factor": "eps*u + eps*v - u",
+      "power": 1
+    },
+    {
+      "factor": "tau*u + 1",
+      "power": 1
+    },
+    {
+      "factor": "-eps*u - eps*v + tau*v",
+      "power": 1
+    },
+    {
+      "factor": "-eps**3*u - eps**3*v + eps**2*tau*v + 2*eps**2*u + 2*eps**2*v - eps*tau*v - eps*tau - 2*eps*u - eps*v - eps + tau + u",
+      "power": 1
+    }
+  ],
+  "tree_physical_channel_residue": "-v/((eps**2 + v)*(u + v - 1)*(eps*v - eps - v))",
+  "tree_residue_soft_limit": "1/(v*(u + v - 1))"
+}

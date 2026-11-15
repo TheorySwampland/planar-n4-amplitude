@@ -100,9 +100,9 @@ The even components can be evaluated with these endpoints by substituting the co
 
 The last row omits its external \(1/(vw)\) prefactor. Every cutoff-logarithm decomposition reconstructs its endpoint tensor exactly. Finite parts in this table are cutoff-scheme dependent for the individual divergent pieces and must not be mixed with the compact \(\tau\)-cutoff finite parts above. The full source could become cutoff independent only after its remaining terms are included.
 
-The second even component, the first triangle component, and the \(16\mathcal Q_3\) term remain to be integrated or combined into a simpler coupled expression. Their conic-dependent symbol terms can be represented by known MPLs on the rationalized curve, or handled by an extension supporting the corresponding algebraic pole positions. The [endpoint-region analysis](qbar-endpoint-region.md) additionally identifies physical contributions omitted by the fixed-longitudinal approximation.
+These other single-logarithm pieces have subsequently been completed. Rational parametrizations of their external pole discriminants make every longitudinal letter linear on a finite cover. Exact tensor descent then reconstructs their endpoint symbols in the physical alphabet without removing any cover-dependent component. The [complete calculation](qbar-single-log-complete.md) combines all pieces and obtains zero for both independent source sectors, including cutoff logarithms and finite symbols.
 
-No complete single-logarithm source integral or all-loop relation is claimed. The present result completes two full even pieces and the Gram-free remainder of one triangle piece, with exact residual cutoff and finite data in a common prescription.
+The cyclic identity eliminates the first triangle coefficient in favor of two even coefficients, and the [weight-four triangle identity](qbar-triangle-q4.md) provides an alternative boundary-function reduction for the \(\mathcal Q_3\) integral. The [endpoint-region analysis](qbar-endpoint-region.md) still identifies physical contributions omitted by the fixed-longitudinal approximation. Completing the bulk regulator sectors does not evaluate the finite weight-five source or prove the all-loop identity.
 
 ## Reproduction
 
@@ -114,3 +114,5 @@ uv run research/antipodal-amplitude-duality/work/qbar_linear_integration.py --tr
 ```
 
 The first command constructs and validates the finite-cutoff highest-logarithm result. The second computes the two single-logarithm even components with the original \(\tau\) cutoff. The last two use the common moving \(x\) cutoff. SymPy 1.14.0 is declared in the script metadata for `uv`.
+
+The subsequent `--triangle-q3`, `--even2-cover`, and `--even3-cover` modes and their exact-descent commands are documented in [qbar-single-log-complete.md](qbar-single-log-complete.md).
