@@ -1,0 +1,78 @@
+{
+  "scope": "All-k highest-iterated-length pair-sewing contact; fixed-k meromorphic continuation in j, not an unbounded time-sum interchange",
+  "variable": "ell=log(A)=2sigma; u=1/(1+A)",
+  "fermion_pinch_measure": "4/(q\u00b2+epsilon\u00b2)",
+  "gluon_pinch_measure": "-4/(x\u00b2+epsilon\u00b2) at q=+i/2+x and q=-i/2+x",
+  "singular_pair_energy": "-epsilon/(x\u00b2+epsilon\u00b2)",
+  "fermion_contact": "C_k=FP_epsilon [(-epsilon)^k/pi integral_R exp(2i ell q)/(q\u00b2+epsilon\u00b2)^(k+1) dq]",
+  "closed_form": "C_(2m)=0(m>=1); C_(2m+1)=(-1)^m ell^(2m+2)/[4^m(m!)\u00b2(m+1)(2m+1)]",
+  "transported_contour_minus_real": "+circle at q=i(1-j)/2 minus circle at q=-i(1-j)/2, for 1<j<2",
+  "fermion_coordinate_FP_minus_physical": "C_k",
+  "gluon_coordinate_FP_minus_physical": "cosh(ell)*C_k",
+  "complete_normalized_coordinate_FP_minus_physical": "2u(1-u)(1+cosh(ell))*C_k=C_k",
+  "BFKL_boundary_identity": "FP_boundary Q_k=-C_k/k! for every k>=1",
+  "regular_term_scope": "Regular energy insertions or positive-degree analytic density corrections have Fourier log degree <=k and do not change the length-(k+1) contact",
+  "benchmark": {
+    "1": {
+      "coefficient": "1",
+      "contact": "ell**2",
+      "BFKL_bilocal_boundary_t_coefficient": "-ell**2"
+    },
+    "2": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    },
+    "3": {
+      "coefficient": "-1/24",
+      "contact": "-ell**4/24",
+      "BFKL_bilocal_boundary_t_coefficient": "ell**4/144"
+    },
+    "4": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    },
+    "5": {
+      "coefficient": "1/960",
+      "contact": "ell**6/960",
+      "BFKL_bilocal_boundary_t_coefficient": "-ell**6/115200"
+    },
+    "6": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    },
+    "7": {
+      "coefficient": "-1/64512",
+      "contact": "-ell**8/64512",
+      "BFKL_bilocal_boundary_t_coefficient": "ell**8/325140480"
+    },
+    "8": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    },
+    "9": {
+      "coefficient": "1/6635520",
+      "contact": "ell**10/6635520",
+      "BFKL_bilocal_boundary_t_coefficient": "-ell**10/2407897497600"
+    },
+    "10": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    },
+    "11": {
+      "coefficient": "-1/973209600",
+      "contact": "-ell**12/973209600",
+      "BFKL_bilocal_boundary_t_coefficient": "ell**12/38847412961280000"
+    },
+    "12": {
+      "coefficient": "0",
+      "contact": "0",
+      "BFKL_bilocal_boundary_t_coefficient": "0"
+    }
+  },
+  "all_checks_passed": true
+}

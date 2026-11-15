@@ -1,0 +1,67 @@
+{
+  "scope": "Algebraic operator identification; full physical Born prefactor and boundary intertwiner remains separate",
+  "letter": [
+    "U=[u]",
+    "B=[1-u]"
+  ],
+  "S": "U+B",
+  "X": "B-U",
+  "Z": "U",
+  "derivation": {
+    "U": "UB",
+    "B": "BU"
+  },
+  "physical_top_operator": "L=D+left_concat(S)/2",
+  "covariant_derivation": "nabla=D+ad(S)/2",
+  "unit_semigroup": "A(t)=exp(tL)1=exp(tX/2)*(1-Z*(exp(tX)-1)/X)^(-1)",
+  "right_Robin": "F_R=cosh(tX/2)-S*sinh(tX/2)/X; F_R''=F_R*X^2/4",
+  "Riccati": "Q'= (Q^2-X^2)/2; Q(0)=S",
+  "normalized_evolution": "Q=(exp(tL)S)*(exp(tL)1)^(-1)=2A'A^(-1)",
+  "reflection": "U<->B leaves Q invariant",
+  "free_Z_derivative": "delta_Z Q=2 A(t) delta_Z reverse(A(t)); bilocal derivative=2 A(t) tensor A(t)",
+  "sewing_path": {
+    "p": "x/(Aext+x)",
+    "q": "1/(1+Aext*x)"
+  },
+  "sewing_primitive": "d_x B(Q)(p,q)=2 a_t(p)a_t(q)[1/x-1/(x+Aext)-1/(x+1/Aext)] dx at maximal length",
+  "check_degree": 6,
+  "checked": {
+    "two_sided_inverse": true,
+    "covariant_flow": true,
+    "logarithmic_derivative": true,
+    "palindrome": true,
+    "reflection": true,
+    "existing_BFKL_generator_match": true,
+    "free_Z_derivative": true,
+    "sewing_chain_rule": true
+  },
+  "unit_word_count": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "Q_word_count": [
+    2,
+    2,
+    6,
+    14,
+    30,
+    62,
+    126
+  ],
+  "completed_word_count": [
+    2,
+    2,
+    6,
+    14,
+    30,
+    62,
+    126
+  ],
+  "caution": "Products and inverses are concatenation, not ordinary products or division of MPL functions; finite checks validate implementation, while all-order identities follow by derivation"
+}

@@ -172,6 +172,6 @@ The result is retained in [antipodal-regge-leading-log.json](antipodal-regge-lea
 \tag{12}
 \]
 
-The [Born OPE evolution](ope-leading-log-closure.md) proves MPL closure for the physical coefficients in this sector at every order and supplies a concrete independent recursion. Equality between that recursion and (12) remains to be proved; the two- and three-loop matches do not establish it.
+The [Born OPE evolution](ope-leading-log-closure.md) proves MPL closure for the physical coefficients in this sector at every order. The subsequent [leading-log sewing theorem](leading-log-sewing.md) establishes (12) directly for every \(L\ge2\), through the word Hamiltonian, bilocal primitive, and physical pinch correction. It uses the independent Born and BFKL representations; the finite matches above are benchmarks rather than an extrapolation argument.
 
-The next physical task is to relate this Regge discontinuity operation to the form-factor transition or reduced periodic source, with the required antipode and contour transport. Proving that relation at every order in this boundary sector would still leave higher collinear powers and the all-loop MPL representation required by the original proposition.
+The leading-log boundary relation is thus established within those representations. The next physical extensions concern lower logarithms, higher collinear powers, and general channel-cut/discriminant transport. The complete MPL representation and full two-variable coefficient identity required by the original proposition remain open.

@@ -1,0 +1,540 @@
+{
+  "scope": "Exact associated-graded rational prefactor module; no physical intertwiner assumed",
+  "variables": [
+    "u1=u",
+    "u2=v"
+  ],
+  "ambient_basis": [
+    "1/(u + v - 1)",
+    "1/(u**2*(u + v - 1))",
+    "1/((u - 1)**2*(u + v - 1))",
+    "1/(v**2*(u + v - 1))",
+    "1/((v - 1)**2*(u + v - 1))"
+  ],
+  "physical_basis": [
+    "-(u - 1)*(u + 1)/(u**2*(u + v - 1))",
+    "-u*(u - 2)/((u - 1)**2*(u + v - 1))",
+    "-(v - 1)*(v + 1)/(v**2*(u + v - 1))",
+    "-v*(v - 2)/((v - 1)**2*(u + v - 1))"
+  ],
+  "ambient_dimension": 5,
+  "physical_dimension": 4,
+  "physical_embedding": [
+    [
+      "-1",
+      "-1",
+      "-1",
+      "-1"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "seed_pure_vector": [
+    "-log(1-u)/4",
+    "log(u)/4",
+    "-log(1-v)/4",
+    "log(v)/4"
+  ],
+  "discarded_seed_length_zero": "-(2*u*v - u - v)/(4*u*v*(u - 1)*(v - 1))",
+  "residue_matrix": {
+    "first": {
+      "0": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1 - v": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "second": {
+      "0": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "1 - u": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  },
+  "all_residue_identities_exact": true,
+  "each_coordinate_projectors_orthogonal": true,
+  "invariant_line_embedding": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "-1"
+    ],
+    [
+      "-1",
+      "0"
+    ]
+  ],
+  "invariant_line_character": {
+    "first": {
+      "0": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "1 - v": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "second": {
+      "0": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "1": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "1 - u": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    }
+  },
+  "quotient_map": [
+    [
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "1",
+      "1",
+      "0"
+    ]
+  ],
+  "quotient_seed": [
+    "(log(v)-log(1-u))/4",
+    "(log(u)-log(1-v))/4"
+  ],
+  "triangular_basis": [
+    [
+      "1",
+      "0",
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "1/2"
+    ],
+    [
+      "-1",
+      "0",
+      "1/2",
+      "0"
+    ]
+  ],
+  "triangular_residue_matrix": {
+    "first": {
+      "0": [
+        [
+          "1",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "1/2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1 - v": [
+        [
+          "0",
+          "0",
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "second": {
+      "0": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1": [
+        [
+          "1",
+          "0",
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "1 - u": [
+        [
+          "0",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    }
+  },
+  "triangular_seed": [
+    "-(log(1-u)+log(v))/8",
+    "(log(u)+log(1-v))/8",
+    "(log(v)-log(1-u))/4",
+    "(log(u)-log(1-v))/4"
+  ],
+  "top_operator": "F_next=(L1+L2)F+sum_alpha P1_alpha*T1_alpha(F)+sum_beta P2_beta*T2_beta(F)",
+  "T_definition": "T_alpha f=integral_0^1 f(x)/(x-alpha)/2 - integral_0^u f(x)/(x-alpha), with common tangential regularization",
+  "higher_pole_scope": "Polynomial and higher rational-pole terms increase iterated length by at most zero, so do not enter this associated-graded operator",
+  "caution": "Pure component functions still depend on both coordinates; diagonal restriction does not close the evolution by itself",
+  "scalar_Green_kernel": "-exp(-abs(y))/2+exp(-2abs(y))/4",
+  "scalar_Green_operator": "(-partial_q\u00b2+1)(-partial_q\u00b2+4); q=sigma1-sigma2",
+  "Green_third_derivative_jump": "-3",
+  "special_orbit": "S_phi(t;sigma1,sigma2)=integral_R K(y) F_t(sigma1+y/2) F_t(sigma2-y/2) dy; F_t=exp(t H_1/2) sech",
+  "diagonal_top_kernel": {
+    "polynomial_discarded": "2",
+    "pole_minus_A": "-2*A**2*(A + 2)/(A**2 - 1)",
+    "pole_minus_inverse_A": "(4*A + 2)/(A*(A**2 - 1))"
+  },
+  "homogeneous_energy_identity": "gamma_1/2(r-ia/2)+gamma_1/2(r+ia/2)=2 gamma_(a+1)/2(r), a=1,2",
+  "homogeneous_energy_recurrence_remainder": {
+    "1": "0",
+    "2": "0"
+  },
+  "homogeneous_domain_caution": "Separate growing homogeneous extensions at moment zero need a matched finite-part or analytic-continuation prescription; the scalar convolution itself is convergent"
+}

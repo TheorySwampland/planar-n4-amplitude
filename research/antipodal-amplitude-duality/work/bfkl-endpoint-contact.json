@@ -1,0 +1,79 @@
+{
+  "scope": "Exact zeta-free common-x endpoint polynomial of the BFKL bilocal target; matching to a physical contour contact is separate",
+  "normalization": "q_k=partial_t^k Q(t)|t=0, not coefficient[t^k]Q",
+  "letter": [
+    "U=[u]",
+    "B=[1-u]"
+  ],
+  "two_block_coefficient": "[U^a B^b]q_(a+b-1)=2^(2-a-b)*binomial(a+b-2,a-1), a,b>=1",
+  "endpoint": "p=x/(A+x), q=1/(1+A*x); lambda=log(x), ell=log(A)",
+  "Jacobi_boundary": "T_k=(lambda^2-ell^2)*ell^(k-1)*P_(k-1)^(1,1)(lambda/ell)/(k*k!)",
+  "boundary_ODE": "(lambda^2-ell^2)*partial_lambda^2 T_k=k(k+1)*T_k",
+  "finite_part_even": "T_(2m)(0,ell)=0",
+  "finite_part_odd": "T_(2m-1)(0,ell)=(-1)^m*2^(2-2m)*ell^(2m)/(m!*(m-1)!*(2m-1))",
+  "zeroth_boundary": "T_0=2lambda; finite part=0",
+  "implementation_check_degree": 10,
+  "coefficient": {
+    "1": {
+      "full_boundary_polynomial": "-ell**2 + lambda**2",
+      "finite_part": "-ell**2",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "2": {
+      "full_boundary_polynomial": "-ell**2*lambda/2 + lambda**3/2",
+      "finite_part": "0",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "3": {
+      "full_boundary_polynomial": "ell**4/24 - ell**2*lambda**2/4 + 5*lambda**4/24",
+      "finite_part": "ell**4/24",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "4": {
+      "full_boundary_polynomial": "ell**4*lambda/32 - 5*ell**2*lambda**3/48 + 7*lambda**5/96",
+      "finite_part": "0",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "5": {
+      "full_boundary_polynomial": "-ell**6/960 + ell**4*lambda**2/64 - 7*ell**2*lambda**4/192 + 7*lambda**6/320",
+      "finite_part": "-ell**6/960",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "6": {
+      "full_boundary_polynomial": "-ell**6*lambda/1152 + 7*ell**4*lambda**3/1152 - 7*ell**2*lambda**5/640 + 11*lambda**7/1920",
+      "finite_part": "0",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "7": {
+      "full_boundary_polynomial": "ell**8/64512 - ell**6*lambda**2/2304 + ell**4*lambda**4/512 - 11*ell**2*lambda**6/3840 + 143*lambda**8/107520",
+      "finite_part": "ell**8/64512",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "8": {
+      "full_boundary_polynomial": "ell**8*lambda/73728 - ell**6*lambda**3/6144 + 11*ell**4*lambda**5/20480 - 143*ell**2*lambda**7/215040 + 143*lambda**9/516096",
+      "finite_part": "0",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "9": {
+      "full_boundary_polynomial": "-ell**10/6635520 + ell**8*lambda**2/147456 - 11*ell**6*lambda**4/221184 + 143*ell**4*lambda**6/1105920 - 143*ell**2*lambda**8/1032192 + 2431*lambda**10/46448640",
+      "finite_part": "-ell**10/6635520",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    },
+    "10": {
+      "full_boundary_polynomial": "-ell**10*lambda/7372800 + 11*ell**8*lambda**3/4423680 - 143*ell**6*lambda**5/11059200 + 143*ell**4*lambda**7/5160960 - 2431*ell**2*lambda**9/92897280 + 4199*lambda**11/464486400",
+      "finite_part": "0",
+      "Jacobi_identity": true,
+      "differential_equation": true
+    }
+  },
+  "all_order_proof": "Riccati two-block Pascal recurrence, followed by the binomial coefficient of (1-z)^2(1-z^2)^(k-1)"
+}

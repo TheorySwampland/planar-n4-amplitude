@@ -123,7 +123,7 @@ and
 
 \[
 Q_0=X+2Z,\qquad
-Q_n=2\sum_{r+s+j=n}\frac{X^r H_j X^s}{2^{r+s}r!s!}quad(n\ge1).
+Q_n=2\sum_{r+s+j=n}\frac{X^r H_j X^s}{2^{r+s}r!s!}\quad(n\ge1).
 \tag{8}
 \]
 
@@ -152,7 +152,7 @@ Let \(Y=\log(1-\hat v)\) be the large Regge logarithm and let \(D_L\) denote the
 
 The factorial is already contained in \(K_{L-1}\). The factor \(2^{L-2}\) comes from \(a=2g^2\) and the BFKL normalization. No minus sign from the Hopf antipode has been inserted: (5) and (9) use unsigned word reversal, as required when relating the relevant tails in the main problem. An odd-weight Hopf antipode would add an extra minus sign.
 
-Equation (9) is a precise target for an all-loop leading-logarithm form-factor calculation. Proving that its Born spectral moments satisfy (5) would establish a nontrivial boundary-sector mechanism; it would still leave subleading Regge logarithms, power corrections, the analytic restriction issue, and the generic all-loop identity open.
+The [Born sewing theorem](leading-log-sewing.md) now proves the corresponding highest-length moment identity for every positive moment, including its physical endpoint correction. This establishes the leading-log boundary-sector mechanism under the stated representations. Subleading Regge logarithms, power corrections, the analytic restriction issue, and the generic all-loop identity remain open.
 
 ## Reproduction
 

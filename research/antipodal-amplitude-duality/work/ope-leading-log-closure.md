@@ -2,7 +2,7 @@
 
 The complete leading-twist, highest-collinear-logarithm form-factor sector admits an all-order MPL closure argument. It uses only the Born two-particle densities and one-loop flux-tube energies. It does not need the finite-coupling scalar CDD ansatz, and it includes the scalar, fermion, and gluon pairs. This is a sector theorem conditional on the physical Born FFOPE representation; it does not establish the full two-variable MPL proposition or the antipodal identity.
 
-At loop \(L=k+1\), the coefficient of the first collinear power times \((\log v)^k\) has iterated length at most \(k+1\). The proof constructs the corresponding moment by a finite sequence of rational hyperlogarithmic integrations on a closed divisor arrangement. The BFKL word recursion provides a precise stronger coefficient target, but its equality with this physical evolution is still open.
+At loop \(L=k+1\), the coefficient of the first collinear power times \((\log v)^k\) has iterated length at most \(k+1\). The proof constructs the corresponding moment by a finite sequence of rational hyperlogarithmic integrations on a closed divisor arrangement. The stronger equality with the BFKL word recursion is established in the separate [leading-log sewing proof](leading-log-sewing.md); it does not follow from alphabet closure alone.
 
 ## Physical moment
 
@@ -154,7 +154,7 @@ Both seeds are rational-prefactor HPLs in \(\{A,1-A,1+A\}\). If an input belongs
 
 The diagonal scalar alphabet maps into this same three-letter alphabet under \(u=1/(1+A)\). Hence the **complete** leading-twist highest-logarithm coefficient has an MPL representation at every loop within the Born FFOPE formula. This argument does not prove the cancellation of the possible \(1-2u\) letter in the complete answer; the stronger antipodal coefficient prediction uses only \(u,1-u\).
 
-## What remains for the intertwiner
+## Intertwiner
 
 The [proved BFKL word generator](bfkl-lla-symbol-generator.md) supplies \(\operatorname{rev}\mathcal S_{k+1}\mathcal I[E^k]\) at all \(k\). In the conventions of (1), the leading-log antipodal target is
 
@@ -165,11 +165,11 @@ The [proved BFKL word generator](bfkl-lla-symbol-generator.md) supplies \(\opera
 \tag{10}
 \]
 
-The factorials and coupling powers in (2) are essential for this normalization. Equation (10) is a target, not a consequence of MPL closure. The independent two- and three-loop checks establish only its first two values.
+The factorials and coupling powers in (2) are essential for this normalization. Equation (10) is now proved for every \(k\ge1\) by [physical word evolution and pinch-corrected sewing](leading-log-sewing.md), using the independent Born and BFKL representations. The earlier two- and three-loop checks fix useful benchmarks but are not the basis of that all-order proof.
 
 The two-coordinate nature of (6) explains a specific difficulty in translating the physical evolution directly into a one-variable word rule. Diagonal restriction does not commute with a closed operator on arbitrary diagonal data. For instance, a smooth decaying test function \((\sigma_1-\sigma_2)^2e^{-a(\sigma_1^2+\sigma_2^2)}\) vanishes on the diagonal, while \((\mathcal H_{1/2}^{(1)}+\mathcal H_{1/2}^{(2)})\) applied to it has a nonzero diagonal value. A proof of (10) must exploit the special physical seed and its orbit, or keep a two-variable lift until the end. Replacing that orbit by arbitrary one-variable leading data loses necessary information.
 
-The [fixed relative-pole cancellation](born-lla-transform.md) combines the three physical species into one scalar contour class for every moment. The [moving-pole analysis](moving-pole-energy.md) shows why a simple residue-to-eigenvalue substitution still fails: energy insertions bring derivatives and higher Laurent coefficients. These facts, together with the explicit evolution (4), (6), and (8), locate the remaining dynamical intertwiner without assuming it.
+The [fixed relative-pole cancellation](born-lla-transform.md) combines the three physical species into one scalar contour class for every moment. The [moving-pole analysis](moving-pole-energy.md) shows why a simple residue-to-eigenvalue substitution still fails: energy insertions bring derivatives and higher Laurent coefficients. The successful sewing proof instead retains the unit propagator and matches the endpoint polynomial with the exact physical pinch counterterm. It uses the special Born seed, without asserting a closed evolution for arbitrary diagonal data. Lower logarithms, higher collinear powers, and the full two-variable duality remain outside these results.
 
 ## Reproduction
 

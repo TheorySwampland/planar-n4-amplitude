@@ -1,0 +1,28 @@
+{
+  "scope": "New ordered thermal-cycle representation benchmark, not an independent loop-duality check",
+  "physical_domain": "A=exp(2sigma)>1, x=1/A, ell=log(A)",
+  "moment_formula": "B_k=-12 sum_m,n>=0 (-1)^(m+n) A^(-m-n-1) Res_c Res_a [pi\u00b2 exp((a+c)ell)(f_m(a)+f_n(c))^k/(P(i(m-n-a+c))sin(pi a)sin(pi c))]-A^(-1)(2ell+k)",
+  "residue_chamber": "a is taken first, |a|<<|c|; resonant bands are retained as higher ordered residues",
+  "lowest_gluon": "-A^(-1)(2ell+k), iterated length <=1",
+  "benchmark_power": 6,
+  "coefficient": {
+    "0": {
+      "1": "-2*ell - 3",
+      "2": "-2/3",
+      "3": "1/6",
+      "4": "-1/15",
+      "5": "1/30",
+      "6": "-2/105"
+    },
+    "1": {
+      "1": "ell - 1",
+      "2": "2*ell/3 + 4/3",
+      "3": "-ell/6",
+      "4": "ell/15 - 1/15",
+      "5": "1/18 - ell/30",
+      "6": "2*ell/105 - 13/315"
+    }
+  },
+  "resonant_density_zeta2_cancels": true,
+  "normalization_checks_passed": true
+}

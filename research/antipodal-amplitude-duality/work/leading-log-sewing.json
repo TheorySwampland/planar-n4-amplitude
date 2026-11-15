@@ -1,0 +1,87 @@
+{
+  "scope": "Algebraic and local analytic certificates for the all-order highest-length Born/BFKL sewing; contour completeness is established separately",
+  "coordinate": {
+    "A": "exp(2sigma)=(1-u)/u",
+    "p": "x/(A + x)",
+    "q": "1/(A*x + 1)"
+  },
+  "constant_X_sum": true,
+  "canonical_primitive_kernel": "-2/(x + 1/A) - 2/(A + x) + 2/x",
+  "scalar_kernel": "2*A*x*(x - 2)/((A + x)*(A*x + 1))",
+  "fermion_kernel": "2*A*(x**2 + 1)/(x*(A + x)*(A*x + 1))",
+  "gluon_kernel": "-A*(x**4 + 1)/(x**2*(A + x)*(A*x + 1))",
+  "full_kernel": "A*(x - 1)**3*(x + 1)/(x**2*(A + x)*(A*x + 1))",
+  "normalized_lower_length_remainder": "2*A*(x - 1)*(x + 1)/(x**2*(A + 1)**2)",
+  "pinch_principal_part": [
+    {
+      "spin": 1,
+      "center": "0",
+      "epsilon2_density": "8*pi**2/(2*pi**2*z**2 + 2*pi**2)",
+      "epsilon_energy": "-1/(z**2 + 1)"
+    },
+    {
+      "spin": 2,
+      "center": "I/2",
+      "epsilon2_density": "8*pi**2/(-2*pi**2*z**2 - 2*pi**2)",
+      "epsilon_energy": "-1/(z**2 + 1)"
+    },
+    {
+      "spin": 2,
+      "center": "-I/2",
+      "epsilon2_density": "8*pi**2/(-2*pi**2*z**2 - 2*pi**2)",
+      "epsilon_energy": "-1/(z**2 + 1)"
+    }
+  ],
+  "fermion_contact_formula": "C_(2m-1)=(-1)^(m+1)2^(2-2m)ell^(2m)/[m!(m-1)!(2m-1)]; C_(2m)=0",
+  "gluon_contact": "cosh(ell)*C_k",
+  "normalization": "2u(1-u)*(1+cosh(ell))=1",
+  "boundary_formula": "T_k=-C_k",
+  "finite_normalization_check": [
+    {
+      "moment": 1,
+      "fermion_contact": "ell**2",
+      "boundary_finite_part": "-ell**2"
+    },
+    {
+      "moment": 2,
+      "fermion_contact": "0",
+      "boundary_finite_part": "0"
+    },
+    {
+      "moment": 3,
+      "fermion_contact": "-ell**4/24",
+      "boundary_finite_part": "ell**4/24"
+    },
+    {
+      "moment": 4,
+      "fermion_contact": "0",
+      "boundary_finite_part": "0"
+    },
+    {
+      "moment": 5,
+      "fermion_contact": "ell**6/960",
+      "boundary_finite_part": "-ell**6/960"
+    },
+    {
+      "moment": 6,
+      "fermion_contact": "0",
+      "boundary_finite_part": "0"
+    },
+    {
+      "moment": 7,
+      "fermion_contact": "-ell**8/64512",
+      "boundary_finite_part": "ell**8/64512"
+    },
+    {
+      "moment": 8,
+      "fermion_contact": "0",
+      "boundary_finite_part": "0"
+    },
+    {
+      "moment": 9,
+      "fermion_contact": "ell**10/6635520",
+      "boundary_finite_part": "-ell**10/6635520"
+    }
+  ],
+  "caution": "Finite tables check formulas and implementation; the general beta/binomial derivations and contour argument prove every fixed moment"
+}

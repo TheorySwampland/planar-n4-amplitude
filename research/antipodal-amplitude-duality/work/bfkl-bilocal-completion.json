@@ -1,0 +1,79 @@
+{
+  "scope": "Exact algebraic product law, bilocal BFKL resolvent, and nonclosure witness; no physical Born intertwiner is assumed",
+  "letter": [
+    "X",
+    "Z"
+  ],
+  "bilocal": "B(w)=sum_(w=pq) p tensor reverse(q)",
+  "product_law": "B(ab)=(1 tensor reverse(b))*B(a)+(a tensor1)*B(b)-a tensor reverse(b)",
+  "divided_difference": "Delta f=(A f(A)-B f(B))/(A-B); A=X tensor1,B=1 tensorX",
+  "definitions": {
+    "E": "exp(tX/2)",
+    "D": "(exp(tX)-1)/X",
+    "H": "(1-ZD)^(-1)Z",
+    "J": "EH"
+  },
+  "closed_bilocal": "B(Q)=A+B+2(J_L+J_R) DeltaE+2 J_L J_R DeltaD",
+  "DeltaD": "(exp(tA)-exp(tB))/(A-B)=integral_0^t exp(sA+(t-s)B) ds",
+  "DeltaE": "(A exp(tA/2)-B exp(tB/2))/(A-B)",
+  "bilocal_evolution": "T'=((Q_L+Q_R)T-Q_L Q_R-A\u00b2-AB-B\u00b2)/2",
+  "checks": {
+    "degree": 5,
+    "product_law": true,
+    "closed_bilocal": true,
+    "bilocal_riccati": true
+  },
+  "bilocal_term_count": [
+    4,
+    9,
+    28,
+    75,
+    186,
+    441
+  ],
+  "nonclosure": {
+    "delta": "XXZZ-XZZX-ZXXZ+ZZXX",
+    "palindromic": true,
+    "C_delta_zero": true,
+    "witness_word": "ZZXXX",
+    "coefficient_in_C_Xdelta_plus_deltaX": 16,
+    "full_defect": [
+      [
+        "XXXZZ",
+        "8"
+      ],
+      [
+        "XXZXZ",
+        "4"
+      ],
+      [
+        "XXZZX",
+        "4"
+      ],
+      [
+        "XZXXZ",
+        "-4"
+      ],
+      [
+        "XZXZX",
+        "-4"
+      ],
+      [
+        "XZZXX",
+        "-8"
+      ],
+      [
+        "ZXXXZ",
+        "-8"
+      ],
+      [
+        "ZXXZX",
+        "-8"
+      ],
+      [
+        "ZZXXX",
+        "16"
+      ]
+    ]
+  }
+}

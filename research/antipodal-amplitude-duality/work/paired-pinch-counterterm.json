@@ -1,0 +1,67 @@
+{
+  "scope": "Highest-length local finite-part correction for continuous relative-pole continuation; not an all-order Born/BFKL identity",
+  "continuation": "j=2-2epsilon, epsilon positive, keeping the two pole branches on their original sides of the transported contour",
+  "crossed_pole": "q=+/- i*(j-1)/2",
+  "local_density": "rho_j(+/- i/2+x)=C(x,epsilon)/(x\u00b2+epsilon\u00b2), C=[1/(1-epsilon)] product_+/- pi*(x+/-i*epsilon)/sinh(pi*(x+/-i*epsilon))",
+  "local_energy": "H(q,ij)/4=-epsilon/(x\u00b2+epsilon\u00b2)+R_+/-(x,epsilon)",
+  "regular_energy": "R_+/-=1/(1-epsilon-/+i*x)-sum_{r>=1}zeta(2r+1)*[(epsilon+i*x)^(2r)+(epsilon-i*x)^(2r)]",
+  "universal_fermion_contact": "F_k=FP[(-epsilon)^k/pi integral_R exp(2i*ell*x)/(x\u00b2+epsilon\u00b2)^(k+1) dx]",
+  "positive_even_contact_zero": true,
+  "odd_coefficient": "c_(2m+1)=(-1)^m/[4^m*(m!)\u00b2*(m+1)*(2m+1)]",
+  "sample_contact": {
+    "0": {
+      "coefficient": "-2",
+      "contact": "-2*ell"
+    },
+    "1": {
+      "coefficient": "1",
+      "contact": "ell**2"
+    },
+    "2": {
+      "coefficient": "0",
+      "contact": "0"
+    },
+    "3": {
+      "coefficient": "-1/24",
+      "contact": "-ell**4/24"
+    },
+    "4": {
+      "coefficient": "0",
+      "contact": "0"
+    },
+    "5": {
+      "coefficient": "1/960",
+      "contact": "ell**6/960"
+    },
+    "6": {
+      "coefficient": "0",
+      "contact": "0"
+    },
+    "7": {
+      "coefficient": "-1/64512",
+      "contact": "-ell**8/64512"
+    },
+    "8": {
+      "coefficient": "0",
+      "contact": "0"
+    },
+    "9": {
+      "coefficient": "1/6635520",
+      "contact": "ell**10/6635520"
+    }
+  },
+  "gluon_continuation_minus_physical": "cosh(2sigma)*F_k at length k+1, k>=1",
+  "gluon_physical_minus_continuation": "-cosh(2sigma)*F_k at length k+1, k>=1",
+  "combined_normalized_physical_minus_continuation": "2u(1-u)*[-F_k-cosh(2sigma)*F_k]=-F_k",
+  "normalized_symbol_contact_series": "sum_{k>=1}t^k S_(k+1)(F_k)/k!=2X integral_0^(tX) J0(s) ds, X=[A]",
+  "normalization": "A=exp(2sigma), ell=log(A), u=1/(1+A)",
+  "lower_length_bound": "With j<k pinch-energy factors or a positive-degree analytic density correction, finite-part log degree <=k",
+  "checks": {
+    "digamma_recurrence_normal_form": true,
+    "thermal_density_factor": true,
+    "contact_coefficients": true,
+    "crossed_pole_sign": true,
+    "normalized_defect": true,
+    "regular_part_degree_bound": true
+  }
+}

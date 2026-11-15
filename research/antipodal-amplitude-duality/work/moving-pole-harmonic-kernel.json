@@ -1,0 +1,49 @@
+{
+  "scope": "Local all-moment harmonic generators and exceptional residue chambers; global contour equality is separate",
+  "local_energy": "f_N(a)=-1/(2a)+sum_{j=1}^N 1/(j-a)-sum_{r>=1} zeta(2r+1)*a^(2r)",
+  "exact_generator": "F_N(t,s)=Res_a [pi/sin(pi*a)] exp(s*a+t*f_N(a))",
+  "rational_generator": "F_N^0(t,s)=Res_a exp(s*a+t*(-1/(2a)+sum_{j=1}^N1/(j-a)))/a",
+  "universal_dressing": "[pi*partial_s/sin(pi*partial_s)] exp[-t sum_{r>=1}zeta(2r+1)*partial_s^(2r)] F_N^0",
+  "rational_coefficients": {
+    "0": "1",
+    "1": "H1 - s/2",
+    "2": "H1**2/2 - H1*s/2 - H2/2 + s**2/16",
+    "3": "H1**3/6 - H1**2*s/4 - H1*H2/2 + H1*s**2/16 + H2*s/8 + H3/8 - s**3/288",
+    "4": "H1**4/24 - H1**3*s/12 - H1**2*H2/4 + H1**2*s**2/32 + H1*H2*s/8 + H1*H3/8 - H1*s**3/288 + H2**2/16 - H2*s**2/96 - H3*s/48 - H4/48 + s**4/9216"
+  },
+  "full_coefficients": {
+    "0": "1",
+    "1": "H1 - s/2",
+    "2": "H1**2/2 - H1*s/2 - H2/2 + s**2/16 + zeta2/8",
+    "3": "H1**3/6 - H1**2*s/4 - H1*H2/2 + H1*s**2/16 + H1*zeta2/8 + H2*s/8 + H3/8 - s**3/288 - s*zeta2/48 - zeta3/8",
+    "4": "H1**4/24 - H1**3*s/12 - H1**2*H2/4 + H1**2*s**2/32 + H1**2*zeta2/16 + H1*H2*s/8 + H1*H3/8 - H1*s**3/288 - H1*s*zeta2/48 - H1*zeta3/8 + H2**2/16 - H2*s**2/96 - H2*zeta2/48 - H3*s/48 - H4/48 + s**4/9216 + s**2*zeta2/768 + s*zeta3/48 + 7*zeta4/1536"
+  },
+  "zero_index_generator": "J0(sqrt(2*t*s)) as a formal power series",
+  "beta_kernel": "1/P(i*(M-a-b))=(1/12) integral_0^1 x^(M-3-a-b)*(1-x)^3*(1+x) dx; M>2 near a=b=0",
+  "chamber_commutator": "Res_c Res_a F(a,c)/(c-a)-Res_a Res_c F(a,c)/(c-a)=Res_z F(z,z)",
+  "exceptional_band": {
+    "1": {
+      "kernel_residue": "-1/6",
+      "density_over_pi2_csc2": "-2",
+      "localized_spin": "1",
+      "localized_q": "i*(h+(j+1)/2)-i*a"
+    },
+    "2": {
+      "kernel_residue": "1/12",
+      "density_over_pi2_csc2": "-1",
+      "localized_spin": "3/2",
+      "localized_q": "i*(h+(j+1)/2)-i*a"
+    }
+  },
+  "missing_lowest_gluon_pole": "-A^(-1)*(2*log(A)+k), iterated length at most one for all k",
+  "checks": {
+    "bell_generator": true,
+    "universal_zeta_dressing": true,
+    "digamma_local_series": true,
+    "beta_kernel": true,
+    "chamber_monomials": true,
+    "species_density": true,
+    "lowest_gluon": true
+  },
+  "caution": "Formal removal of positive zetas locally does not alone prove that projection commutes with infinite sums or the physical contour prescription"
+}

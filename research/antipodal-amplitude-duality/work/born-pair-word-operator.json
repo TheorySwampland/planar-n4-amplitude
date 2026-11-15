@@ -1,0 +1,138 @@
+{
+  "scope": "Exact all-word highest-length localized-pair operator with the original common endpoint prescription",
+  "alphabet": {
+    "0": "log(A)",
+    "1": "log(A-1)",
+    "2": "log(A+1)"
+  },
+  "bar_involution": {
+    "0": 0,
+    "1": 2,
+    "2": 1
+  },
+  "plus_recursion": "W+(p a)=W+(p) a+2 p a (a0-a)",
+  "minus_recursion": "W-(p a)=W-(p) bar(a)+2 p a (a0-bar(a))",
+  "empty_word": "W+(1)=W-(1)=a0",
+  "universal": "U=W++W-",
+  "physical_contact": "[U-2 right_append(a0)] a0^n=0 at every n",
+  "zero_base_defect": "Uphysical(w)-Uzero_base(w)=a0(w+bar(w))",
+  "log_seed_defect": "On log(A), the zero-base J1 symbol is -2 a0 a0=-S(log\u00b2 A)",
+  "checked_input_words": 364,
+  "regulated_endpoint_recursion_agreement": true,
+  "cutoff_letter_cancellation": true,
+  "first_word_action": {
+    "0": [
+      [
+        [
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "1": [
+      [
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        4
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        -2
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        -2
+      ]
+    ],
+    "2": [
+      [
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        4
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        -2
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        -2
+      ]
+    ]
+  },
+  "empty_action": [
+    [
+      [
+        0
+      ],
+      2
+    ]
+  ],
+  "caution": "The finite checks validate implementation; arbitrary-weight validity follows from the endpoint recursion and induction in the note",
+  "folded_letters": {
+    "X": "2 a0",
+    "q": "a-+a+",
+    "S": "X-2q",
+    "Bprime": "X-q"
+  },
+  "folded_universal": "U=2 left(a0)+2D, D(a0)=0, D(q)=q(2a0-q)",
+  "folded_derivation": "nabla=D+[X,.]/2; nabla X=0; nabla S=(S\u00b2-X\u00b2)/2",
+  "propagator": "P(t)=[cosh(tX)-S sinh(tX)/X]^-1=Aunit(2t; Uprime=-q,Bprime=X-q)",
+  "gluon_solution": [
+    "-X P(t) Bprime (1-exp(-tX))/X",
+    "-X P(t) q (exp(tX)-1)/X",
+    "-X P(t)"
+  ],
+  "fermion_solution": [
+    "-X+2g1(t)",
+    "2g3(t)"
+  ],
+  "physical_fermion_contact": "f1_physical(t)=2g1(t); all positive moments agree with the finite-part seed",
+  "closed_pair_solution_checked_degree": 5,
+  "closed_pair_solution_exact_recurrence_check": true
+}

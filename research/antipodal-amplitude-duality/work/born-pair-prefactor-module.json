@@ -1,0 +1,400 @@
+{
+  "scope": "Exact all-weight highest-iterated-length prefactor closure, not a finite-loop fit",
+  "variable": "A=exp(2 sigma)",
+  "cutoff": "lower endpoint A(1-delta), upper start A/(1-delta), inherited from z<1-delta",
+  "virtual_top_term": "-2 R_i(A) F_i(A) log(delta); independent log(2) does not enter length n+1",
+  "matrix_convention": "row=output rational prefactor, column=input rational prefactor",
+  "pole_order": [
+    "0",
+    "+1",
+    "-1",
+    "+A",
+    "-A"
+  ],
+  "case": {
+    "fermion": {
+      "spin": "1",
+      "dimension": 2,
+      "basis": [
+        "1",
+        "1/(A**2 - 1)"
+      ],
+      "seed_coefficient_of_logA": [
+        -2,
+        -4
+      ],
+      "physical_contact_coefficient_of_logA": [
+        2,
+        0
+      ],
+      "residue_matrix": {
+        "lower": {
+          "0": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "+1": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          "-1": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          "+A": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "-A": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ]
+        },
+        "upper": {
+          "0": [
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "+1": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "-1": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "+A": [
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          "-A": [
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "0",
+              "-1"
+            ]
+          ]
+        }
+      },
+      "nonlogarithmic_remainder": {
+        "lower": [
+          {
+            "input": 0,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          },
+          {
+            "input": 1,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          }
+        ],
+        "upper": [
+          {
+            "input": 0,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          },
+          {
+            "input": 1,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          }
+        ]
+      },
+      "exact_kernel_decomposition": true,
+      "endpoint_residue_check": true
+    },
+    "gluon": {
+      "spin": "3/2",
+      "dimension": 3,
+      "basis": [
+        "A",
+        "1/A",
+        "A/(A**2 - 1)"
+      ],
+      "seed_coefficient_of_logA": [
+        0,
+        0,
+        -2
+      ],
+      "physical_contact_coefficient_of_logA": [
+        0,
+        0,
+        0
+      ],
+      "residue_matrix": {
+        "lower": {
+          "0": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "+1": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          "-1": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          "+A": [
+            [
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "-A": [
+            [
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        "upper": {
+          "0": [
+            [
+              "2",
+              "0",
+              "-2"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "+1": [
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "-1": [
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "+A": [
+            [
+              "-1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          "-A": [
+            [
+              "-1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ]
+        }
+      },
+      "nonlogarithmic_remainder": {
+        "lower": [
+          {
+            "input": 0,
+            "kernel_remainder": "2*x/A",
+            "rational_primitive": "x**2/A"
+          },
+          {
+            "input": 1,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          },
+          {
+            "input": 2,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          }
+        ],
+        "upper": [
+          {
+            "input": 0,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          },
+          {
+            "input": 1,
+            "kernel_remainder": "2*A/x**3",
+            "rational_primitive": "-A/x**2"
+          },
+          {
+            "input": 2,
+            "kernel_remainder": "0",
+            "rational_primitive": "0"
+          }
+        ]
+      },
+      "exact_kernel_decomposition": true,
+      "endpoint_residue_check": true
+    }
+  },
+  "fermion_contact_annihilated": true
+}
