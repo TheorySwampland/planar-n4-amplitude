@@ -1,0 +1,97 @@
+{
+  "scope": "Maximal length-three symbols of the first v coefficient of the two-loop physical logarithmic remainders",
+  "input": "physical-connection.json: independent pre-duality integrated-formula modules",
+  "input_sha256": "c220c9a6f3760d2fea5c598420c5c0a31cdc9f4c2b4c8945e728fc67b37a227d",
+  "subtraction": "R^(2)=BDS-like coefficient^(2)\u2212(one-loop BDS-like coefficient)^2/2 at length four",
+  "boundary": "v\u21920 at fixed 0<u<1; w=1-u-v; regulator log is retained",
+  "jet_alphabet": [
+    "u",
+    "1-u",
+    "v"
+  ],
+  "primitive_regular_kernel": {
+    "w": "-1/(1-u)",
+    "1-v": "-1",
+    "1-w": "1/u"
+  },
+  "leading_length_four_word_count": {
+    "amplitude": 0,
+    "form_factor": 0
+  },
+  "first_v_length_three_word_count": {
+    "amplitude": 0,
+    "form_factor": 8
+  },
+  "first_v_length_three_symbol": {
+    "amplitude": [],
+    "form_factor": [
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        "8/(u*(u - 1))"
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        "-4/(u*(u - 1))"
+      ],
+      [
+        [
+          0,
+          2,
+          1
+        ],
+        "-4/(u*(u - 1))"
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        "8/(u*(u - 1))"
+      ],
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        "-4/(u*(u - 1))"
+      ],
+      [
+        [
+          1,
+          2,
+          0
+        ],
+        "-4/(u*(u - 1))"
+      ],
+      [
+        [
+          2,
+          0,
+          1
+        ],
+        "-4/(u*(u - 1))"
+      ],
+      [
+        [
+          2,
+          1,
+          0
+        ],
+        "-4/(u*(u - 1))"
+      ]
+    ]
+  },
+  "form_factor_function_representative": "[8 Li3(u)+8 Li3(1-u)+4 log(u)log(1-u)log(v)]/[u(1-u)]",
+  "caution": "The representative fixes only the length-three symbol, not zeta terms or lower-length parts of the full first jet",
+  "pairing_recomputed": false
+}

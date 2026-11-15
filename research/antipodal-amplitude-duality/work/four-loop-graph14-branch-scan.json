@@ -1,0 +1,804 @@
+{
+  "scope": "Generic chirality patches with d.p1 nonzero and nonzero b-elimination pivot; no complete primary decomposition",
+  "normalization": "s12=1, s23=B, s13=C",
+  "parity": "X -> diag(1,B/C)*transpose(X)*diag(1,C/B), preserving the external frame",
+  "parity_preserves_external_frame_det_and_is_involution": true,
+  "case": {
+    "I_ce_lambda3": {
+      "a": [
+        [
+          "r + z",
+          "-s*z/(1 - r) + s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "c": [
+        [
+          "r",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "t",
+          "-s*t/(1 - r)"
+        ]
+      ],
+      "b": [
+        [
+          "-(-B*r*s*t - B*r*t + B*r - B*s*t*z + B*t - B + C*r**2*t + C*r*t*z - C*r*t - C*t*z + r**2*t + r*t*z - 2*r*t - t*z + t)/(r*t - r + s*t - t + 1)",
+          "(-B*r**2*s + B*r*s**2*t - B*r*s*z + 2*B*r*s + B*s**2*t*z - B*s**2*t + B*s*z - B*s + C*r**3 - C*r**2*s*t + C*r**2*t + C*r**2*z - 3*C*r**2 - C*r*s*t*z + 2*C*r*s*t - 2*C*r*t - 2*C*r*z + 3*C*r + C*s*t*z - C*s*t + C*t + C*z - C + r**3 - r**2*s*t + r**2*z - 3*r**2 - r*s*t*z + 2*r*s*t - 2*r*z + 3*r + s*t*z - s*t + z - 1)/((r - 1)*(r*t - r + s*t - t + 1))"
+        ],
+        [
+          "-(-B*r*s*t - B*r*t + B*r - B*s*t*z + B*t - B + C*r**2*t + C*r*t*z - C*r*t - C*t*z + r**2*t + r*t*z - 2*r*t - t*z + t)/(r*t - r + s*t - t + 1)",
+          "(-B*r**2*s + B*r*s**2*t - B*r*s*z + 2*B*r*s + B*s**2*t*z - B*s**2*t + B*s*z - B*s + C*r**3 - C*r**2*s*t + C*r**2*t + C*r**2*z - 3*C*r**2 - C*r*s*t*z + 2*C*r*s*t - 2*C*r*t - 2*C*r*z + 3*C*r + C*s*t*z - C*s*t + C*t + C*z - C + r**3 - r**2*s*t + r**2*z - 3*r**2 - r*s*t*z + 2*r*s*t - 2*r*z + 3*r + s*t*z - s*t + z - 1)/((r - 1)*(r*t - r + s*t - t + 1))"
+        ]
+      ],
+      "pivot": "-(r*t - r + s*t - t + 1)/(r - 1)",
+      "remaining_equation": "(-B*r**2*s - B*r*s*t - 2*B*r*s*z + 2*B*r*s - B*s*t*z + B*s*t - B*s*z**2 + 2*B*s*z - B*s + C*r**3 + C*r**2*t + 2*C*r**2*z - 2*C*r**2 + C*r*t*z - C*r*t + C*r*z**2 - 3*C*r*z + C*r - C*t*z - C*z**2 + C*z + r**3 + 2*r**2*z - 2*r**2 - r*s*t + r*z**2 - 3*r*z + r - s*t*z + s*t - z**2 + z)/(r*t - r + s*t - t + 1)",
+      "branch": [
+        {
+          "factor": "-B*r**2*s - B*r*s*t - 2*B*r*s*z + 2*B*r*s - B*s*t*z + B*s*t - B*s*z**2 + 2*B*s*z - B*s + C*r**3 + C*r**2*t + 2*C*r**2*z - 2*C*r**2 + C*r*t*z - C*r*t + C*r*z**2 - 3*C*r*z + C*r - C*t*z - C*z**2 + C*z + r**3 + 2*r**2*z - 2*r**2 - r*s*t + r*z**2 - 3*r*z + r - s*t*z + s*t - z**2 + z",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "(r - 1)*(r + z)*(C*r + C*t + C*z - C + r + z - 1)/((r + z - 1)*(B*r + B*t + B*z - B + t))",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "3667416250/2138579289",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    },
+    "I_ce_tilde3": {
+      "a": [
+        [
+          "r + z",
+          "-s*z/(1 - r) + s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "c": [
+        [
+          "r",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "t",
+          "-s*t/(1 - r)"
+        ]
+      ],
+      "b": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "-B*(r + z - 1)*(-B*s + C*r - C + r - 1)/(C*(r - 1))",
+          "-(r + z - 1)*(-B*s + C*r - C + r - 1)/(r - 1)"
+        ]
+      ],
+      "pivot": "C*(B*r - B*s*t - B + C*r*t - C*t)/(r - 1)",
+      "remaining_equation": "-(r + z - 1)*(-B*s + C*r - C + r - 1)*(-B*r*s - B*s*z + B*s + C*r**2 + C*r*z - C*r - C*z)/(C*(r - 1)**2)",
+      "branch": [
+        {
+          "factor": "r + z - 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "1 - z",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": true,
+          "numerator_zero_proved_symbolically": true,
+          "nonzero_witness": null
+        },
+        {
+          "factor": "-B*s + C*r - C + r - 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "s"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "(C + 1)*(r - 1)/B",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "71200/7623",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "-B*r*s - B*s*z + B*s + C*r**2 + C*r*z - C*r - C*z",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "C*(r - 1)*(r + z)/(B*(r + z - 1))",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "19135/2541",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    },
+    "I_ec_lambda3": {
+      "a": [
+        [
+          "r*z*(1 - r) + r",
+          "s*z*(1 - r) + s"
+        ],
+        [
+          "r*t*z",
+          "s*t*z"
+        ]
+      ],
+      "c": [
+        [
+          "r",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "t",
+          "-s*t/(1 - r)"
+        ]
+      ],
+      "b": [
+        [
+          "(-B*r**2*s*t*z - B*r*s*t**2*z + 2*B*r*s*t*z + B*r*s*t + B*r*t - B*r + B*s*t**2*z - B*s*t*z - B*t + B + C*r**3*t*z + C*r**2*t**2*z - 2*C*r**2*t*z - C*r**2*t - C*r*t**2*z + C*r*t*z + C*r*t + r**3*t*z - 2*r**2*t*z - r**2*t - r*s*t**2*z + r*t*z + 2*r*t + s*t**2*z - t)/(r*t - r + s*t - t + 1)",
+          "-(-B*r**2*s*z + B*r*s**2*t*z - B*r*s*t*z + 2*B*r*s*z + B*r*s + B*s**2*t**2*z - B*s**2*t*z - B*s**2*t + B*s*t*z - B*s*z - B*s + C*r**3*z - C*r**2*s*t*z + C*r**2*t*z - 2*C*r**2*z - C*r**2 - C*r*s*t**2*z + C*r*s*t*z + C*r*s*t - C*r*t*z - C*r*t + C*r*z + 2*C*r - C*s*t + C*t - C + r**3*z - r**2*s*t*z - 2*r**2*z - r**2 + r*s*t + r*z + 2*r + s**2*t**2*z + s*t*z - s*t - 1)/(r*t - r + s*t - t + 1)"
+        ],
+        [
+          "(-B*r**2*s*t*z - B*r*s*t**2*z + 2*B*r*s*t*z + B*r*s*t + B*r*t - B*r + B*s*t**2*z - B*s*t*z - B*t + B + C*r**3*t*z + C*r**2*t**2*z - 2*C*r**2*t*z - C*r**2*t - C*r*t**2*z + C*r*t*z + C*r*t + r**3*t*z - 2*r**2*t*z - r**2*t - r*s*t**2*z + r*t*z + 2*r*t + s*t**2*z - t)/(r*t - r + s*t - t + 1)",
+          "-(-B*r**2*s*z + B*r*s**2*t*z - B*r*s*t*z + 2*B*r*s*z + B*r*s + B*s**2*t**2*z - B*s**2*t*z - B*s**2*t + B*s*t*z - B*s*z - B*s + C*r**3*z - C*r**2*s*t*z + C*r**2*t*z - 2*C*r**2*z - C*r**2 - C*r*s*t**2*z + C*r*s*t*z + C*r*s*t - C*r*t*z - C*r*t + C*r*z + 2*C*r - C*s*t + C*t - C + r**3*z - r**2*s*t*z - 2*r**2*z - r**2 + r*s*t + r*z + 2*r + s**2*t**2*z + s*t*z - s*t - 1)/(r*t - r + s*t - t + 1)"
+        ]
+      ],
+      "pivot": "-(r*t - r + s*t - t + 1)/(r - 1)",
+      "remaining_equation": "(r*z + t*z - z - 1)*(r**2*z - r*z - r - s*t*z + 1)*(-B*r*s - B*s*t + B*s + C*r**2 + C*r*t - C*r + r**2 - r - s*t)/(r*t - r + s*t - t + 1)",
+      "branch": [
+        {
+          "factor": "r*z + t*z - z - 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "t",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "z",
+          "solution": "1/(r + t - 1)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": true,
+          "numerator_zero_proved_symbolically": true,
+          "nonzero_witness": null
+        },
+        {
+          "factor": "r**2*z - r*z - r - s*t*z + 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "t",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "(r - 1)*(r*z - 1)/(t*z)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "15010/68607",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "-B*r*s - B*s*t + B*s + C*r**2 + C*r*t - C*r + r**2 - r - s*t",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "t",
+          "solution": "-(r - 1)*(-B*s + C*r + r)/(-B*s + C*r - s)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "s": "3/5",
+              "z": "7/11"
+            },
+            "numerator": "-399296/99275",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    },
+    "I_ec_tilde3": {
+      "a": [
+        [
+          "r*z*(1 - r) + r",
+          "s*z*(1 - r) + s"
+        ],
+        [
+          "r*t*z",
+          "s*t*z"
+        ]
+      ],
+      "c": [
+        [
+          "r",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "t",
+          "-s*t/(1 - r)"
+        ]
+      ],
+      "b": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B*(-B*r*s*z - B*s*t*z + B*s*z + B*s + C*r**2*z + C*r*t*z - C*r*z - C*r + C + r**2*z - r*z - r - s*t*z + 1)/C",
+          "-B*r*s*z - B*s*t*z + B*s*z + B*s + C*r**2*z + C*r*t*z - C*r*z - C*r + C + r**2*z - r*z - r - s*t*z + 1"
+        ]
+      ],
+      "pivot": "C*(B*r - B*s*t - B + C*r*t - C*t)/(r - 1)",
+      "remaining_equation": "-(-B*s + C*r)*(-B*r**2*s*z**2 - B*r*s*t*z**2 + 2*B*r*s*z**2 + 2*B*r*s*z + B*s*t*z**2 + B*s*t*z - B*s*z**2 - 2*B*s*z - B*s + C*r**3*z**2 + C*r**2*t*z**2 - 2*C*r**2*z**2 - 2*C*r**2*z - C*r*t*z**2 - C*r*t*z + C*r*z**2 + 3*C*r*z + C*r + C*t*z - C*z - C + r**3*z**2 - 2*r**2*z**2 - 2*r**2*z - r*s*t*z**2 + r*z**2 + 3*r*z + r + s*t*z**2 + s*t*z - z - 1)/C",
+      "branch": [
+        {
+          "factor": "-B*s + C*r",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "s"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "B*s/C",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "s": "3/5",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "274338/105875",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "-B*r**2*s*z**2 - B*r*s*t*z**2 + 2*B*r*s*z**2 + 2*B*r*s*z + B*s*t*z**2 + B*s*t*z - B*s*z**2 - 2*B*s*z - B*s + C*r**3*z**2 + C*r**2*t*z**2 - 2*C*r**2*z**2 - 2*C*r**2*z - C*r*t*z**2 - C*r*t*z + C*r*z**2 + 3*C*r*z + C*r + C*t*z - C*z - C + r**3*z**2 - 2*r**2*z**2 - 2*r**2*z - r*s*t*z**2 + r*z**2 + 3*r*z + r + s*t*z**2 + s*t*z - z - 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "(r - 1)*(r*z - 1)*(C*r*z + C*t*z - C*z - C + r*z - z - 1)/((r*z - z - 1)*(B*r*z + B*t*z - B*z - B + t*z))",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "-1604390875/107575776",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    },
+    "II_ce_lambda3": {
+      "a": [
+        [
+          "1",
+          "s + z"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "c": [
+        [
+          "1",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "t"
+        ],
+        [
+          "0",
+          "r"
+        ]
+      ],
+      "b": [
+        [
+          "B",
+          "B*(s + z)"
+        ],
+        [
+          "B",
+          "B*(s + z)"
+        ]
+      ],
+      "pivot": "-r + t + 1",
+      "remaining_equation": "0",
+      "branch": [
+        {
+          "status": "excess rational cut component",
+          "dimension": 4,
+          "all_propagator_equations_zero": true,
+          "numerator": "0",
+          "numerator_zero": true,
+          "cut_jacobian_rank_at_point": 12,
+          "rank_point": {
+            "B": "2",
+            "C": "3",
+            "r": "2/3",
+            "s": "3/5",
+            "t": "5/7",
+            "z": "7/11"
+          }
+        }
+      ]
+    },
+    "II_ce_tilde3": {
+      "a": [
+        [
+          "1",
+          "s + z"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "c": [
+        [
+          "1",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "t"
+        ],
+        [
+          "0",
+          "r"
+        ]
+      ],
+      "b": [
+        [
+          "B*(B*s*t + B*t*z + B*t + C*r - C*t - C)/(B*t + C*r - C)",
+          "C*(B*s*t + B*t*z + B*t + C*r - C*t - C)/(B*t + C*r - C)"
+        ],
+        [
+          "B**2*(r*s + r*z - s + t - z)/(B*t + C*r - C)",
+          "B*C*(r*s + r*z - s + t - z)/(B*t + C*r - C)"
+        ]
+      ],
+      "pivot": "-B*(B*t + C*r - C)",
+      "remaining_equation": "-B*(B*s + B*z - C)*(r*s + r*z - s + t - z)/(B*t + C*r - C)",
+      "branch": [
+        {
+          "factor": "B",
+          "multiplicity": 1,
+          "linear_variable": [],
+          "status": "external factor, excluded at generic external kinematics"
+        },
+        {
+          "factor": "r*s + r*z - s + t - z",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "s",
+            "t",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "(s - t + z)/(s + z)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "s": "3/5",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "23316/21175",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "B*s + B*z - C",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "-(B*z - C)/B",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": true,
+          "numerator_zero_proved_symbolically": true,
+          "nonzero_witness": null
+        }
+      ]
+    },
+    "II_ec_lambda3": {
+      "a": [
+        [
+          "z*(-s + t) + 1",
+          "s*z*(-s + t) + s"
+        ],
+        [
+          "r*z",
+          "r*s*z"
+        ]
+      ],
+      "c": [
+        [
+          "1",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "t"
+        ],
+        [
+          "0",
+          "r"
+        ]
+      ],
+      "b": [
+        [
+          "B",
+          "-B*r*s*z - B*s**2*z + B*s*t*z + B*s + C*r*z + C*s*z - C*t*z - r*s*z + s*z - t*z"
+        ],
+        [
+          "B",
+          "-B*r*s*z - B*s**2*z + B*s*t*z + B*s + C*r*z + C*s*z - C*t*z - r*s*z + s*z - t*z"
+        ]
+      ],
+      "pivot": "-r + t + 1",
+      "remaining_equation": "z*(r*z + s*z - t*z - 1)*(B*r*s + B*s**2 - B*s*t - C*r - C*s + C*t + r*s - s + t)",
+      "branch": [
+        {
+          "factor": "z",
+          "multiplicity": 1,
+          "linear_variable": [
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "z",
+          "solution": "0",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": true,
+          "numerator_zero_proved_symbolically": true,
+          "nonzero_witness": null
+        },
+        {
+          "factor": "r*z + s*z - t*z - 1",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "s",
+            "t",
+            "z"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "z",
+          "solution": "1/(r + s - t)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "r": "2/3",
+              "s": "3/5",
+              "t": "5/7"
+            },
+            "numerator": "1260/841",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "B*r*s + B*s**2 - B*s*t - C*r - C*s + C*t + r*s - s + t",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "-(s - t)*(B*s - C - 1)/(B*s - C + s)",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "s": "3/5",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "133504/45375",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    },
+    "II_ec_tilde3": {
+      "a": [
+        [
+          "z*(-s + t) + 1",
+          "s*z*(-s + t) + s"
+        ],
+        [
+          "r*z",
+          "r*s*z"
+        ]
+      ],
+      "c": [
+        [
+          "1",
+          "s"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        [
+          "0",
+          "t"
+        ],
+        [
+          "0",
+          "r"
+        ]
+      ],
+      "b": [
+        [
+          "-B*(B*r*s*t*z + B*s**2*t*z - B*s*t**2*z - B*s*t - B*t - C*r*t*z - C*r - C*s*t*z + C*t**2*z + C*t + C + r*s*t*z - s*t*z + t**2*z)/(B*t + C*r - C)",
+          "-C*(B*r*s*t*z + B*s**2*t*z - B*s*t**2*z - B*s*t - B*t - C*r*t*z - C*r - C*s*t*z + C*t**2*z + C*t + C + r*s*t*z - s*t*z + t**2*z)/(B*t + C*r - C)"
+        ],
+        [
+          "-B*(B*r**2*s*z + B*r*s**2*z - B*r*s*t*z - B*r*s*z - B*r*s - B*s**2*z + B*s*t*z + B*s - B*t - C*r**2*z - C*r*s*z + C*r*t*z + C*r*z + C*s*z - C*t*z + r**2*s*z - 2*r*s*z + r*t*z + s*z - t*z)/(B*t + C*r - C)",
+          "-C*(B*r**2*s*z + B*r*s**2*z - B*r*s*t*z - B*r*s*z - B*r*s - B*s**2*z + B*s*t*z + B*s - B*t - C*r**2*z - C*r*s*z + C*r*t*z + C*r*z + C*s*z - C*t*z + r**2*s*z - 2*r*s*z + r*t*z + s*z - t*z)/(B*t + C*r - C)"
+        ]
+      ],
+      "pivot": "-B*(B*t + C*r - C)",
+      "remaining_equation": "-(B*s - C)*(r*s - s + t)*(B*r*s*z**2 - B*r*z + B*s**2*z**2 - B*s*t*z**2 - 2*B*s*z + B*t*z + B - C*r*z**2 - C*s*z**2 + C*t*z**2 + C*z + r*s*z**2 - r*z - s*z**2 + t*z**2 + z)/(B*t + C*r - C)",
+      "branch": [
+        {
+          "factor": "r*s - s + t",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "s",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "(s - t)/s",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "s": "3/5",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "-982944/529375",
+            "cut_jacobian_rank": 13
+          }
+        },
+        {
+          "factor": "B*s - C",
+          "multiplicity": 1,
+          "linear_variable": [
+            "s"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "s",
+          "solution": "C/B",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": true,
+          "numerator_zero_proved_symbolically": true,
+          "nonzero_witness": null
+        },
+        {
+          "factor": "B*r*s*z**2 - B*r*z + B*s**2*z**2 - B*s*t*z**2 - 2*B*s*z + B*t*z + B - C*r*z**2 - C*s*z**2 + C*t*z**2 + C*z + r*s*z**2 - r*z - s*z**2 + t*z**2 + z",
+          "multiplicity": 1,
+          "linear_variable": [
+            "r",
+            "t"
+          ],
+          "status": "rational cut branch",
+          "solved_variable": "r",
+          "solution": "-(s*z - t*z - 1)*(B*s*z - B - C*z - z)/(z*(B*s*z - B - C*z + s*z - 1))",
+          "parameter_count": 3,
+          "all_propagator_equations_zero": true,
+          "numerator_zero": false,
+          "numerator_zero_proved_symbolically": false,
+          "nonzero_witness": {
+            "point": {
+              "B": "2",
+              "C": "3",
+              "s": "3/5",
+              "t": "5/7",
+              "z": "7/11"
+            },
+            "numerator": "-69695535104/1676259690875",
+            "cut_jacobian_rank": 13
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "chirality_case_count": 8,
+    "rational_branch_record_count": 17,
+    "nonzero_numerator_branch_count": 12,
+    "zero_numerator_branch_count": 5,
+    "excess_rational_component_count": 1,
+    "excess_zero_numerator_count": 1,
+    "seconds": 12.07163095800206
+  }
+}

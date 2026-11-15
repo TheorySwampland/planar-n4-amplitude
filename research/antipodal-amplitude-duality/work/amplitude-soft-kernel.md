@@ -144,6 +144,8 @@ Equation (5) implies that applying only a local contour substitution to this one
 
 The omitted ordinary OPE terms are \(O(e^{-2\hat\tau})\) at fixed \(\hat\sigma\). Since \(\hat\sigma\) also tends to infinity, that estimate does not establish their correlated order. A sufficient exclusion criterion would bound the total-momentum Fourier densities of every higher-twist sector in a positive analytic strip, uniformly enough to sum the twist tower. A twist-\(m\) coefficient with decay \(e^{-a\hat\sigma}\), \(a>0\), contributes \(T^{m+a}S^{a-m}\) up to logarithms; then \(m\ge2\) cannot affect \(T^2\). Such a uniform physical bound has not been proved here. The nearest-pole reduction establishes the one-gluon contribution exactly without making it the definition of the whole amplitude.
 
+The subsequent [full two-loop expansion](physical-collinear-jet.md) derives (8) from the complete independent GSVV amplitude, so no additional net first-power contribution is missing at that order. It also demonstrates that reversal and scalar power truncation do not commute for the physical observables. The relevant amplitude-side object is the [Regge boundary first-entry tail](antipodal-regge-boundary.md), which survives when the Euclidean scalar leading symbol vanishes. These results sharpen the mechanism without asserting all-loop higher-twist suppression.
+
 ## Reproduction
 
 ```sh

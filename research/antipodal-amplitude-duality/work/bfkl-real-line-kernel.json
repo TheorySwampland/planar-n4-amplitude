@@ -1,0 +1,30 @@
+{
+  "scope": "Regge kernel and boundary normalization; no proof of cut/restriction interchange",
+  "source": [
+    "https://arxiv.org/html/1207.0186v2, equations (2.4), (2.6)\u2013(2.18), (4.4), (4.10), (4.17)\u2013(4.18), (A.4)",
+    "https://arxiv.org/html/1407.3766v2, footnote 7, equations (27), (60), (73), and appendix A.4 contour convention"
+  ],
+  "standard_cross_ratio_order": [
+    "hat_v",
+    "hat_w",
+    "hat_u"
+  ],
+  "physical_regge_coordinate": "z=b/u>0; z is DDP w, while its SVHPL argument is -z",
+  "lambda_exact": "-v/((u - 1)*(u + v))",
+  "x_exact": "-u*(u + v)/(v - 1)",
+  "y_exact": "-(u - 1)*(u + v - 1)/(v - 1)",
+  "energy_scale": "Y+log(u*b)=log(v)+O(v), Y=log(1-hat_v)",
+  "coupling": "a=2*g^2; gamma_K(a)=2*Gamma_cusp(g)",
+  "rapidity": "nu_BCHS=2*nu_DDP",
+  "signature": "(-1)^n survives on the positive real Regge line",
+  "transform": "I[f]=(1/pi)*sum_n(-1)^n*integral_R dnu z^(2*i*nu)*f(nu,n)/(nu^2+n^2/4)",
+  "LLA_coefficient_a": "g_(L-1)^(L)=I[E^(L-1)]/[4*(L-1)!]",
+  "LLA_clockwise_tail_g": "-2^(L-2)*Y^(L-1)*I[E^(L-1)]/(L-1)!",
+  "I1": "2*log(u*b)",
+  "IE": "4*A*B",
+  "IE2": "2*A*B*(A + B) - 2*A*Li2u - 2*B*Li2b + 2*Li3b + 2*Li3u - 2*zeta3",
+  "g0_two_loop": "-2*A*Li2u - 2*B*Li2b + 2*Li3b + 2*Li3u - 2*zeta3",
+  "clockwise_tail_g4_minus_root_representative": "8*zeta3",
+  "zero_mode_E_series": "-2*nu**4*zeta(5) + 2*nu**2*zeta(3)",
+  "exact_checks": true
+}

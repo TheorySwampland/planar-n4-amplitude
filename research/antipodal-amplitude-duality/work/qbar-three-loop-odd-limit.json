@@ -1,0 +1,78 @@
+{
+	"scope":"Leading fixed-longitudinal normal-cone symbol of the published three-loop NMHV ratio odd combinations",
+	"source":"arXiv:2605.28955v2; factorized ratio ancillary data",
+	"coefficient_order":[
+		"f_minus_1+f_minus_4",
+		"f_minus_2-f_minus_4",
+		"f_minus_3+f_minus_4"
+	],
+	"basis":[
+		"epsilon",
+		"u",
+		"v",
+		"-1 + u",
+		"-1 + v",
+		"u + v",
+		"-1 + u + v",
+		"x",
+		"1 + x",
+		"u + x",
+		"-1 + u + v + v*x",
+		"-u + u^2 + u*v + v*x",
+		"-u + u^2 + u*v - v*x^2",
+		"-u + u^2 + u*v + v*x + u*v*x + v*x^2",
+		"-u + u^2 + u*v - x + u^2*x + v*x + u*v*x + v*x^2",
+		"u*v - u^2*v - u*v^2 + u*x - 2*u^2*x + u^3*x + v*x - u*v*x - v^2*x - u*v^2*x - v^2*x^2",
+		"u - 2*u^2 + u^3 - 2*u*v + 2*u^2*v + u*v^2 - v*x - u*v*x + 2*u^2*v*x + v^2*x + u*v^2*x - v*x^2 + u*v*x^2 + v^2*x^2",
+		"u - 2*u^2 + u^3 - 3*u*v + 3*u^2*v + 3*u*v^2 - u^2*v^2 - u*v^3 - v*x - 2*u*v*x + 3*u^2*v*x + 2*v^2*x + 3*u*v^2*x - u^2*v^2*x - v^3*x - u*v^3*x - v*x^2 + u*v*x^2 + 2*v^2*x^2 - v^3*x^2",
+		"u^2 - 2*u^3 + u^4 - 3*u^2*v + 3*u^3*v - u*v^2 + 3*u^2*v^2 + u*v^3 - 3*u*v*x + 2*u^2*v*x + u^3*v*x - v^2*x + 3*u*v^2*x + 2*u^2*v^2*x + v^3*x + u*v^3*x - u*v*x^2 + u^2*v*x^2 + 2*u*v^2*x^2 + v^3*x^2",
+		"u^2*v - 2*u^3*v + u^4*v - 2*u^2*v^2 + 2*u^3*v^2 + u^2*v^3 + 2*u*v*x - 2*u^2*v*x - 2*u^3*v*x + 2*u^4*v*x - 4*u*v^2*x + 4*u^3*v^2*x + 2*u*v^3*x + 2*u^2*v^3*x + u*x^2 - 3*u^2*x^2 + 3*u^3*x^2 - u^4*x^2 + v*x^2 - u*v*x^2 - u^3*v*x^2 + u^4*v*x^2 - 2*v^2*x^2 - 4*u*v^2*x^2 + 4*u^2*v^2*x^2 + 2*u^3*v^2*x^2 + v^3*x^2 + 4*u*v^3*x^2 + u^2*v^3*x^2 - 2*v^2*x^3 + 2*u^2*v^2*x^3 + 2*v^3*x^3 + 2*u*v^3*x^3 + v^3*x^4",
+		"-u^2 + 3*u^3 - 3*u^4 + u^5 + 3*u^2*v - 6*u^3*v + 3*u^4*v - 3*u^2*v^2 + 3*u^3*v^2 + u^2*v^3 + 2*u*v*x - 2*u^2*v*x - 2*u^3*v*x + 2*u^4*v*x - 4*u*v^2*x + 4*u^3*v^2*x + 2*u*v^3*x + 2*u^2*v^3*x + u*v*x^2 - 2*u^2*v*x^2 + u^3*v*x^2 - v^2*x^2 - 5*u*v^2*x^2 + 5*u^2*v^2*x^2 + u^3*v^2*x^2 + v^3*x^2 + 4*u*v^3*x^2 + u^2*v^3*x^2 - 2*v^2*x^3 + 2*u^2*v^2*x^3 + 2*v^3*x^3 + 2*u*v^3*x^3 - v^2*x^4 + u*v^2*x^4 + v^3*x^4"
+	],
+	"regulator_retained":true,
+	"projection":"Exact integer 88-to-21 map in every slot, before contracting the 3197-dimensional coproduct index",
+	"alphabet_sha256":"c67a734bfdf43314faf904689831fdb01e04efd3d6beba382b5f380f4cc4b246",
+	"prefix_nonzero":5964769,
+	"prefix_active_latent":3110,
+	"component":{
+		"odd1":{
+			"dimension":[
+				194481,
+				441
+			],
+			"common_denominator":256,
+			"latent_support_overlap":1658,
+			"stored_entry_count":3139824,
+			"word_count":0,
+			"leading_symbol_zero":true,
+			"sum_absolute_scaled_coefficients":0,
+			"seconds":0.511104
+		},
+		"odd2":{
+			"dimension":[
+				194481,
+				441
+			],
+			"common_denominator":256,
+			"latent_support_overlap":1340,
+			"stored_entry_count":3109463,
+			"word_count":0,
+			"leading_symbol_zero":true,
+			"sum_absolute_scaled_coefficients":0,
+			"seconds":0.408745
+		},
+		"odd3":{
+			"dimension":[
+				194481,
+				441
+			],
+			"common_denominator":256,
+			"latent_support_overlap":1573,
+			"stored_entry_count":3115760,
+			"word_count":0,
+			"leading_symbol_zero":true,
+			"sum_absolute_scaled_coefficients":0,
+			"seconds":0.457762
+		}
+	}
+}

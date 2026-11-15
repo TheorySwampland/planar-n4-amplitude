@@ -1,0 +1,33 @@
+{
+  "source": "https://arxiv.org/src/2605.28955v2",
+  "retrieved": "2026-11-15",
+  "archive": "three-loop-source.tar",
+  "archive_bytes": 4932597,
+  "archive_sha256": "3bd28c6d66dff63685c22e350b4e4e7b6d07166f212841608dc71da26d79b390",
+  "file": [
+    {
+      "path": "anc/NMHVFF3L4pt_Ratio_cop1234.wxf",
+      "source_member": "anc/NMHVFF3L4pt_Ratio_cop1234.wxf",
+      "bytes": 1786391,
+      "sha256": "8650dfd2afd36b2b53001a993730682b3a11e6e83b6013ad9f6a4315d74e1abb"
+    },
+    {
+      "path": "anc/NMHVFF3L4pt_Ratio_cop56_odd2.wxf",
+      "source_member": "anc/NMHVFF3L4pt_Ratio_cop56_odd2.wxf",
+      "bytes": 249552,
+      "sha256": "150b2fcf12107fd76a33216ebbca0e6a2b0416afccb28d5fc6edf9135ec3c8db"
+    },
+    {
+      "path": "anc/NMHVFF3L4pt_Ratio_cop56_odd3.wxf",
+      "source_member": "anc/NMHVFF3L4pt_Ratio_cop56_odd3.wxf",
+      "bytes": 301558,
+      "sha256": "ed45f2e6a454209554dbee0563be2c78d9e16e6339c6f6d446ba6e0ea8730926"
+    },
+    {
+      "path": "anc/NMHVFF3L4pt_Ratio_cop56_odd1.wxf",
+      "source_member": "anc/NMHVFF3L4pt_Ratio_cop56_odd1.wxf",
+      "bytes": 305309,
+      "sha256": "4d8b8290c21f205e7770c25f329f97121a4cf44d40698293fcc85017082ef927"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Three-loop leading logarithm of the highest-length first collinear jet; independent FF target versus published BFKL moment",
+  "input": "arXiv:2012.12286v2, anc/cEandRsymbols.txt",
+  "input_sha256": "60e91781255db34adb1dcda6ab67e58b705b8f68913b83d179cf427d204feed2",
+  "boundary_alphabet": [
+    "u",
+    "1-u",
+    "v"
+  ],
+  "scaled_jet_word_count": 130,
+  "scaling": "multiply the weight-five first-v jet by u(1-u)",
+  "higher_log_power_present": false,
+  "ordinary_log_v_squared_coefficient_words": 6,
+  "ordinary_log_v_squared_coefficient": [
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      "6"
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      "6"
+    ],
+    [
+      [
+        0,
+        1,
+        1
+      ],
+      "4"
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      "4"
+    ],
+    [
+      [
+        1,
+        0,
+        1
+      ],
+      "6"
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      "6"
+    ]
+  ],
+  "BFKL_moment": "I[E\u00b2]=2[Li3(u)+Li3(b)-log(u)Li2(u)-log(b)Li2(b)-zeta(3)+log(u)log(b)(log(u)+log(b))]",
+  "BFKL_clockwise_tail": "D_hat_v^(3)|Y\u00b2=-Y\u00b2 I[E\u00b2]",
+  "exact_antipodal_match": true,
+  "function_representative": "[2Li3(u)+2Li3(1-u)+3log(u)log(1-u)(log(u)+log(1-u))]/[u(1-u)]",
+  "caution": "Only maximal length three of the ordinary log(v)^2 first-power coefficient is compared; no full three-loop function or all-loop proof follows"
+}

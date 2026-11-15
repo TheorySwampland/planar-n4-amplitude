@@ -1,0 +1,23 @@
+{
+  "scope": "Exact Born FFOPE density and fixed-relative-pole cancellation after arbitrary powers of the one-loop energy; no full BFKL intertwiner claimed",
+  "scalar_gamma_cancellation": true,
+  "scalar_density_center_difference": "-24*pi**2/((d**2 + 1)*(d**2 + 4)*(cosh(pi*d) + cosh(2*pi*q)))",
+  "fermion_density_after_delta": "2*pi**2/sinh(pi*q)**2",
+  "gluon_density_after_delta": "-pi**2/cosh(pi*q)**2",
+  "fixed_pole_residue": {
+    "i": "4*I*pi**2/(cosh(2*pi*q) - 1)",
+    "2i": "-I*pi**2/cosh(pi*q)**2"
+  },
+  "energy_identity": "E_(1/2)(q+i*k/2)+E_(1/2)(q-i*k/2)=2*E_((k+1)/2)(q), k positive integer",
+  "arbitrary_k_recurrence_pair_cancellation": true,
+  "relative_pole_all_energy_moments": true,
+  "fermion_zero_momentum_energy": "H_psi(q)=8*zeta(3)*q^2+O(q^4)",
+  "fermion_contour_contact": "Real contour shifted upward contributes +4*sigma to the zeroth moment only; all moments k>=1 are regular at q=0",
+  "BFKL_adjacent_energy_average": "E_BFKL(m,q)=(H(q,i*(m+1))+H(q,i*(m-1)))/8, m>=1",
+  "source_sha256": {
+    "paperII.tex": "d8580dfa11af9cb8fa1bc94037a2554616ce5e2c551c0eddbe071f5e340240c3",
+    "Born_level_form_factor_OPE.nb": "790c5f95e2f10dd264cbdfd93717a264b8c8a44dfd07a206adfa483270e3ec25",
+    "OPE-predictions.txt": "8941178f874db3d12d8ae8655f7cf9d6c822a9e7cd324d675e0ab55b01adb18c"
+  },
+  "fermion_phase": "Ancillary matrix part is i/(r-s+2i); paperII.tex displayed equation58 omits i; FFIII equation115 agrees with ancillary"
+}

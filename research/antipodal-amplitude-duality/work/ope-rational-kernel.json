@@ -1,0 +1,60 @@
+{
+  "scope": "Exact rational-coordinate identities and endpoint/resultant alphabet closure; physical Born formulas supplied separately",
+  "scalar_coordinate": "u=1/(1+exp(2sigma)); gauge=sech(sigma)",
+  "plus_y_inverse": "x*(1 - u)/(u*(1 - x))",
+  "minus_y_inverse": "u*(1 - x)/(x*(1 - u))",
+  "plus_jacobian": "-1/(-u + x)",
+  "minus_jacobian": "1/(-u + x)",
+  "scalar_operator": "(log(u(1-u))*h(u)+integral_0^u (h(u)-h(x))/(u-x) dx+integral_u^1 (h(u)-h(x))/(x-u) dx)/2",
+  "scalar_seed_integrand": "-(y-y\u00b2/2)/2 * [1/((1-u+u*y)*(v+(1-v)*y))+1/((u+(1-u)*y)*(1-v+v*y))]",
+  "scalar_alphabet": [
+    "u",
+    "v",
+    "1-u",
+    "1-v",
+    "1-u-v"
+  ],
+  "scalar_factor_certificate": {
+    "seed_0": [
+      "u",
+      "u + v - 1",
+      "u - 1",
+      "v",
+      "v - 1"
+    ],
+    "seed_1": [
+      "u",
+      "u + v - 1",
+      "u - 1",
+      "v",
+      "v - 1"
+    ],
+    "one_coordinate_pushforward": [
+      "u",
+      "u + v - 1",
+      "u - 1",
+      "v",
+      "v - 1"
+    ]
+  },
+  "pair_coordinate": "A=exp(2sigma)",
+  "pair_alphabet": [
+    "A",
+    "1-A",
+    "1+A"
+  ],
+  "pair_factor_certificate": {
+    "A_times_z": [
+      "A",
+      "A + 1",
+      "A - 1"
+    ],
+    "A_over_z": [
+      "A",
+      "A + 1",
+      "A - 1"
+    ]
+  },
+  "mixed_shift_warning": "Crossing an A-dependent pole from one summand with an inverse-A pole from the other is unnecessary; integrate the linear summands separately",
+  "all_checks_passed": true
+}

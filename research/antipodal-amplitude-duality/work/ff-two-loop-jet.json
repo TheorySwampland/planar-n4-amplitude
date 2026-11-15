@@ -1,0 +1,38 @@
+{
+  "source": "arXiv:1201.4170v2, equations (4.32)-(4.33), full function-level remainder",
+  "scope": "New leading collinear asymptotic of an independent physical formula; no antipodal identity used",
+  "variable": "v->0 at fixed u in (0,1), w=1-u-v",
+  "definition": {
+    "b": "1-u",
+    "A": "log(u)",
+    "B": "log(1-u)"
+  },
+  "jet": "R3^(2)=v*(C1*log(v)+C0)+O(v^2*log(v)^3)",
+  "C1": "4*(log(1-u)+u)*(log(u)+1-u)/(u*(1-u))",
+  "C0": "-C1-8+8*zeta(2)+8*(Li3(u)+Li3(1-u)-zeta(3))/(u*(1-u))",
+  "higher_log_coefficients_zero": [
+    2,
+    3
+  ],
+  "landen_identity": "Li3(-u/(1-u))=-Li3(u)-Li3(1-u)+zeta(3)+zeta(2)*log(1-u)-log(u)*log(1-u)^2/2+log(1-u)^3/6",
+  "landen_derivative_check": true,
+  "reflection_check": true,
+  "ope_jet": "T^2*(-2*C1(u0)*tau+C0(u0)), u0=1/(1+S^2), T=exp(-tau)",
+  "length_three_jet": "[8*Li3(u)+8*Li3(1-u)+4*log(u)*log(1-u)*log(v)]/[u*(1-u)], modulo constants and shorter iterated length",
+  "numerical_branch_check": [
+    {
+      "u": "2/5",
+      "v": "1e-4",
+      "actual": "-0.000491202372324707444358841694874",
+      "leading_jet": "-0.000491148414837418194350617566668",
+      "error_over_v2_log_v": "0.585835974677153205260528"
+    },
+    {
+      "u": "2/5",
+      "v": "1e-6",
+      "actual": "-0.00000760191847209800882178809978412",
+      "leading_jet": "-0.00000760191035394006040077735131846",
+      "error_over_v2_log_v": "0.5876118667030447727620222"
+    }
+  ]
+}

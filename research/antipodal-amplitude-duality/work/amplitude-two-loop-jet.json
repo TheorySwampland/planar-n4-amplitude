@@ -1,0 +1,49 @@
+{
+  "scope": "Complete two-loop six-point remainder restricted before expansion; not a truncated OPE sector",
+  "source": "Goncharov-Spradlin-Vergu-Volovich arXiv:1006.5703v2 equations (2)-(6)",
+  "source_url": "https://arxiv.org/html/1006.5703v2#S2",
+  "normalization": "4 times the historical GSVV two-loop remainder, in g\u00b2=lambda/(4*pi)\u00b2",
+  "domain": "0<u<1, 0<v<1-u; w=1-u-v; limit v->0 at fixed u",
+  "notation": {
+    "t": "log((1-u)/u)",
+    "L": "log(v)"
+  },
+  "restriction": "x_i^+=x_i^-=-d_i; J=0; 1-1/hat_u_i=-a_i",
+  "restricted_formula": "8 sum_i Jhat4(d_i)-2 sum_i Li4(-a_i)-(sum_i Li2(-a_i))\u00b2/2+13*pi^4/45",
+  "Jhat4": "Li4(-d)-t Li3(-d)+t\u00b2 Li2(-d)/2-t\u00b3 Li1(-d)/6, t=log(d)",
+  "sum_Li2_coefficients": [
+    "-(3*L**2 + 3*t**2 + pi**2)/3",
+    "-2*(t + u - 1)/(u - 1)"
+  ],
+  "sum_Li4_coefficients": [
+    "-(15*L**4 + 90*L**2*t**2 + 30*pi**2*L**2 + 15*t**4 + 30*pi**2*t**2 + 7*pi**4)/180",
+    "-(3*L**2*t + t**3 + pi**2*t + 6*u - 6)/(3*(u - 1))"
+  ],
+  "sum_Jhat4_coefficients": [
+    "(15*L**4 + 15*t**4 - 14*pi**4)/360",
+    "(3*L**2*u - 3*L**2 - 6*L*u + 6*L + t**3 + 6*u - 6)/(6*(u - 1))"
+  ],
+  "constant_jet": "0",
+  "first_v_coefficient": "2*L**2 - 8*L - 2*t**2 - 2*pi**2/3 + 12",
+  "first_T2_coefficient": "-8*sigma**2 + 8*tau**2 + 16*tau - 2*pi**2/3 + 12",
+  "one_gluon_coefficient_match": true,
+  "higher_twist_scope": "The summed additional sectors have no net T\u00b2 contribution at two loops; no individual-sector or all-loop exclusion follows",
+  "numerical_sanity": [
+    {
+      "u": "2/5",
+      "v": "1e-6",
+      "actual": "0.00049735149486323830581843343232352615",
+      "first_jet": "0.00049735220824297961298810863670402861",
+      "error": "-7.133797413071696752e-10",
+      "error_over_v2_logv2": "-3.7375489894903170147"
+    },
+    {
+      "u": "2/5",
+      "v": "1e-7",
+      "actual": "0.000065362214301877433343767978748457412",
+      "first_jet": "0.000065362223985937032673485589444494798",
+      "error": "-9.6840595993297176107e-12",
+      "error_over_v2_logv2": "-3.7276059489616083344"
+    }
+  ]
+}

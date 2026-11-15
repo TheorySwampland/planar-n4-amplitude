@@ -1,0 +1,100 @@
+{
+  "scope": "Algebraic first-entry boundary test from independently constructed amplitude data; physical discontinuity requires a continuation prescription",
+  "input_sha256": "c220c9a6f3760d2fea5c598420c5c0a31cdc9f4c2b4c8945e728fc67b37a227d",
+  "boundary_alphabet": [
+    "u",
+    "1-u",
+    "v"
+  ],
+  "first_entry_boundary": {
+    "hat_u": "log(v)+log((1-u)/u)",
+    "hat_v": "0",
+    "hat_w": "log(v)-log((1-u)/u)"
+  },
+  "boundary_cut_word_count": {
+    "hat_u": 0,
+    "hat_v": 8,
+    "hat_w": 0
+  },
+  "boundary_cut_symbol": {
+    "hat_u": [],
+    "hat_v": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        "8"
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        "-4"
+      ],
+      [
+        [
+          0,
+          2,
+          1
+        ],
+        "-4"
+      ],
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        "-4"
+      ],
+      [
+        [
+          1,
+          1,
+          0
+        ],
+        "8"
+      ],
+      [
+        [
+          1,
+          2,
+          0
+        ],
+        "-4"
+      ],
+      [
+        [
+          2,
+          0,
+          1
+        ],
+        "-4"
+      ],
+      [
+        [
+          2,
+          1,
+          0
+        ],
+        "-4"
+      ]
+    ],
+    "hat_w": []
+  },
+  "highest_jet_identity": "S_(n-1)(FF first v power)=-rev(Phi D_hat_v)/[u(1-u)]",
+  "two_loop_independent_jet_match": true,
+  "cut_representative": "8[-Li3(u)-Li3(1-u)+log(u)Li2(u)+log(1-u)Li2(1-u)]-4log(u)log(1-u)Y",
+  "Y": "log(v)-log(u)-log(1-u)=Lead log(1-hat_v)",
+  "MRK_reduced_ratio": {
+    "hat_u/(1-hat_v)": "(1-u)^2",
+    "hat_w/(1-hat_v)": "u^2"
+  },
+  "real_Regge_coordinate": "z=(1-u)/u; reduced ratios=z^2/(1+z)^2,1/(1+z)^2",
+  "clockwise_cut_convention": "If cut/pullback/limit commute, Disc_hat_v=-2*pi*i*D_hat_v at highest iterated length",
+  "caution": "No all-loop physical equation, MPL theorem, or general commutation of discontinuity and restriction is assumed"
+}

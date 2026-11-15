@@ -1,0 +1,85 @@
+{
+  "scope": "Generic finite-regulator dihedral action on physical prefactor basis; no loop coefficients used",
+  "frame": "Z4=Z3-eps*Z2+eps*tau*PZ1+eps^2*rho*PZ2",
+  "reflection": "Z'_i=diag(1,1,-1,-1)*Z_(3-i), chi'_i=-chi_(3-i)",
+  "momentum_order": [
+    2,
+    1,
+    4,
+    3
+  ],
+  "rational_identity": [
+    {
+      "type": "ordinary",
+      "index": 1,
+      "image": 4,
+      "fermion_scale": "1",
+      "exact": true
+    },
+    {
+      "type": "ordinary",
+      "index": 2,
+      "image": 3,
+      "fermion_scale": "1",
+      "exact": true
+    },
+    {
+      "type": "ordinary",
+      "index": 3,
+      "image": 2,
+      "fermion_scale": "1",
+      "exact": true
+    },
+    {
+      "type": "ordinary",
+      "index": 4,
+      "image": 1,
+      "fermion_scale": "1",
+      "exact": true
+    },
+    {
+      "type": "boundary",
+      "index": 1,
+      "image": 4,
+      "fermion_scale": "-eps*(eps*rho - tau - 1)",
+      "exact": true
+    },
+    {
+      "type": "boundary",
+      "index": 2,
+      "image": 3,
+      "fermion_scale": "-1",
+      "exact": true
+    },
+    {
+      "type": "boundary",
+      "index": 3,
+      "image": 2,
+      "fermion_scale": "-1/(eps**2*rho - eps + 1)",
+      "exact": true
+    },
+    {
+      "type": "boundary",
+      "index": 4,
+      "image": 1,
+      "fermion_scale": "-(eps**2*rho - eps + 1)/(eps*(eps*rho - tau - 1))",
+      "exact": true
+    }
+  ],
+  "triangle1": {
+    "cut_separation_invariant": true,
+    "fermionic_difference_invariant": true,
+    "angle_numerator_invariant": true,
+    "denominator_spinor_multiset_invariant": true,
+    "root": "r2^2=lambda(u1,u3,1); r2'=r2 on the transported branch"
+  },
+  "coefficient_action": {
+    "E1": "E4",
+    "E4": "E1",
+    "O1": "O1",
+    "T1": "T1"
+  },
+  "odd_coefficient": "O1=f_minus_1+f_minus_4 is invariant under the coefficient gauge ambiguity",
+  "lower_to_upper": "(E1-E4+O1-T1)'=-(E1-E4-O1+T1)",
+  "qualification": "Coefficient action requires physical dihedral symmetry and the stated prefactor decomposition; endpoint limit interchange remains separate"
+}

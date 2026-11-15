@@ -1,0 +1,40 @@
+{
+  "scope": "Local pole and integration-by-parts identities; no physical BFKL intertwiner is asserted",
+  "pole": "d0=2*q+i*(2*k+1), k>=0",
+  "energy_principal_part": "4*i/epsilon",
+  "energy_regular_part": "2*(psi(-k+2*i*q)+psi(k+1-2*i*q)+2*psi(k+1)-4*psi(1))",
+  "BFKL_rewrite": "2*E_BFKL(2*k,2*q)+4*H_k+2*k/(4*q^2+k^2)-2*sum_{j=-k}^k 1/(j+2*i*q)",
+  "zero_spin_convention": "the term 2*k/(4*q^2+k^2) is zero at k=0",
+  "density_residue": "24*pi/(((d0)^2+1)*((d0)^2+4)*sinh(2*pi*q))",
+  "weighted_identity": "Res(rho*H*f)=Res(rho*(V*f+4*i*df/depsilon))",
+  "V": "4*(psi(k+1-2*i*q-i*epsilon/2)+psi(k+1-i*epsilon/2)-2*psi(1)-i*P'(d0+epsilon)/P(d0+epsilon))",
+  "residue_power_0_through_3": [
+    "rminus",
+    "h0*rminus + 4*I*r0",
+    "h0**2*rminus + 8*I*h0*r0 + 8*I*h1*rminus - 16*r1",
+    "h0**3*rminus + 12*I*h0**2*r0 + 24*I*h0*h1*rminus - 48*h0*r1 - 48*h1*r0 - 48*h2*rminus - 64*I*r2"
+  ],
+  "trigonometric_identity_exact": true,
+  "recurrence_sample": [
+    {
+      "k": 0,
+      "q": "7/19",
+      "recurrence_absolute_error": "0.0"
+    },
+    {
+      "k": 1,
+      "q": "7/19",
+      "recurrence_absolute_error": "1.44890865261227397880145908654204668490920499170226211033321838238968e-70"
+    },
+    {
+      "k": 2,
+      "q": "7/19",
+      "recurrence_absolute_error": "0.0"
+    },
+    {
+      "k": 4,
+      "q": "7/19",
+      "recurrence_absolute_error": "2.89781730522454795760291817308409336981840998340452422066643676477936e-70"
+    }
+  ]
+}

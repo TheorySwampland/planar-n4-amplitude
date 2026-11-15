@@ -1,0 +1,93 @@
+{
+  "scope": "Pure weight-two MPL counterexample to preservation of collinear power order by word reversal; not a physical amplitude counterexample",
+  "alphabet": [
+    "u",
+    "v",
+    "-u - v + 1",
+    "1 - u",
+    "1 - v",
+    "u + v"
+  ],
+  "arguments": [
+    "v/(1 - u)",
+    "v/(u + v)",
+    "v/((1 - u)*(u + v))"
+  ],
+  "coefficient": [
+    1,
+    1,
+    -1
+  ],
+  "f": "sum_i coefficient_i Li2(argument_i)",
+  "g": "sum_i coefficient_i Li2(1-argument_i)-zeta(2)",
+  "reversed_symbol_exact": true,
+  "f_v_coefficient": "0",
+  "f_v2_coefficient": "-1/(2*u*(u - 1))",
+  "g_v_coefficient": "log(u)/(1 - u) + log(1 - u)/u",
+  "g_v_at_half": "-4*log(2)",
+  "f_symbol": [
+    [
+      [
+        0,
+        3
+      ],
+      -1
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      -1
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        5,
+        3
+      ],
+      1
+    ]
+  ],
+  "g_symbol": [
+    [
+      [
+        3,
+        0
+      ],
+      -1
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        5,
+        2
+      ],
+      -1
+    ],
+    [
+      [
+        5,
+        3
+      ],
+      1
+    ]
+  ],
+  "frobenius_first_jet": "H1=(1-ad_R0)^(-1)R1",
+  "forward": "U=(1+v H1+O(v\u00b2)) v^R0 B(u)",
+  "inverse": "U^-1=B(u)^-1 v^-R0 (1-v H1+O(v\u00b2))",
+  "finite_noncommuting_recurrence_check": true,
+  "inverse_jet_check": true
+}

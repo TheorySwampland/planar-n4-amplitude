@@ -211,6 +211,8 @@ Their difference is \(2O_1\). Thus exchanging the two spurious roots alone does 
 
 The odd leading symbols vanish for the computed two-loop input, so this distinction is invisible there, and both endpoint limits are already controlled by the separate regional calculation. Equations (11)–(13) explain why those finite-order results do not automatically establish an all-loop boundary theorem when \(O_1\) can survive.
 
+The later [physical reversal calculation](upper-endpoint-reflection.md) does transport lower to minus upper, including the odd coefficient. It also proves that the finite reversal changes a genuine transverse normal direction, and takes the far endpoint outside the original small-regulator chart. Thus exchanging spurious roots remains insufficient; physical reversal resolves the coefficient sign but leaves a precise path-deformation requirement. A separate [three-loop contraction](qbar-three-loop-odd-limit.md) finds that the odd leading symbols also vanish at the next input loop on the standard path, without implying an all-loop or direction-independent statement.
+
 Equations (8)–(10) supply a concrete one-dimensional relative path and its left physical boundary condition for a proposed cut correspondence. The target remains \(2\operatorname{rev}C_a^{(L)}\), the reversed amplitude first-entry tail. A map from that amplitude cut class to (8), with the required scalar and contour data, is still missing.
 
 ## Reproduction and scope
