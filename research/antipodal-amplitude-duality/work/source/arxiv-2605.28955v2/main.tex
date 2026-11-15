@@ -1,0 +1,476 @@
+\documentclass[aps,prl,twocolumn,superscriptaddress,floatfix,reprint,preprintnumbers]{revtex4-2}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{subcaption}
+\usetikzlibrary{calc,arrows,decorations.markings,shapes.misc,decorations.pathmorphing}
+\usepackage{CJK}
+\usepackage{makecell}
+\usepackage{booktabs,tabularx}
+
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\tr}{\operatorname{tr}}
+\def\boxsize{0.55}
+\def\blobsize{0.45cm}
+\def\bwblobsize{0.28cm}
+\newcommand{\blackdot}{\node[circle, fill=black, draw, inner sep=0pt, minimum size=\bwblobsize]}
+\newcommand{\whitedot}{\node[circle, fill=white, draw, inner sep=0pt, minimum size=\bwblobsize]}
+\newcommand{\greyblob}{\node[circle, fill=black!20, draw, inner sep=1pt, minimum size=\blobsize]}
+\newcommand{\drawULblack}{\blackdot (UL) at (-\boxsize,  \boxsize) {};}
+\newcommand{\drawURblack}{\blackdot (UR) at ( \boxsize,  \boxsize) {};}
+\newcommand{\drawLRblack}{\blackdot (LR) at ( \boxsize, -\boxsize) {};}
+\newcommand{\drawLLblack}{\blackdot (LL) at (-\boxsize, -\boxsize) {};}
+\newcommand{\drawULwhite}{\whitedot (UL) at (-\boxsize,  \boxsize) {};}
+\newcommand{\drawURwhite}{\whitedot (UR) at ( \boxsize,  \boxsize) {};}
+\newcommand{\drawLLwhite}{\whitedot (LL) at (-\boxsize, -\boxsize) {};}
+\newcommand{\drawUL}[1]{\greyblob (UL) at (-\boxsize,  \boxsize) {#1};}
+\newcommand{\drawUR}[1]{\greyblob (UR) at ( \boxsize,  \boxsize) {#1};}
+\newcommand{\drawLR}[1]{\greyblob (LR) at ( \boxsize, -\boxsize) {#1};}
+\newcommand{\drawLL}[1]{\greyblob (LL) at (-\boxsize, -\boxsize) {#1};}
+\newcommand{\drawLRempty}{\coordinate (LR) at ( \boxsize, -\boxsize);}
+\newcommand{\drawboxinternallines}{\draw (UL) -- (UR) -- (LR) -- (LL) -- (UL);}
+
+\begin{document}
+\preprint{MPP-2026-88}
+
+\title{Bootstrapping the Four-Point NMHV Stress-Tensor Form Factor}
+
+\begin{CJK*}{UTF8}{}
+\CJKfamily{gbsn}
+\author{Song He (何颂)}
+\email{songhe@itp.ac.cn}
+\affiliation{New Cornerstone Laboratory, Institute of Theoretical Physics, Chinese Academy of Sciences, Beijing 100190, China}
+\affiliation{School of Fundamental Physics and Mathematical Sciences, Hangzhou Institute for Advanced Study, UCAS \& ICTP-AP, Hangzhou, 310024, China}
+\author{Jiahao Liu (刘家昊)}
+\email{liujiahao@itp.ac.cn}
+\affiliation{New Cornerstone Laboratory, Institute of Theoretical Physics, Chinese Academy of Sciences, Beijing 100190, China}
+\affiliation{School of Physical Sciences, University of Chinese Academy of Sciences, No. 19A Yuquan Road, Beijing 100049, China}
+\author{Qinglin Yang (杨清霖)}
+\email{qlyang@mpp.mpg.de}
+\affiliation{Max Planck Institut f\"ur Physik, Werner Heisenberg Institut, D-85748 Garching bei M\"unchen, Germany}
+
+\begin{abstract}
+We bootstrap the four-point next-to-maximally helicity-violating (NMHV) form factor of the chiral stress-tensor supermultiplet in planar maximally supersymmetric Yang-Mills theory through three loops at the symbol level. At two loops, an ansatz built from NMHV leading singularities and the relevant five-point one-mass integral function space is fixed uniquely by physical constraints; the resulting ratio function symbol contains 78 letters, all drawn from the 88-letter alphabet previously identified in the four-point MHV sector. At three loops, using this 88-letter alphabet as input and imposing extended Steinmann relations satisfied by the minimally-subtracted hard function, together with other physical constraints, we determine the three-loop symbol uniquely. Both results pass soft, double-soft and directional dual conformal invariance (DDCI) checks, provide the first multi-loop non-MHV form-factor data, and support the universality of the 88-letter alphabet for four-point form factors beyond the MHV sector.
+\end{abstract}
+
+\maketitle
+\end{CJK*}
+
+\section{Introduction}
+Gluon fusion is the dominant production mechanism for Higgs bosons at colliders. Consequently, the corresponding scattering amplitudes are key observables for testing the Standard Model and probing new physics. In the large-top-mass limit, Higgs-plus-parton amplitudes can be reduced to form factors of gauge-invariant effective operators \cite{Wilczek:1977zn,Shifman:1978zn}, making the analytic calculation and investigation of form factors an essential component of particle-physics studies.
+
+In modern scattering-amplitude research, supersymmetric form factors of the chiral stress-tensor supermultiplet \cite{vanNeerven:1985ja} (half-BPS form factors) in planar maximally supersymmetric Yang-Mills theory ($\mathcal{N}{=}4$ sYM) have become a useful counterpart of the Higgs-production form factor; see the recent review \cite{Arkani-Hamed:2022rwr}. They retain enough structure from scattering amplitudes to admit many of the same modern tools, while the off-shell operator insertion introduces genuinely new features. Examples include the form factor/periodic Wilson-loop duality \cite{Maldacena:2010kp,Alday:2007he,Brandhuber:2010ad,Brandhuber:2011tv,Gao:2013dza}, which has been used to compute two-loop MHV form factors at all multiplicities \cite{Li:2024rkq}, recursion relations for tree-level objects and loop integrands~\cite{Bianchi:2018peu}, Grassmannian geometry and on-shell diagrams for leading singularities~\cite{Frassek:2015rka,Bork:2016hst,Bork:2016xfn}, color-kinematics duality \cite{Boels:2012ew,Yang:2016ear,Lin:2021kht,Lin:2021lqo}, the form factor operator product expansion (OPE) \cite{Sever:2020jjx,Sever:2021nsq,Sever:2021xga,Basso:2023gfu}, and the Steinmann/cluster bootstrap program (see the review \cite{Caron-Huot:2020bkp}). For form factors of the stress-tensor supermultiplet, or equivalently the half-BPS $\mathrm{Tr}(\phi^2)$ multiplet, this bootstrap program has enabled the determination of the three-point MHV form factor up to eight loops and the four-point MHV form factor up to four loops \cite{Dixon:2020bbt,Dixon:2022xqh,Dixon:2022rse,Dixon:2024yvq,Guo:2024bsd,MHV:fourloop}; see also \cite{Guan:2023gsz} for the three-loop three-point non-planar correction. The related three-point MHV form factor of the $\mathrm{Tr}(\phi^3)$ operator has been calculated to six loops~\cite{Basso:2024hlx,Henn:2024pki}; see also \cite{Guo:2021bym,Guo:2022pdw} for the two-loop four-point case.
+
+Beyond their calculational accessibility, half-BPS form factors have revealed a variety of hidden symmetries and analytic structures. At tree level and one loop, they have been shown to possess a dual-conformal-invariance structure~\cite{Bianchi:2018rrj}. At higher perturbative orders, the three-point MHV form factor is organized by a $C_2$-type cluster algebra, while the four-point MHV form factor involves, through four loops, a stable 88-letter symbol alphabet. More strikingly, the three-point MHV form factor was found to be antipodally dual to the six-point MHV amplitude \cite{Dixon:2021tdw,Dixon:2023kop}. A closely related antipodal self-duality was later uncovered in the four-point MHV form factor \cite{Dixon:2022xqh}, offering an explanation for the three-point duality. Furthermore, three-point MHV form factors were found to coincide with the maximally transcendental parts of $H\to ggg$ amplitudes \cite{Brandhuber:2012vm,Duhr:2012fh,Chen:2025utl}, providing another important example of the principle of maximal transcendentality between $\mathcal{N}{=}4$ sYM and QCD \cite{Kotikov:2002ab,Kotikov:2004er,Dixon:2017nat}. The study of half-BPS form factors is therefore expected to reveal, in a controlled setting, deeper mathematical and physical structures underlying collider processes involving Higgs production.
+
+These advances have so far been concentrated mainly in the MHV sector. In this work, we extend the study of half-BPS form factors beyond the MHV sector by bootstrapping the four-point NMHV form factor at the symbol level~\cite{Goncharov:2010jf,Duhr:2011zq}. For non-MHV sectors, one encounters nontrivial leading-singularity prefactors and a richer set of physical constraints and limits. We organize the ansatz in terms of three classes of form-factor leading singularities as kinematic prefactors. At two loops, instead of constructing all integrable symbols directly from the 113 letters of the master integrals, we build on the known five-point one-mass function space \cite{Abreu:2020jxa,Chicherin:2021dyp,Abreu:2021smk,Abreu:2023rco} constructed by the canonical differential equation method \cite{Henn:2013pwa,Henn:2014qga}. Physical consistency conditions then fix the two-loop result uniquely; its symbol contains 78 letters, all drawn from the 88-letter alphabet of the four-point MHV form factors up to four loops.
+
+This observation provides the starting point for the three-loop bootstrap. We assume that the same 88-letter alphabet applies to the three-loop minimally-subtracted hard function. We then construct the symbol space from these letters and impose the extended Steinmann relations \cite{Caron-Huot:2019vjl,Caron-Huot:2019bsq,He:2021mme} on the resulting weight-six symbol space. Together with the leading-singularity decomposition and the physical constraints used at lower-loop order, these conditions fix the symbol of the three-loop NMHV hard function.
+
+The resulting two- and three-loop symbols pass several independent consistency checks, including soft and double-soft limits and directional dual conformal invariance. They provide evidence that four-point form factors, in both MHV and NMHV sectors, are governed by the same 88-letter alphabet, with their hard functions obeying analogous extended Steinmann relations. These results provide the first multi-loop non-MHV form-factor data and open a path toward higher-loop four-point form factors and their underlying mathematical structure.
+
+
+\section{NMHV Form Factor Ratio Function and Leading Singularities}
+We consider the four-point super form factor in the large-$N_c$ limit~\cite{Brandhuber:2011tv,Bork:2012tt},
+\begin{equation}
+    \mathcal{F}_4(p_i,q,\eta_i):=\int{\rm d}^4x {\rm d}^4\theta^+\ \text{e}^{{-}\text{i}(q x{+}\theta^+\gamma)}\langle \Omega_4|\mathcal{T}(x,\theta^+)|0\rangle
+\end{equation}
+where the chiral stress-tensor multiplet is $\mathcal{T}(x,\theta^+)=\text{Tr}(\phi(x)^2)+\cdots+(\theta^+)^4\mathcal{L}(x)$, with $\mathcal{L}(x)$ denoting the chiral on-shell Lagrangian of $\mathcal{N}=4$ sYM, and $\langle\Omega_4|$ is the four-particle external superstate depending on $\{p_i,\eta_i\}$. This quantity has a natural decomposition \cite{Bork:2011cj,Brandhuber:2011tv}
+\begin{equation}
+    \mathcal{F}_4=\mathcal{F}_{4,0}+\mathcal{F}_{4,1}+\mathcal{F}_{4,2},
+\end{equation}
+where $\mathcal{F}_{4,k}$ denotes the \(\mathrm{N}^k\mathrm{MHV}\) sector and has Grassmann degree $4k+8$. The MHV sector $\mathcal{F}_{4,0}$ has been studied previously in the bootstrap literature \cite{Dixon:2022xqh} and has recently been extended to four loops \cite{MHV:fourloop}. We define the ratio function by
+\begin{equation}
+    \cF_{4,1} = \cF_{4,0} \, \cR_4 \, .
+\end{equation}
+The two-loop bootstrap below is performed directly for the infrared-finite ratio function $\cR_4^{(2)}$, while at three loops we use the associated minimally-subtracted hard function, obtained by subtracting the universal infrared singularities from the form factor.
+
+The kinematics of $\mathcal{F}_{4,1}$ depends on four massless external legs $p_i$ and one off-shell operator momentum,
+\(
+q=\sum_{i=1}^4 p_i
+\),
+with $p_i^2=0$ and $q^2\neq0$.
+We use the eight dimensionless invariants~\cite{Dixon:2022xqh}
+\begin{equation}
+    \begin{aligned}
+    u_i =
+    \frac{(p_i+p_{i+1})^2}{q^2},\ \ 
+    v_i =
+    \frac{(p_i+p_{i+1}+p_{i+2})^2}{q^2}\,,
+    \end{aligned}
+\end{equation}
+with $1\leq i\leq4$, which obey three independent linear relations: $-u_1+u_3+v_4+v_1=1$ together with two independent cyclic images; these leave five independent kinematic variables. In practice, we implement the kinematics using periodic momentum twistors and an OPE parametrization \cite{Sever:2020jjx,Sever:2021nsq,Sever:2021xga,Basso:2023gfu}; explicit parametrizations are given in the Supplemental Material.
+
+Supersymmetric form factors at $L$ loops admit a decomposition into products of supersymmetric kinematic prefactors, known as \textit{leading singularities} or \textit{$R$-invariants} \cite{Drummond:2008vq,Cachazo:2008vp,Bullimore:2009cb}, and weight-$2L$ transcendental functions. At one loop, the four-point NMHV form factor involves three types of leading singularities \cite{Bork:2012tt,Bianchi:2018rrj}: two box-type $R$-invariants $R_1 = R_{241}$ and $\bar{R}_1 = R_{144}$, together with the algebraic $R$-invariant $S_1 = R_{12,34}$, arising from three-mass-triangle cuts. They can be computed from supersymmetric on-shell diagrams, as shown in Fig.~\ref{fig:leading-singularities}. In the diagrams, black/white trivalent vertices denote three-point MHV and \(\overline{\mathrm{MHV}}\) superamplitudes respectively. Gray blobs denote higher-point form-factor/amplitude vertices, and the integer inside each blob labels its N$^k$MHV degree \(k\). A double line marks the off-shell momentum carried by the operator insertion. The prefactor $\bar{R}_1$ is drawn in a different but equivalent on-shell representation compared to Ref.~\cite{Bianchi:2018rrj}, making its parity relation to $R_1$ manifest. We provide more details about these leading singularities and their expressions in terms of momentum twistors in the Supplemental Material.
+
+\begin{figure}[t]
+    \centering
+    \begin{minipage}{0.31\linewidth}
+        \centering
+        \begin{tikzpicture}[thick, scale=0.72]
+          \drawLLblack
+          \drawULwhite
+          \drawURblack
+          \drawLR{$\scriptstyle{0}$}
+          \drawboxinternallines
+          \draw (UL) -- ++(135:0.6) node[above left=-2pt] {$2$};
+          \draw (UR) -- ++(45:0.6) node[above right=-2pt] {$3$};
+          \draw (LR) -- ++(0:0.6) node[right=-2pt] {$4$};
+          \draw[double] (LR) -- ++(-90:0.6);
+          \draw (LL) -- ++(-135:0.6) node[below left=-2pt] {$1$};
+        \end{tikzpicture}
+
+        $R_{241}\equiv R_1$
+    \end{minipage}\hfill
+    \begin{minipage}{0.31\linewidth}
+        \centering
+        \begin{tikzpicture}[thick, scale=0.72]
+          \drawLLwhite
+          \drawULblack
+          \drawURwhite
+          \drawLR{$\scriptstyle{1}$}
+          \drawboxinternallines
+          \draw (UL) -- ++(135:0.6) node[above left=-2pt] {$2$};
+          \draw (UR) -- ++(45:0.6) node[above right=-2pt] {$3$};
+          \draw (LR) -- ++(0:0.6) node[right=-2pt] {$4$};
+          \draw[double] (LR) -- ++(-90:0.6);
+          \draw (LL) -- ++(-135:0.6) node[below left=-2pt] {$1$};
+        \end{tikzpicture}
+
+        $R_{144}\equiv \bar{R}_1$
+    \end{minipage}\hfill
+    \begin{minipage}{0.31\linewidth}
+        \centering
+        \begin{tikzpicture}[thick, scale=0.72]
+        \coordinate (T1) at ( 0.45 ,  0.78);
+        \coordinate (T2) at ( 0.45 , -0.78);
+        \coordinate (T3) at (-0.9 ,  0.0 );
+        \draw (T1) -- (T2) -- (T3) -- (T1);
+        \draw (T1) -- ++( 60:0.6) node[above right=-2pt] {$1$};
+        \draw (T1) -- ++(  0:0.6) node[right] {$2$};
+        \draw (T2) -- ++(  0:0.6) node[right] {$3$};
+        \draw (T2) -- ++(-60:0.6) node[below right=-2pt] {$4$};
+        \draw[double] (T3) -- ++(180:0.6);
+        \node[circle, fill=black!20, draw, minimum size=0.42cm, inner sep=1pt] at ( 0.45 ,  0.78) {$\scriptstyle{0}$};
+        \node[circle, fill=black!20, draw, minimum size=0.42cm, inner sep=1pt] at ( 0.45 , -0.78) {$\scriptstyle{0}$};
+        \end{tikzpicture}
+
+        $R_{12,34}\equiv S_1$
+    \end{minipage}
+    \caption{Three types of leading singularities.}
+    \label{fig:leading-singularities}
+    \vspace{-3ex}
+\end{figure}
+
+Motivated by the on-shell-diagram construction and the Grassmannian interpretation of supersymmetric on-shell functions \cite{Arkani-Hamed:2012zlh,Frassek:2015rka}, we conjecture that these three classes of leading singularities suffice to organize the four-point NMHV form factor to \textit{all loop orders} \footnote{We note that the leading singularities of the form factor at all loop orders, along with their corresponding on-shell diagrams, can always be obtained from the one-loop on-shell functions through gluing operations, such as BCFW bridges and inverse-soft factors \cite{Arkani-Hamed:2012zlh}. Similar to the case of scattering amplitudes, these operations do not introduce additional $R$-invariants beyond one-loop leading singularities. The successful two- and three-loop bootstraps below provide nontrivial evidence for this conjecture. }.
+
+As a consequence of our conjecture, $\cR_4$ at arbitrary $L$ loops
+always admits the decomposition
+\begin{equation}\label{eq:allloop}
+\begin{aligned}
+    \cR_4^{(L)}
+    = \sum_{i=1}^4 \Bigl(
+        R_i\,f_i^{(L)}
+        + \bar{R}_i\,\bar{f}_i^{(L)}
+      \Bigr)
+      + \sum_{i=1}^2 S_i\,f_{s,i}^{(L)} \, ,
+\end{aligned}
+\end{equation}
+where $R_i$, $\bar{R}_i$ and $S_i$ are cyclic images of $R_1$, $\bar{R}_1$, $S_1$ respectively, and $f_a^{(L)}$ are weight-$2L$ transcendental functions. Since $R_1$ and $\bar{R}_1$ are related by parity, it is natural to introduce the combinations
+\begin{equation}
+    R^\pm_i=R_i \pm \bar{R}_i,\ \ f_{\pm,i}^{(L)}=\frac{f_{i}^{(L)}\pm\bar{f}_{i}^{(L)}}{2} \, ,\ i=1,\ldots,4.
+\end{equation}
+In this basis the cyclic ansatz becomes
+\begin{equation}\label{eq:cycansatz}
+\begin{aligned}
+    \cR_4^{(L)}
+    = \sum_{i=1}^4
+    \Bigl(
+        R_{i}^{+} f_{+,i}^{(L)}
+        + R_{i}^{-} f_{-,i}^{(L)}
+    \Bigr)
+    + \sum_{i=1}^2 S_{i} f_{s,i}^{(L)} \, .
+\end{aligned}
+\end{equation}
+With this choice, $f_{+,i}^{(L)}$ and $f_{s,i}^{(L)}$ are spacetime parity even, while $f_{-,i}^{(L)}$ is parity odd. We note that the four $R_{i}^{-}$ are not independent. Comparing the BCFW representation of the tree-level ratio function with its parity-conjugate representation gives the linear relation~\cite{Bork:2014eqa}:
+\begin{equation}\label{eq:oddrel}
+    R_{1}^{-}-R_{2}^{-}
+    +R_{3}^{-}-R_{4}^{-}=0\, .
+\end{equation}
+Therefore, one should eliminate the redundant odd prefactor. After using Eq.~\eqref{eq:oddrel}, the parity-odd part of the ansatz can be written as
+\begin{equation}\label{eq:genuine-odd}
+   R_{1}^{-}\bigl(f_{-,1}+f_{-,4}\bigr)
+   + R_{2}^{-}\bigl(f_{-,2}-f_{-,4}\bigr)
+   + R_{3}^{-}\bigl(f_{-,3}+f_{-,4}\bigr)\,.
+\end{equation}
+In other words, three independent combinations of the four functions $f_{-,i}$ already capture all physical information of the parity-odd part.
+
+Before turning to the explicit bootstrap, we recall the tree- and one-loop results. At tree level, only the parity-even functions are present (for $i=1,2,3,4$),
+\begin{equation}
+    f_{+,i}^{(0)}=\frac{1}{2}\,,
+    \qquad
+    f_{-,i}^{(0)}=f_{s,i}^{(0)}=0\, .
+\end{equation}
+\textit{i.e.} the tree-level NMHV form factor is given by the cyclic sum of the parity-even leading singularities alone. At one loop, the parity-odd function is still absent, while the parity-even and algebraic sectors are given by weight-two functions~\cite{Bork:2012tt,Bianchi:2018peu},
+\begin{equation}
+    f_{-,i}^{(1)}=0\,,
+    \qquad
+    f_{+,i}^{(1)}=V_i\,,
+    \qquad
+    f_{s,i}^{(1)}=T_i\, ,
+\end{equation}
+where $V_i$ denotes the corresponding finite part of a one-mass box function and two two-mass-hard box functions~\cite{Bianchi:2018rrj}, while $T_i$ is the corresponding finite three-mass triangle function.
+
+
+
+
+
+\section{Two-Loop bootstrap}
+\paragraph*{\underline{1. Two-loop function space}} At two loops, rather than constructing symbols from an alphabet, we start from the known symbol space of two-loop five-point one-mass Feynman integrals~\cite{Abreu:2020jxa,Chicherin:2021dyp,Abreu:2021smk,Abreu:2023rco}, supplemented by the relevant products of lower-weight functions. For the non-planar integral topologies, we only need the topologies in which the non-planar leg is massive, so only the five integral families in Fig.~\ref{fig_families_int} enter the calculation. This is the natural input for the transcendental function basis of the present problem, analogous to previous bootstraps for amplitudes and form factors~\cite{Guo:2021bym,Guo:2022qgv,Carrolo:2025pue,Carrolo:2025agz,Carrolo:2026qpu}. Collecting the symbols of all these functions gives a space of size 989 with 113 symbol letters. The relevant algebraic dependence involves four square roots
+\begin{equation}
+   \left\{ r_1{=}\sqrt{\lambda(u_2,u_4,1)},\  \Sigma_1{=}\sqrt{\lambda(u_1 u_4,u_2 u_3,v_1 v_3)}\right\}
+\end{equation}
+and their cyclic images $\{r_2, \Sigma_2\}$ with $\lambda(x,y,z):=x^2{+}y^2{+}z^2{-}2xy{-}2xz{-}2yz$, together with the parity-odd Lorentz invariant
+$\text{tr}_5:=4i\epsilon_{\mu\nu\rho\sigma}p_1^\mu p_2^\nu p_3^\rho p_4^\sigma$. Since we are bootstrapping the ratio function, however, the final answer must be a finite combination of master integrals with all infrared divergences canceled, which reduces the initial space to 638. Combined with the cyclic ansatz, this gives an initial count of $3\times 638=1914$ unknowns.
+
+
+\begin{figure}[t]
+	\centering
+	\begin{subfigure}{0.15\textwidth}\centering
+		\includegraphics[scale=0.25]{figures/mzz_pb.pdf}
+		\caption{PBmzz} 
+		\label{fig:pbmzz}
+	\end{subfigure}
+	\begin{subfigure}{0.15\textwidth}\centering
+		\includegraphics[scale=0.25]{figures/zmz_pb.pdf}
+		\caption{PBzmz}
+		\label{fig:pbzmz}
+	\end{subfigure}
+	\begin{subfigure}{0.15\textwidth}\centering
+		\includegraphics[scale=0.25]{figures/zzz_pb.pdf}
+		\caption{PBzzz}
+		\label{fig:pbzzz}
+	\end{subfigure}
+	\begin{subfigure}{0.15\textwidth}\centering
+		\includegraphics[scale=0.25]{figures/zzz_hb.pdf}
+		\caption{HBzzz}
+		\label{fig:hbzzz}
+	\end{subfigure}
+	\begin{subfigure}{0.20\textwidth}\centering
+		\includegraphics[scale=0.25]{figures/zz.pdf}
+		\caption{DPzz}
+		\label{fig:zz}
+	\end{subfigure}
+	\caption{Two-loop five-point one-mass Feynman integral families for form factor bootstrap. } 
+	\label{fig_families_int}
+    \vspace{-2ex}
+\end{figure}
+
+
+\paragraph*{\underline{2. Fixing the ansatz}} We now constrain this ansatz by imposing symmetry, spurious-pole cancellation, and multi-collinear consistency conditions. 
+
+We first impose the symmetry constraints, consisting of Galois invariance under sign flips of the algebraic roots, spacetime parity, and dihedral symmetry. We then impose spurious-pole cancellation. Up to dihedral symmetry, the leading singularities have one type of unphysical pole, $\langle 3,4,1^+,3^+\rangle\to0$, written in the periodic momentum-twistor notation reviewed in the Supplemental Material. Cancellation of this unphysical pole requires the full ratio function to satisfy
+\begin{equation}
+    f_{4}-\bar{f}_1+f_{s,1}\biggr|_{\langle 3,4,1^+,3^+\rangle\to0}\to0 \, .
+\end{equation}
+
+
+\begin{table}[t]
+    \caption{Numbers of unknowns for two-loop ratio function bootstrap.}
+    \label{tab:bootstrap}
+    \centering
+    \small
+    \begin{ruledtabular}
+    \begin{tabular}{lc}
+        Condition &  Unknowns left \\
+        \hline
+        \addlinespace[1pt]
+        Finiteness & 1914 \\
+        \addlinespace[1pt]
+        Galois and parity symmetry &  605 \\
+        \addlinespace[1pt]
+        Dihedral symmetry &  308 \\
+        \addlinespace[1pt]
+        Spurious-pole cancellation &  88 \\
+        \addlinespace[1pt]
+        Collinear limit  &  7 \\
+        \addlinespace[1pt]
+        Triple-collinear limit &  0 \\
+        \addlinespace[1pt]
+        Soft limit &  0 \\
+        \addlinespace[1pt]
+        Double-soft limit &  0 \\
+        \addlinespace[1pt]
+          Directional dual conformal invariance & 0\\ \addlinespace[0pt]
+	    \end{tabular}
+	    \end{ruledtabular}
+        \vspace{-3ex}
+	\end{table}
+
+
+
+We then impose the multi-collinear limits. In the collinear limit $p_4 \parallel p_3$, the four-point ratio function reduces to the three-point result, which vanishes at any loop order. Since only the prefactors $\bar{R}_{2}$, $\bar{R}_{3}$, and $S_1$ survive in this limit, and all three reduce to the same three-point NMHV tree prefactor, the vanishing of the three-point ratio function requires
+\begin{equation}
+    \bar{f}_{2}+\bar{f}_{3}+f_{s,1}\biggr|_{p_4 \parallel p_3}\to0 \, .
+\end{equation}
+We next impose the triple-collinear consistency condition \cite{Catani:1998nv,Catani:2003vu,Badger:2015cxa}: in the limit $p_4 \parallel p_3 \parallel p_2$, the four-point NMHV form factor factorizes into the product of a two-point MHV form factor and the $\mathcal{N}{=}4$ triple-collinear splitting function of Grassmann degree four.
+The splitting function can be extracted from the triple-collinear limit of six-point NMHV amplitudes \cite{Kosower:2010yk}. The corresponding amplitude/form-factor comparison is illustrated in Fig.~\ref{fig:triple-collinear}.
+In this limit, the form factor leading singularities reduce to linear combinations of the six-point NMHV amplitude $R$-invariants $(i)$, $i=1,\ldots,6$, as
+\begin{equation}
+\begin{aligned}
+R^\pm_1&\to (5)\pm (2), & R^{\pm}_2&\to (6) \pm (3), \\
+R^\pm_3&\to (1) \pm  (4), & R^\pm_4&\to 0, \\
+S_1&\to (1)+(4), & S_2&\to (2)+(5) .
+\end{aligned}
+\end{equation}
+Using the identity $(1)+(3)+(5)=(2)+(4)+(6)$ to eliminate $(6)$, we have the following constraints on the ansatz:
+\begin{equation}
+\begin{aligned}
+& f_{s,1}+f_2 + f_3 \to g_1, & f_{s,2}+\bar{f}_1-f_2\to g_2, \\
+&\bar{f}_2 + f_2 \to g_3, & f_{s,1}-f_2 + f_3 \to g_4, \\
+& f_{s,2}+f_1+f_2\to g_5. 
+\end{aligned}
+\end{equation}
+Here $g_i$ denotes the transcendental function multiplying the six-point NMHV amplitude invariant $(i)$ in the known two-loop data \cite{Kosower:2010yk}. Together with the preceding constraints, the ansatz is determined uniquely; the dimension counts at each step are summarized in Table~\ref{tab:bootstrap}.
+
+\begin{figure}[!tbp]
+    \centering
+    \begin{tikzpicture}[
+        line width=0.6pt,
+        scale=0.82,
+        transform shape,
+        line cap=round,
+        line join=round,
+        every node/.style={font=\footnotesize},
+        object/.style={circle,draw,very thick,fill=white,minimum size=0.80cm,inner sep=0pt},
+        split/.style={circle,draw,very thick,fill=white,minimum size=0.64cm,inner sep=0pt}
+    ]
+        \coordinate (A) at (1.0,1.35);
+        \foreach \ang/\lab in {90/1^+,30/2^+,-30/3^-,-90/4^-,-150/5^-,150/6^+}{
+            \draw[very thick] ($(A)+(\ang:0.40)$) -- ($(A)+(\ang:0.92)$);
+            \node at ($(A)+(\ang:1.15)$) {$\lab$};
+        }
+        \node[object] at (A) {$\mathcal{A}_6$};
+
+        \draw[->,thick] (2.10,1.35) -- (3.00,1.35)
+            node[midway,yshift=28pt,fill=white,inner sep=1.5pt,font=\scriptsize]
+            {$p_2\parallel p_3\parallel p_4$};
+
+        \coordinate (aL) at (4.10,1.35);
+        \draw[very thick] ($(aL)+(90:0.40)$) -- ($(aL)+(90:0.90)$) node[above] {$1^+$};
+        \draw[very thick] ($(aL)+(150:0.40)$) -- ($(aL)+(150:0.90)$) node[left] {$6^+$};
+        \draw[very thick] ($(aL)+(-150:0.40)$) -- ($(aL)+(-150:0.90)$) node[left] {$5^-$};
+        \draw[very thick] ($(aL)+(0:0.40)$) -- ($(aL)+(0:0.95)$)
+            node[pos=0.70,yshift=7pt] {$-$};
+        \node[object] at (aL) {$\mathcal{A}_4$};
+
+        \node at (5.30,1.35) {$\times$};
+
+        \coordinate (aR) at (6.45,1.35);
+        \draw[very thick] ($(aR)+(180:0.32)$) -- ($(aR)+(180:0.92)$)
+            node[pos=0.55,yshift=7pt] {$+$};
+        \draw[very thick] ($(aR)+(0,0.24)$) -- ++(1.28,0) node[right] {$2^+$};
+        \draw[very thick] (aR) -- ++(1.28,0) node[right] {$3^-$};
+        \draw[very thick] ($(aR)+(0,-0.24)$) -- ++(1.28,0) node[right] {$4^-$};
+        \node[split] at (aR) {$Sp$};
+
+        \coordinate (F) at (1.0,-1.45);
+        \draw[very thick] ($(F)+(-1.02,0.04)$) -- ($(F)+(-0.40,0.04)$);
+        \draw[very thick] ($(F)+(-1.02,-0.04)$) -- ($(F)+(-0.40,-0.04)$);
+        \draw[very thick] ($(F)+(90:0.40)$) -- ($(F)+(90:0.90)$) node[above] {$1^-$};
+        \draw[very thick] ($(F)+(30:0.40)$) -- ($(F)+(30:0.92)$) node[right] {$2^+$};
+        \draw[very thick] ($(F)+(-30:0.40)$) -- ($(F)+(-30:0.92)$) node[right] {$3^-$};
+        \draw[very thick] ($(F)+(-90:0.40)$) -- ($(F)+(-90:0.90)$) node[below] {$4^-$};
+        \node[object] at (F) {$\mathcal{F}_4$};
+
+        \draw[->,thick] (2.10,-1.45) -- (3.00,-1.45)
+            node[midway,yshift=28pt,fill=white,inner sep=1.5pt,font=\scriptsize]
+            {$p_2\parallel p_3\parallel p_4$};
+
+        \coordinate (fL) at (4.10,-1.45);
+        \draw[very thick] ($(fL)+(-0.95,0.04)$) -- ($(fL)+(-0.40,0.04)$);
+        \draw[very thick] ($(fL)+(-0.95,-0.04)$) -- ($(fL)+(-0.40,-0.04)$);
+        \draw[very thick] ($(fL)+(90:0.40)$) -- ($(fL)+(90:0.90)$) node[above] {$1^-$};
+        \draw[very thick] ($(fL)+(0:0.40)$) -- ($(fL)+(0:0.95)$)
+            node[pos=0.70,yshift=7pt] {$-$};
+        \node[object] at (fL) {$\mathcal{F}_2$};
+
+        \node at (5.30,-1.45) {$\times$};
+
+        \coordinate (fR) at (6.45,-1.45);
+        \draw[very thick] ($(fR)+(180:0.32)$) -- ($(fR)+(180:0.92)$)
+            node[pos=0.55,yshift=7pt] {$+$};
+        \draw[very thick] ($(fR)+(0,0.24)$) -- ++(1.28,0) node[right] {$2^+$};
+        \draw[very thick] (fR) -- ++(1.28,0) node[right] {$3^-$};
+        \draw[very thick] ($(fR)+(0,-0.24)$) -- ++(1.28,0) node[right] {$4^-$};
+        \node[split] at (fR) {$Sp$};
+    \end{tikzpicture}
+    \caption{Triple-collinear matching between the six-point NMHV amplitude and the four-point NMHV form factor on one super-component.}
+    \label{fig:triple-collinear}
+    \vspace{-3ex}
+\end{figure}
+
+
+\paragraph*{\underline{3. Two-loop result}} The resulting two-loop ratio function passes several independent checks. It vanishes in the soft limit, and in the double-soft limit it reduces to the $(+-)$-helicity double soft-gluon current function \cite{Zhu:2020ftr,Czakon:2022dwk} in $\mathcal{N}{=}4$ sYM, which can also be extracted from six-point NMHV amplitudes. Moreover, it is directional-dual-conformally invariant (DDCI) \cite{Bern:2018oao,Chicherin:2018wes} in the \(q^2\to0\) limit, as observed previously in three- and four-point MHV form factors \cite{Lin:2021lqo,Guo:2022qgv,Guo:2024bsd}.
+
+A notable feature of the result is that, although the initial two-loop function space involves 113 symbol letters, the final ratio function symbol contains only 78 letters, all lying inside the 88-letter alphabet observed in the four-point MHV form factor through four loops. Further details of the alphabet are given in the Supplemental Material.
+
+
+\section{Three-Loop Steinmann Bootstrap}
+
+The containment of the two-loop NMHV symbol letters in the 88-letter MHV alphabet motivates the conjecture that the same alphabet is sufficient for four-point NMHV form factors at {\it all loops}. We test this conjecture by bootstrapping the three-loop hard-function symbol from this 88-letter alphabet.
+
+For this purpose, we use the minimally-subtracted hard function, which is finite after universal infrared subtraction and is related to the ratio function by \(H_{4,1}=H_{4,0}\mathcal R_4\). We construct the weight-six integrable symbol space from the 88-letter alphabet and impose extended Steinmann conditions on this space. Together with the leading-singularity organization and the physical constraints used at lower loop order, these conditions determine the three-loop hard-function symbol uniquely; the dimension counts are summarized in Table~\ref{tab:bootstrap3}. More details are given in the Supplemental Material.
+
+The resulting hard function has the expected soft and double-soft behavior. After converting it back to the ratio function, we also verify DDCI in the \(q^2\to0\) limit. These independent checks support both the leading-singularity organization and the 88-letter alphabet beyond two loops.
+
+
+\begin{table}[t]
+    \caption{Numbers of unknowns for three-loop hard function bootstrap.}
+    \label{tab:bootstrap3}
+    \centering
+    \small
+    \begin{ruledtabular}
+    \begin{tabular}{lc}
+        Condition & Unknowns left \\
+        \hline \addlinespace[1pt]
+        ES-satisfied integrable symbols & \(54603\times 3\) \\ \addlinespace[1pt]
+        Galois, parity, and dihedral symmetry & \(22241\) \\ \addlinespace[3pt]
+        \makecell[l]{Spurious-pole cancellation, well-defined \\ multi-collinear limits} & 318 \\ \addlinespace[3pt]
+        Eliminate redundancy of the ansatz & 60 \\ \addlinespace[1pt]
+        Explicit collinear limit & 21 \\ \addlinespace[1pt]
+        Explicit triple-collinear limit & 0 \\ \addlinespace[1pt]
+        Explicit soft and double-soft limit & 0 \\ \addlinespace[1pt]
+        Directional dual conformal invariance & 0 \\ \addlinespace[1pt]
+	    \end{tabular}
+	    \end{ruledtabular}
+        \vspace{-3ex}
+	\end{table}
+
+\section{Discussion and Outlook}
+We have bootstrapped the planar four-point NMHV form factor of the chiral stress-tensor supermultiplet in $\cN{=}4$ sYM through three loops at the symbol level.
+The two- and three-loop ratio-function and hard-function data are provided in the ancillary files, whose structure is described in the Supplemental Material.
+
+Despite the nontrivial bootstrap procedures through three loops, no letters beyond the 88-letter alphabet of the four-point MHV sector are required. This provides strong evidence for the stability of the 88-letter alphabet for four-point form factors to all loop orders in ${\cal N}{=}4$ sYM, analogous to the roles of $A_3$ and $E_6$ for six- and seven-point amplitudes and $C_2$ for three-point form factors.  One may also ask whether an antipodal duality analogous to the MHV case survives here, which involves only the parity-even part; it would be interesting to understand what object, if any, should be dual to it.
+
+
+It would also be useful to further study the potential physical implications of our result for Higgs physics, especially Higgs-to-jet amplitudes in the large-top-mass limit. In particular, it would be interesting to obtain the full function-level result and study its relation to the maximal-weight part of recent two-loop Higgs-plus-two-jets results~\cite{DeLaurentis:2026brm}, in analogy with the generalized maximal-weight principle found in \cite{Carrolo:2026qpu}. Several kinematic limits are also worth investigating, including Regge limits \cite{DelDuca:2022skz}, multi-particle factorization \cite{Dixon:2014iba}, light-like limit~\cite{Guo:2022qgv}, and self-crossing kinematics \cite{Dixon:2016epj}, and are expected to yield valuable physical insights into topics such as double parton scattering and BFKL evolution with Higgs production.
+
+
+
+
+\section{Acknowledgments}
+We thank Lance Dixon, Johannes Henn and Zhenjie Li for inspiring discussions, and Lance Dixon, Johannes Henn and Gang Yang for helpful comments on the draft. S.H. is supported by the National Natural Science Foundation of China under Grant No. 12225510, 12447101, and by the New Cornerstone Science Foundation.  Q.Y. is supported by the European Union (ERC, UNIVERSE PLUS, 101118787). Views and opinions expressed are however those of the authors only and do not necessarily reflect those of the European Union or the European Research Council Executive Agency. Neither the European Union nor the granting authority can be held responsible for them. J.L. thanks the Max Planck Institute for Physics for its hospitality during the course of this work.
+
+
+\bibliographystyle{apsrev4-2}
+\bibliography{refs}
+
+\input{supplement}
+
+\end{document}

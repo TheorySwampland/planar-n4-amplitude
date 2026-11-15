@@ -1,0 +1,618 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{Dixon:2011pw}
+L.~J. Dixon, J.~M. Drummond and J.~M. Henn, \emph{{Bootstrapping the three-loop
+  hexagon}}, \href{https://doi.org/10.1007/JHEP11(2011)023}{\emph{JHEP}
+  {\bfseries 1111} (2011) 023}
+  [\href{https://arxiv.org/abs/1108.4461}{{\ttfamily 1108.4461}}].
+
+\bibitem{Dixon:2011nj}
+L.~J. Dixon, J.~M. Drummond and J.~M. Henn, \emph{{Analytic result for the
+  two-loop six-point NMHV amplitude in $\mathcal{N}=4$ super Yang-Mills
+  theory}}, \href{https://doi.org/10.1007/JHEP01(2012)024}{\emph{JHEP}
+  {\bfseries 1201} (2012) 024}
+  [\href{https://arxiv.org/abs/1111.1704}{{\ttfamily 1111.1704}}].
+
+\bibitem{Dixon:2013eka}
+L.~J. Dixon, J.~M. Drummond, M.~von Hippel and J.~Pennington, \emph{{Hexagon
+  functions and the three-loop remainder function}},
+  \href{https://doi.org/10.1007/JHEP12(2013)049}{\emph{JHEP} {\bfseries 1312}
+  (2013) 049} [\href{https://arxiv.org/abs/1308.2276}{{\ttfamily 1308.2276}}].
+
+\bibitem{Dixon:2014voa}
+L.~J. Dixon, J.~M. Drummond, C.~Duhr and J.~Pennington, \emph{{The four-loop
+  remainder function and multi-Regge behavior at NNLLA in planar $\mathcal{N} =
+  4$ super-Yang-Mills theory}},
+  \href{https://doi.org/10.1007/JHEP06(2014)116}{\emph{JHEP} {\bfseries 1406}
+  (2014) 116} [\href{https://arxiv.org/abs/1402.3300}{{\ttfamily 1402.3300}}].
+
+\bibitem{Dixon:2014iba}
+L.~J. Dixon and M.~von Hippel, \emph{{Bootstrapping an NMHV amplitude through
+  three loops}}, \href{https://doi.org/10.1007/JHEP10(2014)065}{\emph{JHEP}
+  {\bfseries 1410} (2014) 65}
+  [\href{https://arxiv.org/abs/1408.1505}{{\ttfamily 1408.1505}}].
+
+\bibitem{Drummond:2014ffa}
+J.~M. Drummond, G.~Papathanasiou and M.~Spradlin, \emph{{A Symbol of
+  Uniqueness: The Cluster Bootstrap for the 3-Loop MHV Heptagon}},
+  \href{https://doi.org/10.1007/JHEP03(2015)072}{\emph{JHEP} {\bfseries 03}
+  (2015) 072} [\href{https://arxiv.org/abs/1412.3763}{{\ttfamily 1412.3763}}].
+
+\bibitem{Dixon:2015iva}
+L.~J. Dixon, M.~von Hippel and A.~J. McLeod, \emph{{The four-loop six-gluon
+  NMHV ratio function}},
+  \href{https://doi.org/10.1007/JHEP01(2016)053}{\emph{JHEP} {\bfseries 01}
+  (2016) 053} [\href{https://arxiv.org/abs/1509.08127}{{\ttfamily
+  1509.08127}}].
+
+\bibitem{Caron-Huot:2016owq}
+S.~Caron-Huot, L.~J. Dixon, A.~McLeod and M.~von Hippel, \emph{{Bootstrapping a
+  Five-Loop Amplitude Using Steinmann Relations}},
+  \href{https://doi.org/10.1103/PhysRevLett.117.241601}{\emph{Phys. Rev. Lett.}
+  {\bfseries 117} (2016) 241601}
+  [\href{https://arxiv.org/abs/1609.00669}{{\ttfamily 1609.00669}}].
+
+\bibitem{Dixon:2016apl}
+L.~J. Dixon, M.~von Hippel, A.~J. McLeod and J.~Trnka, \emph{{Multi-loop
+  positivity of the planar $ \mathcal{N} = 4$ SYM six-point amplitude}},
+  \href{https://doi.org/10.1007/JHEP02(2017)112}{\emph{JHEP} {\bfseries 02}
+  (2017) 112} [\href{https://arxiv.org/abs/1611.08325}{{\ttfamily
+  1611.08325}}].
+
+\bibitem{Dixon:2016nkn}
+L.~J. Dixon, J.~Drummond, T.~Harrington, A.~J. McLeod, G.~Papathanasiou and
+  M.~Spradlin, \emph{{Heptagons from the Steinmann Cluster Bootstrap}},
+  \href{https://doi.org/10.1007/JHEP02(2017)137}{\emph{JHEP} {\bfseries 02}
+  (2017) 137} [\href{https://arxiv.org/abs/1612.08976}{{\ttfamily
+  1612.08976}}].
+
+\bibitem{Drummond:2018caf}
+J.~Drummond, J.~Foster, {\"O}.~G{\"u}rdo{\u{g}}an and G.~Papathanasiou,
+  \emph{{Cluster adjacency and the four-loop NMHV heptagon}},
+  \href{https://doi.org/10.1007/JHEP03(2019)087}{\emph{JHEP} {\bfseries 03}
+  (2019) 087} [\href{https://arxiv.org/abs/1812.04640}{{\ttfamily
+  1812.04640}}].
+
+\bibitem{Caron-Huot:2019vjl}
+S.~Caron-Huot, L.~J. Dixon, F.~Dulat, M.~von Hippel, A.~J. McLeod and
+  G.~Papathanasiou, \emph{{Six-Gluon amplitudes in planar $ \mathcal{N} $ = 4
+  super-Yang-Mills theory at six and seven loops}},
+  \href{https://doi.org/10.1007/JHEP08(2019)016}{\emph{JHEP} {\bfseries 08}
+  (2019) 016} [\href{https://arxiv.org/abs/1903.10890}{{\ttfamily
+  1903.10890}}].
+
+\bibitem{Dixon:2020bbt}
+L.~J. Dixon, A.~J. McLeod and M.~Wilhelm, \emph{{A Three-Point Form Factor
+  Through Five Loops}},
+  \href{https://doi.org/10.1007/JHEP04(2021)147}{\emph{JHEP} {\bfseries 04}
+  (2021) 147} [\href{https://arxiv.org/abs/2012.12286}{{\ttfamily
+  2012.12286}}].
+
+\bibitem{Dixon:2022rse}
+L.~J. Dixon, {\"O}.~G{\"u}rdo{\u{g}}an, A.~J. McLeod and M.~Wilhelm,
+  \emph{{Bootstrapping a stress-tensor form factor through eight loops}},
+  \href{https://doi.org/10.1007/JHEP07(2022)153}{\emph{JHEP} {\bfseries 07}
+  (2022) 153} [\href{https://arxiv.org/abs/2204.11901}{{\ttfamily
+  2204.11901}}].
+
+\bibitem{Dixon:2023kop}
+L.~J. Dixon and Y.-T. Liu, \emph{{An eight loop amplitude via antipodal
+  duality}}, \href{https://doi.org/10.1007/JHEP09(2023)098}{\emph{JHEP}
+  {\bfseries 09} (2023) 098}
+  [\href{https://arxiv.org/abs/2308.08199}{{\ttfamily 2308.08199}}].
+
+\bibitem{Basso:2024hlx}
+B.~Basso, L.~J. Dixon and A.~G. Tumanov, \emph{{The Three-Point Form Factor of
+  $\textrm{Tr}\,\phi^3$ to Six Loops}},
+  \href{https://arxiv.org/abs/2410.22402}{{\ttfamily 2410.22402}}.
+
+\bibitem{Basso:2013vsa}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Spacetime and Flux Tube S-Matrices at
+  Finite Coupling for $\mathcal{N}=4$ Supersymmetric Yang-Mills Theory}},
+  \href{https://doi.org/10.1103/PhysRevLett.111.091602}{\emph{Phys. Rev. Lett.}
+  {\bfseries 111} (2013) 091602}
+  [\href{https://arxiv.org/abs/1303.1396}{{\ttfamily 1303.1396}}].
+
+\bibitem{Basso:2013aha}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Space-time S-matrix and Flux tube
+  S-matrix II. Extracting and Matching Data}},
+  \href{https://doi.org/10.1007/JHEP01(2014)008}{\emph{JHEP} {\bfseries 1401}
+  (2014) 008} [\href{https://arxiv.org/abs/1306.2058}{{\ttfamily 1306.2058}}].
+
+\bibitem{Basso:2014koa}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Space-time S-matrix and Flux-tube
+  S-matrix III. The two-particle contributions}},
+  \href{https://doi.org/10.1007/JHEP08(2014)085}{\emph{JHEP} {\bfseries 08}
+  (2014) 085} [\href{https://arxiv.org/abs/1402.3307}{{\ttfamily 1402.3307}}].
+
+\bibitem{Basso:2014nra}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Space-time S-matrix and Flux-tube
+  S-matrix IV. Gluons and Fusion}},
+  \href{https://doi.org/10.1007/JHEP09(2014)149}{\emph{JHEP} {\bfseries 09}
+  (2014) 149} [\href{https://arxiv.org/abs/1407.1736}{{\ttfamily 1407.1736}}].
+
+\bibitem{Basso:2015rta}
+B.~Basso, J.~Caetano, L.~Cordova, A.~Sever and P.~Vieira, \emph{{OPE for all
+  Helicity Amplitudes II. Form Factors and Data Analysis}},
+  \href{https://doi.org/10.1007/JHEP12(2015)088}{\emph{JHEP} {\bfseries 12}
+  (2015) 088} [\href{https://arxiv.org/abs/1508.02987}{{\ttfamily
+  1508.02987}}].
+
+\bibitem{Basso:2015uxa}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Hexagonal Wilson loops in planar ${
+  \mathcal N }=4$ SYM theory at finite coupling}},
+  \href{https://doi.org/10.1088/1751-8113/49/41/41LT01}{\emph{J. Phys. A}
+  {\bfseries 49} (2016) 41LT01}
+  [\href{https://arxiv.org/abs/1508.03045}{{\ttfamily 1508.03045}}].
+
+\bibitem{Sever:2020jjx}
+A.~Sever, A.~G. Tumanov and M.~Wilhelm, \emph{{Operator Product Expansion for
+  Form Factors}},
+  \href{https://doi.org/10.1103/PhysRevLett.126.031602}{\emph{Phys. Rev. Lett.}
+  {\bfseries 126} (2021) 031602}
+  [\href{https://arxiv.org/abs/2009.11297}{{\ttfamily 2009.11297}}].
+
+\bibitem{Sever:2021nsq}
+A.~Sever, A.~G. Tumanov and M.~Wilhelm, \emph{{An Operator Product Expansion
+  for Form Factors II. Born level}},
+  \href{https://doi.org/10.1007/JHEP10(2021)071}{\emph{JHEP} {\bfseries 10}
+  (2021) 071} [\href{https://arxiv.org/abs/2105.13367}{{\ttfamily
+  2105.13367}}].
+
+\bibitem{Sever:2021xga}
+A.~Sever, A.~G. Tumanov and M.~Wilhelm, \emph{{An Operator Product Expansion
+  for Form Factors III. Finite Coupling and Multi-Particle Contributions}},
+  \href{https://doi.org/10.1007/JHEP03(2022)128}{\emph{JHEP} {\bfseries 03}
+  (2022) 128} [\href{https://arxiv.org/abs/2112.10569}{{\ttfamily
+  2112.10569}}].
+
+\bibitem{Basso:2023bwv}
+B.~Basso and A.~G. Tumanov, \emph{{Wilson loop duality and OPE for super form
+  factors of half-BPS operators}},
+  \href{https://doi.org/10.1007/JHEP02(2024)022}{\emph{JHEP} {\bfseries 02}
+  (2024) 022} [\href{https://arxiv.org/abs/2308.08432}{{\ttfamily
+  2308.08432}}].
+
+\bibitem{Balitsky:1978ic}
+I.~I. Balitsky and L.~N. Lipatov, \emph{{The Pomeranchuk Singularity in Quantum
+  Chromodynamics}}, {\emph{Sov. J. Nucl. Phys.} {\bfseries 28} (1978) 822}.
+
+\bibitem{Kuraev:1977fs}
+E.~A. Kuraev, L.~N. Lipatov and V.~S. Fadin, \emph{{The Pomeranchuk Singularity
+  in Nonabelian Gauge Theories}}, {\emph{Sov. Phys. JETP} {\bfseries 45} (1977)
+  199}.
+
+\bibitem{Basso:2014pla}
+B.~Basso, S.~Caron-Huot and A.~Sever, \emph{{Adjoint BFKL at finite coupling: a
+  short-cut from the collinear limit}},
+  \href{https://doi.org/10.1007/JHEP01(2015)027}{\emph{JHEP} {\bfseries 01}
+  (2015) 027} [\href{https://arxiv.org/abs/1407.3766}{{\ttfamily 1407.3766}}].
+
+\bibitem{DelDuca:2019tur}
+V.~Del~Duca, S.~Druc, J.~M. Drummond, C.~Duhr, F.~Dulat, R.~Marzucca et~al.,
+  \emph{{All-order amplitudes at any multiplicity in the multi-Regge limit}},
+  \href{https://doi.org/10.1103/PhysRevLett.124.161602}{\emph{Phys. Rev. Lett.}
+  {\bfseries 124} (2020) 161602}
+  [\href{https://arxiv.org/abs/1912.00188}{{\ttfamily 1912.00188}}].
+
+\bibitem{Alday:2007hr}
+L.~F. Alday and J.~M. Maldacena, \emph{{Gluon scattering amplitudes at strong
+  coupling}}, \href{https://doi.org/10.1088/1126-6708/2007/06/064}{\emph{JHEP}
+  {\bfseries 06} (2007) 064} [\href{https://arxiv.org/abs/0705.0303}{{\ttfamily
+  0705.0303}}].
+
+\bibitem{Drummond:2007aua}
+J.~Drummond, G.~Korchemsky and E.~Sokatchev, \emph{{Conformal properties of
+  four-gluon planar amplitudes and Wilson loops}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2007.11.041}{\emph{Nucl. Phys. B}
+  {\bfseries 795} (2008) 385}
+  [\href{https://arxiv.org/abs/0707.0243}{{\ttfamily 0707.0243}}].
+
+\bibitem{Brandhuber:2007yx}
+A.~Brandhuber, P.~Heslop and G.~Travaglini, \emph{{MHV amplitudes in
+  $\mathcal{N}=4$ super Yang-Mills and Wilson loops}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2007.11.002}{\emph{Nucl. Phys. B}
+  {\bfseries 794} (2008) 231}
+  [\href{https://arxiv.org/abs/0707.1153}{{\ttfamily 0707.1153}}].
+
+\bibitem{Drummond:2007au}
+J.~Drummond, J.~Henn, G.~Korchemsky and E.~Sokatchev, \emph{{Conformal Ward
+  identities for Wilson loops and a test of the duality with gluon
+  amplitudes}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2009.10.013}{\emph{Nucl.Phys.}
+  {\bfseries B826} (2010) 337}
+  [\href{https://arxiv.org/abs/0712.1223}{{\ttfamily 0712.1223}}].
+
+\bibitem{Alday:2008yw}
+L.~F. Alday and R.~Roiban, \emph{{Scattering Amplitudes, Wilson Loops and the
+  String/Gauge Theory Correspondence}},
+  \href{https://doi.org/10.1016/j.physrep.2008.08.002}{\emph{Phys. Rept.}
+  {\bfseries 468} (2008) 153}
+  [\href{https://arxiv.org/abs/0807.1889}{{\ttfamily 0807.1889}}].
+
+\bibitem{Adamo:2011pv}
+T.~Adamo, M.~Bullimore, L.~Mason and D.~Skinner, \emph{{Scattering Amplitudes
+  and Wilson Loops in Twistor Space}},
+  \href{https://doi.org/10.1088/1751-8113/44/45/454008}{\emph{J. Phys. A}
+  {\bfseries 44} (2011) 454008}
+  [\href{https://arxiv.org/abs/1104.2890}{{\ttfamily 1104.2890}}].
+
+\bibitem{Brandhuber:2010ad}
+A.~Brandhuber, B.~Spence, G.~Travaglini and G.~Yang, \emph{{Form Factors in
+  $\mathcal{N}=4$ Super Yang-Mills and Periodic Wilson Loops}},
+  \href{https://doi.org/10.1007/JHEP01(2011)134}{\emph{JHEP} {\bfseries 01}
+  (2011) 134} [\href{https://arxiv.org/abs/1011.1899}{{\ttfamily 1011.1899}}].
+
+\bibitem{Alday:2007he}
+L.~F. Alday and J.~Maldacena, \emph{{Comments on gluon scattering amplitudes
+  via AdS/CFT}},
+  \href{https://doi.org/10.1088/1126-6708/2007/11/068}{\emph{JHEP} {\bfseries
+  0711} (2007) 068} [\href{https://arxiv.org/abs/0710.1060}{{\ttfamily
+  0710.1060}}].
+
+\bibitem{Bern:2008ap}
+Z.~Bern, L.~J. Dixon, D.~A. Kosower, R.~Roiban, M.~Spradlin, C.~Vergu et~al.,
+  \emph{{The Two-Loop Six-Gluon MHV Amplitude in Maximally Supersymmetric
+  Yang-Mills Theory}},
+  \href{https://doi.org/10.1103/PhysRevD.78.045007}{\emph{Phys. Rev.}
+  {\bfseries D78} (2008) 045007}
+  [\href{https://arxiv.org/abs/0803.1465}{{\ttfamily 0803.1465}}].
+
+\bibitem{Drummond:2008aq}
+J.~Drummond, J.~Henn, G.~Korchemsky and E.~Sokatchev, \emph{{Hexagon Wilson
+  loop = six-gluon MHV amplitude}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2009.02.015}{\emph{Nucl.Phys.}
+  {\bfseries B815} (2009) 142}
+  [\href{https://arxiv.org/abs/0803.1466}{{\ttfamily 0803.1466}}].
+
+\bibitem{Maldacena:2010kp}
+J.~Maldacena and A.~Zhiboedov, \emph{{Form factors at strong coupling via a
+  Y-system}}, \href{https://doi.org/10.1007/JHEP11(2010)104}{\emph{JHEP}
+  {\bfseries 11} (2010) 104} [\href{https://arxiv.org/abs/1009.1139}{{\ttfamily
+  1009.1139}}].
+
+\bibitem{Ben-Israel:2018ckc}
+R.~Ben-Israel, A.~G. Tumanov and A.~Sever, \emph{{Scattering amplitudes
+  \textemdash{} Wilson loops duality for the first non-planar correction}},
+  \href{https://doi.org/10.1007/JHEP08(2018)122}{\emph{JHEP} {\bfseries 08}
+  (2018) 122} [\href{https://arxiv.org/abs/1802.09395}{{\ttfamily
+  1802.09395}}].
+
+\bibitem{Bianchi:2018rrj}
+L.~Bianchi, A.~Brandhuber, R.~Panerai and G.~Travaglini, \emph{{Dual conformal
+  invariance for form factors}},
+  \href{https://doi.org/10.1007/JHEP02(2019)134}{\emph{JHEP} {\bfseries 02}
+  (2019) 134} [\href{https://arxiv.org/abs/1812.10468}{{\ttfamily
+  1812.10468}}].
+
+\bibitem{Drummond:2006rz}
+J.~M. Drummond, J.~Henn, V.~A. Smirnov and E.~Sokatchev, \emph{{Magic
+  identities for conformal four-point integrals}},
+  \href{https://doi.org/10.1088/1126-6708/2007/01/064}{\emph{JHEP} {\bfseries
+  01} (2007) 064} [\href{https://arxiv.org/abs/hep-th/0607160}{{\ttfamily
+  hep-th/0607160}}].
+
+\bibitem{Bern:2006ew}
+Z.~Bern, M.~Czakon, L.~J. Dixon, D.~A. Kosower and V.~A. Smirnov, \emph{{The
+  Four-Loop Planar Amplitude and Cusp Anomalous Dimension in Maximally
+  Supersymmetric Yang-Mills Theory}},
+  \href{https://doi.org/10.1103/PhysRevD.75.085010}{\emph{Phys. Rev.}
+  {\bfseries D75} (2007) 085010}
+  [\href{https://arxiv.org/abs/hep-th/0610248}{{\ttfamily hep-th/0610248}}].
+
+\bibitem{Bern:2007ct}
+Z.~Bern, J.~Carrasco, H.~Johansson and D.~Kosower, \emph{{Maximally
+  supersymmetric planar Yang-Mills amplitudes at five loops}},
+  \href{https://doi.org/10.1103/PhysRevD.76.125020}{\emph{Phys.Rev.} {\bfseries
+  D76} (2007) 125020} [\href{https://arxiv.org/abs/0705.1864}{{\ttfamily
+  0705.1864}}].
+
+\bibitem{Drummond:2008vq}
+J.~M. Drummond, J.~Henn, G.~P. Korchemsky and E.~Sokatchev, \emph{{Dual
+  superconformal symmetry of scattering amplitudes in $\mathcal{N}=4$
+  super-Yang-Mills theory}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2009.11.022}{\emph{Nucl. Phys.}
+  {\bfseries B828} (2010) 317}
+  [\href{https://arxiv.org/abs/0807.1095}{{\ttfamily 0807.1095}}].
+
+\bibitem{Dixon:2021tdw}
+L.~J. Dixon, O.~G\"urdo\u{g}an, A.~J. McLeod and M.~Wilhelm, \emph{{Folding
+  Amplitudes into Form Factors: An Antipodal Duality}},
+  \href{https://doi.org/10.1103/PhysRevLett.128.111602}{\emph{Phys. Rev. Lett.}
+  {\bfseries 128} (2022) 111602}
+  [\href{https://arxiv.org/abs/2112.06243}{{\ttfamily 2112.06243}}].
+
+\bibitem{Dixon:2022xqh}
+L.~J. Dixon, O.~G\"urdo\u{g}an, Y.-T. Liu, A.~J. McLeod and M.~Wilhelm,
+  \emph{{Antipodal Self-Duality for a Four-Particle Form Factor}},
+  \href{https://doi.org/10.1103/PhysRevLett.130.111601}{\emph{Phys. Rev. Lett.}
+  {\bfseries 130} (2023) 111601}
+  [\href{https://arxiv.org/abs/2212.02410}{{\ttfamily 2212.02410}}].
+
+\bibitem{Dixon:2020cnr}
+L.~J. Dixon and Y.-T. Liu, \emph{{Lifting Heptagon Symbols to Functions}},
+  \href{https://doi.org/10.1007/JHEP10(2020)031}{\emph{JHEP} {\bfseries 10}
+  (2020) 031} [\href{https://arxiv.org/abs/2007.12966}{{\ttfamily
+  2007.12966}}].
+
+\bibitem{Guo:2022qgv}
+Y.~Guo, L.~Wang and G.~Yang, \emph{{Analytic Four-Point Lightlike Form Factors
+  and OPE of Null-Wrapped Polygons}},
+  \href{https://arxiv.org/abs/2209.06816}{{\ttfamily 2209.06816}}.
+
+\bibitem{Guo:2021bym}
+Y.~Guo, L.~Wang and G.~Yang, \emph{{Bootstrapping a Two-Loop Four-Point Form
+  Factor}}, \href{https://doi.org/10.1103/PhysRevLett.127.151602}{\emph{Phys.
+  Rev. Lett.} {\bfseries 127} (2021) 151602}
+  [\href{https://arxiv.org/abs/2106.01374}{{\ttfamily 2106.01374}}].
+
+\bibitem{Henn:2024pki}
+J.~M. Henn, J.~Lim and W.~J. Torres~Bobadilla, \emph{{Analytic evaluation of
+  the three-loop three-point form factor of $\operatorname{tr}\phi^3$ in
+  $\mathcal{N}=4$ sYM}},  \href{https://arxiv.org/abs/2410.22465}{{\ttfamily
+  2410.22465}}.
+
+\bibitem{Goncharov:2010jf}
+A.~B. Goncharov, M.~Spradlin, C.~Vergu and A.~Volovich, \emph{{Classical
+  Polylogarithms for Amplitudes and Wilson Loops}},
+  \href{https://doi.org/10.1103/PhysRevLett.105.151605}{\emph{Phys. Rev. Lett.}
+  {\bfseries 105} (2010) 151605}
+  [\href{https://arxiv.org/abs/1006.5703}{{\ttfamily 1006.5703}}].
+
+\bibitem{Golden:2013xva}
+J.~Golden, A.~B. Goncharov, M.~Spradlin, C.~Vergu and A.~Volovich,
+  \emph{{Motivic Amplitudes and Cluster Coordinates}},
+  \href{https://doi.org/10.1007/JHEP01(2014)091}{\emph{JHEP} {\bfseries 01}
+  (2014) 091} [\href{https://arxiv.org/abs/1305.1617}{{\ttfamily 1305.1617}}].
+
+\bibitem{Alday:2009dv}
+L.~F. Alday, D.~Gaiotto and J.~Maldacena, \emph{{Thermodynamic Bubble Ansatz}},
+  \href{https://doi.org/10.1007/JHEP09(2011)032}{\emph{JHEP} {\bfseries 09}
+  (2011) 032} [\href{https://arxiv.org/abs/0911.4708}{{\ttfamily 0911.4708}}].
+
+\bibitem{Basso:2020xts}
+B.~Basso, L.~J. Dixon and G.~Papathanasiou, \emph{{Origin of the Six-Gluon
+  Amplitude in Planar $N=4$ Supersymmetric Yang-Mills Theory}},
+  \href{https://doi.org/10.1103/PhysRevLett.124.161603}{\emph{Phys. Rev. Lett.}
+  {\bfseries 124} (2020) 161603}
+  [\href{https://arxiv.org/abs/2001.05460}{{\ttfamily 2001.05460}}].
+
+\bibitem{Basso:2022ruw}
+B.~Basso, L.~J. Dixon, Y.-T. Liu and G.~Papathanasiou, \emph{{An Origin Story
+  for Amplitudes}},
+  \href{https://doi.org/10.1103/PhysRevLett.130.111602}{\emph{Phys. Rev. Lett.}
+  {\bfseries 130} (2023) 111602}
+  [\href{https://arxiv.org/abs/2211.12555}{{\ttfamily 2211.12555}}].
+
+\bibitem{Georgiou:2009mp}
+G.~Georgiou, \emph{{Null Wilson loops with a self-crossing and the Wilson
+  loop/amplitude conjecture}},
+  \href{https://doi.org/10.1088/1126-6708/2009/09/021}{\emph{JHEP} {\bfseries
+  09} (2009) 021} [\href{https://arxiv.org/abs/0904.4675}{{\ttfamily
+  0904.4675}}].
+
+\bibitem{Dixon:2016epj}
+L.~J. Dixon and I.~Esterlis, \emph{{All orders results for self-crossing Wilson
+  loops mimicking double parton scattering}},
+  \href{https://doi.org/10.1007/JHEP07(2016)116}{\emph{JHEP} {\bfseries 07}
+  (2016) 116} [\href{https://arxiv.org/abs/1602.02107}{{\ttfamily
+  1602.02107}}].
+
+\bibitem{Guo:2024bsd}
+Y.~Guo, L.~Wang, G.~Yang and Y.~Yin, \emph{{Analytic two-Loop four-point form
+  factor of the stress-tensor supermultiplet in ${\cal N}=4$ SYM}},
+  \href{https://arxiv.org/abs/2409.12445}{{\ttfamily 2409.12445}}.
+
+\bibitem{Abreu:2023rco}
+S.~Abreu, D.~Chicherin, H.~Ita, B.~Page, V.~Sotnikov, W.~Tschernow et~al.,
+  \emph{{All Two-Loop Feynman Integrals for Five-Point One-Mass Scattering}},
+  \href{https://doi.org/10.1103/PhysRevLett.132.141601}{\emph{Phys. Rev. Lett.}
+  {\bfseries 132} (2024) 141601}
+  [\href{https://arxiv.org/abs/2306.15431}{{\ttfamily 2306.15431}}].
+
+\bibitem{Liu:2022chg}
+X.~Liu and Y.-Q. Ma, \emph{{AMFlow: A Mathematica package for Feynman integrals
+  computation via auxiliary mass flow}},
+  \href{https://doi.org/10.1016/j.cpc.2022.108565}{\emph{Comput. Phys. Commun.}
+  {\bfseries 283} (2023) 108565}
+  [\href{https://arxiv.org/abs/2201.11669}{{\ttfamily 2201.11669}}].
+
+\bibitem{Beisert:2006ez}
+N.~Beisert, B.~Eden and M.~Staudacher, \emph{{Transcendentality and Crossing}},
+  \href{https://doi.org/10.1088/1742-5468/2007/01/P01021}{\emph{J. Stat. Mech.}
+  {\bfseries 0701} (2007) P01021}
+  [\href{https://arxiv.org/abs/hep-th/0610251}{{\ttfamily hep-th/0610251}}].
+
+\bibitem{Chen}
+K.-T. Chen, \emph{Iterated path integrals}, {\emph{Bull. Amer. Math. Soc.}
+  {\bfseries 83} (1977) 831}.
+
+\bibitem{Gonch3}
+A.~Goncharov, \emph{{Multiple polylogarithms and mixed Tate motives}},
+  \href{https://arxiv.org/abs/math/0103059}{{\ttfamily math/0103059}}.
+
+\bibitem{Duhr:2011zq}
+C.~Duhr, H.~Gangl and J.~R. Rhodes, \emph{{From polygons and symbols to
+  polylogarithmic functions}},
+  \href{https://doi.org/10.1007/JHEP10(2012)075}{\emph{JHEP} {\bfseries 10}
+  (2012) 075} [\href{https://arxiv.org/abs/1110.0458}{{\ttfamily 1110.0458}}].
+
+\bibitem{Duhr:2012fh}
+C.~Duhr, \emph{{Hopf algebras, coproducts and symbols: an application to Higgs
+  boson amplitudes}},
+  \href{https://doi.org/10.1007/JHEP08(2012)043}{\emph{JHEP} {\bfseries 1208}
+  (2012) 043} [\href{https://arxiv.org/abs/1203.0454}{{\ttfamily 1203.0454}}].
+
+\bibitem{Remiddi:1999ew}
+E.~Remiddi and J.~Vermaseren, \emph{{Harmonic polylogarithms}},
+  \href{https://doi.org/10.1142/S0217751X00000367}{\emph{Int. J. Mod. Phys. A}
+  {\bfseries 15} (2000) 725}
+  [\href{https://arxiv.org/abs/hep-ph/9905237}{{\ttfamily hep-ph/9905237}}].
+
+\bibitem{FBThesis}
+F.~C. Brown, \emph{{Multiple zeta values and periods of moduli spaces
+  $\overline{\mathfrak{M}}_{0,n}(\mathbb{R})$}}, {\emph{Annales Sci.Ecole
+  Norm.Sup.} {\bfseries 42} (2009) 371}
+  [\href{https://arxiv.org/abs/math/0606419}{{\ttfamily math/0606419}}].
+
+\bibitem{Brown1102.1312}
+F.~Brown, \emph{Mixed {T}ate motives over {$\mathbb{Z}$}},
+  \href{https://doi.org/10.4007/annals.2012.175.2.10}{\emph{Ann. of Math. (2)}
+  {\bfseries 175} (2012) 949}
+  [\href{https://arxiv.org/abs/1102.1312}{{\ttfamily 1102.1312}}].
+
+\bibitem{2015arXiv151206410B}
+F.~Brown, \emph{{Notes on Motivic Periods}},
+  \href{https://doi.org/10.4310/CNTP.2017.v11.n3.a2}{\emph{Commun. Num. Theor.
+  Phys.} {\bfseries 11} (2017) 557}
+  [\href{https://arxiv.org/abs/1512.06410}{{\ttfamily 1512.06410}}].
+
+\bibitem{Abreu:2020jxa}
+S.~Abreu, H.~Ita, F.~Moriello, B.~Page, W.~Tschernow and M.~Zeng,
+  \emph{{Two-Loop Integrals for Planar Five-Point One-Mass Processes}},
+  \href{https://doi.org/10.1007/JHEP11(2020)117}{\emph{JHEP} {\bfseries 11}
+  (2020) 117} [\href{https://arxiv.org/abs/2005.04195}{{\ttfamily
+  2005.04195}}].
+
+\bibitem{Abreu:2021smk}
+S.~Abreu, H.~Ita, B.~Page and W.~Tschernow, \emph{{Two-loop hexa-box integrals
+  for non-planar five-point one-mass processes}},
+  \href{https://doi.org/10.1007/JHEP03(2022)182}{\emph{JHEP} {\bfseries 03}
+  (2022) 182} [\href{https://arxiv.org/abs/2107.14180}{{\ttfamily
+  2107.14180}}].
+
+\bibitem{Gurdoganprivate}
+{\"O}.~G{\"u}rdo{\u{g}}an. private communication.
+
+\bibitem{Caron-Huot:2019bsq}
+S.~Caron-Huot, L.~J. Dixon, F.~Dulat, M.~Von~Hippel, A.~J. McLeod and
+  G.~Papathanasiou, \emph{{The Cosmic Galois Group and Extended Steinmann
+  Relations for Planar $\mathcal{N} = 4$ SYM Amplitudes}},
+  \href{https://doi.org/10.1007/JHEP09(2019)061}{\emph{JHEP} {\bfseries 09}
+  (2019) 061} [\href{https://arxiv.org/abs/1906.07116}{{\ttfamily
+  1906.07116}}].
+
+\bibitem{Duhr:2019tlz}
+C.~Duhr and F.~Dulat, \emph{{PolyLogTools --- polylogs for the masses}},
+  \href{https://doi.org/10.1007/JHEP08(2019)135}{\emph{JHEP} {\bfseries 08}
+  (2019) 135} [\href{https://arxiv.org/abs/1904.07279}{{\ttfamily
+  1904.07279}}].
+
+\bibitem{Brandhuber:2012vm}
+A.~Brandhuber, G.~Travaglini and G.~Yang, \emph{{Analytic two-loop form factors
+  in N=4 SYM}}, \href{https://doi.org/10.1007/JHEP05(2012)082}{\emph{JHEP}
+  {\bfseries 05} (2012) 082} [\href{https://arxiv.org/abs/1201.4170}{{\ttfamily
+  1201.4170}}].
+
+\bibitem{Alday:2010ku}
+L.~F. Alday, D.~Gaiotto, J.~Maldacena, A.~Sever and P.~Vieira, \emph{{An
+  Operator Product Expansion for Polygonal null Wilson Loops}},
+  \href{https://doi.org/10.1007/JHEP04(2011)088}{\emph{JHEP} {\bfseries 1104}
+  (2011) 088} [\href{https://arxiv.org/abs/1006.2788}{{\ttfamily 1006.2788}}].
+
+\bibitem{Basso:2014jfa}
+B.~Basso, A.~Sever and P.~Vieira, \emph{{Collinear Limit of Scattering
+  Amplitudes at Strong Coupling}},
+  \href{https://doi.org/10.1103/PhysRevLett.113.261604}{\emph{Phys. Rev. Lett.}
+  {\bfseries 113} (2014) 261604}
+  [\href{https://arxiv.org/abs/1405.6350}{{\ttfamily 1405.6350}}].
+
+\bibitem{Belitsky:2014sla}
+A.~Belitsky, \emph{{Nonsinglet pentagons and NMHV amplitudes}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2015.05.002}{\emph{Nucl. Phys. B}
+  {\bfseries 896} (2015) 493}
+  [\href{https://arxiv.org/abs/1407.2853}{{\ttfamily 1407.2853}}].
+
+\bibitem{Belitsky:2014lta}
+A.~Belitsky, \emph{{Fermionic pentagons and NMHV hexagon}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2015.02.025}{\emph{Nucl. Phys. B}
+  {\bfseries 894} (2015) 108}
+  [\href{https://arxiv.org/abs/1410.2534}{{\ttfamily 1410.2534}}].
+
+\bibitem{Basso:2014hfa}
+B.~Basso, J.~Caetano, L.~Cordova, A.~Sever and P.~Vieira, \emph{{OPE for all
+  Helicity Amplitudes}},
+  \href{https://doi.org/10.1007/JHEP08(2015)018}{\emph{JHEP} {\bfseries 08}
+  (2015) 018} [\href{https://arxiv.org/abs/1412.1132}{{\ttfamily 1412.1132}}].
+
+\bibitem{Belitsky:2015efa}
+A.~V. Belitsky, \emph{{On factorization of multiparticle pentagons}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2015.05.024}{\emph{Nucl. Phys.}
+  {\bfseries B897} (2015) 346}
+  [\href{https://arxiv.org/abs/1501.06860}{{\ttfamily 1501.06860}}].
+
+\bibitem{Belitsky:2016vyq}
+A.~Belitsky, \emph{{Matrix pentagons}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2017.08.011}{\emph{Nucl. Phys. B}
+  {\bfseries 923} (2017) 588}
+  [\href{https://arxiv.org/abs/1607.06555}{{\ttfamily 1607.06555}}].
+
+\bibitem{Wilhelmprivate}
+M.~Wilhelm. private communication.
+
+\bibitem{Anastasiou:2013srw}
+C.~Anastasiou, C.~Duhr, F.~Dulat and B.~Mistlberger, \emph{{Soft triple-real
+  radiation for Higgs production at N3LO}},
+  \href{https://doi.org/10.1007/JHEP07(2013)003}{\emph{JHEP} {\bfseries 07}
+  (2013) 003} [\href{https://arxiv.org/abs/1302.4379}{{\ttfamily 1302.4379}}].
+
+\bibitem{Brown:2011ik}
+F.~Brown, \emph{{On the decomposition of motivic multiple zeta values}},
+  \href{https://arxiv.org/abs/1102.1310}{{\ttfamily 1102.1310}}.
+
+\bibitem{HyperlogProcedures}
+O.~Schnetz. Computer program {\sc HyperlogProcedures},
+  \url{https://www.math.fau.de/person/oliver-schnetz/}.
+
+\bibitem{Lipatov:2010qf}
+L.~N. Lipatov, \emph{{Analytic properties of high energy production amplitudes
+  in N=4 SUSY}}, \href{https://doi.org/10.1007/s11232-012-0018-5}{\emph{Theor.
+  Math. Phys.} {\bfseries 170} (2012) 166}
+  [\href{https://arxiv.org/abs/1008.1015}{{\ttfamily 1008.1015}}].
+
+\bibitem{Fadin:2011we}
+V.~S. Fadin and L.~N. Lipatov, \emph{{BFKL equation for the adjoint
+  representation of the gauge group in the next-to-leading approximation at N=4
+  SUSY}}, \href{https://doi.org/10.1016/j.physletb.2011.11.048}{\emph{Phys.
+  Lett. B} {\bfseries 706} (2012) 470}
+  [\href{https://arxiv.org/abs/1111.0782}{{\ttfamily 1111.0782}}].
+
+\bibitem{Bartels:2010tx}
+J.~Bartels, L.~N. Lipatov and A.~Prygarin, \emph{{MHV amplitude for
+  3\textrightarrow{}3 gluon scattering in Regge limit}},
+  \href{https://doi.org/10.1016/j.physletb.2011.09.061}{\emph{Phys. Lett. B}
+  {\bfseries 705} (2011) 507}
+  [\href{https://arxiv.org/abs/1012.3178}{{\ttfamily 1012.3178}}].
+
+\bibitem{Dixon:2012yy}
+L.~J. Dixon, C.~Duhr and J.~Pennington, \emph{{Single-valued harmonic
+  polylogarithms and the multi-Regge limit}},
+  \href{https://doi.org/10.1007/JHEP10(2012)074}{\emph{JHEP} {\bfseries 10}
+  (2012) 074} [\href{https://arxiv.org/abs/1207.0186}{{\ttfamily 1207.0186}}].
+
+\bibitem{Pennington:2012zj}
+J.~Pennington, \emph{{The six-point remainder function to all loop orders in
+  the multi-Regge limit}},
+  \href{https://doi.org/10.1007/JHEP01(2013)059}{\emph{JHEP} {\bfseries 01}
+  (2013) 059} [\href{https://arxiv.org/abs/1209.5357}{{\ttfamily 1209.5357}}].
+
+\bibitem{Caron-Huot:2013fea}
+S.~Caron-Huot, \emph{{When does the gluon reggeize?}},
+  \href{https://doi.org/10.1007/JHEP05(2015)093}{\emph{JHEP} {\bfseries 05}
+  (2015) 093} [\href{https://arxiv.org/abs/1309.6521}{{\ttfamily 1309.6521}}].
+
+\bibitem{Korchemsky:1993hr}
+G.~P. Korchemsky, \emph{{On Near forward high-energy scattering in QCD}},
+  \href{https://doi.org/10.1016/0370-2693(94)90040-X}{\emph{Phys. Lett. B}
+  {\bfseries 325} (1994) 459}
+  [\href{https://arxiv.org/abs/hep-ph/9311294}{{\ttfamily hep-ph/9311294}}].
+
+\bibitem{Korchemskaya:1994qp}
+I.~A. Korchemskaya and G.~P. Korchemsky, \emph{{High-energy scattering in QCD
+  and cross singularities of Wilson loops}},
+  \href{https://doi.org/10.1016/0550-3213(94)00553-Q}{\emph{Nucl. Phys. B}
+  {\bfseries 437} (1995) 127}
+  [\href{https://arxiv.org/abs/hep-ph/9409446}{{\ttfamily hep-ph/9409446}}].
+
+\end{thebibliography}\endgroup

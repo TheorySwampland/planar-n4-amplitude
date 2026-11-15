@@ -1,0 +1,72 @@
+[
+  {
+    "path": "arxiv-2605.28955v2/anc/NMHVFF4pt2LHardFunction.wxf",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 52478,
+    "sha256": "c31bdd3bf6661a256a70000d606fd09d18b51efb87d2e045b5e03feff82e8192"
+  },
+  {
+    "path": "arxiv-2605.28955v2/anc/NMHVFF4pt2LRatioFunction.wxf",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 58336,
+    "sha256": "af987ff7da420f4206bd555407206e5d7cba7da43889f6331f24918c19237244"
+  },
+  {
+    "path": "arxiv-2605.28955v2/anc/README.md",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 3404,
+    "sha256": "b486b93a30b9487f0079280b62effae950e3f6e2ff6bbcfed7f46488cc942b9b"
+  },
+  {
+    "path": "arxiv-2605.28955v2/main.tex",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 35344,
+    "sha256": "f25561b8477cab53c3dbf4ea7ee33fedb1b1976717cd549aeff2f5292e87eb18"
+  },
+  {
+    "path": "arxiv-2605.28955v2/refs.bib",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 42594,
+    "sha256": "431342fccc4e73927836187baf2f19dd914da3469ab430d130a6cf15928a18f6"
+  },
+  {
+    "path": "arxiv-2605.28955v2/supplement.tex",
+    "source_url": "https://arxiv.org/src/2605.28955v2",
+    "retrieved": "2026-11-15",
+    "bytes": 27677,
+    "sha256": "51cea32a5107c9dff142d050a9a9dda82401d8bd42cb8c414d79d8bcd9ab6487"
+  },
+  {
+    "path": "arxiv-2411.01571v3/R42.bbl",
+    "source_url": "https://arxiv.org/src/2411.01571v3",
+    "retrieved": "2026-11-15",
+    "bytes": 28479,
+    "sha256": "cede82b8a9dc42b7d65f5f81afb7859752e08ea2785d29859fe7986e7ec61a48"
+  },
+  {
+    "path": "arxiv-2411.01571v3/R42.tex",
+    "source_url": "https://arxiv.org/src/2411.01571v3",
+    "retrieved": "2026-11-15",
+    "bytes": 102800,
+    "sha256": "c29bc6c27cc775229cfeb4c50ca3574fedf9aeeb783776057ba278abe1652c2d"
+  },
+  {
+    "path": "arxiv-2411.01571v3/anc/AntipodalAlphabet.m",
+    "source_url": "https://arxiv.org/src/2411.01571v3",
+    "retrieved": "2026-11-15",
+    "bytes": 14177,
+    "sha256": "e7a73796c9a0452679a646ef2f829954af976c12a9ee8558029293e2f485436d"
+  },
+  {
+    "path": "arxiv-2411.01571v3/anc/R42funcCoTable.m",
+    "source_url": "https://arxiv.org/src/2411.01571v3",
+    "retrieved": "2026-11-15",
+    "bytes": 30727,
+    "sha256": "4adc178ecebcb98f75c1c1f54d2d67904a11a37df079a8fff15eb1525d535c15"
+  }
+]

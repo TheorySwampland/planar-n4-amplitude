@@ -1,0 +1,1703 @@
+{
+  "construction": "S4(R3_2)=S4(E3_2)-shuffle(S2(E3_1),S2(E3_1))/2",
+  "scope": "Maximal symbol only; no zeta-valued function completion",
+  "abc_alphabet": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "primitive_alphabet": [
+    "u",
+    "v",
+    "w",
+    "1-u",
+    "1-v",
+    "1-w"
+  ],
+  "ratio_one_loop_terms": 6,
+  "ratio_two_loop_terms": 12,
+  "remainder_abc_terms": 102,
+  "remainder_primitive_terms": 84,
+  "leading_collinear_remainder_terms": 0,
+  "abc_symbol": [
+    {
+      "word": [
+        "a",
+        "a",
+        "a",
+        "e"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "a",
+        "a",
+        "a",
+        "f"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "a",
+        "a",
+        "e",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "a",
+        "e",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "a",
+        "f",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "a",
+        "f",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "b",
+        "f",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "e",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "c",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "e",
+        "e",
+        "e"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "a",
+        "f",
+        "f",
+        "f"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "a",
+        "f",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "b",
+        "d"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "b",
+        "f"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "d",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "d",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "f",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "b",
+        "f",
+        "f"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "d",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "c",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "d",
+        "d",
+        "d"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "b",
+        "f",
+        "f",
+        "f"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "e",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "a",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "d",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "d",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "d",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "e",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "e",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "f",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "b",
+        "f",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "c",
+        "d"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "c",
+        "e"
+      ],
+      "coefficient": "2"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "d",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "d",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "e",
+        "d"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "c",
+        "e",
+        "e"
+      ],
+      "coefficient": "-2"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "d",
+        "d",
+        "d"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "a",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "a",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "b",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "b",
+        "f"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "c",
+        "d"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "c",
+        "e"
+      ],
+      "coefficient": "-1"
+    },
+    {
+      "word": [
+        "c",
+        "e",
+        "e",
+        "e"
+      ],
+      "coefficient": "4"
+    }
+  ],
+  "primitive_symbol": [
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "w",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "1-u",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "1-u",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "1-v",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "v",
+        "1-v",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "v",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "1-u",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "1-u",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "1-w",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "w",
+        "1-w",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "u",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "u",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "v",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "v",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "w",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "w",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "1-u",
+        "u"
+      ],
+      "coefficient": "8"
+    },
+    {
+      "word": [
+        "u",
+        "1-u",
+        "1-u",
+        "1-u"
+      ],
+      "coefficient": "-8"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "w",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "1-u",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "1-u",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "1-v",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "u",
+        "1-v",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "u",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "1-v",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "1-v",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "1-w",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "w",
+        "1-w",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "u",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "u",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "v",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "v",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "w",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "w",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "1-v",
+        "v"
+      ],
+      "coefficient": "8"
+    },
+    {
+      "word": [
+        "v",
+        "1-v",
+        "1-v",
+        "1-v"
+      ],
+      "coefficient": "-8"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "v",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "1-u",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "1-u",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "1-w",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "u",
+        "1-w",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "1-u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "1-v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "u",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "1-v",
+        "w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "1-v",
+        "1-w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "1-w",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "v",
+        "1-w",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "u",
+        "u"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "u",
+        "1-u"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "v",
+        "v"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "v",
+        "1-v"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "w",
+        "w"
+      ],
+      "coefficient": "-4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "w",
+        "1-w"
+      ],
+      "coefficient": "4"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "1-w",
+        "w"
+      ],
+      "coefficient": "8"
+    },
+    {
+      "word": [
+        "w",
+        "1-w",
+        "1-w",
+        "1-w"
+      ],
+      "coefficient": "-8"
+    }
+  ]
+}
