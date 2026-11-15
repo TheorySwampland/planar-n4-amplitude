@@ -1,0 +1,1038 @@
+{
+  "precision": 80,
+  "max_power": 400,
+  "results": [
+    {
+      "label": [
+        1,
+        0,
+        0
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.008212412113970633792510192"
+    },
+    {
+      "label": [
+        1,
+        1,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        1,
+        2,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.25"
+    },
+    {
+      "label": [
+        1,
+        1,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        2,
+        0,
+        0
+      ],
+      "terms": 11,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.1130109051632139077766586"
+    },
+    {
+      "label": [
+        2,
+        1,
+        0
+      ],
+      "terms": 2,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.001026527149527539390624719"
+    },
+    {
+      "label": [
+        2,
+        2,
+        0
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.002053103028492658448127548"
+    },
+    {
+      "label": [
+        2,
+        3,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        2,
+        4,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.03125"
+    },
+    {
+      "label": [
+        2,
+        1,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0000015625"
+    },
+    {
+      "label": [
+        2,
+        2,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        2,
+        3,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        2,
+        2,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.0625"
+    },
+    {
+      "label": [
+        3,
+        0,
+        0
+      ],
+      "terms": 44,
+      "negative_terms": 2,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.9552388409657646896952672"
+    },
+    {
+      "label": [
+        3,
+        1,
+        0
+      ],
+      "terms": 17,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.04074559445676659646688088"
+    },
+    {
+      "label": [
+        3,
+        2,
+        0
+      ],
+      "terms": 10,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.03163353315123632154901877"
+    },
+    {
+      "label": [
+        3,
+        3,
+        0
+      ],
+      "terms": 2,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0002566317873818848476561797"
+    },
+    {
+      "label": [
+        3,
+        4,
+        0
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0002566378785615823060159435"
+    },
+    {
+      "label": [
+        3,
+        5,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        3,
+        6,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.002604166666666666666666667"
+    },
+    {
+      "label": [
+        3,
+        1,
+        1
+      ],
+      "terms": 6,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00343561129722583526604684"
+    },
+    {
+      "label": [
+        3,
+        2,
+        1
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0002540673617212690245960202"
+    },
+    {
+      "label": [
+        3,
+        3,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000000390625"
+    },
+    {
+      "label": [
+        3,
+        4,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        3,
+        5,
+        5
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        3,
+        2,
+        2
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000513275757123164612031887"
+    },
+    {
+      "label": [
+        3,
+        3,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        3,
+        4,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.0078125"
+    },
+    {
+      "label": [
+        3,
+        3,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        0,
+        0
+      ],
+      "terms": 185,
+      "negative_terms": 17,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "6.957198157400665097592304"
+    },
+    {
+      "label": [
+        4,
+        1,
+        0
+      ],
+      "terms": 85,
+      "negative_terms": 7,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.6295457573024140666696073"
+    },
+    {
+      "label": [
+        4,
+        2,
+        0
+      ],
+      "terms": 43,
+      "negative_terms": 3,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.3031657079033296995956564"
+    },
+    {
+      "label": [
+        4,
+        3,
+        0
+      ],
+      "terms": 17,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.01060559092839009159211141"
+    },
+    {
+      "label": [
+        4,
+        4,
+        0
+      ],
+      "terms": 10,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00437679250145864576923411"
+    },
+    {
+      "label": [
+        4,
+        5,
+        0
+      ],
+      "terms": 2,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00003207897342273560595702246"
+    },
+    {
+      "label": [
+        4,
+        6,
+        0
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00002138648988013185883466196"
+    },
+    {
+      "label": [
+        4,
+        7,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        8,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.0001627604166666666666666667"
+    },
+    {
+      "label": [
+        4,
+        1,
+        1
+      ],
+      "terms": 31,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.07336344848553686656054338"
+    },
+    {
+      "label": [
+        4,
+        2,
+        1
+      ],
+      "terms": 15,
+      "negative_terms": 3,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.01096489832917977382440673"
+    },
+    {
+      "label": [
+        4,
+        3,
+        1
+      ],
+      "terms": 7,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0008606799247315106845974845"
+    },
+    {
+      "label": [
+        4,
+        4,
+        1
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0000314378670075816501919826"
+    },
+    {
+      "label": [
+        4,
+        5,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "4.8828125e-8"
+    },
+    {
+      "label": [
+        4,
+        6,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        7,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        2,
+        2
+      ],
+      "terms": 10,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.008757954215714101590327839"
+    },
+    {
+      "label": [
+        4,
+        3,
+        2
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00006351684043031725614900505"
+    },
+    {
+      "label": [
+        4,
+        4,
+        2
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00006415946964039557650398587"
+    },
+    {
+      "label": [
+        4,
+        5,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        6,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.0006510416666666666666666667"
+    },
+    {
+      "label": [
+        4,
+        3,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "9.765625e-8"
+    },
+    {
+      "label": [
+        4,
+        4,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        5,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        4,
+        4,
+        4
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.0009765625"
+    },
+    {
+      "label": [
+        5,
+        0,
+        0
+      ],
+      "terms": 757,
+      "negative_terms": 80,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "49.33577564954125924661232"
+    },
+    {
+      "label": [
+        5,
+        1,
+        0
+      ],
+      "terms": 370,
+      "negative_terms": 34,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "6.835032708244300404595821"
+    },
+    {
+      "label": [
+        5,
+        2,
+        0
+      ],
+      "terms": 185,
+      "negative_terms": 19,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "2.519713833592497342637036"
+    },
+    {
+      "label": [
+        5,
+        3,
+        0
+      ],
+      "terms": 86,
+      "negative_terms": 8,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.175951049059461818910563"
+    },
+    {
+      "label": [
+        5,
+        4,
+        0
+      ],
+      "terms": 45,
+      "negative_terms": 7,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.04663705827289031623583358"
+    },
+    {
+      "label": [
+        5,
+        5,
+        0
+      ],
+      "terms": 17,
+      "negative_terms": 2,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.001378097905323566758437824"
+    },
+    {
+      "label": [
+        5,
+        6,
+        0
+      ],
+      "terms": 11,
+      "negative_terms": 2,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0003999494465843959454034062"
+    },
+    {
+      "label": [
+        5,
+        7,
+        0
+      ],
+      "terms": 2,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000002673247785227967163085205"
+    },
+    {
+      "label": [
+        5,
+        8,
+        0
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000001336655617508241177166372"
+    },
+    {
+      "label": [
+        5,
+        9,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        10,
+        0
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.000008138020833333333333333333"
+    },
+    {
+      "label": [
+        5,
+        1,
+        1
+      ],
+      "terms": 163,
+      "negative_terms": 14,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.9984995013714603868840747"
+    },
+    {
+      "label": [
+        5,
+        2,
+        1
+      ],
+      "terms": 86,
+      "negative_terms": 15,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.1945744335329532524531315"
+    },
+    {
+      "label": [
+        5,
+        3,
+        1
+      ],
+      "terms": 34,
+      "negative_terms": 7,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.01978150983009767665776989"
+    },
+    {
+      "label": [
+        5,
+        4,
+        1
+      ],
+      "terms": 18,
+      "negative_terms": 6,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.001466751614625683727528242"
+    },
+    {
+      "label": [
+        5,
+        5,
+        1
+      ],
+      "terms": 7,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0001078071281445703190854074"
+    },
+    {
+      "label": [
+        5,
+        6,
+        1
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000002593109483333722692455222"
+    },
+    {
+      "label": [
+        5,
+        7,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "4.069010416666666666666667e-9"
+    },
+    {
+      "label": [
+        5,
+        8,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        9,
+        1
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        2,
+        2
+      ],
+      "terms": 44,
+      "negative_terms": 6,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0940691905581925744984221"
+    },
+    {
+      "label": [
+        5,
+        3,
+        2
+      ],
+      "terms": 17,
+      "negative_terms": 5,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.002842774531515459371250596"
+    },
+    {
+      "label": [
+        5,
+        4,
+        2
+      ],
+      "terms": 11,
+      "negative_terms": 2,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.001200940642952390349175123"
+    },
+    {
+      "label": [
+        5,
+        5,
+        2
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000007939605053789657018625632"
+    },
+    {
+      "label": [
+        5,
+        6,
+        2
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.00000534662247003296470866549"
+    },
+    {
+      "label": [
+        5,
+        7,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        8,
+        2
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.00004069010416666666666666667"
+    },
+    {
+      "label": [
+        5,
+        3,
+        3
+      ],
+      "terms": 7,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.0002156142562891406381708148"
+    },
+    {
+      "label": [
+        5,
+        4,
+        3
+      ],
+      "terms": 3,
+      "negative_terms": 1,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000007859466751895412547995649"
+    },
+    {
+      "label": [
+        5,
+        5,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "1.220703125e-8"
+    },
+    {
+      "label": [
+        5,
+        6,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        7,
+        3
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        4,
+        4
+      ],
+      "terms": 3,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 400,
+      "minimum_coefficient": "0.000008019933705049447062998234"
+    },
+    {
+      "label": [
+        5,
+        5,
+        4
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    },
+    {
+      "label": [
+        5,
+        6,
+        4
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": [],
+      "minimum_coefficient_index": 0,
+      "minimum_coefficient": "0.00008138020833333333333333333"
+    },
+    {
+      "label": [
+        5,
+        5,
+        5
+      ],
+      "terms": 1,
+      "negative_terms": 0,
+      "negative_coefficients": []
+    }
+  ]
+}
