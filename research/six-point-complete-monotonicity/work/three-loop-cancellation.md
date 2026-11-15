@@ -259,7 +259,7 @@ K_u=G_{3,1}-G_{3,3}+4G_{3,4}
 +H_{101}(1-u)+H_{111}(1-u)+4A_3(u).
 \]
 
-The cyclic copies use \(G_{3,5},G_{3,7},G_{3,8}\) and \(G_{3,9},G_{3,11},G_{3,12}\). Every term in the square bracket is positive on \(S\). Its sign in the amplitude identity is negative. There are no discriminant denominators and no new functions in this counterterm: only the scalar hexagon, elementary logarithms, and univariate HPLs remain. This is a more direct candidate for absorption into the physical rung measure than the earlier \(B_u\) separation. Complete monotonicity of the full difference is not established here.
+The cyclic copies use \(G_{3,5},G_{3,7},G_{3,8}\) and \(G_{3,9},G_{3,11},G_{3,12}\). Every term in the square bracket is positive on \(S\). Its sign in the amplitude identity is negative. There are no discriminant denominators and no new functions in this counterterm: only the scalar hexagon, elementary logarithms, and univariate HPLs remain. The later [counterterm proof](amplitude-counterterm.md) establishes CM of the complete subtracted function, and [the common-kernel calculation](amplitude-kernel.md) integrates its rational rung terms exactly. Complete monotonicity of the full difference is still not established.
 
 For transparency, the physical maps used in the calculation include
 

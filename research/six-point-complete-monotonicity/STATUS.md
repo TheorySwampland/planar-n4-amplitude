@@ -15,6 +15,8 @@ Use exactly the BDS-like ratio, coupling $a$, Euclidean branch, and positive-twi
 | Two-loop logarithm | The stronger coefficient $[a^2]\log\mathcal E$ is also CM on the same simplex | [Exact face cancellation and positive kernel](work/two-loop-log.md) |
 | Three-loop logarithm | $h_3=-[a^3]\log\mathcal E$ fails the CM mixed-derivative signs on $P$ | [Analytic origin counterexample](work/three-loop-mixed.md) |
 | Three-loop boundary line | Every nonzero pure derivative sign of $-\mathcal E^{(3)}(u,1,1)$ for $0<u<1$ | [Exact HPL restriction and infinite-tail certificate](work/three-loop-line.md) |
+| Three-loop boundary strip | Every signed derivative with index $(i,1,0)$ of $-\mathcal E^{(3)}$ at $(u,1,1)$, for $i\ge0$ | [Exact first-normal-derivative proof](work/three-loop-face.md); the full bivariate face remains open |
+| Three-loop subtraction | The explicit counterterm $C$ is CM on the simplex $S$ | [Positive cross-log and ordered-parameter proof](work/amplitude-counterterm.md) |
 | Three-loop enveloping kernel | Each $-P_i/\sqrt\Delta$ is CM on the entire positive octant | [Centered Mellin and positive-density proof](work/ladder-kernel.md) |
 | Physical odd-ladder family | $-\mathcal O^{(L)}/\sqrt\Delta=-\partial_w\Omega^{(L+1)}$ is CM on the positive octant for every fixed $L\ge1$ | [Full integral recursion and positive Laplace kernel](work/physical-ladder.md) |
 | Double-scaling model through five loops | Every derivative sign of the leading-power model as $v,w\to0$ at fixed $u$ | [Lower-loop HPL proof](work/higher-loop.md) and [exact four- and five-loop certificate](work/hpl-certificate.md) |
@@ -23,6 +25,7 @@ Use exactly the BDS-like ratio, coupling $a$, Euclidean branch, and positive-twi
 | Full four-loop amplitude | All 165 sampled coefficients through total derivative order eight positive at $(0.1,0.1,0.1)$ | [Four-loop run record](work/four-loop-scan.md); numerical evidence only |
 | Full five-loop amplitude | All 84 sampled coefficients through total derivative order six positive at $(0.1,0.1,0.1)$ | [Five-loop run record](work/five-loop-scan.md); numerical evidence only |
 | Asymmetric full-amplitude test | All 84 three-loop coefficients through total derivative order six positive at $(0.8,0.1,0.005)$ | [Coordinatewise continuation](work/asymmetric-scan.md); numerical evidence only |
+| Asymmetric five-loop test | All 84 five-loop coefficients through total derivative order six positive at $(0.8,0.1,0.005)$ | [Five-loop coordinate continuation](work/five-loop-asymmetric.md); numerical evidence only |
 | Full amplitude at $L\ge3$ | No general proof or counterexample obtained | Open research target |
 
 ## Two-loop mechanism
@@ -85,6 +88,10 @@ The [four-loop extension](work/four-loop-scan.md) uses the genuine multiple-zeta
 
 The [five-loop extension](work/five-loop-scan.md) additionally uses a certified genuine $\zeta(7,3)$ boundary value. The amplitude and its sampled derivatives are still numerical, with $\mathcal E^{(5)}(0.1,0.1,0.1)\approx-9489.4371611953352$. The [asymmetric three-loop calculation](work/asymmetric-scan.md) transports the full functions along a coordinatewise path inside $P$ and evaluates the jet at $(0.8,0.1,0.005)$. Its positive signs cannot be inferred from the earlier diagonal samples.
 
+The [asymmetric five-loop continuation](work/five-loop-asymmetric.md) gives $\mathcal E^{(5)}(0.8,0.1,0.005)\approx-14713.222091361915$ and 84 positive signed coefficients. A separate [three-loop extension](work/counterterm-scan.md) added 15 full-support asymmetric derivatives of total amplitude order seven, all positive. These are targeted finite tests, not global sign certificates.
+
+[The simplex-extension diagnostic](work/simplex-extension.md) found 84 positive signed three-loop coefficients through order six at $(0.32,0.32,0.32)$. That point lies in $S$ but outside $P$; the result only tests whether a stronger simplex theorem is plausible and does not enlarge the original target's tested-point count.
+
 ## Obstacle
 
 At higher loops, positivity of separate finite scalar integrals does not by itself survive the amplitude's linear combinations and infrared normalization. The task requires a positive representation or sign-preserving recursion for the actual normalized amplitude coefficients.
@@ -102,7 +109,24 @@ A new exact primitive reconstruction in [the cancellation note](work/three-loop-
 =-\frac1{16uvw}\left[\sum_{\rm cyc}\frac{K_u}{1-u}+(1-u-v-w)\Phi_6\right].
 \]
 
-Here $K_u$ is an explicit positive logarithmic polynomial plus univariate HPLs. The bracket is positive on the simplex, but its complete monotonicity is not asserted. This version eliminates all discriminant denominators and odd weight-four functions from the counterterm. It is the current concrete expression to combine with the rung measure.
+Here $K_u$ is an explicit positive logarithmic polynomial plus univariate HPLs. The complete counterterm, including its $1/(16uvw)$ factor, is now proved CM on $S$. Its cross-ratio logarithms have the positive completion $[\tfrac12\log^2(v/w)+\zeta_2]/(vw)=\tfrac12\int e^{-va-wb}\log^2(a/b)\,da\,db$; the remaining univariate terms have positive ordered HPL integrals. This theorem controls the subtracted function, and does not make the difference CM.
+
+## Current combined representation
+
+[The full-amplitude kernel calculation](work/amplitude-kernel.md) now expresses $\partial_{uvw}\mathcal E^{(3)}$ using only the common physical and Mellin rung weights, with every finite counterterm retained. Its initial raw density is negative near a parameter corner, so it is not a pointwise positivity certificate.
+
+Integrating the rational part exactly gives the sharper identity
+
+\[
+\partial_{uvw}\mathcal E^{(3)}=\mathcal I_\eta-C_{\rm eff},
+\qquad C_{\rm eff}=C+C_{\rm b}+C_{\rm R}.
+\]
+
+The explicit formulas are in the kernel note. The physical-weight part of $\mathcal I_\eta$, $-C_{\rm R}$, and $C_{\rm b}$ each have CM proofs on the cube; $C$ is CM on $S$. The remaining Mellin-weight contribution and their combined compensation are not resolved. Neither subtraction nor a positive value at one point supplies the missing theorem.
+
+The entire leading-power origin expression cancels from $\mathcal I_\eta$, including zeta-valued lower logarithms. Its first-power highest-logarithmic term is positive on every fixed positive anisotropic origin ray. Meanwhile $-C_{\rm eff}$ supplies the amplitude's leading-power behavior. These controlled asymptotics support the regrouping without proving its global signs.
+
+[The common projective hexagon measure](work/hexagon-weight.md) places all three cyclic physical and enveloping weights over the same Feynman polynomial, affine in $u,v,w$. It is available for further integration-by-parts or positive-density rearrangement, with boundary terms explicitly part of the remaining task.
 
 [The all-loop representation route](work/all-loop-representation.md) fixes the OPE normalization and gives an explicit standard OPE kernel with a wrong second derivative. It also exhibits a positive-log helicity resummation, while showing that the unresummed tower fails to converge absolutely on part of $P$. A viable OPE or insertion argument needs the full normalized sum and its product terms.
 
@@ -112,10 +136,11 @@ Boundary limits leave a concrete gap: the two-loop leading-power origin model ha
 
 ## Next direction
 
-1. Combine the cyclic even-ladder primitive and the explicit lower-weight counterterm displayed above using the common ordered-parameter kernel. Preserve parameter dependence; the constant-comparison shortcut and a specified positive coefficient cone are analytically excluded.
-2. Seek a derivative-stable bound for the full combination. Before proposing one from symmetric data, test its exact leading logarithmic polynomial on anisotropic origin paths. The pure boundary derivative signs are already available.
-3. Use the full-function evaluators to challenge specific amplitude or kernel hypotheses at interior asymmetric points. Results through five loops and the coordinatewise transport are available; preserve the normalization, genuine multiple-zeta constants, and numerical/proof distinction.
-4. In the exact $\bar Q$, OPE, or insertion representations, retain the normalized subtracted combination and product terms. A proof requiring CM of every connected logarithmic coefficient, or generic preservation under the insertion map, is excluded. Boundary recurrences and the origin model remain subsidiary problems with limited scope.
+1. Continue from the exact $\mathcal I_\eta-C_{\rm eff}$ representation. Control the signed Mellin contribution and the effective counterterm together, using their actual parameter dependence; the constant-comparison shortcut and a specified positive coefficient cone are excluded.
+2. Use the common projective measure or the established parameter integration-by-parts identity to expose a positive density or a derivative-stable inequality for the full combination. Retain all endpoint contributions. Test any proposed separation against the complete origin expansion, not just its highest logarithm or a symmetric value.
+3. Complete the bivariate face mixed-derivative theorem if the simplex/cube transport strategy is retained. The exact colored-word representation and the first-normal boundary strip are available; finite positive Taylor coefficients do not settle the face.
+4. Use the full-function evaluators to challenge specific amplitude or kernel hypotheses at interior asymmetric points. Results through five loops and the coordinatewise transport are available; preserve the normalization, genuine multiple-zeta constants, and numerical/proof distinction.
+5. In the exact $\bar Q$, OPE, or insertion representations, retain the normalized subtracted combination and product terms. A proof requiring CM of every connected logarithmic coefficient, or generic preservation under the insertion map, is excluded. Boundary recurrences and the origin model remain subsidiary problems with limited scope.
 
 [The structural note](work/cm-structure.md) supplies the downward-domain geometry, a sufficient formal logarithm-to-amplitude closure criterion, and a certified finite-difference route to counterexamples. It also records why global Laplace and moment-positivity arguments do not follow from CM on this bounded domain.
 

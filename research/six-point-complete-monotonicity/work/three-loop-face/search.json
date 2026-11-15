@@ -1,0 +1,16 @@
+{
+  "E2": {
+    "success": false,
+    "negative_terms": 4,
+    "word_count": 20,
+    "edge_count": 6,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "minus_E3": {
+    "success": false,
+    "negative_terms": 64,
+    "word_count": 262,
+    "edge_count": 514,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  }
+}
