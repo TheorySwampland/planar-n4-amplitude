@@ -1,0 +1,31 @@
+{
+  "scope": "All positive charges, conditional localized Born bound-pair terminal; no descendants",
+  "general_two_charge_ratio": "(a**2/4 + r**2)**2/(a*(a + 1)**2*(a + 2))",
+  "odd_hypergeometric_ratio_identity": true,
+  "even_hypergeometric_ratio_identity": true,
+  "hypergeometric_argument": "q^2 / 16",
+  "safe_charge_fourier_disk": "abs(q) < 4",
+  "seed": "log(A)^2 - acosh((A + A^-1 + q)/2)^2",
+  "uniform_operator": "4 integral_0^1 z/(1-z^2) [F(q,A) - (F(qz,Az)+F(qz,A/z))/2] dz",
+  "lift": {
+    "x": "q A",
+    "y": "q/A"
+  },
+  "scaling_plus": [
+    "A*q*z**2",
+    "q/A"
+  ],
+  "scaling_minus": [
+    "A*q",
+    "q*z**2/A"
+  ],
+  "jacobian_under_v_z_squared": "-2/(v - 1)",
+  "commuting_operator": "H_x F = integral_0^x [F(x,y)-F(s,y)]/(x-s) ds; H=H_x+H_y",
+  "spectral_euler_exponents": [
+    "a/2 + I*r",
+    "a/2 - I*r"
+  ],
+  "exact_total_energy": "polygamma(0, a/2 - I*r + 1) + polygamma(0, a/2 + I*r + 1) + 2*EulerGamma",
+  "additional_physical_lift": "Keep charge c and attachment number h separate; physical diagonal c=h=q after evolution",
+  "not_proved": "All-iterate finite hyperlogarithmic divisor closure or descendant resummation"
+}

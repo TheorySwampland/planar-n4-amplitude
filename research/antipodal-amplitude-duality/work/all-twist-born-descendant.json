@@ -1,0 +1,18 @@
+{
+  "scope": "Uniform normalized residue functional and block obstruction; matrix resummation and multi-contour evaluation remain open",
+  "general_charge_one_small_pair": "(-I*a + 2*r)**2/(2*a)",
+  "M1": 2,
+  "M2": "(4*d**2 + 22)/((d**2 + 1)*(d**2 + 4))",
+  "two_pair_interaction": "4 + 8/(d**2 + 4) - 6/(d**2 + 1)",
+  "conditional_fermion_excess": "-3*m**2/16",
+  "conditional_scalar_excess": "-m**2*(d**2 + 4)/(2*(d**2 + 9))",
+  "small_pair_factorial": "1/n!",
+  "fermion_large_pair_prefactor": "rho_psi/2",
+  "activities": {
+    "Q": "bound-pair charge a, or 1 for scalar/fermion parent",
+    "Z": "number n of small conjugate pairs",
+    "physical_specialization": "Q = Z = T^2"
+  },
+  "exact_assertion_count": 6,
+  "no_T6_prediction": true
+}

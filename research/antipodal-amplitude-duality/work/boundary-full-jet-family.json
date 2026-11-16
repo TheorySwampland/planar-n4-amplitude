@@ -1,0 +1,129 @@
+{
+  "scope": "All-weight constructive kernel of complete period-free leading and first-power boundary coefficients within the stated constrained MPL family",
+  "alphabet": {
+    "A": "log(x)",
+    "T": "log(1+x)"
+  },
+  "MPL_lift": "H_VA(x)=int_0^x H_V(t)dt/t; H_VT(x)=int_0^x H_V(t)dt/(1+t), tangential zero basepoint",
+  "cyclic_arguments": [
+    "a=u/(v*w)",
+    "b=v/(u*w)",
+    "c=w/(u*v)"
+  ],
+  "constraints": "First abc, final def, S3, integrability, no distinct def neighbors, no ad/be/cf",
+  "rank_proof": "Distinct-degree position polynomials and affine span of nonempty independent-set incidence vectors",
+  "kernel_dimension": "F_(n-1)-n+1 for n>=6",
+  "finite_count_check": {
+    "6": {
+      "word_count": 4,
+      "first_boundary_rank": 4,
+      "kernel_dimension": 0
+    },
+    "7": {
+      "word_count": 7,
+      "first_boundary_rank": 5,
+      "kernel_dimension": 2
+    },
+    "8": {
+      "word_count": 12,
+      "first_boundary_rank": 6,
+      "kernel_dimension": 6
+    },
+    "9": {
+      "word_count": 20,
+      "first_boundary_rank": 7,
+      "kernel_dimension": 13
+    },
+    "10": {
+      "word_count": 33,
+      "first_boundary_rank": 8,
+      "kernel_dimension": 25
+    }
+  },
+  "weight_eight_rectangle": {
+    "ATATAAAT": {
+      "coefficient": 1,
+      "large_first": "L**7/5040 + L**6/720 + L**5/120 + L**4/24 + L**3/3 + 3*L**2 + 17*L + 43",
+      "small_power": 3,
+      "small_leading": "L/48 - 13/144"
+    },
+    "ATAATAAT": {
+      "coefficient": -1,
+      "large_first": "L**7/5040 + L**6/720 + L**5/120 - L**3/2 - 9*L**2/2 - 18*L - 27",
+      "small_power": 3,
+      "small_leading": "L/24 - 29/144"
+    },
+    "AAATAAAT": {
+      "coefficient": -1,
+      "large_first": "L**7/5040 + L**6/720 + L**5/120 + L**4/24 + L**3/3 + 3*L**2 + 16*L + 36",
+      "small_power": 2,
+      "small_leading": "L**3/12 - 9*L**2/8 + 49*L/8 - 209/16"
+    },
+    "AAAATAAT": {
+      "coefficient": 1,
+      "large_first": "L**7/5040 + L**6/720 + L**5/120 - L**3/2 - 9*L**2/2 - 19*L - 34",
+      "small_power": 2,
+      "small_leading": "L**4/48 - 7*L**3/24 + 31*L**2/16 - 111*L/16 + 351/32"
+    }
+  },
+  "rectangle_large_zeroth": "0",
+  "rectangle_large_first": "0",
+  "rectangle_large_second": "L/32 + 11/64",
+  "rectangle_small_second": "L**4/48 - 3*L**3/8 + 49*L**2/16 - 209*L/16 + 769/32",
+  "rectangle_fixed_u_midpoint_second": "ell_v**4/3 + 4*ell_v**3*log_four/3 - 6*ell_v**3 + 2*ell_v**2*log_four**2 - 18*ell_v**2*log_four + 49*ell_v**2 + 4*ell_v*log_four**3/3 - 18*ell_v*log_four**2 + 98*ell_v*log_four - 3345*ell_v/16 + log_four**4/3 - 6*log_four**3 + 49*log_four**2 - 209*log_four + 12315/32",
+  "finite_jet_cube": {
+    "0": {
+      "weight": 4,
+      "binary_word_coefficient": {
+        "AAAT": 1,
+        "ATAT": -1
+      },
+      "large_coefficients_through_depth": [
+        "0"
+      ],
+      "large_next_coefficient": "-L - 3",
+      "small_first_possible_power": 1,
+      "small_first_coefficient": "L**3/6 - L**2/2 + L - 1"
+    },
+    "1": {
+      "weight": 8,
+      "binary_word_coefficient": {
+        "ATAAAAAT": 1,
+        "ATATAAAT": -1,
+        "ATAAATAT": -1,
+        "ATATATAT": 1
+      },
+      "large_coefficients_through_depth": [
+        "0",
+        "0"
+      ],
+      "large_next_coefficient": "-L**3/48 - 7*L**2/32 - 15*L/16 - 51/32",
+      "small_first_possible_power": 2,
+      "small_first_coefficient": "L/2 - 13/4"
+    },
+    "2": {
+      "weight": 12,
+      "binary_word_coefficient": {
+        "ATATAAAAAAAT": 1,
+        "ATATATAAAAAT": -1,
+        "ATATAAATAAAT": -1,
+        "ATATAAAAATAT": -1,
+        "ATATATATAAAT": 1,
+        "ATATATAAATAT": 1,
+        "ATATAAATATAT": 1,
+        "ATATATATATAT": -1
+      },
+      "large_coefficients_through_depth": [
+        "0",
+        "0",
+        "0"
+      ],
+      "large_next_coefficient": "-L**5/12960 - L**4/648 - 113*L**3/7776 - 1849*L**2/23328 - 11531*L/46656 - 24395/69984",
+      "small_first_possible_power": 3,
+      "small_first_coefficient": "L/768 - 19/2304"
+    }
+  },
+  "cube_all_weight_theorem": "For every P>=0, a nonzero constrained weight-(4P+4) MPL symbol has zero complete period-free boundary expansion through v^P on all three collinear edges",
+  "period_qualification": "Projection removes positive-weight endpoint periods; full physical function equality is not claimed",
+  "proof": "boundary-full-jet-family.md"
+}

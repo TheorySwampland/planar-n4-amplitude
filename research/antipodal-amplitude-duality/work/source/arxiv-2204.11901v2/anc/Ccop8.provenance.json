@@ -1,0 +1,11 @@
+{
+  "article": "https://arxiv.org/abs/2204.11901v2",
+  "source_url": "https://erda.ku.dk/archives/874be2d2291aa46036b36a4e75054567/Ccop8.txt",
+  "raw_sha256": "dfc56063f3cc39d8dc4b3e6344e5b91d58a0f7afddf8ba7aadab8efa4d2e164b",
+  "raw_bytes": 94456862,
+  "stored_file": "Ccop8.txt.gz",
+  "stored_sha256": "eb6344ade26a45c472a65d46aafaaae98a16ab31dfa51be3de842055dab4bfb9",
+  "stored_bytes": 34410372,
+  "compression": "gzip level6,mtime=0; exact primary-source bytes retained",
+  "scope": "Weight-eight C-space coproduct, dihedral, and boundary tables; header1491 omits four pure constants, actual index range1495."
+}

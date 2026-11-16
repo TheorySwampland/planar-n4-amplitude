@@ -3,7 +3,8 @@
   "source_url": "https://arxiv.org/src/1607.06555v3",
   "retrieved_utc": "2026-11-15T23:08:31.985928+00:00",
   "extraction_scope": [
-    "tensorP.tex"
+    "tensorP.tex",
+    "anc/TensorSU4.nb"
   ],
   "purpose": "Multiparticle creation normalization and matrix convention for twist-four fermion attachments",
   "file": [
@@ -16,6 +17,11 @@
       "name": "tensorP.tex",
       "bytes": 69266,
       "sha256": "c9a24fe1bcf115f017850ae0a534fb16db1d08e710587c59c1444fe6d39ff90e"
+    },
+    {
+      "name": "anc/TensorSU4.nb",
+      "bytes": 5542869,
+      "sha256": "a855a3174df9cc4ae2604af3579ab32475f26b6c51604b072952c3be5051eff6"
     }
   ]
 }

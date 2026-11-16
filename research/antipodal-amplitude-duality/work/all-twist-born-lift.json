@@ -1,0 +1,15 @@
+{
+  "scope": "Uniform Born lift, independent charge/attachment variables, no global MPL theorem",
+  "general_charge_one_attachment": "-(a + 2*I*r)**2/(2*a)",
+  "naive_total_block_scalar_defect": "-m**2*(d**2 + 4)/(2*(d**2 + 9))",
+  "naive_total_block_fermion_defect": "-3*r**2/4",
+  "diagonal_kernel_example": "(Q-Z)*Q^a*A^(2 i r)",
+  "evolved_physical_diagonal": "Q^(a+1)*A^(2 i r)*(h_(a+1)(r)-h_a(r))",
+  "diagonal_defect_at_a1_r0": "-2 + 4*log(2)",
+  "bound_lift": {
+    "X": "A*Q",
+    "Y": "Q/A"
+  },
+  "two_small_pair_interaction": "4 + 8/(d**2 + 4) - 6/(d**2 + 1)",
+  "exact_assertion_count": 9
+}

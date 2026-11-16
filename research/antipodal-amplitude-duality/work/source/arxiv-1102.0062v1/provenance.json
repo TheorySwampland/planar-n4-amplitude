@@ -1,0 +1,21 @@
+{
+  "arxiv": "1102.0062v1",
+  "source_url": "https://arxiv.org/src/1102.0062v1",
+  "retrieved_utc": "2026-11-16T00:08:50.013819+00:00",
+  "extraction_scope": [
+    "HexagonPaper.tex"
+  ],
+  "purpose": "Hexagon SL(2) Casimir derivation and the boundary assumption needed for FFOPE descendant blocks",
+  "file": [
+    {
+      "name": "source.tar",
+      "bytes": 49739,
+      "sha256": "5415956e0e0f6e4eeba6ffae5a827033d9251a085512f9e779bc67230261bb36"
+    },
+    {
+      "name": "HexagonPaper.tex",
+      "bytes": 134324,
+      "sha256": "83e9394177af3cd49f7717cc45976a64a73dc1cfa615cadeb3d9bdc754f5e0d6"
+    }
+  ]
+}

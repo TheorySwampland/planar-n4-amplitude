@@ -4,6 +4,8 @@ Complete maximal-length first-power collinear data does not determine a global s
 
 This is a limitation of reconstruction from the specified boundary data and structural constraints. It is not a counterexample to the physical duality. The functions in the kernel can have shorter-length first-power terms, so the result does **not** rule out reconstruction from complete first-power functions or from stronger physical constraints.
 
+The [later physical-constraint test](boundary-physical-constraint.md) finds that recursive branch-cut regularity excludes every member of the binary ambiguity family used here. The weak-space ranks remain exact, but these witnesses are not admissible ambiguities in the stronger published \(\mathcal C\)-space. Its separate [jet calculation](boundary-physical-jet.md) restores injectivity at the computed low weights under that space-membership hypothesis.
+
 ## Boundary operation
 
 Use the letters

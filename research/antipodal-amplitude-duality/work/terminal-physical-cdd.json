@@ -1,0 +1,36 @@
+{
+  "status": "exact axiom and nonzero mixed-symbol checks passed",
+  "family": "H_M=exp(lambda*(pi^2*g^2)^(2*M)*exp(-pi^2*g^2)*(tanh(pi*r)^(2*M)-tanh(pi*s)^(2*M))^2)",
+  "all_M_mixed_coefficient": "2^(4*M+2)*lambda in 2*u*(1-u) normalization",
+  "checks": [
+    {
+      "M": 1,
+      "first_FF_loop": 3,
+      "maximal_length": 5,
+      "coefficient_U_X_power": 64,
+      "completed_word_count": 5
+    },
+    {
+      "M": 2,
+      "first_FF_loop": 5,
+      "maximal_length": 9,
+      "coefficient_U_X_power": 1024,
+      "completed_word_count": 9
+    },
+    {
+      "M": 3,
+      "first_FF_loop": 7,
+      "maximal_length": 13,
+      "coefficient_U_X_power": 16384,
+      "completed_word_count": 13
+    },
+    {
+      "M": 4,
+      "first_FF_loop": 9,
+      "maximal_length": 17,
+      "coefficient_U_X_power": 262144,
+      "completed_word_count": 17
+    }
+  ],
+  "physical_qualification": "admissible for stated axioms; extra complex-rapidity essential singularities violate a stronger minimal-analyticity postulate"
+}

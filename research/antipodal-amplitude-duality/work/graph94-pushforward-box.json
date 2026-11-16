@@ -1,0 +1,93 @@
+{
+  "scope": "Specified positive-energy a and h two-particle phase-space cycles in graph94's rational box routing",
+  "dimension": "D=4-2epsilon",
+  "measure": "d^D a delta_+(a^2) delta_+((c-a)^2), without 2pi factors",
+  "kinematic_variable": {
+    "M": "c^2",
+    "Q": "q^2",
+    "s": "(c-q+h)^2",
+    "t": "(c-h)^2"
+  },
+  "physical_domain": "0<M<Q; s<0,t<0; Q=M-s-t",
+  "xi": "s*t/((M - s)*(M - t))",
+  "a_cut": "-pi^(1-epsilon)*Gamma(1-epsilon)/[epsilon*Gamma(1-2epsilon)*s*t]*(M*xi)^(-epsilon)*2F1(-epsilon,-epsilon;1-epsilon;1-xi)",
+  "six_dimensional_angular_check": "-4*pi**2*log(1/xi)/(xi - 1)",
+  "hypergeometric_expansion": "1+sum_{w>=2} epsilon^w sum_{j=0}^{w-2} (-1)^j Li_{w-j,1^j}(1-xi)",
+  "Pochhammer_exact_checks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "h_cycle": {
+    "s": "-(Q-M)*x",
+    "t": "-(Q-M)*(1-x)",
+    "range": "0<x<1",
+    "measure": "pi^(1-epsilon)*Q^(-epsilon)/[2*Gamma(1-epsilon)]*[x*(1-x)]^(-epsilon) dx"
+  },
+  "joint_cycle": "Gamma_c^positive times Gamma_q^positive at fixed c; not an arbitrary elliptic fiber cycle",
+  "joint_integral": "-pi^(2-2epsilon)*(Q-M)^(-2-2epsilon)/[2*epsilon*Gamma(1-2epsilon)]*I_epsilon(alpha)",
+  "I_epsilon": "int_0^1 [x(1-x)]^(-1-2epsilon)*(1+alpha*x(1-x))^epsilon*2F1(-epsilon,-epsilon;1-epsilon;1/[1+alpha*x(1-x)]) dx",
+  "alpha": "(1 - rho)**2/rho",
+  "joint_expansion": "pi^(2-2epsilon)*(Q-M)^(-2-2epsilon)/[2*Gamma(1-2epsilon)]*[epsilon^-2-3*zeta(2)-log(M/Q)^2+O(epsilon)]",
+  "convergence_strip": "-1<Re(epsilon)<0 at fixed 0<M/Q<1",
+  "x_alphabet": [
+    "0",
+    "1",
+    "-rho/(1 - rho)",
+    "1/(1 - rho)"
+  ],
+  "external_collision_factor": [
+    "rho",
+    "rho + 1",
+    "rho - 1"
+  ],
+  "compact_coordinate": {
+    "T": "(rho + x*(1 - rho))/(-x*(1 - rho) + 1)",
+    "x": "(T - rho)/((1 - rho)*(T + 1))",
+    "range": "rho<T<1/rho",
+    "reflection": "T->1/T"
+  },
+  "source_boundary_bridge": {
+    "boundary": "y=p2, c=p1+p2, rho=s12/q2=u",
+    "tau": "x/(1-x)=s/t=h.p3/[(q-h).p3]",
+    "T": "(tau+u)/(1+u*tau)=(M-s)/(M-t)",
+    "xi_in_tau": "tau*(u - 1)**2/((tau + u)*(tau*u + 1))",
+    "source_kernel1": "dlog[(M-s)^2/(s*t)]",
+    "source_kernel4": "dlog[(M-t)^2/(s*t)]",
+    "phase_times_box_prefactor": "dx/(s*t)=dtau/[(Q-M)^2*tau]",
+    "four_term_polar_weight": {
+      "E4": "(x*(u + 1) - 1)/(-x*(1 - u) + 1)",
+      "E1": "-(-u + x*(u + 1))/(u + x*(1 - u))",
+      "T1": "-1",
+      "O1": "1"
+    },
+    "caution": "Kinematic boundary realization only; no physical coefficient or fermionic-sewing identification asserted"
+  },
+  "finite_coefficient_numeric_check": {
+    "rho": "1/4",
+    "target": "-6.856614256217485008085656",
+    "sample": [
+      {
+        "epsilon": "-0.02",
+        "finite_coefficient": "-6.42361825530933892486311",
+        "error_to_limit": "0.432996000908146"
+      },
+      {
+        "epsilon": "-0.01",
+        "finite_coefficient": "-6.635149342898655005158469",
+        "error_to_limit": "0.22146491331883"
+      },
+      {
+        "epsilon": "-0.005",
+        "finite_coefficient": "-6.744601838830706044846317",
+        "error_to_limit": "0.112012417386779"
+      }
+    ]
+  },
+  "caution": "This computes the specified product of positive-energy cycles; compatibility with the entire heptacut's relative cycle and the remaining k,y pushforward must be supplied separately"
+}

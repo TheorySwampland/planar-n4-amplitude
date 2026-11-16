@@ -1,0 +1,22 @@
+{
+  "scope": "All positive moments at highest iterated length; scalar sign calibrated at one loop",
+  "M": "A**2/4 + A + 1/2 + 1/(4*A**2)",
+  "coordinate_minus_physical_contact_prefactor": {
+    "gluon_attachment": "-A",
+    "fermion_attachment": "-1/2",
+    "bound_pair": "-(A**4 + 1)/(4*A**2)",
+    "total": "-(A + 1)*(A**3 + 3*A**2 - A + 1)/(4*A**2)"
+  },
+  "endpoint_cancellation": "physical = -M * completed_word",
+  "genuine_T4_moment_prefactor": "-A**2/4 - A - 1/2 - 1/(4*A**2)",
+  "fixed_u_v2_moment_prefactor_in_A": "-(A - 1)*(A + 1)**3/(4*A**2)",
+  "fixed_u_v2_moment_prefactor_in_u": "(2*u - 1)/(4*u**2*(u - 1)**2)",
+  "ratio_to_first_power_highest_length": "-(2*u - 1)/(2*u*(u - 1))",
+  "exact_assertion_count": 8,
+  "separate_proof": [
+    "next-power-scalar-kernel.md",
+    "next-power-bound-kernel.md",
+    "leading-log-sewing.md",
+    "bfkl-endpoint-contact.md"
+  ]
+}

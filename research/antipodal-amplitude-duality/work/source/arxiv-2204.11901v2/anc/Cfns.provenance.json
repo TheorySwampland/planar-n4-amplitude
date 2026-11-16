@@ -1,0 +1,10 @@
+{
+  "article": "https://arxiv.org/abs/2204.11901v2",
+  "source_url": "https://erda.ku.dk/archives/874be2d2291aa46036b36a4e75054567/Cfns.txt",
+  "raw_sha256": "8219ee128960225b420c9819362439d95f72cbcc7cbde519126754ee644693cc",
+  "raw_bytes": 6054028,
+  "stored_file": "Cfns.txt.gz",
+  "stored_sha256": "47c467173db6011e071e9d368005e33fc2b220b58f79ee999ff818512485ed13",
+  "compression": "gzip with mtime=0; exact downloaded bytes retained",
+  "scope": "Primary C-space ancillary coproduct, dihedral, and boundary tables; weight-eight data is in a separate source."
+}

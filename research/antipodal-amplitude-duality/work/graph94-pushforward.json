@@ -1,0 +1,206 @@
+{
+  "scope": "Coefficientwise MPL closure of the completed graph94 causal six-cut under dimensional regularization; not a claim about the original isolated seven-cut cycle",
+  "external": {
+    "sigma": "(s12+s13)/q2=1-v",
+    "lambda": "s12/(s12+s13)",
+    "alpha2": "s12/s13=u/w"
+  },
+  "physical_domain": "0<sigma,lambda<1; r,z in(0,infinity)",
+  "rho": "r**2*sigma/(r**2 + 1)",
+  "eta": "(z**2*(alpha + r)**2 + (alpha - r)**2)/((alpha**2 + 1)*(r**2 + 1)*(z**2 + 1))",
+  "one_minus_eta": "(z**2*(-alpha*r + 1)**2 + (alpha*r + 1)**2)/((alpha**2 + 1)*(r**2 + 1)*(z**2 + 1))",
+  "actual_numerator_over_B_Q2_M": "Q*(alpha**2*r*z**2 + alpha**2*r + 2*alpha*sigma*z**2 - 2*alpha*sigma - 2*alpha*z**2 + 2*alpha - r*z**2 - r)/(r*(alpha**2 + 1)*(z**2 + 1))",
+  "azimuth_puncture": [
+    "0",
+    "I",
+    "-I",
+    "I*(alpha - r)/(alpha + r)",
+    "-I*(alpha - r)/(alpha + r)",
+    "I*(alpha*r + 1)/(-alpha*r + 1)",
+    "-I*(alpha*r + 1)/(-alpha*r + 1)"
+  ],
+  "all21_pair_difference": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "difference": "-I"
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "difference": "I"
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "difference": "I*(-alpha + r)/(alpha + r)"
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "difference": "-I*(-alpha + r)/(alpha + r)"
+    },
+    {
+      "pair": [
+        0,
+        5
+      ],
+      "difference": "I*(alpha*r + 1)/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "difference": "-I*(alpha*r + 1)/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "difference": "2*I"
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "difference": "2*I*r/(alpha + r)"
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "difference": "2*I*alpha/(alpha + r)"
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "difference": "2*I*alpha*r/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        1,
+        6
+      ],
+      "difference": "-2*I/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "difference": "-2*I*alpha/(alpha + r)"
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "difference": "-2*I*r/(alpha + r)"
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "difference": "2*I/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        2,
+        6
+      ],
+      "difference": "-2*I*alpha*r/(alpha*r - 1)"
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "difference": "-2*I*(-alpha + r)/(alpha + r)"
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "difference": "2*I*r*(alpha**2 + 1)/((alpha + r)*(alpha*r - 1))"
+    },
+    {
+      "pair": [
+        3,
+        6
+      ],
+      "difference": "-2*I*alpha*(r**2 + 1)/((alpha + r)*(alpha*r - 1))"
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "difference": "2*I*alpha*(r**2 + 1)/((alpha + r)*(alpha*r - 1))"
+    },
+    {
+      "pair": [
+        4,
+        6
+      ],
+      "difference": "-2*I*r*(alpha**2 + 1)/((alpha + r)*(alpha*r - 1))"
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "difference": "-2*I*(alpha*r + 1)/(alpha*r - 1)"
+    }
+  ],
+  "outer_azimuth_factor": [
+    "-alpha + r",
+    "alpha + r",
+    "r",
+    "r + 1/alpha",
+    "r + I",
+    "r - 1/alpha",
+    "r - I"
+  ],
+  "outer_azimuth_alphabet": "r,1+r^2,alpha-r,alpha+r,1-alpha*r,1+alpha*r",
+  "outer_h_letter": [
+    "r**2*sigma/(r**2 + 1)",
+    "-(r**2*sigma - r**2 - 1)/(r**2 + 1)",
+    "(r**2*sigma + r**2 + 1)/(r**2 + 1)"
+  ],
+  "full_outer_alphabet": "r,1+r^2,alpha-r,alpha+r,1-alpha*r,1+alpha*r,1+(1-sigma)*r^2,1+(1+sigma)*r^2",
+  "pole_field": "Q(u,v)(i,sqrt(u/w),sqrt(v),sqrt(2-v)); w=1-u-v",
+  "physical_collision": {
+    "eta_zero": "r=alpha,z=0; y=p2; rho=u",
+    "eta_one": "r=1/alpha,z=infinity; y=p3; zero-mass box regular there"
+  },
+  "azimuth_discriminant": "(chi-lambda)^2",
+  "leading_rational_azimuth_mean": {
+    "chi_below_lambda": "(Q-2*s13)/(lambda-chi)",
+    "chi_above_lambda": "(Q-2*s13)/(chi-lambda)-2*s23/chi"
+  },
+  "epsilon_measure_letters": "r,z,1+r^2,1+z^2",
+  "integration_order": [
+    "restore and integrate causal zero-mass box k",
+    "positive a phase",
+    "positive h phase",
+    "outer azimuth z",
+    "outer polar r"
+  ],
+  "caution": "No particular finite Laurent coefficient of the whole six-cut is numerically evaluated; closure follows from the exact finite alphabet and endpoint prescription"
+}

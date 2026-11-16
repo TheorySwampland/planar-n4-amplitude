@@ -1,0 +1,10 @@
+{
+  "source_url": "https://arxiv.org/src/1506.08192v2",
+  "retrieved_date": "2026-11-15",
+  "purpose": "Distinguish on-shell tree transfer annihilation from flux-tube terminal Ward identity",
+  "sha256": {
+    "form_factors_onshell.tex": "b362210b82059cd63af4149b23c0ee39762e3a1733d72e69f6b846423ffd40ec",
+    "source.tar": "41a1d5e7eb560da2355c20264595cbdaefe8b4bccea7d75e2596e7f71fe3fca0",
+    "form_factors_onshell.bbl": "8499d7d40846c86151718ba0880cdd993facc0492989a8c329ab3319d4653763"
+  }
+}

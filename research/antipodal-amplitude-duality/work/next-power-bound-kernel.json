@@ -1,0 +1,88 @@
+{
+  "scope": "Highest iterated length k+1 at positive moments k; localized bound-pair physical input",
+  "spectral_identity": "rho_2(r) = r^2 mu_3(r) / 8",
+  "coordinate_identity": "B_2,coord = -(A d/dA)^2 I_3,coord / 32",
+  "homogeneous_kernel": "4*A*(x**3 + x**(-3))/((A + x)*(A*x + 1))",
+  "differentiated_kernel": "A*(x**2 + 1)*(x**4 - x**2 + 1)*(-A**4*x + A**3*x**2 + A**3 + 6*A**2*x + A*x**2 + A - x)/(8*x**2*(A + x)**3*(A*x + 1)**3)",
+  "simple_pole_kernel": "(-A**2 - 1/A**2)/(2*x) - (A**2 + 1)*(-1/(x + 1/A) + 1/(A + x))*(A**8 - 4*A**6 + 8*A**4 - 4*A**2 + 1)/(2*A**2*(A**2 - 1)**3)",
+  "simple_pole_residues": {
+    "0": "-(A**4 + 1)/(2*A**2)",
+    "-A": "-(A**2 + 1)*(A**8 - 4*A**6 + 8*A**4 - 4*A**2 + 1)/(2*A**2*(A - 1)**3*(A + 1)**3)",
+    "-1/A": "(A**2 + 1)*(A**8 - 4*A**6 + 8*A**4 - 4*A**2 + 1)/(2*A**2*(A - 1)**3*(A + 1)**3)"
+  },
+  "remainder_has_rational_primitive": true,
+  "contour_difference": "+gamma_[i(1-j)/2] - gamma_[-i(1-j)/2], 1<j<3",
+  "pinch_centers": [
+    "-i",
+    "0",
+    "+i"
+  ],
+  "physical_minus_coordinate": "(A^2 + A^-2) C_k(log A) / 4",
+  "local_regular_energy_at_center": {
+    "0": "2",
+    "-i": "3/2",
+    "+i": "3/2"
+  },
+  "moment_certificate": [
+    {
+      "k": 1,
+      "C_k": "ell**2",
+      "central_polynomial_bound": "-1/2",
+      "bound_coordinate_minus_physical": "-ell**2*(A**4 + 1)/(4*A**2)"
+    },
+    {
+      "k": 2,
+      "C_k": "0",
+      "central_polynomial_bound": "0",
+      "bound_coordinate_minus_physical": "0"
+    },
+    {
+      "k": 3,
+      "C_k": "-ell**4/24",
+      "central_polynomial_bound": "ell**2/8",
+      "bound_coordinate_minus_physical": "ell**4*(A**4 + 1)/(96*A**2)"
+    },
+    {
+      "k": 4,
+      "C_k": "0",
+      "central_polynomial_bound": "0",
+      "bound_coordinate_minus_physical": "0"
+    },
+    {
+      "k": 5,
+      "C_k": "ell**6/960",
+      "central_polynomial_bound": "-ell**4/128",
+      "bound_coordinate_minus_physical": "-ell**6*(A**4 + 1)/(3840*A**2)"
+    },
+    {
+      "k": 6,
+      "C_k": "0",
+      "central_polynomial_bound": "0",
+      "bound_coordinate_minus_physical": "0"
+    },
+    {
+      "k": 7,
+      "C_k": "-ell**8/64512",
+      "central_polynomial_bound": "ell**6/4608",
+      "bound_coordinate_minus_physical": "ell**8*(A**4 + 1)/(258048*A**2)"
+    },
+    {
+      "k": 8,
+      "C_k": "0",
+      "central_polynomial_bound": "0",
+      "bound_coordinate_minus_physical": "0"
+    },
+    {
+      "k": 9,
+      "C_k": "ell**10/6635520",
+      "central_polynomial_bound": "-ell**8/294912",
+      "bound_coordinate_minus_physical": "-ell**10*(A**4 + 1)/(26542080*A**2)"
+    },
+    {
+      "k": 10,
+      "C_k": "0",
+      "central_polynomial_bound": "0",
+      "bound_coordinate_minus_physical": "0"
+    }
+  ]
+}

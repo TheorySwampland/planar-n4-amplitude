@@ -1,0 +1,67 @@
+{
+  "source": "https://erda.ku.dk/archives/874be2d2291aa46036b36a4e75054567/Ccop8.txt",
+  "source_sha256": "dfc56063f3cc39d8dc4b3e6344e5b91d58a0f7afddf8ba7aadab8efa4d2e164b",
+  "scope": "Exact sparse coefficient tables only; no complete weight-eight symbols expanded",
+  "row_convention": "C(w,row), column s[column], value exact int or Fraction",
+  "validation": {
+    "weights": [
+      2,
+      4
+    ],
+    "exact_saved_SymPy_symbol_match": true
+  },
+  "table": {
+    "MC1_8": {
+      "rows": 572,
+      "entries": 148651,
+      "max_row": 654,
+      "max_column": 1485
+    },
+    "MC2_8": {
+      "rows": 593,
+      "entries": 114162,
+      "max_row": 654,
+      "max_column": 1485
+    },
+    "MC3_8": {
+      "rows": 555,
+      "entries": 122337,
+      "max_row": 654,
+      "max_column": 1485
+    },
+    "MC4_8": {
+      "rows": 320,
+      "entries": 119905,
+      "max_row": 493,
+      "max_column": 1485
+    },
+    "MC5_8": {
+      "rows": 360,
+      "entries": 105449,
+      "max_row": 654,
+      "max_column": 1476
+    },
+    "MC6_8": {
+      "rows": 388,
+      "entries": 176960,
+      "max_row": 654,
+      "max_column": 1491
+    },
+    "MCcyc8": {
+      "rows": 1495,
+      "entries": 889633,
+      "max_row": 1495,
+      "max_column": 1495
+    },
+    "MCflip8": {
+      "rows": 1495,
+      "entries": 853725,
+      "max_row": 1495,
+      "max_column": 1495
+    }
+  },
+  "seconds": 12.362692499998957,
+  "max_rss_native": 1302691840,
+  "cache": "/tmp/boundary-C8-table.pkl",
+  "header_qualification": "The source header says 1491, but its actual indices extend through 1495"
+}
