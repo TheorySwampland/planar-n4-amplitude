@@ -1,0 +1,93 @@
+{
+  "scope": "Bounded exact weight-six test using necessary recursive symbol-level any-angle branch-cut constraints only; no empirical C4 pruning",
+  "source": "cluster-dimension.json",
+  "source_sha256": "d635951cfaa64427467405ec249296502350aa487dac805c068c036452772392",
+  "source_dimension": 51,
+  "source_constraints": "integrability, first abc, final def, S3, no distinct def neighbors, no ad/be/cf in either order",
+  "corner": "v=1-eps, u=eps*r, w=eps*(1-r)",
+  "corner_alphabet": [
+    "R=log(r)",
+    "B=log(1-r)",
+    "E=log(eps)"
+  ],
+  "letter_map": [
+    {
+      "0": 1,
+      "1": -1
+    },
+    {
+      "0": -1,
+      "1": -1,
+      "2": -2
+    },
+    {
+      "0": -1,
+      "1": 1
+    },
+    {
+      "0": -1,
+      "2": -1
+    },
+    {
+      "2": 1
+    },
+    {
+      "1": -1,
+      "2": -1
+    }
+  ],
+  "condition": "For every fixed suffix and prefix length m=2..6, strip a terminal e from the prefix and set its corner-normal symbol to zero, plus cyclic d/f corners",
+  "primary_source": [
+    "https://arxiv.org/html/2012.12286v2#S3.SS1 equation (36)",
+    "https://arxiv.org/html/2204.11901v2#S3.SS1 equation (31)"
+  ],
+  "stage": [
+    {
+      "prefix_depth": 2,
+      "constraint_rank": 10,
+      "remaining_dimension": 41,
+      "maximal_first_jet_rank": 40,
+      "maximal_first_jet_kernel_dimension": 1,
+      "leading_boundary_rank": 31,
+      "constraint_rows": 480
+    },
+    {
+      "prefix_depth": 3,
+      "constraint_rank": 17,
+      "remaining_dimension": 34,
+      "maximal_first_jet_rank": 34,
+      "maximal_first_jet_kernel_dimension": 0,
+      "leading_boundary_rank": 30,
+      "constraint_rows": 948
+    },
+    {
+      "prefix_depth": 4,
+      "constraint_rank": 18,
+      "remaining_dimension": 33,
+      "maximal_first_jet_rank": 33,
+      "maximal_first_jet_kernel_dimension": 0,
+      "leading_boundary_rank": 30,
+      "constraint_rows": 1320
+    },
+    {
+      "prefix_depth": 5,
+      "constraint_rank": 19,
+      "remaining_dimension": 32,
+      "maximal_first_jet_rank": 32,
+      "maximal_first_jet_kernel_dimension": 0,
+      "leading_boundary_rank": 29,
+      "constraint_rows": 1536
+    },
+    {
+      "prefix_depth": 6,
+      "constraint_rank": 19,
+      "remaining_dimension": 32,
+      "maximal_first_jet_rank": 32,
+      "maximal_first_jet_kernel_dimension": 0,
+      "leading_boundary_rank": 29,
+      "constraint_rows": 2232
+    }
+  ],
+  "remaining_maximal_jet_kernel": [],
+  "qualification": "Necessary symbol-level corner constraints do not assert full function-level regularity or all-weight space completeness"
+}

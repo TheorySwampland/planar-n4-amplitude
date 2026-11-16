@@ -1,0 +1,23 @@
+{
+  "scope": "Zeroth-moment maximal-length contact for arbitrary homogeneous quartic thermal CDD variations",
+  "local_variation": [
+    "4/d*(1/a^2-1/b^2)^2=-64 epsilon^2 r^2/d^5",
+    "4/d*(1/a-1/b)^4=64 epsilon^4/d^5"
+  ],
+  "definitions": "a=r-i epsilon, b=r+i epsilon, d=r^2+epsilon^2",
+  "finite_fourier_power": 5,
+  "residue_certificate": [
+    {
+      "rational_form": "z**7/(z**2 + 1)**5",
+      "residue_at_plus_i": 0,
+      "residue_at_minus_i": 0
+    },
+    {
+      "rational_form": "z**5/(z**2 + 1)**5",
+      "residue_at_plus_i": 0,
+      "residue_at_minus_i": 0
+    }
+  ],
+  "endpoint": "Zero by reversal and U/B exchange at odd word length five",
+  "qualification": "Shorter period-weighted terms are not determined."
+}
