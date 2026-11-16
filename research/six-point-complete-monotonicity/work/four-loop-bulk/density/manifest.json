@@ -1,0 +1,29 @@
+{
+  "scope": "Exact HPL discontinuity transform and actual physical W11/W22; no sign evaluation or amplitude coefficient recomputation",
+  "output": {
+    "w11.json": {
+      "term_count": 261,
+      "maximum_total_transcendental_weight": 6,
+      "source_sha256": "33ff9a3650af0295f0f3322acd900c13e028feb10c1c822b2b777d9837875cbd"
+    },
+    "w22.json": {
+      "term_count": 451,
+      "maximum_total_transcendental_weight": 6,
+      "source_sha256": "82682aa79aa8c4524af74dc529547264404ed83d211555726a106d5096a67f73"
+    }
+  },
+  "artifact_sha256": {
+    "transform.py": "a3ea52d1c35d1ea1d3e94a5f5e52c228f1bbb81a069fcdd0e452055cd8a1648f",
+    "transform.md": "d15d9042cad5000f071a598d4d83253f59067893288946c4d0694cfb84aa7e6e",
+    "transform.json": "ed1b3573366426b1df8b7b4b4b8134bcaae74dc956e2a901439f357144d7d236",
+    "transform.log": "42269815b47fec12a32b3759d2b678e5f6bfec94c41273a9412988941ea8c27d",
+    "endpoint.json": "090e45af64837ead23515ca82b691c58c0203442d68f43398b521d00786ed4fc",
+    "w11.json": "4f6db56a8075a9102a988311596158f2c7fe2de4d9e383c86c54b73683538da9",
+    "w22.json": "9eb953be63b0b4946c27953d10278eefb3f027bd9fa9163cfe24202dba666489",
+    "mzv-reduction.py": "5f16a87b72c96ac937a3ad4ef9e1d5e8ee18101e19e431431f885301b1a6ad7c",
+    "mzv-reduction.json": "81c81b5076c049abd9ba292ad60c6697f2c00df028e9ed80ceb38f571a41c0f2",
+    "mzv-reduction.md": "9e8129a92bd639bfc3fdf6252ee1d71d57b7ba8e76351e2be11c1ce495b389ac"
+  },
+  "prior_certificate_retested": false,
+  "density_sign_scan_performed": false
+}

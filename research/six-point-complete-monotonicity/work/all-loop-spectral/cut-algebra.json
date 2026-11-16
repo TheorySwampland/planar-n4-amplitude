@@ -1,0 +1,24 @@
+{
+  "scope": "Formal cut algebra and CM toy; not a physical amplitude density sign",
+  "coefficient_convention": "E(-z)=sum z^L f_L; h_L=[z^L]log E(-z)",
+  "cut_convention": "upper minus lower in t=1-w, hence lower minus upper in w",
+  "mean_coefficients": {
+    "1": "b1",
+    "2": "b1**2/2 + b2 - pi**2*d1**2/2",
+    "3": "b1**3/6 + b1*b2 - pi**2*b1*d1**2/2 + b3 - pi**2*d1*d2",
+    "4": "b1**4/24 + b1**2*b2/2 - pi**2*b1**2*d1**2/4 + b1*b3 - pi**2*b1*d1*d2 + b2**2/2 - pi**2*b2*d1**2/2 + b4 + pi**4*d1**4/24 - pi**2*d1*d3 - pi**2*d2**2/2"
+  },
+  "density_coefficients": {
+    "1": "d1",
+    "2": "b1*d1 + d2",
+    "3": "b1**2*d1/2 + b1*d2 + b2*d1 - pi**2*d1**3/6 + d3",
+    "4": "b1**3*d1/6 + b1**2*d2/2 + b1*b2*d1 - pi**2*b1*d1**3/6 + b1*d3 + b2*d2 + b3*d1 - pi**2*d1**2*d2/2 + d4"
+  },
+  "toy_J11_loop4": "amplitude**2/8",
+  "toy_density_r_half": "-pi**2*log(2)/64",
+  "toy_c111": "0",
+  "toy_c112": "1/32",
+  "toy_first_Hausdorff_difference": "-1/32",
+  "all_assertions_passed": true,
+  "script_sha256": "612fd149eb95d5e3ee490caaf21c11ff6927fc8e2be9a758e4a2dc08b99cafc6"
+}

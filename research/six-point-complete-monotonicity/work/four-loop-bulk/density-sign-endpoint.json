@@ -1,0 +1,360 @@
+{
+  "source_sha256": {
+    "F11": "33ff9a3650af0295f0f3322acd900c13e028feb10c1c822b2b777d9837875cbd",
+    "MZV": "81c81b5076c049abd9ba292ad60c6697f2c00df028e9ed80ceb38f571a41c0f2",
+    "density": "4f6db56a8075a9102a988311596158f2c7fe2de4d9e383c86c54b73683538da9"
+  },
+  "source_threshold_nonconstant_polynomial": "L**5*z2/64 - L**5/64 - 5*L**4*z2/128 + 3*L**4*z3/32 + 23*L**3*z2**2/32 - L**3*z2/2 - 11*L**3*z3/48 - 21*L**2*z2**2/20 + 11*L**2*z2*z3/8 - 3*L**2*z2/16 + L**2*z3/2 + 49*L**2*z5/16 - L**2/4 + 2477*L*z2**3/280 - 151*L*z2**2/40 - 7*L*z2*z3/4 - L*z3**2/4 - L*z3 - 4*L*z5",
+  "threshold_density_polynomial_from_F11": "5*L**4*z2/64 - 5*L**4/64 - 5*L**3*z2/32 + 3*L**3*z3/8 + 39*L**2*z2**2/32 - 9*L**2*z2/16 - 11*L**2*z3/16 - 93*L*z2**2/80 + L*z2*z3/2 - 3*L*z2/8 + L*z3 + 49*L*z5/8 - L/2 + 1427*z2**3/280 - 107*z2**2/80 - 3*z2*z3/8 - z3**2/4 - z3 - 4*z5",
+  "log_convention": "Origin L=-log r. Threshold L=-log(1-r); replacing by log(r/(1-r)) changes only power-suppressed terms.",
+  "threshold_leading_coefficient": "5*z2/64 - 5/64",
+  "origin_polynomial": "13*L**5/640 - 5*L**4/64 + 9*L**3*z2/16 - 21*L**2*z2/16 - L**2*z3 + 161*L*z2**2/32 + 3*L*z2/8 + 11*L*z3/8 - L/2 - 167*z2**2/40 - 25*z2*z3/8 - 5*z3/8 - 47*z5/8",
+  "threshold_polynomial": "5*L**4*z2/64 - 5*L**4/64 - 5*L**3*z2/32 + 3*L**3*z3/8 + 39*L**2*z2**2/32 - 9*L**2*z2/16 - 11*L**2*z3/16 - 93*L*z2**2/80 + L*z2*z3/2 - 3*L*z2/8 + L*z3 + 49*L*z5/8 - L/2 + 1427*z2**3/280 - 107*z2**2/80 - 3*z2*z3/8 - z3**2/4 - z3 - 4*z5",
+  "origin_remainder_majorant": "5*L**6/576 + 109*L**5/960 + 197*L**4/96 + 387*L**3/16 + 8321*L**2/40 + 48471*L/40 + 359966/105",
+  "threshold_remainder_majorant": "439*L**5/48 + 3679*L**4/64 + 5479*L**3/12 + 29987*L**2/10 + 7909673*L/480 + 87210503/2240",
+  "remainder_convention": "|W-P0|<=r*R0(-log r) for0<r<=1/2; |W-P1|<=(1-r)*R1(-log(1-r)) for1/2<=r<1.",
+  "period_interval": {
+    "z2": [
+      "41/25",
+      "33/20"
+    ],
+    "z3": [
+      "6/5",
+      "121/100"
+    ],
+    "z5": [
+      "103/100",
+      "26/25"
+    ]
+  },
+  "period_bound_method": "Exact sum through256 plus the integral upper bound1/((p-1)*256^(p-1)); no numeric zeta evaluation.",
+  "origin_certificate": {
+    "radius": "1/4096",
+    "lower_polynomial": "4192807*L**5/206438400 - 9320221*L**4/119275520 + 117854779*L**3/127795200 - 123709263326783*L**2/36641439744000 + 466858641504831*L/30534533120000 - 5380789528686863/219848638464000",
+    "shift": "8",
+    "shifted_lower_polynomial": "4192807*L**5/206438400 + 788221867*L**4/1073479680 + 30648545479*L**3/2683699200 + 784177927202447*L**2/8455716864000 + 8334322812104363*L/21139292160000 + 768811441386879253/1099243192320000",
+    "shifted_coefficients_strictly_positive": true,
+    "negative_group_count": 87,
+    "positive_polynomial_group_dropped": [
+      {
+        "degree": 0,
+        "word": "",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "222007196863493/2293760000000"
+      },
+      {
+        "degree": 2,
+        "word": "",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "18833806181/1310720000"
+      },
+      {
+        "degree": 4,
+        "word": "",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "12090657/26214400"
+      },
+      {
+        "degree": 0,
+        "word": "00001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "229339/32768"
+      },
+      {
+        "degree": 0,
+        "word": "0001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "122657/40960"
+      },
+      {
+        "degree": 1,
+        "word": "0001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "55287/16384"
+      },
+      {
+        "degree": 0,
+        "word": "00011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "6143/16384"
+      },
+      {
+        "degree": 0,
+        "word": "001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "1522029021/268435456"
+      },
+      {
+        "degree": 1,
+        "word": "001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "122657/81920"
+      },
+      {
+        "degree": 2,
+        "word": "001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "53239/65536"
+      },
+      {
+        "degree": 0,
+        "word": "00101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "36859/16384"
+      },
+      {
+        "degree": 1,
+        "word": "0011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "1/8"
+      },
+      {
+        "degree": 0,
+        "word": "00111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "14333/16384"
+      },
+      {
+        "degree": 0,
+        "word": "01",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "136457967/131072000"
+      },
+      {
+        "degree": 1,
+        "word": "01",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "36674993329/13421772800"
+      },
+      {
+        "degree": 2,
+        "word": "01",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "98119/262144"
+      },
+      {
+        "degree": 3,
+        "word": "01",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "8873/65536"
+      },
+      {
+        "degree": 0,
+        "word": "01001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "77813/32768"
+      },
+      {
+        "degree": 0,
+        "word": "0101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "40853/65536"
+      },
+      {
+        "degree": 1,
+        "word": "0101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "36859/32768"
+      },
+      {
+        "degree": 0,
+        "word": "01011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "4095/16384"
+      },
+      {
+        "degree": 0,
+        "word": "011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "57/200"
+      },
+      {
+        "degree": 2,
+        "word": "011",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "1/16"
+      },
+      {
+        "degree": 0,
+        "word": "01101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "10239/16384"
+      },
+      {
+        "degree": 0,
+        "word": "0111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "81517/655360"
+      },
+      {
+        "degree": 1,
+        "word": "0111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "14333/32768"
+      },
+      {
+        "degree": 1,
+        "word": "1",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "134826079/26214400"
+      },
+      {
+        "degree": 3,
+        "word": "1",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "204503/655360"
+      },
+      {
+        "degree": 0,
+        "word": "10001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "36861/32768"
+      },
+      {
+        "degree": 0,
+        "word": "1001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "51091/40960"
+      },
+      {
+        "degree": 1,
+        "word": "1001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "16383/32768"
+      },
+      {
+        "degree": 0,
+        "word": "10011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "4095/8192"
+      },
+      {
+        "degree": 0,
+        "word": "101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "287/400"
+      },
+      {
+        "degree": 1,
+        "word": "101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "408761/655360"
+      },
+      {
+        "degree": 2,
+        "word": "101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "3/32"
+      },
+      {
+        "degree": 0,
+        "word": "10101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "20479/32768"
+      },
+      {
+        "degree": 1,
+        "word": "1011",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "4095/16384"
+      },
+      {
+        "degree": 0,
+        "word": "10111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "3/16"
+      },
+      {
+        "degree": 1,
+        "word": "11",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "4254867/1638400"
+      },
+      {
+        "degree": 3,
+        "word": "11",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "7509/32768"
+      },
+      {
+        "degree": 0,
+        "word": "11001",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "7167/8192"
+      },
+      {
+        "degree": 1,
+        "word": "1101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "7167/16384"
+      },
+      {
+        "degree": 0,
+        "word": "11011",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "3/8"
+      },
+      {
+        "degree": 1,
+        "word": "111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "4189813717/3355443200"
+      },
+      {
+        "degree": 0,
+        "word": "11101",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "3/16"
+      },
+      {
+        "degree": 1,
+        "word": "1111",
+        "minimum_power": 0,
+        "factored_coefficient_lower_bound": "15/16"
+      },
+      {
+        "degree": 6,
+        "word": "",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "159733/23592960"
+      },
+      {
+        "degree": 2,
+        "word": "0011",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "4093/32768"
+      },
+      {
+        "degree": 3,
+        "word": "011",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "2047/49152"
+      },
+      {
+        "degree": 4,
+        "word": "11",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "98299/786432"
+      },
+      {
+        "degree": 2,
+        "word": "1111",
+        "minimum_power": 1,
+        "factored_coefficient_lower_bound": "15/16"
+      }
+    ],
+    "log_radius_bound": "log4096=12log2>8, since integral_1^2 dx/x>2/3.",
+    "conclusion": "W11(r)>0 for0<r<=1/4096."
+  },
+  "threshold_certificate": {
+    "log_threshold": "8",
+    "endpoint_radius": "exp(-8)",
+    "lower_polynomial": "L**4/20 + 123*L**3/640 + 30359*L**2/20000 + 134691*L/32000 + 1729560669/140000000",
+    "positive_polynomial_coefficients": true,
+    "exponential_lower_bound": "2980",
+    "exp8_taylor_lower": "365256317876939175288829956611/122529844256906551386796875",
+    "lower_margin_at8": "2085340701209/31290000000",
+    "monotonicity": "ForL>=8, dlog(exp(-L)R1/P1_lower)/dL<=-1+5/L-P1_lower_prime/P1_lower<0.",
+    "conclusion": "W11(r)>0 for1-exp(-8)<=r<1."
+  }
+}

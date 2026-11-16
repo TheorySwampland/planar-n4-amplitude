@@ -1,0 +1,40 @@
+{
+  "scope": "Bounded density diagnostic with rigorous HPL series tails; no global sign inference.",
+  "source_sha256": "4f6db56a8075a9102a988311596158f2c7fe2de4d9e383c86c54b73683538da9",
+  "bits": 160,
+  "grouped_term_count": 255,
+  "point": [
+    {
+      "r": "1/4",
+      "series_order": 400,
+      "interval": "[12.1928704724376998150726843760993318872819031 +/- 1.31e-44]",
+      "positive": true,
+      "negative": false,
+      "single_hpl_tail_bound": "[4.9989893796521031827254814587602178451332056541e-242 +/- 3.21e-289]"
+    },
+    {
+      "r": "1/2",
+      "series_order": 400,
+      "interval": "[13.7813829544078251588076634036558812345573256 +/- 2.40e-44]",
+      "positive": true,
+      "negative": false,
+      "single_hpl_tail_bound": "[3.8725919148493182728180306332863518475702191920e-121 +/- 4.88e-168]"
+    },
+    {
+      "r": "53/100",
+      "series_order": 400,
+      "interval": "[14.2287554559981108944357026764974330957439666 +/- 3.07e-44]",
+      "positive": true,
+      "negative": false,
+      "single_hpl_tail_bound": "[5.78796440983681513626170816686108402009271900e-111 +/- 6.71e-156]"
+    },
+    {
+      "r": "3/4",
+      "series_order": 400,
+      "interval": "[20.1003791675986339119183878525456212714823422 +/- 5.64e-44]",
+      "positive": true,
+      "negative": false,
+      "single_hpl_tail_bound": "[3.1741438983096090632857060812210907932934968333e-50 +/- 3.59e-97]"
+    }
+  ]
+}

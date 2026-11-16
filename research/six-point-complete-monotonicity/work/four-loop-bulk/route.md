@@ -31,6 +31,8 @@ The alternative [eight-pole Fuchsian representation](fuchsian.md) retains all th
 
 The same exact HPL projection also gives the [moment density reduction](coefficient-density.md): $c_{ijk}=\int_0^1r^{k-1}\mathcal W_{ij}(r)\,dr$ for all positive indices, where $\mathcal W_{ij}$ is an explicit polynomial combination of HPL discontinuities of weight at most six. The density is independent of $k$. A uniform nonnegative density would settle every third-index order, but this stronger sign condition remains unproved; individual density kernels can change sign.
 
+The actual special cases $\mathcal W_{11}$ and $\mathcal W_{22}$ are now strictly positive throughout $(0,1)$ by the separate [first-pair proof](density-sign.md) and [second-pair proof](density22-sign.md). These are complete function inequalities, not finite density samples. The all-pair statement remains open. The [upper-primitive fallback](upper-density.md) allows a signed density when a suitable finite upper primitive is nonnegative, with its initial moments treated separately.
+
 ## Positive principal contribution
 
 The [leading-sector extraction](leading-sector.md) identifies two exact logarithmic sectors of the actual amplitude from its supplied residue matrices:
@@ -57,3 +59,7 @@ This is a concrete source of a positive reserve in the genuinely three-index reg
 A successful continuation must provide either a sign-preserving grouped recurrence for the physical output, or an explicit coefficient bound on the remainder that is dominated by a retained positive tensor on unbounded regions. In the latter case, any remaining slabs need their own uniform estimates before a finite certificate becomes meaningful. None of those bounds is established by the present finite representations.
 
 The most concrete next object is the normalized-odd recurrence's same-weight six-neighbor operator combined with its lower-weight sources. A useful invariant cone must preserve the physical $t^{i+j}$ vanishing, absorb the negative neighbor terms, and control the amplitude's exact projected combination. Treating all raw source-basis states or all kernels as separately positive is contradicted by their displayed signs and is not assumed.
+
+The subsequent [joint cut-state system](density-generating.md) keeps all pairs in one generating function. [Jacobi integration by parts](jacobi-ibp.md) gives a positive moment operator for absolutely monotone sources, but an exact unbounded counterfamily excludes generic termwise closure even for a positive elementary HPL density. The [all-pair endpoint tensor](density-endpoint-tensor.md) and [positive joint corner polynomial](density-leading.md) supply concrete positive asymptotic contributions while explicitly retaining the missing uniform remainder bound.
+
+The complementary [spectral-kernel result](spectral-kernel.md) proves positivity for the known physical ladder cuts, while isolating a failure of the analogous statement for an active cut of a centered Mellin component. These results support using complete amplitude combinations and their boundary terms, rather than assigning signs to every separated component.

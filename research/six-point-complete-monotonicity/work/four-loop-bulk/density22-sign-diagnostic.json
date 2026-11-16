@@ -1,0 +1,16 @@
+{
+  "scope": "Bounded density diagnostic with rigorous HPL series tails; no global sign inference.",
+  "source_sha256": "9eb953be63b0b4946c27953d10278eefb3f027bd9fa9163cfe24202dba666489",
+  "bits": 160,
+  "grouped_term_count": 432,
+  "point": [
+    {
+      "r": "1/2",
+      "series_order": 400,
+      "interval": "[3.5390172514818999211234546177353268647218914 +/- 5.96e-44]",
+      "positive": true,
+      "negative": false,
+      "single_hpl_tail_bound": "[3.8725919148493182728180306332863518475702191920e-121 +/- 4.88e-168]"
+    }
+  ]
+}

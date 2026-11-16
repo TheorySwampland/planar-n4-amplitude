@@ -1,0 +1,329 @@
+{
+  "definition": "Highest total-log degree-seven sector of -Disc_w E4/(2*pi*i), u,v->0,w=1-1/r->-infinity",
+  "variables": {
+    "h": "-log(u)",
+    "k": "-log(v)",
+    "L": "-log(r)"
+  },
+  "source_sha256": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+  "operators": [
+    {
+      "u": -1,
+      "yu": -1
+    },
+    {
+      "v": -1,
+      "yv": -1
+    },
+    {
+      "w": 1,
+      "1-w": 1,
+      "yu": -1,
+      "yv": -1,
+      "yw": 1
+    }
+  ],
+  "initial_cut_state": "G[1,3]=-log(w), density +1",
+  "full_polynomial": [
+    {
+      "power_h_k_L": [
+        5,
+        1,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "power_h_k_L": [
+        5,
+        0,
+        2
+      ],
+      "coefficient": "1/256"
+    },
+    {
+      "power_h_k_L": [
+        4,
+        1,
+        2
+      ],
+      "coefficient": "5/256"
+    },
+    {
+      "power_h_k_L": [
+        4,
+        0,
+        3
+      ],
+      "coefficient": "5/768"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        3,
+        1
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        2,
+        2
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        1,
+        3
+      ],
+      "coefficient": "1/24"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        0,
+        4
+      ],
+      "coefficient": "1/96"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        3,
+        2
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        2,
+        3
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        1,
+        4
+      ],
+      "coefficient": "1/32"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        0,
+        5
+      ],
+      "coefficient": "1/160"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        5,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        4,
+        2
+      ],
+      "coefficient": "5/256"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        3,
+        3
+      ],
+      "coefficient": "1/24"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        2,
+        4
+      ],
+      "coefficient": "1/32"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        1,
+        5
+      ],
+      "coefficient": "13/640"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        0,
+        6
+      ],
+      "coefficient": "13/3840"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        5,
+        2
+      ],
+      "coefficient": "1/256"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        4,
+        3
+      ],
+      "coefficient": "5/768"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        3,
+        4
+      ],
+      "coefficient": "1/96"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        2,
+        5
+      ],
+      "coefficient": "1/160"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        1,
+        6
+      ],
+      "coefficient": "13/3840"
+    },
+    {
+      "power_h_k_L": [
+        0,
+        0,
+        7
+      ],
+      "coefficient": "13/26880"
+    }
+  ],
+  "mixed_polynomial": [
+    {
+      "power_h_k_L": [
+        5,
+        1,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "power_h_k_L": [
+        4,
+        1,
+        2
+      ],
+      "coefficient": "5/256"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        3,
+        1
+      ],
+      "coefficient": "1/64"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        2,
+        2
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        3,
+        1,
+        3
+      ],
+      "coefficient": "1/24"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        3,
+        2
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        2,
+        3
+      ],
+      "coefficient": "3/128"
+    },
+    {
+      "power_h_k_L": [
+        2,
+        1,
+        4
+      ],
+      "coefficient": "1/32"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        5,
+        1
+      ],
+      "coefficient": "1/128"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        4,
+        2
+      ],
+      "coefficient": "5/256"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        3,
+        3
+      ],
+      "coefficient": "1/24"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        2,
+        4
+      ],
+      "coefficient": "1/32"
+    },
+    {
+      "power_h_k_L": [
+        1,
+        1,
+        5
+      ],
+      "coefficient": "13/640"
+    }
+  ],
+  "mixed_h_k_L5": "13/640",
+  "method": "Finite exact rational residue propagation only; no amplitude or density sampling."
+}

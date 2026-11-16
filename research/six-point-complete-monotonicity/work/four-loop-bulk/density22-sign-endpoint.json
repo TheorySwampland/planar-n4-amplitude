@@ -1,0 +1,57 @@
+{
+  "pair": [
+    2,
+    2
+  ],
+  "scope": "Exact endpoint polynomials and analytic positive tails for the saved density W22; no other pair or interior scan.",
+  "source_sha256": "9eb953be63b0b4946c27953d10278eefb3f027bd9fa9163cfe24202dba666489",
+  "endpoint_engine_sha256": "fe7b9d20d3732a85133b3e1938027728bdfe92da2a36411008396e58b9d14f59",
+  "log_convention": "Origin L=-log r; threshold L=-log(1-r).",
+  "origin_polynomial": "13*L**5/2560 + 11*L**4/512 + 9*L**3*z2/64 - 3*L**3/32 + 45*L**2*z2/128 - L**2*z3/4 - 3*L**2/16 + 161*L*z2**2/128 - 81*L*z2/128 - 31*L*z3/64 - 7*L/64 + 19*z2**2/20 - 25*z2*z3/32 - 33*z2/128 + 11*z3/128 - 47*z5/32 - 105/256",
+  "threshold_polynomial": "15*L**4*z2/128 - 95*L**4/512 - 109*L**3*z2/128 + 9*L**3*z3/16 + 3*L**3/4 + 117*L**2*z2**2/64 - 21*L**2*z2/128 - 183*L**2*z3/64 - 65*L**2/64 - 2163*L*z2**2/320 + 3*L*z2*z3/4 + 171*L*z2/128 + 33*L*z3/8 + 147*L*z5/16 + 131*L/128 + 4281*z2**3/560 - 113*z2**2/640 - 63*z2*z3/32 + 7*z2/32 - 3*z3**2/8 - 57*z3/16 - 333*z5/16 - 315/256",
+  "origin_remainder_majorant": "43*L**6/960 + 2837*L**5/3840 + 8857*L**4/768 + 53155*L**3/384 + 146449*L**2/128 + 2136261*L/320 + 82696953/4480",
+  "threshold_remainder_majorant": "1541*L**5/32 + 20985*L**4/64 + 155561*L**3/64 + 525125*L**2/32 + 34616967*L/320 + 2577943099/8960",
+  "origin_leading_coefficient": "13/2560",
+  "threshold_leading_coefficient": "15*z2/128 - 95/512",
+  "remainder_convention": "|W22-P0|<=r*R0 for0<r<=1/2; |W22-P1|<=(1-r)*R1 for1/2<=r<1.",
+  "period_interval": {
+    "z2": [
+      "41/25",
+      "33/20"
+    ],
+    "z3": [
+      "6/5",
+      "121/100"
+    ],
+    "z5": [
+      "103/100",
+      "26/25"
+    ]
+  },
+  "origin_certificate": {
+    "radius": "1/4096",
+    "lower_polynomial": "1829585385684893*L**5/360287970189639680 + 4753795695478046687*L**4/221306885688986173440 + 2701533940340271317*L**3/19759543365088051200 + 35444917306437312397*L**2/409827566090715136000 + 2520831785133027878159*L/1536853372840181760000 - 7292843931035119551743/5763200148150681600000",
+    "shift": "8",
+    "shifted_lower_polynomial": "1829585385684893*L**5/360287970189639680 + 49706708621755867697*L**4/221306885688986173440 + 187838593584907014353*L**3/46105601185205452800 + 138745716335601201596533*L**2/3688448094816436224000 + 2451892965655486112858611*L/13831680355561635840000 + 1969728620234481642782327/5763200148150681600000",
+    "shifted_coefficients_strictly_positive": true,
+    "degree_six_reduction": "r^p*A^6<=9*delta^p*A^5 forp>=1 andr<=delta=1/4096.",
+    "degree_six_lower_A5_coefficient": "-1962934371/360287970189639680",
+    "log_radius_bound": "8<log4096<9 from2/3<log2<3/4.",
+    "conclusion": "W22(r)>0 for0<r<=1/4096."
+  },
+  "threshold_certificate": {
+    "log_threshold": "12",
+    "lower_polynomial": "17*L**4/2560 + 51*L**3/2560 + 54641*L**2/320000 + 89741*L/128000 + 2164298653/1120000000",
+    "positive_polynomial_coefficients": true,
+    "exponential_lower_bound": "160000",
+    "exp12_taylor_lower": "130706482269733032898956300796203816902093/803088383021769129670432479072265625",
+    "lower_margin_at12": "1388449192621/35840000000",
+    "analytic_radius": "exp(-12)",
+    "rational_radius": "1/262144",
+    "monotonicity": "ForL>=12, dlog(exp(-L)R1/P1_lower)/dL<=-1+5/L-P1_lower_prime/P1_lower<0.",
+    "rational_cutoff_proof": "log262144=18log2>12.",
+    "conclusion": "W22(r)>0 for1-1/262144<=r<1."
+  },
+  "reflection_file": "density22-sign-reflected.json",
+  "reflection_term_count": 604
+}

@@ -1,0 +1,848 @@
+{
+  "normalization": "Actual E^(4)=Q4; cyclic author fixed argument u_source becomes physical w.",
+  "log_convention": "t_u=log(1/u), t_v=log(1/v).",
+  "cut_convention": "W=-Disc_w E/(2*pi*i)=+Disc_t E/(2*pi*i), t=1-w=1/r.",
+  "definition": "W_LP(u,v;r)=sum_(p,q>=1) D_pq(r)*t_u^p*t_v^q plus terms independent of one logarithm.",
+  "scope": "Exact mixed part of the supplied leading-power double-scaling model; omitted power corrections are not bounded.",
+  "ordered_label_count": 28,
+  "nonzero_ordered_count": 15,
+  "nonzero_unordered_count": 9,
+  "maximum_nonzero_log_degree": 6,
+  "mixed_log_coefficient": [
+    {
+      "log_u_power": 1,
+      "log_v_power": 1,
+      "degree": 2,
+      "source_label": [
+        4,
+        1,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-z2*z3/8 + 7*z5/8"
+        },
+        {
+          "word": "0",
+          "coefficient": "-241*z2**2/160"
+        },
+        {
+          "word": "00",
+          "coefficient": "z3/4"
+        },
+        {
+          "word": "000",
+          "coefficient": "-3*z2/2"
+        },
+        {
+          "word": "00000",
+          "coefficient": "-39/16"
+        },
+        {
+          "word": "00001",
+          "coefficient": "-3/2"
+        },
+        {
+          "word": "00010",
+          "coefficient": "-21/16"
+        },
+        {
+          "word": "00011",
+          "coefficient": "-11/8"
+        },
+        {
+          "word": "001",
+          "coefficient": "-9*z2/16"
+        },
+        {
+          "word": "00100",
+          "coefficient": "-3/4"
+        },
+        {
+          "word": "00101",
+          "coefficient": "-15/16"
+        },
+        {
+          "word": "00110",
+          "coefficient": "-9/8"
+        },
+        {
+          "word": "00111",
+          "coefficient": "-15/16"
+        },
+        {
+          "word": "01",
+          "coefficient": "-5*z3/8"
+        },
+        {
+          "word": "010",
+          "coefficient": "-z2/2"
+        },
+        {
+          "word": "01000",
+          "coefficient": "-9/16"
+        },
+        {
+          "word": "01001",
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "01010",
+          "coefficient": "-15/16"
+        },
+        {
+          "word": "01011",
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "011",
+          "coefficient": "-7*z2/16"
+        },
+        {
+          "word": "01100",
+          "coefficient": "-1"
+        },
+        {
+          "word": "01101",
+          "coefficient": "-13/16"
+        },
+        {
+          "word": "01110",
+          "coefficient": "-5/8"
+        },
+        {
+          "word": "01111",
+          "coefficient": "-15/16"
+        },
+        {
+          "word": "1",
+          "coefficient": "9*z2**2/40"
+        },
+        {
+          "word": "10",
+          "coefficient": "-3*z3/8"
+        },
+        {
+          "word": "100",
+          "coefficient": "3*z2/16"
+        },
+        {
+          "word": "10000",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "10001",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "10011",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "10100",
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "10110",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "11",
+          "coefficient": "3*z3/8"
+        },
+        {
+          "word": "110",
+          "coefficient": "-3*z2/16"
+        },
+        {
+          "word": "11000",
+          "coefficient": "-3/8"
+        },
+        {
+          "word": "11001",
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11011",
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "11100",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "11110",
+          "coefficient": "-3/16"
+        }
+      ]
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 2,
+      "degree": 3,
+      "source_label": [
+        4,
+        2,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-27*z2**2/320"
+        },
+        {
+          "word": "0",
+          "coefficient": "-9*z3/32"
+        },
+        {
+          "word": "00",
+          "coefficient": "9*z2/32"
+        },
+        {
+          "word": "0000",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "0001",
+          "coefficient": "15/32"
+        },
+        {
+          "word": "0010",
+          "coefficient": "9/32"
+        },
+        {
+          "word": "0011",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "coefficient": "3*z2/32"
+        },
+        {
+          "word": "0100",
+          "coefficient": "3/32"
+        },
+        {
+          "word": "0101",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "0110",
+          "coefficient": "9/32"
+        },
+        {
+          "word": "0111",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "coefficient": "3*z3/16"
+        },
+        {
+          "word": "10",
+          "coefficient": "-3*z2/32"
+        },
+        {
+          "word": "1000",
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1001",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "1011",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "1100",
+          "coefficient": "3/32"
+        },
+        {
+          "word": "1110",
+          "coefficient": "-3/32"
+        }
+      ]
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 3,
+      "degree": 4,
+      "source_label": [
+        4,
+        3,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "z3/24"
+        },
+        {
+          "word": "0",
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "000",
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001",
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "010",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "011",
+          "coefficient": "-5/48"
+        },
+        {
+          "word": "100",
+          "coefficient": "1/32"
+        },
+        {
+          "word": "110",
+          "coefficient": "-1/32"
+        }
+      ]
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 4,
+      "degree": 5,
+      "source_label": [
+        4,
+        4,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-z2/64"
+        },
+        {
+          "word": "00",
+          "coefficient": "5/128"
+        },
+        {
+          "word": "01",
+          "coefficient": "1/64"
+        },
+        {
+          "word": "10",
+          "coefficient": "-1/128"
+        }
+      ]
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 5,
+      "degree": 6,
+      "source_label": [
+        4,
+        5,
+        1
+      ],
+      "expression": [
+        {
+          "word": "0",
+          "coefficient": "-1/128"
+        }
+      ]
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 6,
+      "degree": 7,
+      "source_label": [
+        4,
+        6,
+        1
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 1,
+      "log_v_power": 7,
+      "degree": 8,
+      "source_label": [
+        4,
+        7,
+        1
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 1,
+      "degree": 3,
+      "source_label": [
+        4,
+        2,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-27*z2**2/320"
+        },
+        {
+          "word": "0",
+          "coefficient": "-9*z3/32"
+        },
+        {
+          "word": "00",
+          "coefficient": "9*z2/32"
+        },
+        {
+          "word": "0000",
+          "coefficient": "3/4"
+        },
+        {
+          "word": "0001",
+          "coefficient": "15/32"
+        },
+        {
+          "word": "0010",
+          "coefficient": "9/32"
+        },
+        {
+          "word": "0011",
+          "coefficient": "3/8"
+        },
+        {
+          "word": "01",
+          "coefficient": "3*z2/32"
+        },
+        {
+          "word": "0100",
+          "coefficient": "3/32"
+        },
+        {
+          "word": "0101",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "0110",
+          "coefficient": "9/32"
+        },
+        {
+          "word": "0111",
+          "coefficient": "3/16"
+        },
+        {
+          "word": "1",
+          "coefficient": "3*z3/16"
+        },
+        {
+          "word": "10",
+          "coefficient": "-3*z2/32"
+        },
+        {
+          "word": "1000",
+          "coefficient": "-3/16"
+        },
+        {
+          "word": "1001",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "1011",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "1100",
+          "coefficient": "3/32"
+        },
+        {
+          "word": "1110",
+          "coefficient": "-3/32"
+        }
+      ]
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 2,
+      "degree": 4,
+      "source_label": [
+        4,
+        2,
+        2
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "7*z3/32"
+        },
+        {
+          "word": "0",
+          "coefficient": "3*z2/32"
+        },
+        {
+          "word": "000",
+          "coefficient": "-9/64"
+        },
+        {
+          "word": "001",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "010",
+          "coefficient": "3/64"
+        },
+        {
+          "word": "011",
+          "coefficient": "-1/32"
+        },
+        {
+          "word": "1",
+          "coefficient": "3*z2/64"
+        },
+        {
+          "word": "100",
+          "coefficient": "3/32"
+        },
+        {
+          "word": "101",
+          "coefficient": "3/64"
+        },
+        {
+          "word": "111",
+          "coefficient": "3/64"
+        }
+      ]
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 3,
+      "degree": 5,
+      "source_label": [
+        4,
+        3,
+        2
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-z2/64"
+        },
+        {
+          "word": "00",
+          "coefficient": "3/64"
+        },
+        {
+          "word": "01",
+          "coefficient": "1/64"
+        },
+        {
+          "word": "10",
+          "coefficient": "-1/64"
+        }
+      ]
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 4,
+      "degree": 6,
+      "source_label": [
+        4,
+        4,
+        2
+      ],
+      "expression": [
+        {
+          "word": "1",
+          "coefficient": "1/256"
+        }
+      ]
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 5,
+      "degree": 7,
+      "source_label": [
+        4,
+        5,
+        2
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 2,
+      "log_v_power": 6,
+      "degree": 8,
+      "source_label": [
+        4,
+        6,
+        2
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 3,
+      "log_v_power": 1,
+      "degree": 4,
+      "source_label": [
+        4,
+        3,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "z3/24"
+        },
+        {
+          "word": "0",
+          "coefficient": "-z2/8"
+        },
+        {
+          "word": "000",
+          "coefficient": "-1/4"
+        },
+        {
+          "word": "001",
+          "coefficient": "-1/8"
+        },
+        {
+          "word": "010",
+          "coefficient": "-3/32"
+        },
+        {
+          "word": "011",
+          "coefficient": "-5/48"
+        },
+        {
+          "word": "100",
+          "coefficient": "1/32"
+        },
+        {
+          "word": "110",
+          "coefficient": "-1/32"
+        }
+      ]
+    },
+    {
+      "log_u_power": 3,
+      "log_v_power": 2,
+      "degree": 5,
+      "source_label": [
+        4,
+        3,
+        2
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-z2/64"
+        },
+        {
+          "word": "00",
+          "coefficient": "3/64"
+        },
+        {
+          "word": "01",
+          "coefficient": "1/64"
+        },
+        {
+          "word": "10",
+          "coefficient": "-1/64"
+        }
+      ]
+    },
+    {
+      "log_u_power": 3,
+      "log_v_power": 3,
+      "degree": 6,
+      "source_label": [
+        4,
+        3,
+        3
+      ],
+      "expression": [
+        {
+          "word": "0",
+          "coefficient": "-1/64"
+        }
+      ]
+    },
+    {
+      "log_u_power": 3,
+      "log_v_power": 4,
+      "degree": 7,
+      "source_label": [
+        4,
+        4,
+        3
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 3,
+      "log_v_power": 5,
+      "degree": 8,
+      "source_label": [
+        4,
+        5,
+        3
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 4,
+      "log_v_power": 1,
+      "degree": 5,
+      "source_label": [
+        4,
+        4,
+        1
+      ],
+      "expression": [
+        {
+          "word": "",
+          "coefficient": "-z2/64"
+        },
+        {
+          "word": "00",
+          "coefficient": "5/128"
+        },
+        {
+          "word": "01",
+          "coefficient": "1/64"
+        },
+        {
+          "word": "10",
+          "coefficient": "-1/128"
+        }
+      ]
+    },
+    {
+      "log_u_power": 4,
+      "log_v_power": 2,
+      "degree": 6,
+      "source_label": [
+        4,
+        4,
+        2
+      ],
+      "expression": [
+        {
+          "word": "1",
+          "coefficient": "1/256"
+        }
+      ]
+    },
+    {
+      "log_u_power": 4,
+      "log_v_power": 3,
+      "degree": 7,
+      "source_label": [
+        4,
+        4,
+        3
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 4,
+      "log_v_power": 4,
+      "degree": 8,
+      "source_label": [
+        4,
+        4,
+        4
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 5,
+      "log_v_power": 1,
+      "degree": 6,
+      "source_label": [
+        4,
+        5,
+        1
+      ],
+      "expression": [
+        {
+          "word": "0",
+          "coefficient": "-1/128"
+        }
+      ]
+    },
+    {
+      "log_u_power": 5,
+      "log_v_power": 2,
+      "degree": 7,
+      "source_label": [
+        4,
+        5,
+        2
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 5,
+      "log_v_power": 3,
+      "degree": 8,
+      "source_label": [
+        4,
+        5,
+        3
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 6,
+      "log_v_power": 1,
+      "degree": 7,
+      "source_label": [
+        4,
+        6,
+        1
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 6,
+      "log_v_power": 2,
+      "degree": 8,
+      "source_label": [
+        4,
+        6,
+        2
+      ],
+      "expression": []
+    },
+    {
+      "log_u_power": 7,
+      "log_v_power": 1,
+      "degree": 8,
+      "source_label": [
+        4,
+        7,
+        1
+      ],
+      "expression": []
+    }
+  ],
+  "highest_sector": {
+    "A": "-log(r)",
+    "B": "-log(1-r)",
+    "density": "A*t_u*t_v*(t_u**2+t_v**2)**2/128+B*t_u**2*t_v**2*(t_u**2+t_v**2)/256",
+    "harmonic_leading": "[A*(5*h_i**4+18*h_i**2*h_j**2+5*h_j**4)+4*B*h_i*h_j*(h_i**2+h_j**2)]/(128*i*j)",
+    "positive_basis_coefficients": {
+      "D51": "A/128",
+      "D42": "B/256",
+      "D33": "A/64"
+    }
+  },
+  "input_sha256": {
+    "higher-loop/1611.08325v2/eTilde_u_HPL_expressions.dat": "abeaeec3172f901fed70e868c5c43f200de1a88c428b1625d703b1f4978a9633",
+    "hpl-certificate/common.py": "1caf77f2f33016f50a8ac29c139acf38e01aa5418fd2e8426431306e934110b9",
+    "four-loop-bulk/density/transform.json": "ed1b3573366426b1df8b7b4b4b8134bcaae74dc956e2a901439f357144d7d236"
+  }
+}

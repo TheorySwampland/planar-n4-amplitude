@@ -1,0 +1,31 @@
+{
+  "scope": "Exact kinematic and unitary-matrix identities; not an amplitude sign calculation",
+  "matching_count": 15,
+  "nondegenerate_forward_pairing": [
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      6
+    ]
+  ],
+  "forward_cross_ratios": {
+    "u": "A^2/(T*(2*A-T))",
+    "v": "B^2/(T*(2*B-T))",
+    "w": "C^2/((2*A-T)*(2*B-T))",
+    "T": "A+B+C"
+  },
+  "one_minus_cross_ratio_sum_numerator": "2*A*B*C",
+  "forward_delta_numerator": "0",
+  "cut_delta_at_u_v_one": "(w - 1)**2",
+  "unitary_example_Q": "Matrix([[1 - cos(theta), cos(theta) - 1], [cos(theta) - 1, 1 - cos(theta)]])",
+  "forward_Q11_series_theta_a_plus_c_a_squared": "a**4*(c**2/2 - 1/24) + a**3*c + a**2/2",
+  "all_assertions_passed": true,
+  "script_sha256": "9077951a1ee610a6b8be92be93df0afda5ae9417f6dfc8a344d53c5bbe92b544"
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Coefficientwise positive-HPL comparison only; no density sign or numerical evaluation.",
+  "w11_groups": 121,
+  "w22_groups": 122,
+  "w22_max_polynomial_degree": 4,
+  "uncancellable_negative_endpoint": [
+    {
+      "log_power": 0,
+      "word": "1101",
+      "endpoint": 0,
+      "w11": "0",
+      "w22": "-3/32"
+    },
+    {
+      "log_power": 0,
+      "word": "01111",
+      "endpoint": 1,
+      "w11": "0",
+      "w22": "-3/4"
+    }
+  ],
+  "lower_bound": {
+    "value": "23/4",
+    "log_power": 4,
+    "word": "1",
+    "endpoint": 1,
+    "w11": "-3/64",
+    "w22": "-69/256"
+  },
+  "upper_bound": {
+    "value": "-11/8",
+    "log_power": 0,
+    "word": "0111",
+    "endpoint": 0,
+    "w11": "1/8",
+    "w22": "-11/64"
+  },
+  "source_sha256": {
+    "11": "4f6db56a8075a9102a988311596158f2c7fe2de4d9e383c86c54b73683538da9",
+    "22": "9eb953be63b0b4946c27953d10278eefb3f027bd9fa9163cfe24202dba666489"
+  }
+}

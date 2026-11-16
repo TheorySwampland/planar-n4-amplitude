@@ -1,0 +1,13 @@
+{
+  "retrieved": "2026-11-15",
+  "files": [
+    {
+      "arxiv": "hep-ph/9409265v1",
+      "download_url": "https://arxiv.org/src/hep-ph/9409265v1",
+      "archive_member": "9409265.tex",
+      "file": "hep-ph-9409265v1-9409265.tex",
+      "bytes": 166398,
+      "sha256": "c5e3c9f592ed8948e02c21635cc93cfd7ea6336fce7762e1d37eb6a68e74d723"
+    }
+  ]
+}

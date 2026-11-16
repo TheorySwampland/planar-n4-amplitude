@@ -1,0 +1,3674 @@
+{
+  "success": true,
+  "scope": "Every admissible binary HPL word of weight two through six, plus the empty word; no divergent endpoint values assigned.",
+  "convention": "H_(0^(s1-1)1...0^(sd-1)1)(1)=zeta(s1,...,sd), sum_(n1>...>nd>=1) product n_j^(-s_j); s1>=2.",
+  "coefficient_ring": "Q[z2,z3,z5] with z2=zeta(2), z3=zeta(3), z5=zeta(5)",
+  "single_zeta_identity": {
+    "zeta4": "2*z2**2/5",
+    "zeta6": "8*z2**3/35"
+  },
+  "source_file": "/Users/Reiko/Project/Research/Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/four-loop-face/principal_mzv.py",
+  "source_sha256": "6ce50f8aab4b66bccc037348ab05e28351adb586c00f26046acda43ab394fd9d",
+  "source_method": "Existing local exact shuffle, stuffle, duality and once-regularized product derivation; all relations exposed below.",
+  "admissible_endpoint_count": 31,
+  "endpoint_by_word": {
+    "": "1",
+    "01": "z2",
+    "011": "z3",
+    "001": "z3",
+    "0111": "2*z2**2/5",
+    "0101": "3*z2**2/10",
+    "0011": "z2**2/10",
+    "0001": "2*z2**2/5",
+    "01111": "z5",
+    "01101": "-2*z2*z3 + 9*z5/2",
+    "01011": "3*z2*z3 - 11*z5/2",
+    "01001": "-2*z2*z3 + 9*z5/2",
+    "00111": "-z2*z3 + 2*z5",
+    "00101": "3*z2*z3 - 11*z5/2",
+    "00011": "-z2*z3 + 2*z5",
+    "00001": "z5",
+    "011111": "8*z2**3/35",
+    "011101": "10*z2**3/21 - z3**2",
+    "011011": "-4*z2**3/35 + z3**2/2",
+    "011001": "-13*z2**3/70 + z3**2",
+    "010111": "-32*z2**3/105 + z3**2",
+    "010101": "3*z2**3/70",
+    "010011": "53*z2**3/105 - 3*z3**2/2",
+    "010001": "10*z2**3/21 - z3**2",
+    "001111": "6*z2**3/35 - z3**2/2",
+    "001101": "53*z2**3/105 - 3*z3**2/2",
+    "001011": "-29*z2**3/30 + 3*z3**2",
+    "001001": "-4*z2**3/35 + z3**2/2",
+    "000111": "23*z2**3/70 - z3**2",
+    "000101": "-32*z2**3/105 + z3**2",
+    "000011": "6*z2**3/35 - z3**2/2",
+    "000001": "8*z2**3/35"
+  },
+  "endpoint_by_index": {
+    "2": "z2",
+    "2,1": "z3",
+    "3": "z3",
+    "2,1,1": "2*z2**2/5",
+    "2,2": "3*z2**2/10",
+    "3,1": "z2**2/10",
+    "4": "2*z2**2/5",
+    "2,1,1,1": "z5",
+    "2,1,2": "-2*z2*z3 + 9*z5/2",
+    "2,2,1": "3*z2*z3 - 11*z5/2",
+    "2,3": "-2*z2*z3 + 9*z5/2",
+    "3,1,1": "-z2*z3 + 2*z5",
+    "3,2": "3*z2*z3 - 11*z5/2",
+    "4,1": "-z2*z3 + 2*z5",
+    "5": "z5",
+    "2,1,1,1,1": "8*z2**3/35",
+    "2,1,1,2": "10*z2**3/21 - z3**2",
+    "2,1,2,1": "-4*z2**3/35 + z3**2/2",
+    "2,1,3": "-13*z2**3/70 + z3**2",
+    "2,2,1,1": "-32*z2**3/105 + z3**2",
+    "2,2,2": "3*z2**3/70",
+    "2,3,1": "53*z2**3/105 - 3*z3**2/2",
+    "2,4": "10*z2**3/21 - z3**2",
+    "3,1,1,1": "6*z2**3/35 - z3**2/2",
+    "3,1,2": "53*z2**3/105 - 3*z3**2/2",
+    "3,2,1": "-29*z2**3/30 + 3*z3**2",
+    "3,3": "-4*z2**3/35 + z3**2/2",
+    "4,1,1": "23*z2**3/70 - z3**2",
+    "4,2": "-32*z2**3/105 + z3**2",
+    "5,1": "6*z2**3/35 - z3**2/2",
+    "6": "8*z2**3/35"
+  },
+  "reduction": [
+    {
+      "index": [
+        2
+      ],
+      "word": "01",
+      "weight": 2,
+      "value": "z2"
+    },
+    {
+      "index": [
+        2,
+        1
+      ],
+      "word": "011",
+      "weight": 3,
+      "value": "z3"
+    },
+    {
+      "index": [
+        3
+      ],
+      "word": "001",
+      "weight": 3,
+      "value": "z3"
+    },
+    {
+      "index": [
+        2,
+        1,
+        1
+      ],
+      "word": "0111",
+      "weight": 4,
+      "value": "2*z2**2/5"
+    },
+    {
+      "index": [
+        2,
+        2
+      ],
+      "word": "0101",
+      "weight": 4,
+      "value": "3*z2**2/10"
+    },
+    {
+      "index": [
+        3,
+        1
+      ],
+      "word": "0011",
+      "weight": 4,
+      "value": "z2**2/10"
+    },
+    {
+      "index": [
+        4
+      ],
+      "word": "0001",
+      "weight": 4,
+      "value": "2*z2**2/5"
+    },
+    {
+      "index": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "word": "01111",
+      "weight": 5,
+      "value": "z5"
+    },
+    {
+      "index": [
+        2,
+        1,
+        2
+      ],
+      "word": "01101",
+      "weight": 5,
+      "value": "-2*z2*z3 + 9*z5/2"
+    },
+    {
+      "index": [
+        2,
+        2,
+        1
+      ],
+      "word": "01011",
+      "weight": 5,
+      "value": "3*z2*z3 - 11*z5/2"
+    },
+    {
+      "index": [
+        2,
+        3
+      ],
+      "word": "01001",
+      "weight": 5,
+      "value": "-2*z2*z3 + 9*z5/2"
+    },
+    {
+      "index": [
+        3,
+        1,
+        1
+      ],
+      "word": "00111",
+      "weight": 5,
+      "value": "-z2*z3 + 2*z5"
+    },
+    {
+      "index": [
+        3,
+        2
+      ],
+      "word": "00101",
+      "weight": 5,
+      "value": "3*z2*z3 - 11*z5/2"
+    },
+    {
+      "index": [
+        4,
+        1
+      ],
+      "word": "00011",
+      "weight": 5,
+      "value": "-z2*z3 + 2*z5"
+    },
+    {
+      "index": [
+        5
+      ],
+      "word": "00001",
+      "weight": 5,
+      "value": "z5"
+    },
+    {
+      "index": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "word": "011111",
+      "weight": 6,
+      "value": "8*z2**3/35"
+    },
+    {
+      "index": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "word": "011101",
+      "weight": 6,
+      "value": "10*z2**3/21 - z3**2"
+    },
+    {
+      "index": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "word": "011011",
+      "weight": 6,
+      "value": "-4*z2**3/35 + z3**2/2"
+    },
+    {
+      "index": [
+        2,
+        1,
+        3
+      ],
+      "word": "011001",
+      "weight": 6,
+      "value": "-13*z2**3/70 + z3**2"
+    },
+    {
+      "index": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "word": "010111",
+      "weight": 6,
+      "value": "-32*z2**3/105 + z3**2"
+    },
+    {
+      "index": [
+        2,
+        2,
+        2
+      ],
+      "word": "010101",
+      "weight": 6,
+      "value": "3*z2**3/70"
+    },
+    {
+      "index": [
+        2,
+        3,
+        1
+      ],
+      "word": "010011",
+      "weight": 6,
+      "value": "53*z2**3/105 - 3*z3**2/2"
+    },
+    {
+      "index": [
+        2,
+        4
+      ],
+      "word": "010001",
+      "weight": 6,
+      "value": "10*z2**3/21 - z3**2"
+    },
+    {
+      "index": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "word": "001111",
+      "weight": 6,
+      "value": "6*z2**3/35 - z3**2/2"
+    },
+    {
+      "index": [
+        3,
+        1,
+        2
+      ],
+      "word": "001101",
+      "weight": 6,
+      "value": "53*z2**3/105 - 3*z3**2/2"
+    },
+    {
+      "index": [
+        3,
+        2,
+        1
+      ],
+      "word": "001011",
+      "weight": 6,
+      "value": "-29*z2**3/30 + 3*z3**2"
+    },
+    {
+      "index": [
+        3,
+        3
+      ],
+      "word": "001001",
+      "weight": 6,
+      "value": "-4*z2**3/35 + z3**2/2"
+    },
+    {
+      "index": [
+        4,
+        1,
+        1
+      ],
+      "word": "000111",
+      "weight": 6,
+      "value": "23*z2**3/70 - z3**2"
+    },
+    {
+      "index": [
+        4,
+        2
+      ],
+      "word": "000101",
+      "weight": 6,
+      "value": "-32*z2**3/105 + z3**2"
+    },
+    {
+      "index": [
+        5,
+        1
+      ],
+      "word": "000011",
+      "weight": 6,
+      "value": "6*z2**3/35 - z3**2/2"
+    },
+    {
+      "index": [
+        6
+      ],
+      "word": "000001",
+      "weight": 6,
+      "value": "8*z2**3/35"
+    }
+  ],
+  "linear_system": [
+    {
+      "weight": 2,
+      "unknown_count": 1,
+      "rational_matrix_rank": 1,
+      "relation_count": 2,
+      "relation": [
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2
+          ],
+          "dual_index": [
+            2
+          ]
+        },
+        {
+          "kind": "single_zeta_normalization",
+          "lhs": [
+            {
+              "index": [
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2",
+          "reduction_residual": "0"
+        }
+      ]
+    },
+    {
+      "weight": 3,
+      "unknown_count": 2,
+      "rational_matrix_rank": 2,
+      "relation_count": 4,
+      "relation": [
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1
+          ],
+          "dual_index": [
+            3
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3
+          ],
+          "dual_index": [
+            2,
+            1
+          ]
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "single_zeta_normalization",
+          "lhs": [
+            {
+              "index": [
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z3",
+          "reduction_residual": "0"
+        }
+      ]
+    },
+    {
+      "weight": 4,
+      "unknown_count": 4,
+      "rational_matrix_rank": 4,
+      "relation_count": 9,
+      "relation": [
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            1
+          ],
+          "dual_index": [
+            4
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            2
+          ],
+          "dual_index": [
+            2,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            1
+          ],
+          "dual_index": [
+            3,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            4
+          ],
+          "dual_index": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                3,
+                1
+              ],
+              "coefficient": "4"
+            }
+          ],
+          "rhs": "z2**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            3
+          ],
+          "cancelled_divergent_index": [
+            1,
+            3
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "single_zeta_normalization",
+          "lhs": [
+            {
+              "index": [
+                4
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "2*z2**2/5",
+          "reduction_residual": "0"
+        }
+      ]
+    },
+    {
+      "weight": 5,
+      "unknown_count": 8,
+      "rational_matrix_rank": 8,
+      "relation_count": 21,
+      "relation": [
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dual_index": [
+            5
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            2
+          ],
+          "dual_index": [
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            2,
+            1
+          ],
+          "dual_index": [
+            3,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            3
+          ],
+          "dual_index": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            1,
+            1
+          ],
+          "dual_index": [
+            4,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            2
+          ],
+          "dual_index": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            4,
+            1
+          ],
+          "dual_index": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            5
+          ],
+          "dual_index": [
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "6"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "6"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "6"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "6"
+            }
+          ],
+          "rhs": "z2*z3",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            1,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            2
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            2
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            3,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            3,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            4
+          ],
+          "cancelled_divergent_index": [
+            1,
+            4
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "single_zeta_normalization",
+          "lhs": [
+            {
+              "index": [
+                5
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z5",
+          "reduction_residual": "0"
+        }
+      ]
+    },
+    {
+      "weight": 6,
+      "unknown_count": 16,
+      "rational_matrix_rank": 16,
+      "relation_count": 49,
+      "relation": [
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "dual_index": [
+            6
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "dual_index": [
+            2,
+            4
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "dual_index": [
+            3,
+            3
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            1,
+            3
+          ],
+          "dual_index": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "dual_index": [
+            4,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            2,
+            2
+          ],
+          "dual_index": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            3,
+            1
+          ],
+          "dual_index": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            2,
+            4
+          ],
+          "dual_index": [
+            2,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "-1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "dual_index": [
+            5,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            1,
+            2
+          ],
+          "dual_index": [
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            2,
+            1
+          ],
+          "dual_index": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            3,
+            3
+          ],
+          "dual_index": [
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            4,
+            1,
+            1
+          ],
+          "dual_index": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            4,
+            2
+          ],
+          "dual_index": [
+            2,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            5,
+            1
+          ],
+          "dual_index": [
+            3,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "duality",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "index": [
+            6
+          ],
+          "dual_index": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "8"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "3*z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "4"
+            }
+          ],
+          "rhs": "3*z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "9"
+            }
+          ],
+          "rhs": "z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "8"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "12"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "5"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "9"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "5"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "9"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "6"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "12"
+            }
+          ],
+          "rhs": "z3**2",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "8"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "3*z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "4"
+            }
+          ],
+          "rhs": "3*z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              2,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "9"
+            }
+          ],
+          "rhs": "z2**3/10",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              3,
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_stuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              4
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "convergent_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "2"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "4"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "8"
+            }
+          ],
+          "rhs": "2*z2**3/5",
+          "reduction_residual": "0",
+          "factors": [
+            [
+              4
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            1,
+            2
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            2,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                1,
+                3
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            2,
+            3
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            3
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            3,
+            1,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                2,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                1,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            3,
+            2
+          ],
+          "cancelled_divergent_index": [
+            1,
+            3,
+            2
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                3,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                2,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                1,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            4,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            4,
+            1
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "once_regularized_stuffle_minus_shuffle",
+          "lhs": [
+            {
+              "index": [
+                2,
+                4
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                3,
+                3
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                4,
+                2
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                5,
+                1
+              ],
+              "coefficient": "-1"
+            },
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "0",
+          "reduction_residual": "0",
+          "convergent_factor": [
+            5
+          ],
+          "cancelled_divergent_index": [
+            1,
+            5
+          ],
+          "divergent_multiplicity_in_each_scheme": 1,
+          "regularization_degree": 1
+        },
+        {
+          "kind": "single_zeta_normalization",
+          "lhs": [
+            {
+              "index": [
+                6
+              ],
+              "coefficient": "1"
+            }
+          ],
+          "rhs": "8*z2**3/35",
+          "reduction_residual": "0"
+        }
+      ]
+    }
+  ],
+  "regularization_scope": "Only one zeta(1) factor times a convergent MZV is used. The same single leading-one divergent term cancels between products; regularization is at most linear, so shuffle and stuffle schemes agree here.",
+  "sympy_version": "1.14.0",
+  "numerical_evaluation_used": false
+}

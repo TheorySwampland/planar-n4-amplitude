@@ -8,7 +8,7 @@ $$
 \tag{1}
 $$
 
-The density is explicitly determined by the physical amplitude's fixed-pair HPL expression and has transcendental weight at most six. Its positivity has not been proved. This is a precise alternative to an all-$k$ coefficient scan and to identifying a new weight-seven Feynman kernel.
+The density is explicitly determined by the physical amplitude's fixed-pair HPL expression and has transcendental weight at most six. Uniform positivity for arbitrary $i,j$ has not been proved. The special cases [$(1,1)$](density-sign.md) and [$(2,2)$](density22-sign.md) now have complete global density proofs, with strict Hausdorff consequences at every third-index order. The general representation is a precise alternative to an all-$k$ coefficient scan and to identifying a new weight-seven Feynman kernel.
 
 ## Exact generating function
 
@@ -115,3 +115,5 @@ $$
 would give every bulk coefficient through (1). A nonzero density for each pair would give strict positivity. More generally, a signed density with explicitly nonnegative Mellin moments would suffice, but its moment bound must hold for every $k$, not only a finite sample.
 
 The source recurrence determines the coefficient polynomials in (5), and the common binomial-kernel identity organizes their dependence on $i,j$. Equation (6) lowers the remaining transcendental weight by one. These are finite structures on which a grouped inequality could act. However, the reversed binomial polynomials can change sign on $(0,1)$, and no positive invariant family for the complete source combination has yet been found. No density sign or all-$k$ moment theorem is claimed here.
+
+The later [upper-primitive lemma](upper-density.md) gives a weaker sufficient mechanism when the raw density changes sign: a positive finite upper primitive controls all higher moments, leaving finitely many lower-index slabs. Its uniform endpoint budget is still to be established for the full amplitude.
