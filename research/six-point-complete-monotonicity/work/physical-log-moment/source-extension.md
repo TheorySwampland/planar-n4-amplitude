@@ -1,6 +1,6 @@
 # Published hexagon-space extension
 
-Research date: 2026-11-15. The exact 80-column failure in [product-fit.md](product-fit.md) concerns the supplied five-loop function subset and its generated products. A published larger basis makes the next extension concrete. This note records its source and candidate size; it does not claim that the weighted moments belong to that basis.
+Research date: 2026-11-15. The exact 80-column failure in [product-fit.md](product-fit.md) concerned the supplied five-loop subset. The published larger basis described here has now been imported and tested: [the full-function fit](full-basis-fit.md) and [maximal-symbol fit](full-basis-symbol-fit.md) both exclude the weighted first moments from the complete physical first-entry class. This inventory records the source and size of that tested space.
 
 ## Primary source
 
@@ -24,7 +24,7 @@ Using the full three weight-four odd primitives, ten weight-five odd primitives,
 3\cdot10+10\cdot3+29\cdot1=89
 \]
 
-candidate lower products. Adding the 33 weight-six primitives gives 122 slots. This is the prospective first-entry hexagon ansatz, larger by 42 slots than the tested supplied algebra. Its exact coaction adapter, normalization map, and functional independence are separate implementation requirements; this count is not a completed weighted differential fit.
+candidate lower products. Adding the 33 weight-six primitives gives 122 slots, larger by 42 than the supplied generated algebra. The completed adapter proves all 122 independent, maps the old 80 directions into them, and passes all 858 weight-six integrability equations after the separately recorded [period correction](full-basis-period.md). Its maximal-symbol space has dimension 115. The linked fit notes give the subsequent exclusion certificates and their precise scope.
 
 The lower definitions use $\widetilde\Phi_6$, $F_1$, $\Omega^{(2)}$, the odd weight-five functions $G,H_1,J_1,K_1$, and even functions including $M_1,N,O,Q_{\rm ep}$, together with ordinary HPLs. The source fixes integration constants at $(1,1,1)$, with the physical $\Omega^{(2)}$ convention retained. Mapping to the existing $G[n,k]$ system must use both coproducts and constants; matching names or symbols alone is insufficient.
 

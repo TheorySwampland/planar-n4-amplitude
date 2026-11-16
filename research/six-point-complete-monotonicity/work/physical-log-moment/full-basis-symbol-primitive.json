@@ -1,0 +1,132 @@
+{
+  "source_sha256": "750c841b19e91710885aa05cdf2bcc15775174017da47d449b01adc85d015e21",
+  "source_generator_count": 122,
+  "irreducible_count": 33,
+  "product_count": 89,
+  "top_symbol_rank": 115,
+  "projected_product_rank": 82,
+  "primitive_quotient_dimension": 33,
+  "symbol_zero_generator": [
+    {
+      "zero_based_index": 72,
+      "id": "(Z[2])*F1_0"
+    },
+    {
+      "zero_based_index": 82,
+      "id": "(Z[2])*F1_1"
+    },
+    {
+      "zero_based_index": 92,
+      "id": "(Z[2])*F1_2"
+    },
+    {
+      "zero_based_index": 118,
+      "id": "(Z[2]*ell1)*Phi"
+    },
+    {
+      "zero_based_index": 119,
+      "id": "(Z[2]*ell2)*Phi"
+    },
+    {
+      "zero_based_index": 120,
+      "id": "(Z[2]*ell3)*Phi"
+    },
+    {
+      "zero_based_index": 121,
+      "id": "(Z[3])*Phi"
+    }
+  ],
+  "primitive_projection": {
+    "source_coordinate_indexing": "zero based",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "generator_ids": [
+      "A1[u,v,w]",
+      "A1[u,w,v]",
+      "A1[v,u,w]",
+      "A1[v,w,u]",
+      "A1[w,u,v]",
+      "A1[w,v,u]",
+      "A2[u,v,w]",
+      "A2[u,w,v]",
+      "A2[v,u,w]",
+      "A2[v,w,u]",
+      "A2[w,u,v]",
+      "A2[w,v,u]",
+      "A3[u,v,w]",
+      "A3[v,w,u]",
+      "A3[w,u,v]",
+      "A4[u,v,w]",
+      "A4[v,w,u]",
+      "A4[w,u,v]",
+      "A5[u,v,w]",
+      "A5[v,w,u]",
+      "A5[w,u,v]",
+      "A6[u,v,w]",
+      "A6[v,w,u]",
+      "A6[w,u,v]",
+      "A7[u,v,w]",
+      "A7[v,w,u]",
+      "A7[w,u,v]",
+      "A8[u,v,w]",
+      "A9[u,v,w]",
+      "A10[u,v,w]",
+      "A10[v,w,u]",
+      "A10[w,u,v]",
+      "A11[u,v,w]"
+    ]
+  },
+  "proof": "The seven-dimensional full symbol kernel equals its seven-dimensional intersection with the product subspace. Hence the induced primitive quotient has dimension33 and first33source coefficients are its coordinates.",
+  "fit_status": "Both necessary symbol-projected systems are inconsistent; no particular solution or candidate primitive family exists. Outcome read from the parent fit artifact, not recomputed here.",
+  "fit_outcome": {
+    "source": "full-basis-symbol-fit.json",
+    "sha256": "38a2aa97281b3fd9f989724f09ca378bdb88cc9415bfe36cfbed4a4c6e2fb05f",
+    "rows": 232,
+    "columns": 122,
+    "coefficient_rank": 115,
+    "augmented_rank": [
+      116,
+      116
+    ],
+    "certificate_support": 106,
+    "certificate_right_values": [
+      "8590404769057960668170422507869846941563768967535190820000/99372101838957838017883061314079823027491417548941896803827",
+      "9174007998827453132963604459919032595402492693002662500000/99372101838957838017883061314079823027491417548941896803827"
+    ],
+    "homogeneous_kernel_dimension": 7,
+    "homogeneous_kernel_primitive_projection": "zero; the homogeneous kernel is exactly the seven symbol-zero product directions"
+  }
+}

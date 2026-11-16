@@ -1,0 +1,89 @@
+{
+  "source_sha256": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+  "appendix_sha256": "eaf5a80dd17c762c95b4ad8ad6c27f61718b1d42763dd1f6bf9663f1ca1611cd",
+  "method": "Exact coproduct words including all period-valued boundary terms; HPLs have argument 1-u_i.",
+  "comparison": [
+    {
+      "name": "PhiTilde=G[3,13]",
+      "residual_terms": 0
+    },
+    {
+      "name": "F1u-F1v-log(u/v)*Phi=G[4,26]",
+      "residual_terms": 0
+    },
+    {
+      "name": "F1u-F1w-log(u/w)*Phi=G[4,27]",
+      "residual_terms": 0
+    },
+    {
+      "name": "H1 orientation (0, 1, 2)",
+      "residual_terms": 0
+    },
+    {
+      "name": "J1 orientation (0, 1, 2)",
+      "residual_terms": 0
+    },
+    {
+      "name": "H1 orientation (1, 2, 0)",
+      "residual_terms": 0
+    },
+    {
+      "name": "J1 orientation (1, 2, 0)",
+      "residual_terms": 0
+    },
+    {
+      "name": "H1 orientation (2, 0, 1)",
+      "residual_terms": 0
+    },
+    {
+      "name": "J1 orientation (2, 0, 1)",
+      "residual_terms": 0
+    }
+  ],
+  "new_seed_scope": {
+    "old_odd5_rational_entry_rank": 18,
+    "old_odd5_rational_entry_kernel": [
+      {
+        "G[5,52]": "1"
+      },
+      {
+        "G[5,53]": "1"
+      },
+      {
+        "G[5,54]": "1"
+      },
+      {
+        "Phi*(zeta2)": "1"
+      }
+    ],
+    "double_y_rank_on_G552_G553_G554": 3,
+    "appendix_G_symbol_witness": {
+      "word": [
+        "yu",
+        "1-u",
+        "u",
+        "1-u",
+        "u"
+      ],
+      "coefficient": "1"
+    },
+    "K_rational_projector_matrix": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "K_rational_projector_determinant": 2
+  }
+}

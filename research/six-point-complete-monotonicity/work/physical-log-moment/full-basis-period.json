@@ -1,0 +1,5176 @@
+{
+  "literal_source_entry_at_111": {
+    "Qep^v": "-9*zeta4/16",
+    "Qep^(1-v)": "9*zeta4/16"
+  },
+  "unique_correction": {
+    "Qep^v": "9*zeta4/16",
+    "Qep^(1-v)": "-9*zeta4/16"
+  },
+  "corrected_entries_at_111": [
+    "0",
+    "0"
+  ],
+  "equation_count": 858,
+  "coefficient_rank": 1,
+  "augmented_rank": 1,
+  "all_uncorrected_residuals_are_constants": true,
+  "all_corrected_residuals": 0,
+  "equation": [
+    {
+      "function": "A1[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[u,w,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,u,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A1[w,v,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "-36",
+      "correction_coefficient": "64"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 1,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 4,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 10,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 14,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 15,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[u,w,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 1,
+      "residual_over_zeta4": "-36",
+      "correction_coefficient": "64"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 2,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 5,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 9,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 10,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 15,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,u,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "36",
+      "correction_coefficient": "-64"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 0,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 5,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 9,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 10,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 21,
+      "residual_over_zeta4": "-28",
+      "correction_coefficient": "448/9"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A2[w,v,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A3[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A4[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "-48",
+      "correction_coefficient": "256/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "48",
+      "correction_coefficient": "-256/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "48",
+      "correction_coefficient": "-256/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A5[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "-4",
+      "correction_coefficient": "64/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "4",
+      "correction_coefficient": "-64/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "-8",
+      "correction_coefficient": "128/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "16",
+      "correction_coefficient": "-256/9"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A6[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "12",
+      "correction_coefficient": "-64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "24",
+      "correction_coefficient": "-128/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "-16",
+      "correction_coefficient": "256/9"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A7[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "-12",
+      "correction_coefficient": "64/3"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A8[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "-24",
+      "correction_coefficient": "128/3"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A9[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[v,w,u]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A10[w,u,v]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 0,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 1,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 2,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 3,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 4,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 5,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 6,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 7,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 8,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 9,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 10,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 11,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 12,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 13,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 14,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 15,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 16,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 17,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 18,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 19,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 20,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 21,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 22,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 23,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 24,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    },
+    {
+      "function": "A11[u,v,w]",
+      "relation": 25,
+      "residual_over_zeta4": "0",
+      "correction_coefficient": "0"
+    }
+  ],
+  "input_sha256": {
+    "full-basis-a.json": "1e0c22116cf26eebd916ac4efc667ba068264feea8c8581a5c7d7b57ae08708b",
+    "full-basis-adapter-failure.json": "579989484bfdb8a80b50a7e31c5885f0589c0fc344efd7b0c5ed6fe125ace8c8",
+    "product-fit-system.json": "f5daa162d0054d2556f36261c1e6ce8eb2cc9c79bee21b60dfa7b9c2bdc5cc99",
+    "source/1308.2276v2/R63.tex": "eaf5a80dd17c762c95b4ad8ad6c27f61718b1d42763dd1f6bf9663f1ca1611cd"
+  },
+  "scope": "Correction to the printed lower coaction, inferred from exact integrability and regularity; primary bytes unchanged."
+}
