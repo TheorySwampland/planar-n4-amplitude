@@ -1,0 +1,92 @@
+\heading{\bi{What the two-loop sign theorem tells us\\about the six-point MHV amplitude}{\docname}}
+
+\bi{At one loop each of the three kinematic variables contributes separately. At two loops the variables interact. The theorem determines the sign of every mixed derivative of the integrated, infrared-finite amplitude coefficient, even if the variables are differentiated very different numbers of times. It also gives an absolute lower bound for the coefficient itself.}
+{一圈时，三个运动学变量各自独立地贡献一项。到二圈，三个变量之间出现耦合。对于已完成积分和红外减除的二圈系数，无论三个变量的求导阶数相差多大，定理都能确定每个偏导数的符号，并给出函数值的统一严格下界。}
+
+\section*{\bi{Which quantity is constrained?}{结论约束什么量}}
+
+\bi{Consider the six-gluon maximally helicity violating (MHV) amplitude in planar four-dimensional $\mathcal{N}=4$ super Yang--Mills theory. With the Bern--Dixon--Smirnov remainder $R_6$ fixed to vanish in the adjacent-collinear limit, the BDS-like finite ratio is~\cite{norm,ddh}}
+{考虑四维平面 $\mathcal N=4$ 超杨--米尔斯理论中的六胶子最大螺旋度破坏（MHV）振幅。取相邻共线极限为零的 Bern--Dixon--Smirnov 余项 $R_6$，按文献~\cite{norm,ddh} 定义 BDS-like 有限比值}
+\begin{align*}
+  a&=\frac{g_{\mathrm{YM}}^2N_c}{8\pi^2},\qquad
+  Y=\sum_{x=u,v,w}\left(\Li_2(1-x)+\tfrac{1}{2}\log^2x\right),\\
+  \Amp&=\exp(R_6-\gamma_KY/8)=1-\tfrac{a}{2}Y+a^2 E+O(a^3),\qquad
+  E=R_6^{(2)}+\tfrac{\pi^2}{12}Y+\tfrac{1}{8}Y^2 .
+\end{align*}
+\bi{Here $\gamma_K=4a-4\zeta_2a^2+\cdots$ is the cusp anomalous dimension and the sum counts all three cross ratios. There is no additional finite normalization. The $Y^2/8$ term is what distinguishes this coefficient from that in $\log\Amp$. The physical input for $R_6^{(2)}$ is the real Euclidean formula of Goncharov, Spradlin, Vergu and Volovich (GSVV)~\cite{gsvv}.}
+{其中 $\gamma_K=4a-4\zeta_2a^2+\cdots$ 是尖点异常维数。求和逐一计入三个交比，不另加有限归一化因子。$Y^2/8$ 这一项使 $E$ 有别于 $\log\Amp$ 的二圈系数。物理余项 $R_6^{(2)}$ 采用 Goncharov、Spradlin、Vergu 和 Volovich（GSVV）的实欧氏支公式~\cite{gsvv}。}
+
+\topic{\bi{The theorem.}{定理。}}
+\bi{At every point of the positive-twistor region}
+{在正扭量区域}
+\begin{equation*}
+  P=\{(u,v,w)\in(0,\infty)^3:u+v+w+2\sqrt{uvw}<1\},
+\end{equation*}
+\bi{$E$ is smooth. For all nonnegative integers $i,j,k$,}
+{的每一点，$E$ 光滑，且对任意非负整数 $i,j,k$ 有}
+\begin{equation*}
+  \boxed{\displaystyle E>\frac{\pi^4}{72},\qquad
+    (-1)^{i+j+k}\partial_u^i\partial_v^j\partial_w^k E>0
+       \quad (i+j+k>0).}
+\end{equation*}
+\bi{The lower bound keeps track of the additive constant, which derivatives cannot see. The strict signs include pure derivatives and all mixtures of two or three variables. At one loop all mixed derivatives in distinct variables are zero.}
+{导数无法辨认加法常数，零阶下界则依赖这个常数。严格符号既覆盖纯导数，也覆盖涉及两个或三个变量的所有混合偏导。一圈涉及不同变量的混合偏导都等于零。}
+
+\section*{\bi{A comparison of four function values}{只比较四个函数值就能看到的推论}}
+
+\bi{Take $0<u_0<u_1$, $0<v_0<v_1$ and $(u_1,v_1,w)\in P$. Write $E_{ij}=E(u_i,v_j,w)$ for the four values. Then}
+{取 $0<u_0<u_1$、$0<v_0<v_1$，并令 $(u_1,v_1,w)\in P$。将四个函数值记为 $E_{ij}=E(u_i,v_j,w)$，则}
+\begin{equation*}
+  B(w)=E_{00}-E_{10}-E_{01}+E_{11}
+      =\int_{u_0}^{u_1}\int_{v_0}^{v_1}\partial_u\partial_v E(s,t,w)\dd t\dd s>0 .
+\end{equation*}
+\bi{The whole rectangle lies in $P$ because reducing a coordinate preserves the defining inequality. The drop in $E$ as $u$ increases is larger at the smaller $v$. Moreover $B'(w)<0$, since the third mixed derivative is negative. Thus the size of this difference strictly decreases as $w$ increases within the region. A diagonal plot cannot resolve either comparison.}
+{减小任一坐标都保持区域不等式，故整个矩形都在 $P$ 内。这个比较说明，固定 $w$，把 $u$ 从 $u_0$ 增到 $u_1$ 时，$v$ 越小，$E$ 降得越多。又因三重混合偏导为负，$B'(w)<0$，所以在区域允许的范围内增大 $w$，两次降幅的差会严格缩小。仅看对角线上的曲线无法得到这两条比较。}
+
+\clearpage
+\section*{\bi{What the proof contributes}{证明补上了什么}}
+
+\bi{Dixon and collaborators studied positivity in special limits and at sampled points~\cite{norm}. Henn and Raman proposed complete monotonicity and reported analytic arguments for one and two loops~\cite{hr}. The one-loop proof is theirs. At two loops two conventions require care. Their coefficient of $g^4$ is $4E$ since $a=2g^2$. Their printed region has $(1-u-v-w)^2<4uvw$, whereas the positive-twistor region has the opposite inequality and $u+v+w<1$. On the diagonal the discriminant is $(1-x)^2(1-4x)$, positive on their plotted interval $0<x<1/4$.}
+{Dixon 等考察了特殊极限和取样点上的正性~\cite{norm}。Henn 与 Raman 提出了完全单调性猜想，并报告了一圈、二圈的解析论证~\cite{hr}。一圈证明归于两位作者。比较二圈结果时有两个约定需要说明。因 $a=2g^2$，他们的 $g^4$ 系数为 $4E$。他们印出的区域满足 $(1-u-v-w)^2<4uvw$，正扭量区则取相反的不等号并要求 $u+v+w<1$。沿对角线，判别式为 $(1-x)^2(1-4x)$，在他们画图所取的 $0<x<1/4$ 内为正。}
+
+\bi{The published outline for two loops integrates a positive scalar hexagon from $0$ to $w$ with a plus sign~\cite[Eq.~(4.7)]{hr}. The underlying double-pentagon relation has a minus sign~\cite[Eqs.~(4.1)--(4.2)]{ddh}. The corrected relation is}
+{已发表的二圈论证在从 $0$ 到 $w$ 的标量六边形积分前写了正号~\cite[式~(4.7)]{hr}，原始双五边形关系却是负号~\cite[式~(4.1)--(4.2)]{ddh}。原式给出}
+\begin{equation*}
+  \Omega^{(2)}(u,v,w)=\Omega^{(2)}(u,v,0)-\int_0^w\Phi(u,v,t)\dd t,\qquad
+  \partial_w\Omega^{(2)}=-\Phi<0 .
+\end{equation*}
+\bi{For derivatives only in $u,v$, one must still compare the boundary term with the integral. Signs of the separate terms cannot settle the sign of their difference.}
+{若只对 $u,v$ 求导，仍须比较边界项和积分项的相应导数。单独知道两项各自的符号并不能判定差的符号。}
+
+\bi{The new argument starts directly from the real GSVV formula. Pairing the negative roots gives a nonnegative integral and retains the constant. Following a curve of fixed root ratio fixes a difference of moments in terms of the scalar hexagon $\Phi$~\cite{hex}. A singular corner of the parameter square contributes two boundary terms. One cancels a logarithm of changing sign in the two-coordinate derivative. The other gives}
+{新证明直接从 GSVV 的实变量公式出发。把两个负根配对，可得到非负积分，同时保留常数。沿根比固定的曲线比较端值，可用标量六边形积分 $\Phi$~\cite{hex} 表示矩之差。参数正方形的一个奇异角点贡献两项边界通量。第一项消去二元混合导数中符号不定的对数，第二项给出}
+\begin{equation*}
+  -4\partial_u\partial_v\partial_w E
+    =\partial_u\partial_v\Phi+\partial_u\partial_w\Phi+\partial_v\partial_w\Phi .
+\end{equation*}
+\bi{The right side stays positive after any further sequence of $-\partial_u$, $-\partial_v$ and $-\partial_w$. An endpoint divided difference handles pure derivatives. This is an independent derivation of strict signs and a quantitative bound on $P$. The original remainder formula and the scalar integral evaluation are prior results.}
+{继续按任意次序施加 $-\partial_u$、$-\partial_v$、$-\partial_w$，右端仍严格为正。纯导数则由端点差商处理。由此独立得到 $P$ 上的严格符号和定量下界。余项闭式与标量积分的求值均属前人成果。}
+
+\section*{\bi{What has been checked and what remains open}{已核验的范围与未解之处}}
+
+\bi{Lean checks smoothness, the strict value bound and the signs of all orders for the explicit real function. Its starting definition includes the GSVV formula. The derivation of that formula from field theory, alternative integral representations for the double pentagon and continuation across the discriminant lie outside this check. The four-value comparison above follows by elementary integration. It is included to illustrate the theorem.}
+{Lean 对显式实函数核验了光滑性、严格下界与所有阶数的导数符号。起始定义已经包含 GSVV 公式。由场论导出该公式、双五边形的其他积分表示及跨越判别式零面的延拓，均在这项核验之外。上文对四个函数值的比较是为说明定理而用初等积分导出的推论。}
+
+\bi{The all-loop question asks for nonnegativity with sign $(-1)^{\ell+i+j+k}$ for every loop order $\ell\geq1$. This proof uses a specific two-loop identity. It settles neither arbitrary loop order nor convergence at finite coupling. The all-loop conjecture remains open~\cite{review}.}
+{全圈问题要求对每个圈数 $\ell\geq1$，相应系数的各阶偏导乘以 $(-1)^{\ell+i+j+k}$ 后均非负。这里用到二圈特有的恒等式，尚不能推广到任意圈数，也不涉及有限耦合下的级数收敛。全圈猜想仍未解决~\cite{review}。}
+
+\begingroup
+\small
+\renewcommand{\refname}{\bi{Selected literature}{主要文献}}
+\begin{thebibliography}{9}
+\raggedright
+\setlength{\itemsep}{0.12em}
+\setlength{\parsep}{0pt}
+\bibitem{norm} L.~J.~Dixon, M.~von Hippel, A.~J.~McLeod and J.~Trnka, \arxivref{1611.08325v2}, (2.9), (6.7)--(6.8), \S6.4.
+\bibitem{ddh} L.~J.~Dixon, J.~M.~Drummond and J.~M.~Henn, \arxivref{1111.1704v2}, \S\S4.1, 6.1.
+\bibitem{gsvv} A.~B.~Goncharov, M.~Spradlin, C.~Vergu and A.~Volovich, \arxivref{1006.5703v2}, (2)--(6).
+\bibitem{hr} J.~Henn and P.~Raman, \journalref{10.1007/JHEP04(2025)150}{JHEP \textbf{04} (2025) 150}, \S4. \bi{Preprint}{预印本} \arxivref{2407.05755v3}, (26)--(32).
+\bibitem{hex} L.~J.~Dixon, J.~M.~Drummond and J.~M.~Henn, \arxivref{1104.2787v1}, (7)--(8), (23)--(27).
+\bibitem{review} P.~Raman, \emph{Lecture notes on positivity properties of scattering amplitudes}, \arxivref{2603.28454v1}, \S3.6.
+\end{thebibliography}
+\endgroup
