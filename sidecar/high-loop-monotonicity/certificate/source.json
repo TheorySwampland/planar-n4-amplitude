@@ -90,6 +90,7 @@
     "work/four-loop-line/hpl.json": "251e7e061f41f2d64eb5caa198691fbb203fac1f6d912cf319dd85e26c91c8f6",
     "work/four-loop-line/tail.json": "81f3236d9aa70006740c135db9e830333bd9dd3360c1f722424977f9dd1bc6d1",
     "work/four-loop-line/tail.py": "305de38c02a9ae375949696ab5a956c33963201b92148bd23ebb077845dbaf07",
-    "work/hpl-certificate/common.py": "1caf77f2f33016f50a8ac29c139acf38e01aa5418fd2e8426431306e934110b9"
+    "work/hpl-certificate/common.py": "1caf77f2f33016f50a8ac29c139acf38e01aa5418fd2e8426431306e934110b9",
+    "work/four-loop-face/certificate-engine-core.py": "c0c162da0e647ed11276f93b3c67db2ffb8644ea4dae8b3f673287b41ce0adae"
   }
 }
