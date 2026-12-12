@@ -1,0 +1,33 @@
+\noindent
+\begin{minipage}[c]{0.277\linewidth}
+\centering
+\begin{tikzpicture}[x=28mm,y=28mm,font=\footnotesize,>=stealth]
+  \fill[accent!7] (0,0)--(1,0)--(1,0.48)--(0.48,1)--(0,1)--cycle;
+  \draw[quiet,dotted] (0.48,1)--(1,1)--(1,0.48);
+  \draw[ink,thin] (0,1)--(0.48,1) (1,0)--(1,0.48);
+  \draw[ink,->] (0,0)--(1.22,0) node[below] {$\alpha$};
+  \draw[ink,->] (0,0)--(0,1.22) node[left] {$\beta$};
+  \node[below left,inner sep=2pt] at (0,0) {$0$};
+  \node[below] at (1,0) {$1$};
+  \node[left] at (0,1) {$1$};
+  \draw[accent,very thick] (0.48,1)--(1,0.48);
+  \draw[accent,thick,->] (0.74,0.74)--(0.95,0.95);
+  \node[accent,above left,inner sep=0pt] at (0.86,0.89) {$\nu$};
+  \fill[accent] (0.48,1) circle (1.3pt) (1,0.48) circle (1.3pt);
+  \node[above] at (0.44,1) {$r=1$};
+  \node[right,inner sep=1.2pt] at (1,0.45) {$r=0$};
+  \node[accent,rotate=-45] at (0.58,0.58) {$x+y=\varepsilon$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.695\linewidth}
+\begin{remark}[\bi{cutting off the corner}{截角核对}]
+\bi{Remove $x+y<\varepsilon$. On the cut let $x=\varepsilon r$ and $y=\varepsilon(1-r)$. The outward normal of the retained region satisfies $\nu\dd\ell=\varepsilon(1,1)\dd r$ in $(\alpha,\beta)$ coordinates. Since $N/\varepsilon$ tends uniformly to $v(1-r)+wr>0$, the flux densities of $U,T$ tend to}
+{截去 $x+y<\varepsilon$ 的小三角形。沿斜边取 $x=\varepsilon r$、$y=\varepsilon(1-r)$。保留区域的外单位法向量乘以线元，在 $(\alpha,\beta)$ 坐标下为 $\nu\dd\ell=\varepsilon(1,1)\dd r$。因 $N/\varepsilon$ 一致趋于 $v(1-r)+wr>0$，$U,T$ 的通量密度分别趋于}
+\begin{equation*}
+  L(u)\frac{v-w}{v(1-r)+wr},\qquad
+  L(u)\frac{1}{[v(1-r)+wr]^2}.
+\end{equation*}
+\bi{Integration over $0<r<1$ gives both right sides. At $v=w$ the first flux vanishes but the second equals $L(u)/v^2$.}
+{从 $0$ 到 $1$ 积分即得引理两式右端。当 $v=w$ 时，第一项通量为零，第二项仍为 $L(u)/v^2$。}
+\end{remark}
+\end{minipage}

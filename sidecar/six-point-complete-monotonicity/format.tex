@@ -18,15 +18,19 @@
 \setmathfont{LibertinusMath-Regular.otf}
 \ifdefined\ChineseEdition
   \usepackage{xeCJK}
+  \defaultCJKfontfeatures{}
   \setCJKmainfont{FandolSong-Regular.otf}[
-    Script=CJK,BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
+    BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
     BoldItalicFont=FandolSong-Bold.otf]
-  \setCJKsansfont{FandolHei-Regular.otf}[Script=CJK,BoldFont=FandolHei-Bold.otf]
-  \setCJKmonofont{FandolFang-Regular.otf}[Script=CJK]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+  \setCJKmonofont{FandolFang-Regular.otf}
   \renewcommand{\proofname}{证明}
   \renewcommand{\refname}{参考文献}
 \fi
 \usepackage{xcolor,booktabs,array,needspace,fancyhdr,titlesec}
+\ifdefined\BriefEdition\else
+  \usepackage{tikz}
+\fi
 \definecolor{ink}{HTML}{162D43}
 \definecolor{accent}{HTML}{006462}
 \definecolor{quiet}{HTML}{425769}

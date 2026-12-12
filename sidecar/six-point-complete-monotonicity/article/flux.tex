@@ -68,8 +68,8 @@
 {离开该角点，分母都有正下界。每个第一分量里，$\log\alpha$ 都带有因子 $\alpha$。利用 $\sup_{0<r<1}r|\log r|<\infty$，第一分量可由与 $\alpha$ 无关的 $K(1+|\log\beta|)$ 控制。第二分量交换 $\alpha,\beta$ 即可。两个界都关于各自边上的切向变量可积。}
 
 \topic{\bi{The four sides.}{四条边的贡献。}}
-\bi{Apply the divergence theorem on $[\varepsilon,1-\varepsilon]^2$ and pass to the limit. The combined volume integrals converge by \ee{divA}--\ee{divB}, and the bounds just proved give dominated convergence on the sides. On $\alpha=1$ and $\beta=1$ the outward traces of $\widehat U$ are}
-{在 $[\varepsilon,1-\varepsilon]^2$ 上用散度定理，再令 $\varepsilon\downarrow0$。由~\ee{divA}、\ee{divB}，合并后的体积分收敛。上述界保证各边可以用支配收敛定理。在 $\alpha=1$ 和 $\beta=1$ 上，$\widehat U$ 的外法向分量依次为}
+\bi{Apply the divergence theorem on $[\varepsilon,1-\varepsilon]^2$ and pass to the limit. The combined volume integrals converge by \ee{divA}--\ee{divB}. Extend each moving side integral by zero to the full unit interval. The bounds above give dominated convergence there. On $\alpha=1$ and $\beta=1$ the outward traces of $\widehat U$ are}
+{在 $[\varepsilon,1-\varepsilon]^2$ 上用散度定理，再令 $\varepsilon\downarrow0$。由~\ee{divA}、\ee{divB}，合并后的体积分收敛。将各条移动边上的被积函数以零补到整个单位区间，上述界就保证了支配收敛。在 $\alpha=1$ 和 $\beta=1$ 上，$\widehat U$ 的外法向分量依次为}
 \begin{equation*}
   \frac{L(u\beta)-L(u)}{1-\beta},
   \qquad -\frac{L(u\alpha)-L(u)}{1-\alpha}.
@@ -86,13 +86,4 @@
 {左侧积分的区域均为开正方形。将结果代入~\ee{divA} 与~\ee{divB} 的积分即得引理。}
 \end{proof}
 
-\begin{remark}[\bi{a check by cutting off the corner}{截角核对}]
-\bi{The same numbers can be read off on the short edge $x+y=\varepsilon$. Put $x=\varepsilon r$, $y=\varepsilon(1-r)$. The outward normal times the line element for the retained region is $\varepsilon(1,1)\dd r$ in $(\alpha,\beta)$ coordinates. Here $N/\varepsilon$ tends uniformly to $v(1-r)+wr>0$. Thus the limiting flux densities of $U$ and $T$ are}
-{在短边 $x+y=\varepsilon$ 上可以直接读出这两个数。令 $x=\varepsilon r$、$y=\varepsilon(1-r)$。在 $(\alpha,\beta)$ 坐标中，保留区域的外单位法向量乘线元为 $\varepsilon(1,1)\dd r$。此时 $N/\varepsilon$ 一致趋于 $v(1-r)+wr>0$，所以 $U$ 和 $T$ 的极限通量密度为}
-\begin{equation*}
-  L(u)\frac{v-w}{v(1-r)+wr},\qquad
-  L(u)\frac{1}{[v(1-r)+wr]^2}.
-\end{equation*}
-\bi{Their integrals over $0<r<1$ give the two right sides. In particular at $v=w$ the first flux vanishes while the second is $L(u)/v^2$. Setting both to zero would destroy the three-variable identity below.}
-{对 $0<r<1$ 积分即得引理两式右端。特别地，$v=w$ 时第一项通量为零，第二项仍是 $L(u)/v^2$。若同时略去两项，下文的三变量恒等式就会失效。}
-\end{remark}
+\input{article/corner}

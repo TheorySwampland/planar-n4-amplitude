@@ -69,8 +69,8 @@
 
 \section*{\bi{What has been checked and what remains open}{已核验的范围与未解之处}}
 
-\bi{Lean checks smoothness, the strict value bound and the signs of all orders for the explicit real function. Its starting definition includes the GSVV formula. The derivation of that formula from field theory, alternative integral representations for the double pentagon and continuation across the discriminant lie outside this check. The four-value comparison above follows by elementary integration. It is included to illustrate the theorem.}
-{Lean 对显式实函数核验了光滑性、严格下界与所有阶数的导数符号。起始定义已经包含 GSVV 公式。由场论导出该公式、双五边形的其他积分表示及跨越判别式零面的延拓，均在这项核验之外。上文对四个函数值的比较是为说明定理而用初等积分导出的推论。}
+\bi{Lean checks smoothness, the strict lower bound and all derivative signs for the real function defined using GSVV. Comparator checked only the original non-strict two-loop statement and accepted it with Lean's default kernel on a trusted, unsandboxed installation. The one-loop result and both strict two-loop conclusions have separate proofs and axiom checks. The field-theory derivation, the double-pentagon representation and continuation across the discriminant lie outside the formal claim. The comparison of four values follows by elementary integration.}
+{Lean 核验了由 GSVV 公式定义的实函数的光滑性、严格下界和各阶导数符号。Comparator 在未启用沙箱的可信环境下使用 Lean 默认内核，仅对二圈原声明中的非严格命题作了比较，判定通过。一圈结果与两条二圈严格加强各有独立的证明与公理记录。场论推导、双五边形表示及跨过判别式零面的延拓均在形式化范围之外。上文对四个函数值的比较由定理直接积分得到。}
 
 \bi{The all-loop question asks for nonnegativity with sign $(-1)^{\ell+i+j+k}$ for every loop order $\ell\geq1$. This proof uses a specific two-loop identity. It settles neither arbitrary loop order nor convergence at finite coupling. The all-loop conjecture remains open~\cite{review}.}
 {全圈问题要求对每个圈数 $\ell\geq1$，相应系数的各阶偏导乘以 $(-1)^{\ell+i+j+k}$ 后均非负。这里用到二圈特有的恒等式，尚不能推广到任意圈数，也不涉及有限耦合下的级数收敛。全圈猜想仍未解决~\cite{review}。}
