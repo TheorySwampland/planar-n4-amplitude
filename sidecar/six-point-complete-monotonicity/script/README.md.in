@@ -1,0 +1,37 @@
+# The two-loop six-point MHV coefficient · 六点 MHV 振幅的二圈系数
+
+This is a bilingual review copy. Each paper and each significance note can be read independently. Formula numbers in the English and Chinese papers agree.
+
+这是双语审阅包。两篇论文和两份成果重要性说明均可独立阅读。中英文论文共用公式编号。
+
+| Document · 文稿 | English | 中文 |
+| --- | --- | --- |
+| Paper · 论文 | [PDF](pdf/paper-en.pdf) · [TeX](tex/paper-en.tex) | [PDF](pdf/paper-zh.pdf) · [TeX](tex/paper-zh.tex) |
+| Significance · 重要性说明 | [PDF](pdf/significance-en.pdf) · [TeX](tex/significance-en.tex) | [PDF](pdf/significance-zh.pdf) · [TeX](tex/significance-zh.tex) |
+
+## Typesetting · 排版
+
+With a current full TeX Live installation, run the following in `tex/`. The documents use XeLaTeX, Libertinus for Latin text and mathematics, Fandol for Chinese, TikZ for the corner diagram and standard theorem environments. No bibliography service, shell escape or external figure is required. A local latexmk configuration that reads the engine comment can use `latexmk <entry>.tex` directly.
+
+使用完整的 TeX Live，在 `tex/` 内执行下列命令。文稿采用 XeLaTeX、Libertinus、Fandol 与标准定理环境。角点图由 TikZ 绘制。参考文献内置，无需外部图像或开启 shell escape。若 latexmk 已配置为读取引擎注释，直接使用 `latexmk <入口>.tex` 即可。
+
+```sh
+latexmk -xelatex -outdir=.aux paper-en.tex
+latexmk -xelatex -outdir=.aux paper-zh.tex
+latexmk -xelatex -outdir=.aux significance-en.tex
+latexmk -xelatex -outdir=.aux significance-zh.tex
+```
+
+The two arguments of `\bi` select the English and Chinese wording. The article sections, mathematical displays and references are shared. The portable preamble uses the standard `amsthm` declarations. PDF bytes, font metrics or page breaks can vary with the TeX installation.
+
+`\bi` 的两个参数分别是英文与中文表述。两版共用章节、公式和参考文献。可移植导言使用标准 `amsthm` 环境，TeX 版本不同可能导致 PDF 字节、字体度量或分页变化。
+
+## Formal proof · 形式化证明
+
+Read the [equation index](lean/source-map.md), [reproduction guide](lean/reproduction.md) and [verification record](verification.md). The proof begins with an explicit real function on the positive-discriminant region of the paper. The field-theoretic origin of that expression remains a literature input. The all-loop problem is open. See [the upstream notices](lean/output/vendor/) for the adaptations and dependency licenses.
+
+见[公式与 Lean 声明对照](lean/source-map.md)、[复现说明](lean/reproduction.md)和[核验记录](verification.md)。形式化从论文规定的正判别式区域上的实函数出发。该函数与物理振幅的对应采用文献结果。全圈问题仍然开放。移植记录与依赖许可证见[第三方来源说明](lean/output/vendor/)。
+
+The root `SHA256SUMS` covers all other files. Check it with `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS`.
+
+根目录的 `SHA256SUMS` 覆盖其余全部文件，可用以上任一命令核对。

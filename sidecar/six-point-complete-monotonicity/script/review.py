@@ -92,13 +92,30 @@ def scan(name, build):
     return pdf, (labels, refs, urls)
 
 
+def printed_content(pdf):
+    """Compare running heads separately, so a page break cannot interrupt an equation."""
+    result, heads = [], []
+    for number, page in enumerate(capture("pdftotext", "-layout", pdf, "-").split("\f"), 1):
+        if not page.strip():
+            continue
+        lines = [s.strip() for s in page.splitlines() if s.strip()]
+        require(lines.pop() == str(number), f"Check page number {number} in {pdf.name}")
+        if number > 1:
+            heads.append("".join(lines.pop(0).split()))
+        result.extend(lines)
+    return heads, "".join("".join(result).split())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--copy", action="store_true", help="place the four files in output/pdf")
     parser.add_argument("--build", default=".aux", help="latexmk output directory under this source tree")
+    parser.add_argument("--compare-text", action="store_true",
+                        help="compare extracted text against the four local review copies")
     args = parser.parse_args()
     build = (ROOT / args.build).resolve()
     require(ROOT in build.parents, "The build must be in the article directory")
+    require(not (args.copy and args.compare_text), "Text comparison should only read existing copies")
     files = []
     for kind in ("paper", "significance"):
         en, en_data = scan(kind + "-en", build)
@@ -113,7 +130,10 @@ def main():
         if args.copy:
             require(not dst.is_symlink(), f"Unexpected symlink for {pdf.name}")
             shutil.copyfile(pdf, dst)
-        if dst.exists():
+        if args.compare_text:
+            require(printed_content(dst) == printed_content(pdf),
+                    f"Extracted text or running heads differ in {pdf.name}")
+        elif dst.exists():
             require(dst.read_bytes() == pdf.read_bytes(), f"Stale review copy for {pdf.name}")
         print(f"{hashlib.sha256(pdf.read_bytes()).hexdigest()}  {pdf.name}")
 

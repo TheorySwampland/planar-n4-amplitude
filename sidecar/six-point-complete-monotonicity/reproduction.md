@@ -14,6 +14,7 @@ The commands use the directory containing `input/`, `output/` and `work/` as the
 | Mathlib | `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`, the only direct Lake dependency · 唯一直接 Lake 依赖 |
 | Proof · 证明 | `64544727dc22dbb39bee0905a28f69e04e2a22bc`, 48 files under `output/ResearchAtlas/` · 48 个 Lean 文件 |
 | Companion material · 配套材料 | `510009cefead87abc0bee6a81ed0507f0af3ada1` adds the bilingual maps, expanded audit and replay. The Lean source tree is identical · 新增双语映射、扩展核验及回放工具，Lean 证明树不变 |
+| Replay and audit · 回放与公理记录 | `7521fcb3cc2d1e1267e2473b31ea569133d281d2`, [original audit](../../research/six-point-monotonicity-lean/work/verification/audit.log) and stricter report checks · 原编译的公理记录及强化的报告核对，证明树仍相同 |
 | Statement · 原声明 | `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`, three definition files and two challenge files · 三个原定义与两份原声明均逐字节保持 |
 | Challenge SHA-256 · 一圈 | `1b5b5579efa063ba910b30edd3043dc5b029c07773fc044e63f39c706b3abfb7` |
 | Challenge SHA-256 · 二圈 | `3641081f66e143c757f3bab18196a4b8516668eb2a9f4d152204bce04bf96997` |
@@ -42,17 +43,17 @@ The [audit file](../../research/six-point-monotonicity-lean/work/verification/Au
 
 ## Replay with Comparator · 含原声明比较的回放
 
-Use an unprivileged Linux account with bubblewrap, elan, Git and uv. The [replay script](../../research/six-point-monotonicity-lean/work/verification/replay.py) accepts a new directory. The following is a complete run starting at the package root.
+Use an unprivileged Linux account with bubblewrap, elan, Git and uv. The script requires Python 3.9 or later. The [replay script](../../research/six-point-monotonicity-lean/work/verification/replay.py) accepts a new directory. The following is a complete run starting at the package root.
 
-使用具备 bubblewrap、elan、Git 和 uv 的非特权 Linux 账户。下面是一条完整命令，从包根目录运行，[回放脚本](../../research/six-point-monotonicity-lean/work/verification/replay.py) 要求使用新目录。
+使用具备 bubblewrap、elan、Git 和 uv 的非特权 Linux 账户，脚本需要 Python 3.9 或更高版本。下面是一条完整命令，从包根目录运行，[回放脚本](../../research/six-point-monotonicity-lean/work/verification/replay.py) 要求使用新目录。
 
 ```sh
 uv run --no-project python work/verification/replay.py replay
 ```
 
-The script checks input digests and the local import graph, copies the sources without previous local build products, resolves the pinned dependencies, builds the modules serially and runs the expanded audit. Only then does it place the two original challenges in the copy under `replay/project/`. Local exploration directories, notebooks and physics data are unnecessary.
+The script checks input digests and the local import graph, copies the sources without previous local build products, resolves the pinned dependencies, builds the modules serially and runs the expanded audit. Only then does it place the two original challenges in the copy under `replay/project/`. Local exploration directories, notebooks and physics data are unnecessary. The optional `--chains` groups linearly dependent targets to reduce repeated Lake invocations.
 
-脚本先核对摘要与本地导入关系，在新目录复制源码，不复制既有的本题编译产物。按锁定依赖串行构建并执行扩展核验，随后才把两条原声明放入 `replay/project/` 相应的位置。无需研究草稿、笔记本或外部振幅数据。
+脚本先核对摘要与本地导入关系，在新目录复制源码，不复制既有的本题编译产物。按锁定依赖串行构建并执行扩展核验，随后才把两条原声明放入 `replay/project/` 相应的位置。无需研究草稿、笔记本或外部振幅数据。可选的 `--chains` 将依赖关系为一条链的目标合并，减少重复调用 Lake 的次数。
 
 * Inspect `replay/record/version.log`, `build.log`, `audit.log`, `one.report.json` and `two.report.json`. Check each saved report against [one.json](../../research/six-point-monotonicity-lean/work/verification/one.json) or [two.json](../../research/six-point-monotonicity-lean/work/verification/two.json). The solution and challenge must refer to their respective modules in the same namespace, with exactly one full theorem name, `definition_names = []` and the stated permitted axioms.
     * 核对各报告的模块名、原定理全名、空的定义占位列表和允许公理集合。空列表是因为函数定义已给定。

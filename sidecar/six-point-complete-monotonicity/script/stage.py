@@ -18,7 +18,7 @@ REPO = HERE.parents[1]
 UNIT = "research/six-point-monotonicity-lean"
 PREFIX = "../../" + UNIT + "/"
 PROOF = "64544727dc22dbb39bee0905a28f69e04e2a22bc"
-TOOLS = "510009cefead87abc0bee6a81ed0507f0af3ada1"
+TOOLS = "7521fcb3cc2d1e1267e2473b31ea569133d281d2"
 TREE = "8b8d2a9e292e9fad34623bdbd46e405dbd6fdf27"
 BASE = "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity"
 VERIFY = "work/verification/"
@@ -118,7 +118,7 @@ def assemble():
     files = archive(PROOF, ["output", "input/OneLoop.lean", "input/TwoLoop.lean"])
     tools = archive(TOOLS, ["output/vendor/dependency", VERIFY + "Audit.lean",
                             VERIFY + "one.json", VERIFY + "two.json", VERIFY + "replay.py",
-                            VERIFY + "size.py", VERIFY + "input.sha256"])
+                            VERIFY + "size.py", VERIFY + "audit.log", VERIFY + "input.sha256"])
     check(files.keys().isdisjoint(tools), "The tooling layer would replace a proof input")
     files.update(tools)
     # The replay validates ten code and lock inputs. Exclude private narrative sources.
@@ -155,6 +155,9 @@ def assemble():
         "各项改编的出处与许可证见 [vendor](output/vendor/)。\n"
     ).encode()
     check_sources(files)
+    check(digest(files[VERIFY + "audit.log"]) ==
+          "46e8b1ffae1707cb6908dbc76fd1c9ca5fb899ab927dc14ae38f605c4e934e29",
+          "Expanded audit digest mismatch")
     for name in ["README.md", "source-map.md", "reproduction.md"]:
         for link in re.findall(r"\]\(([^)]*)\)", files[name].decode()):
             if link.startswith("https://"):
