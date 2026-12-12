@@ -70,7 +70,8 @@ def trees(stem, ndim):
 def four_summary():
     reports = (ROOT/"bulk/verification.txt").read_text().splitlines()
     nodes = leaves = depth = steps = 0
-    for perm, row in zip(permutations("0123"), reports, strict=True):
+    assert len(reports) == 24
+    for perm, row in zip(permutations("0123"), reports):
         record = row.split()
         assert record[:3] == ["".join(perm), "ok", "calls"]
         assert record[4:9:2] == ["depth", "steps", "leaves"]

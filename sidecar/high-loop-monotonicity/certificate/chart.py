@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent
 
 
 def plus(x,y):
-    return tuple(a+b for a,b in zip(x,y,strict=True))
+    assert len(x) == len(y)
+    return tuple(a+b for a,b in zip(x,y))
 
 
 def times(a,b):
@@ -86,10 +87,12 @@ def integer_test():
         directions = [logrows.resid(perm[:j]) for j in (1,2,3)]
         for m,op in data:
             zs = []
-            for direct,coeff in zip(directions,axes,strict=True):
-                z = sum(x*y for x,y in zip(m,direct,strict=True))
-                assert z == -sum(x*y for x,y in zip(op,coeff,strict=True))
-                assert sum(abs(x*y) for x,y in zip(m,direct,strict=True)) < 2**63
+            assert len(directions) == len(axes) == 3
+            for direct,coeff in zip(directions,axes):
+                assert len(m) == len(direct) == 9 and len(op) == len(coeff) == 10
+                z = sum(x*y for x,y in zip(m,direct))
+                assert z == -sum(x*y for x,y in zip(op,coeff))
+                assert sum(abs(x*y) for x,y in zip(m,direct)) < 2**63
                 zs.append(z)
             worst = max(worst,sum(map(abs,zs)))
     assert worst < 2**53

@@ -1,6 +1,6 @@
 {
   "scope": "Exact radial dlog kernels modulo (a^2,b^2); no amplitude transport or jet scan.",
-  "source": "research/six-point-complete-monotonicity/work/four-loop-kernel/ordinary.wl",
+  "source": "Ordinary logarithmic derivatives, equation (2.3) of the accompanying article. The next field identifies the earlier symbolic derivation, which is not required.",
   "source_sha256": "be4bcf0a4743617424e33f52540abf7d7ee23a96d0dcada75c13a27a94ae2464",
   "curve": [
     "1-a*t",
