@@ -1,0 +1,89 @@
+\section{\bi{The coefficient and the sign problem}{二圈系数与导数符号问题}}\label{sec:intro}
+
+\bi{What survives infrared subtraction? If one may differentiate under the integral sign and the resulting densities have alternating signs, a scalar integral inherits those signs. Subtracting a second integral can destroy them. The six-gluon maximally helicity violating (MHV) amplitude gives a concrete test. Even a plot along $u=v=w$ probes only sums of partial derivatives. We ask for the sign of each summand, at every point and to every order.}
+{红外减除之后，哪些正性仍能保留？若能在积分号下逐阶求导，且所得被积函数的符号随阶数交错，标量积分也就继承这些符号。减去另一个积分之后，符号却未必保留。六胶子最大螺旋度破坏（MHV）振幅给出了具体的检验。即使知道对角线 $u=v=w$ 上的每一阶导数，得到的也只是若干偏导数之和。我们要在区域内每一点决定每一项的符号。}
+
+\bi{Let $u,v,w$ be the three independent cross ratios. We use the positive MHV region of Dixon, von Hippel, McLeod and Trnka~\cite[Eq.~(2.9)]{Dixon},}
+{以 $u,v,w$ 表示三个独立交比。采用 Dixon、von Hippel、McLeod 和 Trnka 给出的 MHV 正区~\cite[式~(2.9)]{Dixon}，}
+\begin{equation}
+  p=uvw,\quad d=1-u-v-w,\quad \Delta=d^2-4p,\qquad
+  P=\{(u,v,w)\in(0,\infty)^3:d>2\sqrt{p}\}.
+  \eqlabel{region}
+\end{equation}
+\bi{Equivalently, $d>0$ and $\Delta>0$ in the positive octant. In particular each cross ratio lies in $(0,1)$. We count all three slots in $\sum_x$, even when two values coincide.}
+{这等价于在正卦限内同时要求 $d>0$ 和 $\Delta>0$，故每个交比都在 $(0,1)$ 内。下文 $\sum_x$ 对三个坐标逐项求和，相等的坐标也分别计算。}
+
+\bi{We fix the Bern--Dixon--Smirnov (BDS) remainder $R_6$ by its vanishing adjacent-collinear limit~\cite{BDS,DDHratio}. With $\zeta_2=\pi^2/6$ we take the BDS-like ratio of \cite[Eqs.~(6.7)--(6.8)]{Dixon}, with no further finite factor,}
+{以相邻共线极限为零的条件固定 Bern--Dixon--Smirnov（BDS）余项 $R_6$ 的常数~\cite{BDS,DDHratio}。记 $\zeta_2=\pi^2/6$，取文献~\cite[式~(6.7)--(6.8)]{Dixon} 的 BDS-like 有限比值，不再乘其他有限因子，}
+\begin{align}
+  f(x)&=\Li_{2}(1-x)+\tfrac{1}{2}\log^2 x,\qquad
+  Y=\sum_x f(x),\qquad a=\frac{g_{\mathrm{YM}}^2 N_c}{8\pi^2},\nonumber\\
+  \Amp&=\exp\!\left(R_6-\frac{\gamma_K}{8}Y\right)
+       =1+\sum_{\ell\geq 1}a^\ell \Amp^{(\ell)},\qquad
+  \gamma_K=4a-4\zeta_2a^2+O(a^3).
+  \eqlabel{normalization}
+\end{align}
+\bi{Here $N_c$ is the number of colors and $\gamma_K$ is the cusp anomalous dimension. As $R_6$ starts at two loops, expansion as a formal series gives}
+{这里 $N_c$ 为色数，$\gamma_K$ 为尖点异常维数。$R_6$ 从二圈开始，按形式幂级数展开得}
+\begin{equation}
+  \Amp^{(1)}=-\frac{Y}{2},\qquad
+  E=\Amp^{(2)}=R_6^{(2)}+\frac{\pi^2}{12}Y+\frac{Y^2}{8}.
+  \eqlabel{coefficient}
+\end{equation}
+\bi{The square comes from exponentiation. It will cancel a square inside the remainder and is essential to the function under study.}
+{末项来自指数展开，恰好抵消余项中的一个平方项。保留它才能得到所研究的系数。}
+
+\begin{theorem}[\bi{two loops}{二圈}]\label{thm:main}
+\bi{Use the explicit real formula \ee{remainder} below for $R_6^{(2)}$ in \ee{coefficient}. Then $E\in C^\infty(P)$ and, at every point of $P$,}
+{将下文实函数公式~\ee{remainder} 代入~\ee{coefficient}。则 $E\in C^\infty(P)$，且在 $P$ 的每一点都有}
+\begin{equation}
+  \boxed{\displaystyle E>\frac{\pi^4}{72},\qquad
+    (-1)^{i+j+k}\partial_u^i\partial_v^j\partial_w^k E>0
+    \quad (i,j,k\geq 0,\ i+j+k>0).}
+  \eqlabel{strict}
+\end{equation}
+\bi{The three orders are arbitrary integers subject to the indicated inequalities.}
+{三个导数阶数是满足上述条件的任意整数。}
+\end{theorem}
+
+\bi{Thus $(-1)^{\ell+i+j+k}\partial_u^i\partial_v^j\partial_w^k\Amp^{(\ell)}\geq 0$ at $\ell=2$, including order zero. We make no optimality claim for the constant. The identification of \ee{remainder} with the physical remainder is the result of Goncharov, Spradlin, Vergu and Volovich (GSVV)~\cite{GSVV}. The analytic problem starts once this formula is given.}
+{因此在 $\ell=2$ 时，$(-1)^{\ell+i+j+k}\partial_u^i\partial_v^j\partial_w^k\Amp^{(\ell)}\geq 0$ 对所有阶数成立，包括零阶。这里不主张下界常数最优。式~\ee{remainder} 与物理余项的等同采用 Goncharov、Spradlin、Vergu 和 Volovich（GSVV）的结果~\cite{GSVV}。给定这个公式后，余下的是一个实分析问题。}
+
+\subsection{\bi{What was known}{已有结果与两个约定}}
+
+\bi{Dixon et al.~\cite[Sec.~6.4]{Dixon} studied positivity in special limits and numerically in the bulk. Henn and Raman~\cite[Sec.~4]{HR} proposed complete monotonicity, reported analytic arguments through two loops and tested derivatives through second order at three and four loops. Raman~\cite[Sec.~3.6]{Raman} reviewed the conjecture. Two details matter when comparing statements.}
+{Dixon 等~\cite[第~6.4 节]{Dixon} 在特殊极限考察正性，并在区域内部做数值检验。Henn 与 Raman~\cite[第~4 节]{HR} 提出了完全单调性猜想，报告了一圈和二圈的解析论证，并在三圈、四圈做了直至二阶的导数检验。Raman 的讲义~\cite[第~3.6 节]{Raman} 回顾了这一猜想。比较结论时有两点需要说明。}
+
+\topic{\bi{Domain and coupling.}{区域与耦合。}}
+\bi{Equation (26) of the preprint~\cite{HR}, Eq.~(4.1) of the journal version and Eq.~(131) of~\cite{Raman} print $\Delta<0$. On the diagonal, however, $\Delta(x,x,x)=(1-x)^2(1-4x)$, so the plotted interval $0<x<1/4$ has $\Delta>0$. We use \ee{region} throughout. Their coupling $g^2=a/2$ makes their coefficient of $g^{2\ell}$ equal to $2^\ell\Amp^{(\ell)}$ for $\ell\geq1$.}
+{文献~\cite{HR} 的预印本式~(26)、期刊版式~(4.1) 和讲义~\cite{Raman} 的式~(131) 均印为 $\Delta<0$。但在对角线上 $\Delta(x,x,x)=(1-x)^2(1-4x)$，文献所绘的 $0<x<1/4$ 恰有 $\Delta>0$。本文始终采用~\ee{region}。两位作者的耦合为 $g^2=a/2$，故 $\ell\geq1$ 时其 $g^{2\ell}$ 的系数等于 $2^\ell\Amp^{(\ell)}$。}
+
+\topic{\bi{Sign of the integral.}{积分的符号。}}
+\bi{The outline in~\cite[Eqs.~(31)--(32), preprint]{HR} decomposes the coefficient into one-variable terms and three cyclic double pentagons $\Omega^{(2)}$. The printed integral from $0$ to $w$ has a plus sign, also in Eq.~(4.7) of the journal version. A positive scalar hexagon would then give a positive $w$ derivative. In the original convention of Dixon, Drummond and Henn~\cite[Eqs.~(4.1)--(4.2)]{DDHratio},}
+{文献~\cite[预印本式~(31)--(32)]{HR} 把系数分成单变量项和三个循环排列的双五边形积分 $\Omega^{(2)}$。从 $0$ 到 $w$ 的积分前印为正号，期刊版式~(4.7) 也如此。若标量六边形为正，这会给出正的 $w$ 导数。按 Dixon、Drummond 和 Henn 的原始约定~\cite[式~(4.1)--(4.2)]{DDHratio}，}
+\begin{equation}
+  \partial_w\Omega^{(2)}=-\Phi_6,\qquad
+  \Omega^{(2)}(u,v,w)=\Omega^{(2)}(u,v,0)-\int_0^w\Phi_6(u,v,t)\dd t .
+  \eqlabel{pentagon}
+\end{equation}
+\bi{The minus sign gives the desired first derivative. For derivatives only in $u$ and $v$, the formula gives no comparison between the signed derivatives of the boundary value and of the integral. This leaves a gap in that inference, and gives no counterexample to the amplitude inequality. We prove \ee{strict} without assuming a sign for any double pentagon.}
+{负号给出了所需的一阶导数。若只对 $u,v$ 求导，右端仍是两项之差，而完全单调性一般不能通过作差保持。这说明该推理还缺一步，不能据此否定振幅不等式。下文证明~\ee{strict} 时无需假定双五边形的符号。}
+
+\subsection{\bi{The one-loop comparison}{一圈对照}}
+
+\bi{Write $\D_x=-\partial_x$. A smooth function is completely monotone in specified coordinates if every product of the corresponding $\D_x$ applied to it is nonnegative, including the empty product. We use strict complete monotonicity when every such value is positive. Products preserve nonnegativity by the Leibniz rule. In the multivariate rule each term is a product of signed derivatives with a positive multinomial coefficient.}
+{记 $\D_x=-\partial_x$。对光滑函数，若将指定坐标所对应的 $\D_x$ 任意次复合后作用于该函数，所得结果都非负，就称它在这些坐标上完全单调。空复合也包括在内。若所得结果一律严格为正，就称为严格完全单调。乘积保留非负性，因为多元 Leibniz 法则中的每一项都是带符号导数之积乘以正的组合系数。}
+
+\bi{For clarity we recall the argument of Henn and Raman~\cite[Eqs.~(28)--(30), preprint]{HR}. Put}
+{先回顾 Henn 与 Raman 的一圈论证~\cite[预印本式~(28)--(30)]{HR}。令}
+\begin{equation}
+  L(s)=\frac{-\log s}{1-s}=\int_0^1\frac{\dd c}{1-c+cs}
+  \quad(s>0,\ s\ne 1),\qquad L(1)=1 .
+  \eqlabel{slope}
+\end{equation}
+\bi{Every signed derivative $(-1)^n L^{(n)}(s)$ is positive, by differentiation on compact subintervals of $s>0$. Since $f(1)=0$ and $-f'(x)=L(x)/x$ on $(0,1)$, $f$ and all its signed derivatives are positive there. Hence $-\Amp^{(1)}$ is completely monotone on $P$. Every derivative involving two distinct coordinates vanishes. At two loops these derivatives are strictly signed.}
+{在 $s>0$ 的任意紧子区间上对积分求导可知，$(-1)^n L^{(n)}(s)$ 对每个 $n\geq0$ 都严格为正。由于 $f(1)=0$ 且 $(0,1)$ 上 $-f'(x)=L(x)/x$，该区间内 $f$ 及其所有带符号导数均严格为正。因此 $-\Amp^{(1)}$ 在 $P$ 上完全单调。一圈凡涉及两个不同坐标的偏导数都为零，到二圈混合偏导数才具有严格的交错符号。}
+
+\topic{\bi{Proof strategy.}{证明思路。}}
+\bi{After fixing the constant directly from the value formula, we differentiate once in each variable that occurs. A corner flux identifies the scalar hexagon $\Phi$ along a curve and cancels a logarithm of changing sign in $E_{uv}$. The resulting formula contains a factor $w$, whose signed derivative is negative. For three coordinates a second flux gives $-4E_{uvw}=\Phi_{uv}+\Phi_{uw}+\Phi_{vw}$. Each formula allows any number of further signed derivatives in the coordinates already used. The appendix recovers both mixed identities from published differential equations as a separate check.}
+{先从函数值公式定出常数，再对目标偏导中出现的每个变量各求一次导数。第一项角点通量既用于沿曲线识别标量六边形积分 $\Phi$，也能消去 $E_{uv}$ 中符号不定的对数。所得公式含因子 $w$，它的带符号导数为负。涉及三个坐标时，第二项通量给出 $-4E_{uvw}=\Phi_{uv}+\Phi_{uw}+\Phi_{vw}$。每个公式都允许沿已经出现的坐标继续求任意次带符号导数。附录还从已有微分方程恢复两条混合导数恒等式，作为独立的核对。}

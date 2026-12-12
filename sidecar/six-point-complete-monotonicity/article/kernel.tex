@@ -1,0 +1,73 @@
+\section{\bi{A positive kernel with a distinguished coordinate}{指定首坐标的正核}}\label{sec:kernel}
+
+\bi{To control the derivatives of \ee{value} we will replace a difference of moments by an integral with positive density. We first study the integral on its own. For $0<u<1$ and $v,w>0$, use $\alpha,\beta\in(0,1)$ and write}
+{为了控制~\ee{value} 的导数，我们要把若干矩之差化为具有正密度的积分。先单独研究这个积分。设 $0<u<1$、$v,w>0$，取 $\alpha,\beta\in(0,1)$，记}
+\begin{align}
+  A_0&=(1-\alpha)(1-\beta),\qquad
+  A_1=\alpha(1-\beta),\qquad A_2=\beta(1-\alpha),\qquad q=\alpha\beta,\nonumber\\
+  N&=A_0+vA_1+wA_2,\qquad F=\frac{L(uq)}{N},
+  \qquad \phiu=\squareint F\dd\alpha\dd\beta .
+  \eqlabel{phi}
+\end{align}
+\bi{We use a vertical bar because $u$ enters $L$ while $v,w$ enter $N$. Cyclic symmetry will follow from the proof. The scalar hexagon of~\cite{DDHhex,DDS} motivates this choice. The conversion from the published variables is given in the appendix.}
+{竖线标明 $u$ 进入 $L$，而 $v,w$ 进入 $N$。三者的循环对称性要从证明中导出。选用这个核的动机来自文献~\cite{DDHhex,DDS} 的标量六边形积分，附录给出从文献变量到此处变量的变换。}
+
+\begin{lemma}[\bi{two kernels at every order}{两个核的逐阶公式}]\label{lem:kernel}
+\bi{For $r\in\{0,1\}$ let}
+{对 $r\in\{0,1\}$ 令}
+\begin{equation}
+  \Phi_r(u\mid v,w)=\squareint\frac{A_0^r L(uq)}{N^{r+1}}\dd\alpha\dd\beta,
+  \qquad \Phi_0=\Phi .
+  \eqlabel{aux}
+\end{equation}
+\bi{Both functions are smooth and strictly completely monotone in all three variables for $0<u<1$, $v,w>0$. For $i,j,k\geq0$ and $S_i(s)=(-1)^i L^{(i)}(s)$,}
+{在 $0<u<1$、$v,w>0$ 上，两函数均光滑，且关于三个变量严格完全单调。对 $i,j,k\geq0$，记 $S_i(s)=(-1)^i L^{(i)}(s)$，则}
+\begin{equation}
+  \D_u^i\D_v^j\D_w^k\Phi_r
+  =\squareint q^i S_i(uq)
+   \frac{(r+j+k)!\,A_0^r A_1^j A_2^k}{N^{r+j+k+1}}\dd\alpha\dd\beta .
+  \eqlabel{jet}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Pointwise differentiation gives the integrand in \ee{jet} since $N$ is affine in $(v,w)$ and $r!=1$. To justify integration, fix a neighborhood with $0<\eta\leq u\leq1-\eta$ and $v,w\geq\eta$, where $\eta<1$. The basic bounds are}
+{由于 $N$ 关于 $(v,w)$ 为仿射函数，且 $r!=1$，逐点求导就得到~\ee{jet} 的被积函数。为说明可以在积分号下求导，取一个邻域使 $0<\eta\leq u\leq1-\eta$、$v,w\geq\eta$，其中 $\eta<1$。先作如下估计，}
+\begin{equation}
+  N\geq\eta(1-q),\quad
+  \frac{A_0}{N}\leq1,\quad \frac{A_1}{N}\leq v^{-1},\quad
+  \frac{A_2}{N}\leq w^{-1},\quad
+  L(uq)\leq\frac{|\log\eta|+|\log\alpha|+|\log\beta|}{\eta}.
+  \eqlabel{bounds}
+\end{equation}
+\bi{The identity $(1-s)L(s)=-\log s$, differentiated $n+1$ times, gives}
+{将 $(1-s)L(s)=-\log s$ 求导 $n+1$ 次，得到}
+\begin{equation}
+  (1-s)S_{n+1}(s)+(n+1)S_n(s)=\frac{n!}{s^{n+1}}.
+  \eqlabel{rec}
+\end{equation}
+\bi{Nonnegativity from \ee{slope} then implies $q^i S_i(uq)\leq (i-1)!\,\eta^{-i-1}$ for $i\geq1$. It also gives a second way to see strictness. An interior zero of $S_n$ would be a minimum, forcing $S_{n+1}=-S_n'=0$ there, contrary to \ee{rec}.}
+{由~\ee{slope} 的非负性，当 $i\geq1$ 时有 $q^i S_i(uq)\leq(i-1)!\,\eta^{-i-1}$。这个递推也能独立地将弱符号加强为严格符号。若 $S_n$ 在内点为零，该点必为极小点，于是 $S_{n+1}=-S_n'=0$，与~\ee{rec} 矛盾。}
+
+\bi{Consequently the absolute value of each fixed-order integrand is bounded, up to a constant, by}
+{因此每个固定阶数的被积函数的绝对值均由下式的常数倍控制，}
+\begin{equation}
+  H(\alpha,\beta)=
+  \frac{1+|\log\alpha|+|\log\beta|}
+       {\sqrt{1-\alpha}\sqrt{1-\beta}} .
+  \eqlabel{major}
+\end{equation}
+\bi{Indeed $1-q$ dominates both $1-\alpha$ and $1-\beta$ and hence their geometric mean. The bound is integrable by separating the two variables and splitting each interval at $1/2$. It applies also at the next derivative order. Dominated differentiation and continuity, iterated a finite number of times, now give \ee{jet}. Its integrand is positive throughout the open square.}
+{这是因为 $1-q$ 不小于 $1-\alpha$ 和 $1-\beta$，从而也不小于两者的几何平均数。分离两个变量，再将每个积分区间从 $1/2$ 处分开，即可看出该控制函数可积。下一阶导数同样受控。对任意给定的有限阶数，反复使用支配收敛和积分号下求导便得~\ee{jet}。其中的被积函数在整个开正方形上严格为正。}
+\end{proof}
+
+\bi{The second kernel turns two negative contributions into part of a positive integral. Indeed, differentiating \ee{phi} gives}
+{第二个核能将一个含有两个负项的组合改写为正密度积分，}
+\begin{equation}
+  \Phi+v\Phi_v+w\Phi_w
+  =\squareint\frac{(N-vA_1-wA_2)L(uq)}{N^2}\dd\alpha\dd\beta
+  =\Phi_1(u\mid v,w).
+  \eqlabel{extra}
+\end{equation}
+\bi{Here and below a subscript $u,v,w$ denotes an ordinary partial derivative. The subscript $1$ labels the auxiliary integral in \ee{aux}.}
+{下标 $u,v,w$ 表示通常的偏导数，数字下标 $1$ 专指~\ee{aux} 中的辅助积分。}

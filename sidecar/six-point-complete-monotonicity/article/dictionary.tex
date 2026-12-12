@@ -1,0 +1,54 @@
+\appendix
+\section{\bi{Comparison with the hexagon and double pentagon}{与六边形和双五边形公式的对照}}\label{sec:dictionary}
+
+\bi{We record the changes of convention explicitly. They explain the appearance of the kernel and can be checked independently of the proof of \thm{thm:main}. Equation numbers for the external papers below refer to the indicated arXiv versions.}
+{这里明确列出记号和变量的转换，说明积分核的来历。这些对照可以独立于\thm{thm:main} 的证明核查。以下外部文献的式号均按所列 arXiv 版本。}
+
+\subsection{\bi{The scalar measure}{标量积分的测度}}
+
+\bi{In Eq.~(8) of Dixon, Drummond and Henn~\cite{DDHhex}, take $(u_1,u_2,u_3)=(v,w,u)$. On $a_3+a_4+a_5=1$ with $a_i>0$, the integrand with measure $\dd a_3\dd a_5$ is $\log(B_*/A_*)/(B_*-A_*)$, where}
+{在 Dixon、Drummond 和 Henn~\cite{DDHhex} 的式~(8) 中取 $(u_1,u_2,u_3)=(v,w,u)$。在 $a_3+a_4+a_5=1$、$a_i>0$ 上，以 $\dd a_3\dd a_5$ 为测度的被积函数是 $\log(B_*/A_*)/(B_*-A_*)$，其中}
+\begin{equation*}
+  A_*=u a_3 a_5,\qquad B_*=(w a_4+a_5)(v a_4+a_3).
+\end{equation*}
+\bi{Put $D_*=1+vX+wY'$ and $(a_3,a_4,a_5)=(vX,1,wY')/D_*$, with $X,Y'>0$. The Jacobian is $vw/D_*^3$, while $B_*=vw(1+X)(1+Y')/D_*^2$. Next take $\alpha=X/(1+X)$, $\beta=Y'/(1+Y')$. Then $A_*/B_*=u\alpha\beta$ and}
+{令 $D_*=1+vX+wY'$、$(a_3,a_4,a_5)=(vX,1,wY')/D_*$，其中 $X,Y'>0$。Jacobi 行列式为 $vw/D_*^3$，且 $B_*=vw(1+X)(1+Y')/D_*^2$。再令 $\alpha=X/(1+X)$、$\beta=Y'/(1+Y')$，则 $A_*/B_*=u\alpha\beta$，且}
+\begin{equation*}
+  \frac{\dd a_3\dd a_5}{B_*}
+   =\frac{\dd X\dd Y'}{D_*(1+X)(1+Y')}
+   =\frac{\dd\alpha\dd\beta}{N} .
+\end{equation*}
+\bi{This gives \ee{phi}. In particular the scalar normalization is $\Phi_6=\Phi$, whereas the weight-three function in that reference is $\widetilde\Phi_6=\sqrt{\Delta}\,\Phi$. Interchanging the two in \ee{pentagon} would change the differential equation.}
+{这就得到~\ee{phi}。因此标量积分的归一化为 $\Phi_6=\Phi$，而该文的权三函数为 $\widetilde\Phi_6=\sqrt{\Delta}\,\Phi$。在~\ee{pentagon} 中混用两者会改变微分方程。}
+
+\subsection{\bi{The weight-three expression}{权三表达式}}
+
+\bi{The scalar integral was evaluated in~\cite{DDS,DDHhex}. To compare directly with Eqs.~(23)--(27) of~\cite{DDHhex}, write $H_n=h_n(m-t)-h_n(m+t)$ and}
+{标量积分的求值已有文献~\cite{DDS,DDHhex}。为直接与文献~\cite{DDHhex} 式~(23)--(27) 对照，写 $H_n=h_n(m-t)-h_n(m+t)$，令}
+\begin{equation*}
+  L_3(-\eeu^{m-t},-\eeu^{m+t})=H_3-mH_2+\frac{m^2}{2}H_1.
+\end{equation*}
+\bi{At $m=0$ this is zero. At fixed $t$ its derivative is $m^2\partial_m H_1/2$, and \ee{h} gives $\partial_m H_1=\sinh t/(C+\cosh m)$. Hence $2L_3=\sinh t\, I(m,C)$. Multiply \ee{identify} by $\sinh t$ and insert \ee{moment} and $J=t$ to obtain precisely}
+{在 $m=0$ 时该式为零。固定 $t$ 后对 $m$ 求导得 $m^2\partial_m H_1/2$，而由~\ee{h} 有 $\partial_m H_1=\sinh t/(C+\cosh m)$。因此 $2L_3=\sinh t\,I(m,C)$。将~\ee{identify} 乘以 $\sinh t$，再代入~\ee{moment} 和 $J=t$，正好得到}
+\begin{equation}
+  \sqrt{\Delta}\,\Phi=-2\sum_x L_3(x_+,x_-)+2\zeta_2 J+\frac{J^3}{3}.
+  \eqlabel{DDH}
+\end{equation}
+\bi{The flow argument fixes this identity on $P$ including its additive data. A hexagon differential for the two-loop remainder already appears in Caron-Huot and He~\cite[Eqs.~(4.12)--(4.14)]{CHHe}. Their Eq.~(4.14) displays a factor $1/4$ on the remainder side. Here \ee{dE} is for the normalized coefficient \ee{coefficient}.}
+{沿流取极限确定了每条轨线上的积分常数，因而这一恒等式在 $P$ 上逐点成立。Caron-Huot 与 He~\cite[式~(4.12)--(4.14)]{CHHe} 已将二圈余项的微分写成含有六边形的形式，其式~(4.14) 的余项一侧带有因子 $1/4$。本稿~\ee{dE} 给出的是归一化后系数~\ee{coefficient} 的微分。}
+
+\subsection{\bi{How the mixed formulas agree}{混合导数公式如何对应}}
+
+\bi{There is a useful check on \ee{pair} and \ee{triple}. In the representation of~\cite[Eqs.~(4.22)--(4.24)]{DDHratio} the square in \ee{coefficient} cancels, leaving $E=\tfrac{1}{4}\sum_{\mathrm{cyc}}\Omega^{(2)}(u,v,w)+\sum_x r_*(x)$ for a one-variable function $r_*$. Take this representation, \ee{pentagon} and the homogeneous equation of Drummond, Henn and Trnka~\cite[Eq.~(4.150)]{DHT} as literature inputs for this comparison only. Suppressing the superscript, the last equation reads}
+{还可以直接核对~\ee{pair} 和~\ee{triple}。按文献~\cite[式~(4.22)--(4.24)]{DDHratio} 的表示，抵消~\ee{coefficient} 中的平方项后有 $E=\tfrac{1}{4}\sum_{\mathrm{cyc}}\Omega^{(2)}(u,v,w)+\sum_x r_*(x)$，其中 $r_*$ 为单变量函数。仅为进行本项比较，我们采用这一分解、式~\ee{pentagon} 和 Drummond、Henn 及 Trnka~\cite[式~(4.150)]{DHT} 的齐次方程。略去上标，最后一个方程为}
+\begin{equation*}
+  uv\Omega_{uv}+uw\Omega_{uw}+vw\Omega_{vw}
+       -w\partial_w\bigl((1-w)\Omega_w\bigr)=0 .
+\end{equation*}
+\bi{Substituting $\Omega_w=-\Phi$ yields}
+{代入 $\Omega_w=-\Phi$ 得}
+\begin{equation*}
+  \Omega_{uv}=\frac{w}{uv}\bigl[\Phi+u\Phi_u+v\Phi_v-(1-w)\Phi_w\bigr].
+\end{equation*}
+\bi{Taking $\partial_u\partial_v$ kills every $r_*$ term. The two other cyclic terms contribute $-\Phi_u$ and $-\Phi_v$ in $4E_{uv}$, recovering \ee{pair}. For $4E_{uvw}$ each cyclic term has a derivative in its third slot, giving \ee{triple} directly. Such a check leaves the pure derivatives and the additive constant undetermined. The proof in Sections~\ref{sec:root}--\ref{sec:sign} fixes both directly from \ee{remainder}.}
+{施加 $\partial_u\partial_v$ 后，所有 $r_*$ 项都消失。另两个循环项对 $4E_{uv}$ 分别贡献 $-\Phi_u$ 与 $-\Phi_v$，由此恢复~\ee{pair}。在 $4E_{uvw}$ 中，每个循环项都对自己的第三个变元求过导，直接给出~\ee{triple}。这样的对照尚不能确定纯导数和加法常数。第~\ref{sec:root} 至~\ref{sec:sign} 节的证明直接从~\ee{remainder} 确定了两者。}

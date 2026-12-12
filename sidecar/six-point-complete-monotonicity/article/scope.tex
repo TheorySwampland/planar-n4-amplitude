@@ -1,0 +1,44 @@
+\section{\bi{Formal statement and scope}{形式化命题及其范围}}\label{sec:scope}
+
+\bi{The starting point of the Lean proof is the real function in \ee{coefficient} and \ee{remainder}, including the recursive integrals in \ee{polylog}. The domain, the two coefficient definitions and the predicate for complete monotonicity are fixed independently of the proof. In particular, changing the additive constant would change the object checked.}
+{Lean 证明以~\ee{coefficient} 和~\ee{remainder} 给出的实函数为起点，包含~\ee{polylog} 的递归积分。区域、两个系数的定义以及完全单调性的谓词都独立于证明而预先固定。换掉加法常数就会改变核验对象。}
+
+\bi{For a function $G$ of three real variables, the predicate at loop order $\ell$ expands to}
+{对三元实函数 $G$，圈数为 $\ell$ 时的谓词展开为}
+\begin{equation}
+  G\in C^\infty(P)\quad\text{\bi{and}{且}}\quad
+  \forall i,j,k\in\mathbb{N}_0,\ \forall z\in P,\quad
+  0\leq(-1)^{\ell+i+j+k}(\partial_u^i\partial_v^j\partial_w^kG)(z).
+  \eqlabel{predicate}
+\end{equation}
+\bi{The innermost iterated derivative is in $w$, then $v$, then $u$. The proof represents a signed derivative by a finite list of coordinates, acting from right to left. Symmetry of second Fréchet derivatives permits adjacent interchanges on $P$. Grouping the list by its distinct coordinates implements the final case split.}
+{最内层先对 $w$ 反复求导，再对 $v$，最后对 $u$。证明用从右向左作用的有限坐标列表表示带符号的导数。二阶 Fréchet 导数的对称性允许在 $P$ 上交换相邻两次求导。按列表中不同坐标的个数分类，便实现了证明最后的分情况讨论。}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{0.44\linewidth}p{0.53\linewidth}@{}}
+\toprule
+\bi{Declaration in \code{TwoLoop}}{\code{TwoLoop} 中的声明}&\bi{Mathematical content}{数学内容}\\
+\midrule
+\code{coefficient_smooth} & $E\in C^\infty(P)$\\
+\code{coefficient_gt} & $E>\pi^4/72$\\
+\code{phi_identification} & \bi{Identity \ee{identify} from membership in $P$ alone}{仅由点属于 $P$ 得到~\ee{identify}}\\
+\code{coefficient_gradient} & \bi{The derivative in \ee{gradient}}{式~\ee{gradient} 中的导数}\\
+\code{step_vu}, \code{step_wvu} & \bi{Signed forms of \ee{pair} and \ee{triple}}{式~\ee{pair}、\ee{triple} 的带符号形式}\\
+\code{strict_mixed} & \bi{Strict sign in \ee{strict} for $i+j+k>0$}{$i+j+k>0$ 时~\ee{strict} 的严格符号}\\
+\code{two_loop_complete_monotonicity} & \bi{Full predicate \ee{predicate} for $\ell=2$, $G=E$}{$\ell=2$、$G=E$ 时的完整谓词~\ee{predicate}}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\bi{The one-loop declaration \code{OneLoop.one_loop_complete_monotonicity} proves \ee{predicate} for $-Y/2$. The two-loop proof shares analytic tools with it and does not invoke that theorem. The formalization uses Lean 4.37.0-rc1 and Mathlib. The two fixed-order theorems and both strict conclusions have been compiled. Their reported transitive axiom dependencies are \code{propext}, \code{Classical.choice} and \code{Quot.sound}.}
+{声明 \code{OneLoop.one_loop_complete_monotonicity} 证明了 $-Y/2$ 满足一圈的谓词~\ee{predicate}。二圈证明与一圈共用分析工具，不调用一圈主定理。形式化使用 Lean 4.37.0-rc1 和 Mathlib。两条固定圈数的定理及两个严格结论均已编译，记录的传递公理依赖均为 \code{propext}、\code{Classical.choice} 和 \code{Quot.sound}。}
+
+\bi{Mathlib supplies integration, calculus and the rectangle divergence theorem. The proof adapts a real dilogarithm argument from lean-DLMF, a Fermi--Dirac moment and a permutation argument from PaperLib, and a mixed-derivative interchange from Tau Ceti~\cite{Software}. The corner identities and the normalization of the hexagon integral are proved within the development.}
+{积分、微分和矩形散度定理取自 Mathlib。证明改编了 lean-DLMF 的实二对数论证、PaperLib 的 Fermi--Dirac 矩与求导置换论证，以及 Tau Ceti 的混合导数换序步骤~\cite{Software}。两条角点恒等式和六边形积分的归一化均在本项形式化中证明。}
+
+\topic{\bi{Boundary of the result.}{结论边界。}}
+\bi{The physical derivation of the GSVV formula and the literature comparisons in the appendix are outside the formal claim. No continuation through $\Delta=0$ or assertion on the whole unit cube is needed. Neither the ordinary remainder nor the logarithm of the amplitude is the coefficient in \ee{strict}. Results on scalar Feynman integrals~\cite{DHR,Stieltjes} do not by themselves control the finite subtraction in \ee{normalization}. Also, $P$ is bounded, so a theorem requiring complete monotonicity on a full cone cannot directly supply a global positive Laplace representation. The argument uses the paired roots and weight structure at two loops. It gives no induction in loop order, and the all-loop conjecture remains open.}
+{从物理理论推导 GSVV 公式以及附录的文献对照均在形式化结论之外。证明无需跨过 $\Delta=0$ 作延拓，也不要求结论在整个单位立方体上成立。式~\ee{strict} 研究的是振幅系数，普通余项和振幅对数是另外的函数。已知的标量费曼积分结果~\cite{DHR,Stieltjes} 本身不能控制~\ee{normalization} 中的有限减除。此外，$P$ 有界，要求在整个锥上完全单调的定理不能直接给出全局正测度的 Laplace 表示。本证明依赖二圈特有的根配对和权重结构，没有给出对圈数的归纳。全圈猜想仍然开放。}

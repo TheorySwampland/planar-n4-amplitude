@@ -1,0 +1,98 @@
+\section{\bi{Two fluxes from one corner}{同一角点的两项通量}}\label{sec:flux}
+
+\bi{The parameter integral is finite even though $N$ vanishes at $(\alpha,\beta)=(1,1)$. Integration by parts is more delicate. The original vector fields have a singularity of order one in the distance to this corner. A boundary segment of vanishing length can therefore contribute a nonzero limit.}
+{虽然 $N$ 在 $(\alpha,\beta)=(1,1)$ 处为零，参数积分仍然收敛。分部积分时却须格外小心。下文的两个向量场在角点附近都可以像距离的倒数那样增长，因而长度趋于零的一段边界仍可能贡献非零极限。}
+
+\begin{lemma}[\bi{corner identities}{角点恒等式}]\label{lem:flux}
+\bi{At points of $P$ use $\Phi=\phiu$ and the vector field}
+{在 $P$ 内取 $\Phi=\phiu$，引入向量场}
+\begin{equation}
+  \V=u(v-w)\partial_u-v(1-v)\partial_v+w(1-w)\partial_w .
+  \eqlabel{V}
+\end{equation}
+\bi{Then}
+{则}
+\begin{align}
+  (\V+v-w)\Phi&=L(u)\log(v/w), \eqlabel{transport}\\
+  -(1+u\partial_u)(\Phi_v+\Phi_w)+(1-v-w)\Phi_{vw}
+      &=\frac{L(u)}{vw}.
+  \eqlabel{crossflux}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+\topic{\bi{Pointwise identities.}{逐点恒等式。}}
+\bi{In this proof let $x=1-\alpha$, $y=1-\beta$, and let divergence act in $(\alpha,\beta)$. Define}
+{本证明中令 $x=1-\alpha$、$y=1-\beta$，散度均对 $(\alpha,\beta)$ 计算。设}
+\begin{equation}
+  U=(v\alpha,-w\beta)F,\qquad T=(x,y)\frac{qL(uq)}{N^2}.
+  \eqlabel{fields}
+\end{equation}
+\bi{On the open square,}
+{在开正方形上有}
+\begin{align}
+  \divg U&=(\V+v-w)F, \eqlabel{divA}\\
+  \divg T&=-(1+u\partial_u)(F_v+F_w)+(1-v-w)F_{vw}.
+  \eqlabel{divB}
+\end{align}
+\bi{For \ee{divA}, apply $v\alpha\partial_\alpha-w\beta\partial_\beta$ to $q$ and $N$. The results are $(v-w)q$ and $-v(1-v)A_1+w(1-w)A_2$, respectively. For \ee{divB}, the operator $Z=x\partial_\alpha+y\partial_\beta$ satisfies}
+{验证~\ee{divA} 时，将 $v\alpha\partial_\alpha-w\beta\partial_\beta$ 作用于 $q$ 和 $N$，分别得到 $(v-w)q$ 与 $-v(1-v)A_1+w(1-w)A_2$。对~\ee{divB}，算子 $Z=x\partial_\alpha+y\partial_\beta$ 满足}
+\begin{equation*}
+  Zq=A_1+A_2,\qquad ZN=-N-(1-v-w)xy,\qquad A_1A_2=qxy .
+\end{equation*}
+\bi{In $(Z-2)(qL(uq)/N^2)$ the $-N$ term cancels the term from $-2$. What remains is}
+{展开 $(Z-2)(qL(uq)/N^2)$ 时，$-N$ 的贡献与 $-2$ 的贡献抵消，留下}
+\begin{equation*}
+  \frac{(A_1+A_2)\,[L(uq)+uqL'(uq)]}{N^2}
+    +\frac{2(1-v-w)A_1A_2 L(uq)}{N^3},
+\end{equation*}
+\bi{which is the right side of \ee{divB}. By \lem{lem:kernel}, each combined divergence is integrable. We do not integrate its two component derivatives separately up to the corner.}
+{这正是~\ee{divB} 右端。由\lem{lem:kernel}，合并后的两个散度各自可积。这里不把每个散度的两个分量导数分开积分到角点。}
+
+\topic{\bi{Subtracting the singular fields.}{减去奇异场。}}
+\bi{Write $D=wx+vy$, so that $N=D+(1-v-w)xy$. Subtract the leading fields}
+{写成 $D=wx+vy$，则 $N=D+(1-v-w)xy$。分别减去首项场}
+\begin{equation}
+  U_0=L(u)\frac{(v,-w)}{D},\qquad
+  T_0=L(u)\frac{(x,y)}{D^2},\qquad
+  \widehat U=U-U_0,\quad\widehat T=T-T_0 .
+  \eqlabel{model}
+\end{equation}
+\bi{Both $U_0$ and $T_0$ have zero divergence on the open square. For $U_0$ the two derivatives are opposite. For $T_0$ they sum to $L(u)[-2/D^2+2(wx+vy)/D^3]=0$.}
+{在开正方形内，所减的两个场的散度都为零。$U_0$ 的两项导数互为相反数，$T_0$ 的两项导数之和为 $L(u)[-2/D^2+2(wx+vy)/D^3]=0$。}
+
+\bi{We give bounds to justify the limiting boundary integrals. Near the corner let $h=x+y$. Both $D$ and $N$ are comparable to $h$ and $N-D=O(h^2)$. Smoothness of $L$ near $u$ gives $L(uq)=L(u)+O(h)$. Thus $1/N-1/D=O(1)$ and $1/N^2-1/D^2=O(h^{-1})$. The factor $(x,y)$ in $T$ absorbs the latter singularity. Both residual fields are bounded there.}
+{下面给出边界积分取极限所需的界。在角点附近记 $h=x+y$。$D$ 和 $N$ 均与 $h$ 同阶，且 $N-D=O(h^2)$。由 $L$ 在 $u$ 附近光滑，$L(uq)=L(u)+O(h)$。于是 $1/N-1/D=O(1)$，$1/N^2-1/D^2=O(h^{-1})$。$T$ 中的因子 $(x,y)$ 消去了后一处奇性。两个剩余场在角点附近都有界。}
+
+\bi{Away from that corner the denominators are bounded below. In each first component the logarithm of $\alpha$ occurs with a factor $\alpha$. The bound $\sup_{0<r<1}r|\log r|<\infty$ therefore gives a common bound $K(1+|\log\beta|)$ for the first components, uniform in $\alpha$. The second components have the analogous bound with $\alpha$ and $\beta$ exchanged. These are integrable in the tangential variable.}
+{离开该角点，分母都有正下界。每个第一分量里，$\log\alpha$ 都带有因子 $\alpha$。利用 $\sup_{0<r<1}r|\log r|<\infty$，第一分量可由与 $\alpha$ 无关的 $K(1+|\log\beta|)$ 控制。第二分量交换 $\alpha,\beta$ 即可。两个界都关于各自边上的切向变量可积。}
+
+\topic{\bi{The four sides.}{四条边的贡献。}}
+\bi{Apply the divergence theorem on $[\varepsilon,1-\varepsilon]^2$ and pass to the limit. The combined volume integrals converge by \ee{divA}--\ee{divB}, and the bounds just proved give dominated convergence on the sides. On $\alpha=1$ and $\beta=1$ the outward traces of $\widehat U$ are}
+{在 $[\varepsilon,1-\varepsilon]^2$ 上用散度定理，再令 $\varepsilon\downarrow0$。由~\ee{divA}、\ee{divB}，合并后的体积分收敛。上述界保证各边可以用支配收敛定理。在 $\alpha=1$ 和 $\beta=1$ 上，$\widehat U$ 的外法向分量依次为}
+\begin{equation*}
+  \frac{L(u\beta)-L(u)}{1-\beta},
+  \qquad -\frac{L(u\alpha)-L(u)}{1-\alpha}.
+\end{equation*}
+\bi{Their integrals cancel. Both traces of $\widehat T$ vanish on these sides. On the other two sides the original normal components tend to zero, since $r\log r\to0$ as $r\downarrow0$. Including the outward signs, the remaining contributions are}
+{两者的积分相消。$\widehat T$ 在这两条边上的法向分量都为零。另两条边上，由 $r\downarrow0$ 时 $r\log r\to0$，原场的法向分量趋于零。计入外法向的符号，余下的贡献为}
+\begin{align*}
+  \int\divg U&=L(u)\int_0^1\left(\frac{v}{w+vr}-\frac{w}{v+wr}\right)\dd r
+       =L(u)\log\frac{v}{w},\\
+  \int\divg T&=L(u)\int_0^1\left(\frac{1}{(w+vr)^2}+\frac{1}{(v+wr)^2}\right)\dd r\\
+       &=L(u)\left(\frac{1}{w(w+v)}+\frac{1}{v(v+w)}\right)=\frac{L(u)}{vw}.
+\end{align*}
+\bi{Both integrals on the left are over the open square. Integrating \ee{divA} and \ee{divB} now proves the lemma.}
+{左侧积分的区域均为开正方形。将结果代入~\ee{divA} 与~\ee{divB} 的积分即得引理。}
+\end{proof}
+
+\begin{remark}[\bi{a check by cutting off the corner}{截角核对}]
+\bi{The same numbers can be read off on the short edge $x+y=\varepsilon$. Put $x=\varepsilon r$, $y=\varepsilon(1-r)$. The outward normal times the line element for the retained region is $\varepsilon(1,1)\dd r$ in $(\alpha,\beta)$ coordinates. Here $N/\varepsilon$ tends uniformly to $v(1-r)+wr>0$. Thus the limiting flux densities of $U$ and $T$ are}
+{在短边 $x+y=\varepsilon$ 上可以直接读出这两个数。令 $x=\varepsilon r$、$y=\varepsilon(1-r)$。在 $(\alpha,\beta)$ 坐标中，保留区域的外单位法向量乘线元为 $\varepsilon(1,1)\dd r$。此时 $N/\varepsilon$ 一致趋于 $v(1-r)+wr>0$，所以 $U$ 和 $T$ 的极限通量密度为}
+\begin{equation*}
+  L(u)\frac{v-w}{v(1-r)+wr},\qquad
+  L(u)\frac{1}{[v(1-r)+wr]^2}.
+\end{equation*}
+\bi{Their integrals over $0<r<1$ give the two right sides. In particular at $v=w$ the first flux vanishes while the second is $L(u)/v^2$. Setting both to zero would destroy the three-variable identity below.}
+{对 $0<r<1$ 积分即得引理两式右端。特别地，$v=w$ 时第一项通量为零，第二项仍是 $L(u)/v^2$。若同时略去两项，下文的三变量恒等式就会失效。}
+\end{remark}

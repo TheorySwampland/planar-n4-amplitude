@@ -1,0 +1,128 @@
+\section{\bi{The real formula and the constant term}{实变量公式与零阶下界}}\label{sec:root}
+
+\subsection{\bi{The prescribed function}{给定的实函数}}
+
+\bi{For $s<1$ define the real polylogarithms by oriented integration,}
+{在 $s<1$ 上用有向积分定义实多对数，}
+\begin{equation}
+  \Li_1(s)=-\log(1-s),\qquad
+  \Li_{n+1}(s)=\int_0^s\frac{\Li_n(r)}{r}\dd r\quad(n\geq 1).
+  \eqlabel{polylog}
+\end{equation}
+\bi{The local series $\sum_{q\geq1}s^q/q^n$ near zero follows by induction. Thus the continuous value of the quotient at zero is $1$ and $\Li_n'(0)=1$. Away from zero differentiation gives $\Li_{n+1}'(s)=\Li_n(s)/s$. In particular all these functions are smooth on $(-\infty,1)$ and strictly negative for $s<0$. For the latter assertion the integrand in \ee{polylog} is positive on the negative axis and the integral is oriented backwards.}
+{在零点附近归纳即可得局部级数 $\sum_{q\geq1}s^q/q^n$。因此被积商在零点的连续延拓值是 $1$，且 $\Li_n'(0)=1$。在非零点求导有 $\Li_{n+1}'(s)=\Li_n(s)/s$。由此，各阶多对数在 $(-\infty,1)$ 上光滑，并在负实轴上严格为负。后一结论来自归纳，式~\ee{polylog} 中负轴上的被积函数为正，积分方向却从零指向负端。}
+
+\bi{For $x>0$, write $g_n(x)=\Li_n(1-1/x)$. The identity}
+{对 $x>0$ 记 $g_n(x)=\Li_n(1-1/x)$。有恒等式}
+\begin{equation}
+  f(x)=-g_2(x),\qquad f'(x)=\frac{\log x}{x(1-x)}
+     \quad(x\ne 1),\qquad f'(1)=-1 .
+  \eqlabel{landen}
+\end{equation}
+\bi{follows by differentiating the two sides of $f=-g_2$ off $1$ and using their common value $0$ at $1$. The derivative at $1$ uses the removable limit, as does the integral in \ee{polylog}. No series at a negative argument of magnitude greater than one will be needed.}
+{在 $x\ne1$ 时对 $f$ 和 $-g_2$ 分别求导，所得相同，再用两者在 $1$ 处均为零即可定常数。与~\ee{polylog} 中的情形一样，$x=1$ 处的导数值由可去极限给出。下文无需在绝对值超过 $1$ 的负实参处使用幂级数。}
+
+\bi{To specify the GSVV expression~\cite[Eqs.~(2)--(6)]{GSVV}, set}
+{为完整写出 GSVV 公式~\cite[式~(2)--(6)]{GSVV}，令}
+\begin{equation}
+  X^\pm=\frac{-d\pm\sqrt{\Delta}}{2p},\qquad
+  x_\pm=xX^\pm,\qquad
+  \ell_n(s)=\tfrac{1}{2}\bigl(\Li_n(s)-(-1)^n\Li_n(1/s)\bigr)\quad(s<0).
+  \eqlabel{roots}
+\end{equation}
+\bi{Since $0<\sqrt{\Delta}<d$, both roots, their scaled versions $x_\pm$ and all reciprocals are negative. For $A,B<0$, let $r=\log(AB)$ and $T_n=\ell_n(A)+\ell_n(B)$. Define}
+{因 $0<\sqrt{\Delta}<d$，两根、乘上坐标后的 $x_\pm$ 及各自的倒数全为负。对 $A,B<0$ 令 $r=\log(AB)$、$T_n=\ell_n(A)+\ell_n(B)$，定义}
+\begin{align}
+  L_4(A,B)&=\frac{r^4}{384}+T_4-\frac{r}{2}T_3+\frac{r^2}{8}T_2-\frac{r^3}{48}T_1,
+  \nonumber\\
+  J&=\sum_x\bigl[\ell_1(x_+)-\ell_1(x_-)\bigr],\qquad
+  W(t)=\frac{t^4}{24}+\frac{\pi^2t^2}{12}+\frac{\pi^4}{72}.
+  \eqlabel{L4}
+\end{align}
+\bi{Our starting formula, with the collinear constant included, is}
+{证明的起点是含共线常数的完整公式}
+\begin{equation}
+  R_6^{(2)}=\sum_x\left[L_4(x_+,x_-)-\frac{g_4(x)}{2}\right]
+        -\frac{1}{8}\left(\sum_x g_2(x)\right)^{\!2}+W(J).
+  \eqlabel{remainder}
+\end{equation}
+\bi{All compositions are smooth on $P$. By \ee{landen} the square in \ee{remainder} cancels $Y^2/8$ in \ee{coefficient}. This cancellation occurs before we take any derivatives.}
+{上式各复合函数在 $P$ 上均光滑。由~\ee{landen}，式~\ee{remainder} 中的负平方项与~\ee{coefficient} 的 $Y^2/8$ 正好抵消。这个抵消发生在求导之前。}
+
+\subsection{\bi{Pairing the two negative roots}{配对两个负根}}
+
+\bi{Introduce logarithmic coordinates}
+{引入对数坐标}
+\begin{equation}
+  \rho=\sqrt{p},\qquad C=\frac{d}{2\rho}=\cosh t,\qquad
+  t=\arcosh C>0,\qquad m_x=\log\frac{x}{\rho}.
+  \eqlabel{coord}
+\end{equation}
+\bi{Thus $\sqrt{\Delta}=2\rho\sinh t$ and $x_\pm=-\eeu^{m_x\mp t}$. The logarithmic separation $2t$ of the roots is the same for all three coordinates. Set $h_n(b)=\ell_n(-\eeu^b)$. Directly from the definition,}
+{于是 $\sqrt{\Delta}=2\rho\sinh t$，且 $x_\pm=-\eeu^{m_x\mp t}$。对三个坐标，两根绝对值的对数之差均为 $2t$。记 $h_n(b)=\ell_n(-\eeu^b)$。由定义直接得到}
+\begin{equation}
+  h_n(-b)=(-1)^{n+1}h_n(b),\qquad h_{n+1}'(b)=h_n(b),\qquad
+  h_1(b)=\tfrac{b}{2}-\log(1+\eeu^b).
+  \eqlabel{h}
+\end{equation}
+
+\begin{lemma}\label{lem:J}
+\bi{On the branch \ee{roots}, $J=t$. For any cyclic ordering $(x,y,z)$ of the coordinates,}
+{在~\ee{roots} 选定的分支上，$J=t$。对坐标的任一循环排列 $(x,y,z)$，有}
+\begin{equation}
+  C+\cosh m_x=\frac{(1-y)(1-z)}{2\rho},\qquad
+  B(m_x,C)=\log\frac{(1-y)(1-z)}{yz},
+  \eqlabel{blog}
+\end{equation}
+\bi{where $B(m,C)=\log(1+2C\eeu^m+\eeu^{2m})$.}
+{其中 $B(m,C)=\log(1+2C\eeu^m+\eeu^{2m})$。}
+\end{lemma}
+
+\begin{proof}
+\bi{The positive numbers $r_\pm=-X^\pm=\eeu^{\mp t}/\rho$ solve $pr^2=dr-1$. Expanding the product and using $1=dr-pr^2$ and $pr^3=dr^2-r$ gives}
+{正数 $r_\pm=-X^\pm=\eeu^{\mp t}/\rho$ 满足 $pr^2=dr-1$。展开乘积，代入 $1=dr-pr^2$ 和 $pr^3=dr^2-r$ 得}
+\begin{equation*}
+  \prod_x(1+xr)=1+(1-d)r+(uv+vw+wu)r^2+pr^3
+      =(1-u)(1-v)(1-w)r^2 .
+\end{equation*}
+\bi{Using \ee{h}, we find $J=-3t+\log(r_-^2/r_+^2)=t$. Finally, $2\rho\cosh m_x=x+yz$, and the argument of the logarithm defining $B$ is $2\eeu^m(C+\cosh m)$. These two identities give \ee{blog}.}
+{再用~\ee{h}，得到 $J=-3t+\log(r_-^2/r_+^2)=t$。最后，$2\rho\cosh m_x=x+yz$，而 $B$ 中的对数真数为 $2\eeu^m(C+\cosh m)$。两式即给出~\ee{blog}。}
+\end{proof}
+
+\begin{lemma}[\bi{a value and its differential}{函数值与全微分}]\label{lem:mass}
+\bi{Let $M(m,C)=L_4(-\eeu^{m-t},-\eeu^{m+t})$ with $C=\cosh t>1$. For all real $m$,}
+{取 $C=\cosh t>1$，令 $M(m,C)=L_4(-\eeu^{m-t},-\eeu^{m+t})$。对任意实数 $m$，}
+\begin{align}
+  M(m,C)&=\frac{1}{6}\int_0^m s^3 B_s(s,C)\dd s\ \geq 0, \eqlabel{mass}\\
+  \dif M&=\frac{m^3}{6}\dif B-\frac{1}{2}I(m,C)\dif C,\qquad
+  I(m,C)=\int_0^m\frac{s^2}{C+\cosh s}\dd s .
+  \eqlabel{dM}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+\bi{Put $S_n=h_n(m-t)+h_n(m+t)$. Since $r=2m$ in \ee{L4},}
+{记 $S_n=h_n(m-t)+h_n(m+t)$。此时~\ee{L4} 中 $r=2m$，故}
+\begin{equation*}
+  M=\frac{m^4}{24}+S_4-mS_3+\frac{m^2}{2}S_2-\frac{m^3}{6}S_1,
+  \qquad S_1=m-B .
+\end{equation*}
+\bi{Differentiate at fixed $C$. Consecutive terms cancel by \ee{h}, leaving $M_m=m^3 B_m/6$. Parity gives $S_4(0,t)=0$. Also}
+{固定 $C$ 求导，利用~\ee{h} 逐项相消，只剩 $M_m=m^3 B_m/6$。由奇偶性有 $S_4(0,t)=0$。又有}
+\begin{equation*}
+  B_m=\frac{\eeu^{m-t}}{1+\eeu^{m-t}}+
+       \frac{\eeu^{m+t}}{1+\eeu^{m+t}}>0 .
+\end{equation*}
+\bi{This proves \ee{mass}, also when $m<0$, since the orientation and $s^3$ both change sign. Integrating by parts gives $M=m^3 B/6-\frac{1}{2}\int_0^m s^2 B(s,C)\dd s$. The upper-limit term cancels on differentiating, and $B_C(s,C)=1/(C+\cosh s)$ proves \ee{dM}.}
+{由此得~\ee{mass}。当 $m<0$ 时，积分方向和 $s^3$ 同时变号，结论依旧成立。分部积分得 $M=m^3 B/6-\frac{1}{2}\int_0^m s^2 B(s,C)\dd s$。求微分时上限项相消，再用 $B_C(s,C)=1/(C+\cosh s)$ 即得~\ee{dM}。}
+\end{proof}
+
+\topic{\bi{The value bound.}{零阶下界。}}
+\bi{Combining \ee{coefficient}, \ee{remainder} and the two lemmas yields}
+{把~\ee{coefficient}、\ee{remainder} 与以上两个引理合并，得到}
+\begin{equation}
+  E=\sum_x\left[M(m_x,C)-\tfrac{1}{2}g_4(x)+\tfrac{\pi^2}{12}f(x)\right]+W(t).
+  \eqlabel{value}
+\end{equation}
+\bi{Each bracket is strictly positive because $g_4(x)<0$, $f(x)>0$ and $M\geq0$. Since $W(t)\geq\pi^4/72$, this proves the first inequality in \ee{strict}. It does not require any estimate of a derivative. In particular a change in the additive constant would be visible in this step.}
+{每个方括号都严格为正，因为 $g_4(x)<0$、$f(x)>0$ 且 $M\geq0$。再由 $W(t)\geq\pi^4/72$ 得到~\ee{strict} 的第一个不等式。这个证明不依赖导数估计，任何加法常数的改动都会直接反映在此步。}

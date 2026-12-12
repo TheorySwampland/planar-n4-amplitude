@@ -1,0 +1,124 @@
+\section{\bi{The gradient and every higher derivative}{梯度与任意高阶偏导数}}\label{sec:sign}
+
+\subsection{\bi{The first derivative}{一阶导数}}
+
+\bi{The preceding identification lets us differentiate the original coefficient without retaining any difference of moments. Set $A=1+u-v-w$ and $\lambda_{vw}=\log(v/w)$.}
+{利用上节的恒等式，可以对原系数求导并消去全部矩之差。记 $A=1+u-v-w$、$\lambda_{vw}=\log(v/w)$。}
+
+\begin{lemma}\label{lem:gradient}
+\bi{On $P$ we have}
+{在 $P$ 上有}
+\begin{equation}
+  4uE_u=
+  \frac{\log u\,\bigl(\tfrac{1}{6}\log^2u+\tfrac{1}{2}\lambda_{vw}^2+2\zeta_2\bigr)
+       +2g_3(u)}{1-u}-A\Phi .
+  \eqlabel{gradient}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Differentiate \ee{value} using \ee{dM} and \lem{lem:full}. The coefficient of $\dif C$ outside the total differentials $\dif B$ is $\frac{1}{2}(I_\infty-\sum_x I(m_x,C))$. Substituting \ee{identify} now gives}
+{用~\ee{dM} 和\lem{lem:full} 对~\ee{value} 求微分。保留各个全微分 $\dif B$，其余项中 $\dif C$ 的系数为 $\frac{1}{2}(I_\infty-\sum_x I(m_x,C))$。此时代入~\ee{identify} 得}
+\begin{equation}
+  \dif E=\rho\Phi\dd C+\sum_x\left[
+  \frac{m_x^3}{6}\dif B(m_x,C)-\frac{1}{2}\dif g_4(x)
+       +\frac{\pi^2}{12}\dif f(x)\right].
+  \eqlabel{dE}
+\end{equation}
+\bi{Equation \ee{blog} makes $B(m_u,C)$ independent of $u$. The other two $B$ terms each have $u$ derivative $-1/[u(1-u)]$. Further,}
+{由~\ee{blog}，$B(m_u,C)$ 与 $u$ 无关，另两个 $B$ 对 $u$ 的导数均为 $-1/[u(1-u)]$。还有}
+\begin{align*}
+  \partial_u C&=-\frac{A}{4u\rho},&
+  g_4'(u)&=-\frac{g_3(u)}{u(1-u)},\\
+  m_v^3+m_w^3&=-\frac{\log u}{4}\bigl(\log^2u+3\lambda_{vw}^2\bigr),&
+  f'(u)&=\frac{\log u}{u(1-u)} .
+\end{align*}
+\bi{The cubic identity follows from the sum and difference of $m_v,m_w$ used in \lem{lem:identify}. Substitution into \ee{dE} gives \ee{gradient}.}
+{其中三次式由\lem{lem:identify} 中 $m_v,m_w$ 的和与差导出。代回~\ee{dE} 即得~\ee{gradient}。}
+\end{proof}
+
+\bi{A single formula does not display every sign. In \ee{gradient} the logarithmic square is useful when we differentiate only in $u$. A derivative in $v$ produces a logarithm whose sign changes at $v=w$. We next treat these possibilities separately.}
+{不同导数的符号需要从不同的表达式看出。在~\ee{gradient} 中，只对 $u$ 求导时，对数平方有利于判断符号。若再对 $v$ 求导，就会出现一个在 $v=w$ 两侧变号的对数。下面分别处理。}
+
+\subsection{\bi{One active coordinate}{一个坐标}}
+
+\bi{For a function $g$ continuous at $1$, denote its divided difference by}
+{设 $g$ 在 $1$ 处连续，记其差商为}
+\begin{equation*}
+  [g](x)=\frac{g(x)-g(1)}{x-1},\qquad 0<x<1 .
+\end{equation*}
+\begin{lemma}[\bi{endpoint divided difference}{端点差商}]\label{lem:divided}
+\bi{If $g$ is smooth on $(0,1)$, continuous at $1$, and $g'$ is completely monotone on $(0,1)$, then $[g]$ is completely monotone there.}
+{若 $g$ 在 $(0,1)$ 内光滑，在 $1$ 处连续，且 $g'$ 在 $(0,1)$ 内完全单调，则 $[g]$ 在该区间内也完全单调。}
+\end{lemma}
+\begin{proof}
+\bi{For every $n\geq0$, differentiating the quotient, or inducting on $n$, yields}
+{对任意 $n\geq0$，对差商求导或对 $n$ 归纳可得}
+\begin{equation}
+  \frac{(1-x)^{n+1}}{n!}[g]^{(n)}(x)=
+    g(1)-\sum_{r=0}^{n}\frac{g^{(r)}(x)}{r!}(1-x)^r .
+  \eqlabel{divided}
+\end{equation}
+\bi{First apply Taylor's theorem with remainder from $x$ to $y$ with $x<y<1$. The remainder multiplied by $(-1)^n$ is nonnegative since $(-1)^n g^{(n+1)}\geq0$ in that interval. Let $y\uparrow1$ to obtain the same sign on the right of \ee{divided}. No derivative at $1$ is needed.}
+{先在 $x<y<1$ 时把 $g(y)$ 在 $x$ 处作 Taylor 展开。因为区间内 $(-1)^n g^{(n+1)}\geq0$，$n$ 次展开的余项乘以 $(-1)^n$ 后非负。令 $y\uparrow1$，式~\ee{divided} 的右端便有同样的符号。这里不需要 $g$ 在 $1$ 处有任何导数。}
+\end{proof}
+
+\bi{Now $g_1(x)=\log x$, $[g_1]=L$, $g_n(1)=0$ and}
+{此时 $g_1(x)=\log x$、$[g_1]=L$、$g_n(1)=0$，并且}
+\begin{equation}
+  g_{n+1}'(x)=\frac{1}{x}[g_n](x)\qquad(n\geq1).
+  \eqlabel{gn}
+\end{equation}
+\bi{Since $1/x$ is completely monotone, \lem{lem:divided} and \ee{gn} show inductively that all $[g_n]$ are completely monotone. The argument uses the entire negative branch in \ee{polylog}, including $x<1/2$ where $1-1/x<-1$. Now write \ee{gradient} as}
+{由于 $1/x$ 完全单调，由\lem{lem:divided} 和~\ee{gn} 归纳得所有 $[g_n]$ 完全单调。这一论证适用于~\ee{polylog} 的整个负实支，覆盖 $x<1/2$ 时 $1-1/x<-1$ 的情形。将~\ee{gradient} 写成}
+\begin{align}
+  4\D_u E&=\sigma(u\mid v,w)+\left(1+\frac{1-v-w}{u}\right)\Phi,\eqlabel{pure}\\
+  \sigma(u\mid v,w)&=\frac{1}{u}\left[
+    L(u)\left(\frac{(-\log u)^2}{6}+\frac{\lambda_{vw}^2}{2}+2\zeta_2\right)
+    +2[g_3](u)\right].\nonumber
+\end{align}
+\bi{With $v,w$ fixed, $\sigma$ is completely monotone in $u$, since $-\log u$ is nonnegative and completely monotone on $(0,1)$. Also $1-v-w>0$. After any number of further $\D_u$ derivatives, the summand $\Phi$ alone gives strict positivity by \ee{jet}, and all other contributions are nonnegative.}
+{固定 $v,w$ 时，$-\log u$ 在 $(0,1)$ 内非负且完全单调，故 $\sigma$ 关于 $u$ 完全单调。又有 $1-v-w>0$。任意次追加 $\D_u$ 后，单独的 $\Phi$ 一项已由~\ee{jet} 保证严格为正，其余贡献均非负。}
+
+\subsection{\bi{Two active coordinates}{两个坐标}}
+
+\bi{Take $v\partial_v$ of \ee{gradient}. Before any elimination,}
+{对~\ee{gradient} 施加 $v\partial_v$，先保留对数项，得到}
+\begin{equation}
+  4uv E_{uv}=-L(u)\lambda_{vw}+v\Phi-vA\Phi_v .
+  \eqlabel{raw}
+\end{equation}
+\bi{Use \ee{transport} to eliminate the logarithm. The coefficients of $\Phi,\Phi_u,\Phi_v,\Phi_w$ become $w,u(w-v),v(w-u),-w(1-w)$, respectively. Regrouping gives}
+{用~\ee{transport} 消去对数。此时 $\Phi,\Phi_u,\Phi_v,\Phi_w$ 的系数依次为 $w,u(w-v),v(w-u),-w(1-w)$。重新组合得到}
+\begin{align}
+  4E_{uv}
+  &=-\Phi_u-\Phi_v+\frac{w}{uv}
+        \bigl[\Phi+u\Phi_u+v\Phi_v-(1-w)\Phi_w\bigr]\nonumber\\
+  &=\D_u\Phi+\D_v\Phi+
+    \frac{w}{uv}\bigl[\Phi_1(w\mid u,v)+(1-w)\D_w\Phi\bigr].
+  \eqlabel{pair}
+\end{align}
+\bi{For the second line we first use \ee{identify} to put $w$ in the distinguished slot and then apply \ee{extra}. With $w$ fixed, $w$ and $1-w$ are positive constants. Every term in the second line is completely monotone in $u,v$ by \lem{lem:kernel} and the product rule. The term $\D_u\Phi$ alone gives strict positivity after any $i-1$ and $j-1$ further signed derivatives when $i,j\geq1$.}
+{第二行先由~\ee{identify} 将 $w$ 放到首坐标，再用~\ee{extra}。固定 $w$ 时，$w$ 和 $1-w$ 都是正常数。由\lem{lem:kernel} 和乘积法则，第二行各项关于 $u,v$ 完全单调。若 $i,j\geq1$，再分别施加 $i-1$ 次 $\D_u$ 和 $j-1$ 次 $\D_v$ 后，单独的 $\D_u\Phi$ 一项就保证了严格正性。}
+
+\subsection{\bi{Three active coordinates}{三个坐标}}
+
+\bi{The factor $w$ in \ee{pair} would acquire a negative sign under $\D_w$. Return instead to \ee{raw}. Divide it by $v$ and take $\partial_w$. Since $\partial_w\lambda_{vw}=-1/w$, we obtain}
+{式~\ee{pair} 中的因子 $w$ 经 $\D_w$ 作用后会变成 $-1$。为此回到~\ee{raw}，先除以 $v$ 再取 $\partial_w$。因 $\partial_w\lambda_{vw}=-1/w$，有}
+\begin{equation}
+  4u E_{uvw}=\frac{L(u)}{vw}+\Phi_v+\Phi_w-A\Phi_{vw}.
+  \eqlabel{rawtriple}
+\end{equation}
+\bi{The first term is precisely the second corner flux \ee{crossflux}. Its substitution cancels the two first derivatives, and $(1-v-w)-A=-u$. Hence}
+{首项恰是第二项角点通量~\ee{crossflux}。将其代入，两项一阶导数相消，再用 $(1-v-w)-A=-u$，得到}
+\begin{equation}
+  \boxed{\displaystyle -4E_{uvw}=\Phi_{uv}+\Phi_{uw}+\Phi_{vw}.}
+  \eqlabel{triple}
+\end{equation}
+\bi{All three terms are strictly completely monotone in all three coordinates. For example, if $i,j,k\geq1$, the contribution of $\Phi_{uv}$ to $4\D_u^i\D_v^j\D_w^k E$ is $\D_u^i\D_v^j\D_w^{k-1}\Phi>0$. This handles unbounded and unequal orders at once.}
+{右端三项关于全部三个坐标都严格完全单调。例如，当 $i,j,k\geq1$ 时，$\Phi_{uv}$ 对 $4\D_u^i\D_v^j\D_w^k E$ 的贡献为 $\D_u^i\D_v^j\D_w^{k-1}\Phi>0$。各指标既不必相同，也没有阶数上限。}
+
+\begin{proof}[\bi{Completion of the proof of \thm{thm:main}}{\thm{thm:main} 的证明（续）}]
+\bi{Smoothness and the value bound were proved in \sect{sec:root}. At positive order take one derivative in each coordinate that occurs. This is allowed because the region is open and $E$ is smooth, so adjacent derivatives commute. By the symmetry of \ee{value}, we can cycle $u,v,w$ so that the resulting expression is \ee{pure}, \ee{pair} or \ee{triple}, with the corresponding signs. Apply the remaining derivatives only in the coordinates already present. The preceding arguments prove strict positivity. This also covers coincident cross ratios, where the derivatives still vary different coordinates.}
+{光滑性与零阶下界已在\sect{sec:root} 证明。对正总阶的任意偏导，先从出现的每个坐标各取一次导数。由于区域开且 $E$ 光滑，相邻偏导可以换序。由~\ee{value} 的对称性，对 $u,v,w$ 作适当的循环置换后，所得的带符号表达式即由~\ee{pure}、\ee{pair} 或~\ee{triple} 给出。余下的导数只涉及已经出现的坐标，故由上面的论证得到严格正性。交比数值即使相等，偏导仍分别作用于独立坐标，结论同样成立。}
+\end{proof}

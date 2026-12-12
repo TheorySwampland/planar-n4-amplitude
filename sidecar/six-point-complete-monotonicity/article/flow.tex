@@ -1,0 +1,96 @@
+\section{\bi{Identification along a curve of fixed root ratio}{沿根比不变的曲线识别积分}}\label{sec:flow}
+
+\bi{The differential of $M$ in \ee{dM} involves $I(m,C)$. The polynomial $W$ in \ee{L4} supplies the corresponding moment with upper limit $+\infty$. We evaluate it first.}
+{式~\ee{dM} 中 $M$ 的微分含有限区间上的矩 $I(m,C)$。式~\ee{L4} 中的多项式 $W$ 恰好给出同一矩在上限为 $+\infty$ 时的贡献。先算这个无穷区间上的矩。}
+
+\begin{lemma}\label{lem:full}
+\bi{For $C=\cosh t$ with $t>0$,}
+{当 $C=\cosh t$ 且 $t>0$ 时，}
+\begin{equation}
+  I_\infty(C)=\int_0^\infty\frac{s^2}{C+\cosh s}\dd s,\qquad
+  \sinh t\,I_\infty(\cosh t)=\frac{t^3+\pi^2t}{3}.
+  \eqlabel{moment}
+\end{equation}
+\bi{In particular, $\dif W(t)=\frac{1}{2}I_\infty(C)\dif C$.}
+{特别地，$\dif W(t)=\frac{1}{2}I_\infty(C)\dif C$。}
+\end{lemma}
+
+\begin{proof}
+\bi{All tails converge by exponential decay. With $b(s)=1/(1+\eeu^s)$ we have}
+{各积分的尾部均指数衰减。记 $b(s)=1/(1+\eeu^s)$，则}
+\begin{equation*}
+  \frac{\sinh t}{\cosh t+\cosh s}=b(s-t)-b(s+t).
+\end{equation*}
+\bi{Translate the two integrals after multiplication by $s^2$. Splitting at zero and using $b(-s)=1-b(s)$ gives}
+{乘以 $s^2$ 后分别平移两个积分的变量，在零点处分段，并用 $b(-s)=1-b(s)$，得到}
+\begin{align*}
+  \sinh t\, I_\infty(\cosh t)
+  &=\int_{-t}^{\infty}(s+t)^2b(s)\dd s-\int_t^\infty(s-t)^2b(s)\dd s\\
+  &=\int_0^t(t-s)^2\dd s+4t\int_0^\infty s\,b(s)\dd s .
+\end{align*}
+\bi{To compute the last integral, for $c>0$ expand $(\eeu^{cs}-1)^{-1}=\sum_{n\geq1}\eeu^{-ncs}$. By nonnegativity, integration against $s\dd s$ gives $\zeta_2/c^2$. Since $b(s)=(\eeu^s-1)^{-1}-2(\eeu^{2s}-1)^{-1}$ for $s>0$, the desired first moment is $\zeta_2-2\zeta_2/4=\pi^2/12$. This proves \ee{moment}. The last assertion follows from $\dif C=\sinh t\dd t$.}
+{为计算最后的积分，对 $c>0$ 将 $(\eeu^{cs}-1)^{-1}$ 展成 $\sum_{n\geq1}\eeu^{-ncs}$。各项非负，对 $s\dd s$ 逐项积分得 $\zeta_2/c^2$。当 $s>0$ 时 $b(s)=(\eeu^s-1)^{-1}-2(\eeu^{2s}-1)^{-1}$，故所求一阶矩为 $\zeta_2-2\zeta_2/4=\pi^2/12$，即得~\ee{moment}。最后的微分公式由 $\dif C=\sinh t\dd t$ 得出。}
+\end{proof}
+
+\begin{lemma}[\bi{identification with the scalar integral}{与标量积分的恒等式}]\label{lem:identify}
+\bi{For every $(u,v,w)\in P$,}
+{对任意 $(u,v,w)\in P$，有}
+\begin{equation}
+  \boxed{\displaystyle
+  2\rho\,\phiu=I_\infty(C)-\sum_x I(m_x,C).}
+  \eqlabel{identify}
+\end{equation}
+\bi{Consequently $\phiu$ is invariant under permutations of the three arguments on $P$.}
+{所以 $\phiu$ 在 $P$ 上对三个变元的任意置换不变。}
+\end{lemma}
+
+\begin{proof}
+\topic{\bi{The conserved coordinates.}{不变量。}}
+\bi{For the field $\V$ of \ee{V}, direct differentiation gives}
+{对~\ee{V} 中的向量场 $\V$ 直接计算，得到}
+\begin{align}
+  \V\log\rho&=v-w,\qquad \V d=(v-w)d,\qquad \V C=0,\nonumber\\
+  \V m_u&=0,\qquad \V m_v=-(1-w),\qquad \V m_w=1-v .
+  \eqlabel{invariant}
+\end{align}
+\bi{Thus the ratio $X^-/X^+=\eeu^{2t}$ is fixed. Apply $\V$ to the right side of \ee{identify}. Only two upper limits move. Equations \ee{blog} and \ee{invariant} give}
+{因此根比 $X^-/X^+=\eeu^{2t}$ 固定。将 $\V$ 作用于~\ee{identify} 右端，只有两个积分的上限在变。由~\ee{blog} 和~\ee{invariant} 得}
+\begin{align*}
+  \frac{(1-w)m_v^2}{C+\cosh m_v}-\frac{(1-v)m_w^2}{C+\cosh m_w}
+   &=2\rho\,\frac{m_v^2-m_w^2}{1-u}\\
+   &=2\rho\, L(u)\log(v/w),
+\end{align*}
+\bi{where $m_v+m_w=-\log u$ and $m_v-m_w=\log(v/w)$. This equals $\V(2\rho\Phi)$ by \ee{transport}. The difference of the two sides is constant on each trajectory, but at this stage that constant could depend on the trajectory.}
+{这里用到了 $m_v+m_w=-\log u$ 与 $m_v-m_w=\log(v/w)$。由~\ee{transport}，所得结果等于 $\V(2\rho\Phi)$。所以两边之差在每一条轨线上为常数，此时仍不能排除常数随轨线而变。}
+
+\topic{\bi{One endpoint for every starting point.}{每个起点都能到达的极限。}}
+\bi{Through an arbitrary $(u_0,v_0,w_0)\in P$ take the curve parametrized by $\lambda\geq0$,}
+{对任意初始点 $(u_0,v_0,w_0)\in P$，取由 $\lambda\geq0$ 参数化的曲线}
+\begin{equation}
+  \frac{v}{1-v}=\frac{v_0}{1-v_0}\eeu^{-\lambda},\qquad
+  \frac{w}{1-w}=\frac{w_0}{1-w_0}\eeu^\lambda,\qquad
+  u=u_0\frac{(1-v)(1-w)}{(1-v_0)(1-w_0)}.
+  \eqlabel{path}
+\end{equation}
+\bi{Its velocity is $\V$. All coordinates stay positive. The first line of \ee{invariant} is algebraic on the positive octant, so $C$ stays equal to its initial value $>1$. This proves that the entire curve remains in $P$ without assuming it in advance. As $\lambda\to\infty$, we have $u,v\to0$ and $w\to1$. In particular $m_w\to+\infty$ and $m_v=-\log w-m_u\to-m_u$, with $m_u$ fixed. The function $I(\,\cdot\,,C)$ is odd, so the right side of \ee{identify} tends to zero.}
+{曲线速度为 $\V$，三个坐标始终为正。式~\ee{invariant} 第一行在整个正卦限上都可直接计算，故 $C$ 保持初值且大于 $1$。这样就证明了曲线全程留在 $P$ 内，无需预设这一点。当 $\lambda\to\infty$ 时，$u,v\to0$、$w\to1$。特别地，$m_w\to+\infty$，而 $m_u$ 固定，$m_v=-\log w-m_u\to-m_u$。由于 $I(\,\cdot\,,C)$ 是奇函数，式~\ee{identify} 右端趋于零。}
+
+\bi{The kernel is singular in this limit, so we estimate it with its prefactor. Eventually $u\leq1/2$, $w\geq1/2$ and $0<v<1$. By grouping terms in $N$ in two ways we obtain}
+{此极限下积分核有奇性，须连同前因子一起估计。当 $\lambda$ 足够大时，$u\leq1/2$、$w\geq1/2$ 且 $0<v<1$。对 $N$ 作两种分组得到}
+\begin{equation*}
+  N\geq (1-\alpha)(1-\beta+w\beta)\geq \tfrac{1}{2}(1-\alpha),
+  \qquad N\geq(1-\beta)(1-\alpha+v\alpha)\geq v(1-\beta).
+\end{equation*}
+\bi{Take the geometric mean and use $L(uq)\leq 2(|\log u|+|\log\alpha|+|\log\beta|)$. Integrability of \ee{major} gives a constant $K$ such that}
+{取两个界的几何平均，并用 $L(uq)\leq 2(|\log u|+|\log\alpha|+|\log\beta|)$。由~\ee{major} 可积，存在常数 $K$ 使得}
+\begin{equation}
+  0<\phiu\leq K\,\frac{1+|\log u|}{\sqrt{v}},\qquad
+  0<\rho\Phi\leq K\sqrt{u}\,(1+|\log u|)\longrightarrow0 .
+  \eqlabel{end}
+\end{equation}
+\bi{The constant on every trajectory is therefore zero. Finally, the right side and $\rho$ in \ee{identify} are symmetric, proving the permutation assertion.}
+{这样，每条轨线上的常数都为零。最后，式~\ee{identify} 的右端与 $\rho$ 都对称，故置换不变性也得证。}
+\end{proof}
+
+\bi{From here on we write $\Phi(u,v,w)$ without distinguishing a slot when the point belongs to $P$. Permuting the integral representation before differentiating is legitimate because \ee{identify} holds throughout an open neighborhood. The same argument does not identify the separate auxiliary kernels $\Phi_1$ under cyclic permutations.}
+{以下在 $P$ 内简写为 $\Phi(u,v,w)$，不再指定首坐标。式~\ee{identify} 在开邻域中成立，故可以先置换积分表示再求导。辅助核 $\Phi_1$ 则仍需标明首坐标，以上论证没有给出它的循环对称性。}
