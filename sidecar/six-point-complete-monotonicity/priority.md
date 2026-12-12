@@ -33,7 +33,9 @@ Henn 与 Raman 早已提出六点振幅的完全单调性猜想，并报告一�
 | --- | --- |
 | [OpenAI math](https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68) | 查 `CONTENTS.md` 与 `lean/OAI/MathematicalPhysics` 子树。流体方程中的混合导数工具处理另一问题，本工程未移植其代码。 |
 | [Anthropic formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b) | 查说明与文件树。六角晶格命中与六点函数无关。未复用。 |
-| [Google DeepMind Formal Papers](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819) | 查 PaperLib 和项目索引。移植第一阶 Fermi–Dirac 矩，借用高阶方向导数置换的证明思路与实现。 |
+| [Google DeepMind Formal Papers](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819) | 查 PaperLib 和[公开目录](https://google-deepmind.github.io/formal-papers/data/catalog/opensource.json)的 24,807 条记录。移植第一阶 Fermi–Dirac 矩，借用高阶方向导数置换的证明思路与实现。 |
 | [Tau Ceti](https://github.com/TauCetiProject/TauCeti/tree/d91980bdc255e6e50506be147ad9bcb88eb9fcc0)，[lean-DLMF](https://github.com/bjbraams/lean-DLMF/tree/6f0bc49410a9759d879c784235b5f5af2c80f52a)，[Physlib](https://github.com/leanprover-community/physlib/tree/9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0) | 前两者分别涉及相邻求导换序和二对数 Landen 恒等式。Physlib 仅作检索。另查 Tau Ceti 当日版本 `e0c9948c9a026d0ec4127fb1b9869c43aac2c83c`。 |
+
+另查了 [AlphaProof Nexus 的公开结果目录](https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88)。上述 Formal Papers 索引快照的 SHA-256 为 `9f8288bb507473d32736367b105bdf1bc7916148b3a0947ced42a9aaeee74cec`。按六篇核心预印本编号及六点振幅、标量六边形、完全单调性等英文词组筛查，相关词命中涉及一般的散射振幅或其他函数族。近题还包括[六点树级有效理论正性界](https://arxiv.org/abs/2609.17861)和[二圈六胶子 QCD 的最高权符号](https://arxiv.org/abs/2606.27801)，均与本文固定的有限比值有别。
 
 已逐一比对四个上游 Lean 源文件的 SHA-256 与 [上游记录](../../research/six-point-monotonicity-lean/output/vendor/) 中的数值。公开树接口在若干大型项目上会截断，已按有关子树、入口文件和具体声明补查。检索没有发现完全覆盖此处严格结论的公开证明，仍可能漏掉未索引、未公开或使用不同术语的工作。
