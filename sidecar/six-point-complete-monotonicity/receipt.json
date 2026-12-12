@@ -1,0 +1,106 @@
+{
+  "proof_commit": "64544727dc22dbb39bee0905a28f69e04e2a22bc",
+  "proof_tree": "8b8d2a9e292e9fad34623bdbd46e405dbd6fdf27",
+  "evidence_commit": "8e54204359186c424ff05c1df4b54a7cea80c374",
+  "toolchain": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "challenge_sha256": "3641081f66e143c757f3bab18196a4b8516668eb2a9f4d152204bce04bf96997",
+  "original_build_audit": {
+    "sha256": "46e8b1ffae1707cb6908dbc76fd1c9ca5fb899ab927dc14ae38f605c4e934e29",
+    "lists_checked": 47,
+    "each_uses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "module_index": {
+    "commit": "ffb09cbb1354da0678b4251f4f37e50efa2ebf7e",
+    "sha256": "1a9be5c2392266fe7683676e30affa5e40575a3ca421b65f3cb664df15c18260",
+    "matching_source_hashes": 48,
+    "incremental_entries_with_timestamp": 43,
+    "successful_separate_rebuilds_at_snapshot": 37
+  },
+  "replay": {
+    "matching_local_sources": 48,
+    "successful_individual_module_logs": 37,
+    "archived_individual_builds_gzip_sha256": "b71a6fc225599f33dc98be61c2b4300e31797377a4b1ec242226383cc3bd1692",
+    "modules_without_individual_success_log": [
+      "TwoLoop.Classify",
+      "TwoLoop.Gradient",
+      "TwoLoop.Identification",
+      "TwoLoop.Kernel",
+      "TwoLoop.KernelSign",
+      "TwoLoop.Partial",
+      "TwoLoop.Restriction",
+      "TwoLoop.Root",
+      "TwoLoop.RootSign",
+      "TwoLoop.Solution",
+      "TwoLoop.Support"
+    ],
+    "local_proof_oleans_observed": 48,
+    "modules_without_olean": [],
+    "additional_project_wide_build_recorded": false
+  },
+  "two_loop_comparator": {
+    "sha256": "28c68faf4f7539fa01344843c47cb1600c0eb637aa8190f4db2b0fe728258d07",
+    "judgement": "accepted",
+    "new_local_modules_built_by_comparator": [
+      "TwoLoop.Classify",
+      "TwoLoop.Gradient",
+      "TwoLoop.Identification",
+      "TwoLoop.Kernel",
+      "TwoLoop.KernelSign",
+      "TwoLoop.Partial",
+      "TwoLoop.Restriction",
+      "TwoLoop.Root",
+      "TwoLoop.RootSign",
+      "TwoLoop.Solution",
+      "TwoLoop.Support"
+    ],
+    "sandboxed": false,
+    "config": {
+      "challenge_module": "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity.TwoLoop.Challenge",
+      "solution_module": "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity.TwoLoop.Solution",
+      "theorem_names": [
+        "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity.TwoLoop.two_loop_complete_monotonicity"
+      ],
+      "definition_names": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "steps": {
+      "resolve_dependencies": "success",
+      "build_challenge": "success",
+      "build_solution": "success",
+      "export_challenge": "success",
+      "export_solution": "success",
+      "compare_statements": "success",
+      "check_axioms": "success"
+    },
+    "kernel_reports": {
+      "Lean default": "success"
+    },
+    "gzip_sha256": "c01634dce6e82888db712de8c45c7a036d8e94dd226c24c0e8990a028ed0caa6"
+  },
+  "target_audit": {
+    "sha256": "cbd9a54fa35c0c4754a19e7b2a2f877c03ffb8044c1505252eddff761b9380bc",
+    "lists_checked": 4,
+    "each_uses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "one_loop_and_scalar_audit": {
+    "sha256": "f19299dd719748ac512da4aae19a3a916331994d1bc719ca77a28c02d1d896f0",
+    "lists_checked": 9,
+    "each_uses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

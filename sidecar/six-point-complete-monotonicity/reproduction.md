@@ -2,7 +2,7 @@
 
 [Paper to Lean map · 论文对照](source-map.md) · [Build manifest · 构建清单](../../research/six-point-monotonicity-lean/output/lake-manifest.json) · [Audit · 核验入口](../../research/six-point-monotonicity-lean/work/verification/Audit.lean)
 
-The commands use the directory containing `input/`, `output/` and `work/` as the working directory. In a standalone distribution this is the package root. In the research repository it is the [formalization unit](../../research/six-point-monotonicity-lean/). The two routes below serve different purposes. A full replay already includes the build and the audit.
+The commands use the directory containing `input/`, `output/` and `work/` as the working directory. In a standalone distribution this is the package root. In the research repository it is the [formalization unit](../../research/six-point-monotonicity-lean/). The options below serve different purposes. A full replay already includes the build and the audit.
 
 以下命令都从含有 `input/`、`output/` 和 `work/` 的目录运行。独立附件中它是包的根目录，原仓中它是[形式化单元](../../research/six-point-monotonicity-lean/)。完整回放已经包含构建与公理核验，复现时选用所需的路线即可。
 
@@ -15,6 +15,7 @@ The commands use the directory containing `input/`, `output/` and `work/` as the
 | Proof · 证明 | `64544727dc22dbb39bee0905a28f69e04e2a22bc`, 48 files under `output/ResearchAtlas/` · 48 个 Lean 文件 |
 | Companion material · 配套材料 | `510009cefead87abc0bee6a81ed0507f0af3ada1` adds the bilingual maps, expanded audit and replay. The Lean source tree is identical · 新增双语映射、扩展核验及回放工具，Lean 证明树不变 |
 | Replay and audit · 回放与公理记录 | `7521fcb3cc2d1e1267e2473b31ea569133d281d2`, [original audit](../../research/six-point-monotonicity-lean/work/verification/audit.log) and stricter report checks · 原编译的公理记录及强化的报告核对，证明树仍相同 |
+| Evidence · 证据 | `8e54204359186c424ff05c1df4b54a7cea80c374` includes the [summary](../../research/six-point-monotonicity-lean/work/verification/two.summary.json), [full report](../../research/six-point-monotonicity-lean/work/verification/two.report.json.gz) and [individual rebuild logs](../../research/six-point-monotonicity-lean/work/verification/build.log.json.gz) · 完整二圈报告及单模块重建记录 |
 | Statement · 原声明 | `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`, three definition files and two challenge files · 三个原定义与两份原声明均逐字节保持 |
 | Challenge SHA-256 · 一圈 | `1b5b5579efa063ba910b30edd3043dc5b029c07773fc044e63f39c706b3abfb7` |
 | Challenge SHA-256 · 二圈 | `3641081f66e143c757f3bab18196a4b8516668eb2a9f4d152204bce04bf96997` |
@@ -22,6 +23,21 @@ The commands use the directory containing `input/`, `output/` and `work/` as the
 The original [one-loop](../../research/six-point-monotonicity-lean/input/OneLoop.lean) and [two-loop](../../research/six-point-monotonicity-lean/input/TwoLoop.lean) files keep their statement placeholders for Comparator. The compiled solution library has no challenge import. The standalone package keeps the ten code, statement and build checksums from [input.sha256](../../research/six-point-monotonicity-lean/work/verification/input.sha256). Seven rows for background manuscripts are omitted with the manuscripts. The portable archive's `SHA256SUMS` additionally covers the entire distributed source set. Verify it from the package root with `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS`.
 
 [一圈](../../research/six-point-monotonicity-lean/input/OneLoop.lean)与[二圈](../../research/six-point-monotonicity-lean/input/TwoLoop.lean)输入各自保留原始的题面占位，以便执行 Comparator。证明库不导入这些题面模块。独立包保留十条程序、题面和构建文件的固定摘要，去掉未随包导出的七条背景文稿摘要。包根目录的 `SHA256SUMS` 还覆盖其余实际分发文件。可用上段的任一命令检查。
+
+## Offline review · 离线核对
+
+For a quick check from the package root, run the following commands. The [evidence checker](../../research/six-point-monotonicity-lean/work/verification/evidence.py) reads the saved files. It does not launch Lean, access the network or constitute another kernel run.
+
+可先在包根目录运行以下命令。[核对脚本](../../research/six-point-monotonicity-lean/work/verification/evidence.py)仅检查源码、依赖与记录的一致性，不启动 Lean，不访问网络，也不替代实际内核核验。
+
+```sh
+uv run --offline --no-project python -B work/verification/evidence.py
+gzip -dc work/verification/two.report.json.gz | shasum -a 256
+```
+
+The expected report digest is `28c68faf4f7539fa01344843c47cb1600c0eb637aa8190f4db2b0fe728258d07`. Only the original non-strict two-loop statement received a Comparator judgement. It was accepted with the default kernel on macOS, with `sandboxed=false`. The logs cover 37 separate module builds and the other 11 in the solution build. The one-loop result and two strict statements have their own compilation, type and axiom evidence. See [scalar.log](../../research/six-point-monotonicity-lean/work/verification/scalar.log) and [target.log](../../research/six-point-monotonicity-lean/work/verification/target.log). These records overlap with the 47-entry expanded audit.
+
+上段列出原报告解压后的 SHA-256。只有二圈非严格原题获 Comparator 判定，使用 macOS 上的默认内核，未启用沙箱。独立重建由先期 37 个模块与比较时新构建的 11 个模块组成。一圈和二圈两条严格加强有单独的编译、类型与公理凭据，分别见[一圈记录](../../research/six-point-monotonicity-lean/work/verification/scalar.log)与[目标记录](../../research/six-point-monotonicity-lean/work/verification/target.log)。这些条目与 47 项扩展核验有重叠。
 
 ## Build and audit · 构建与公理核验
 

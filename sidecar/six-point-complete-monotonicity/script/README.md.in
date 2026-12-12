@@ -28,9 +28,9 @@ The two arguments of `\bi` select the English and Chinese wording. The article s
 
 ## Formal proof · 形式化证明
 
-Read the [equation index](lean/source-map.md), [reproduction guide](lean/reproduction.md) and [verification record](verification.md). The proof begins with an explicit real function on the positive-discriminant region of the paper. The field-theoretic origin of that expression remains a literature input. The all-loop problem is open. See [the upstream notices](lean/output/vendor/) for the adaptations and dependency licenses.
+Read the [equation index](lean/source-map.md), [reproduction guide](lean/reproduction.md), [verification record](verification.md) and [two-loop report](lean/work/verification/two.summary.json). The proof begins with an explicit real function on the positive-discriminant region of the paper. The field-theoretic origin of that expression remains a literature input. The all-loop problem is open. See [the upstream notices](lean/output/vendor/) for the adaptations and dependency licenses.
 
-见[公式与 Lean 声明对照](lean/source-map.md)、[复现说明](lean/reproduction.md)和[核验记录](verification.md)。形式化从论文规定的正判别式区域上的实函数出发。该函数与物理振幅的对应采用文献结果。全圈问题仍然开放。移植记录与依赖许可证见[第三方来源说明](lean/output/vendor/)。
+见[公式与 Lean 声明对照](lean/source-map.md)、[复现说明](lean/reproduction.md)、[核验记录](verification.md)及[二圈比较报告摘要](lean/work/verification/two.summary.json)。形式化从论文规定的正判别式区域上的实函数出发。该函数与物理振幅的对应采用文献结果。全圈问题仍然开放。移植记录与依赖许可证见[第三方来源说明](lean/output/vendor/)。
 
 The root `SHA256SUMS` covers all other files. Check it with `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS`.
 

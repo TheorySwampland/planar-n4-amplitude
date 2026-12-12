@@ -3,13 +3,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 from contextlib import redirect_stdout
 import json
 from pathlib import Path
 import re
 import sys
 
-from stage import AXIOMS, BASE, PROOF, REPO, TREE, UNIT, VERIFY, assemble, check, digest, git
+from stage import AXIOMS, BASE, EVIDENCE, PROOF, REPO, TREE, UNIT, VERIFY, assemble, check, digest, git
 
 INDEX = "ffb09cbb1354da0678b4251f4f37e50efa2ebf7e"
 NAMESPACE = BASE.replace(".", "/")
@@ -17,10 +18,10 @@ STAGES = ("resolve_dependencies", "build_challenge", "build_solution",
           "export_challenge", "export_solution", "compare_statements", "check_axioms")
 
 
-def audit_entries(source, output):
+def audit_entries(source, output, count=47):
     requested = re.findall(r"^#print axioms (\S+)", source.decode(), re.M)
     results = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]+)\]", output.decode())
-    check(len(results) == len(requested) == 47, "Incomplete expanded audit")
+    check(len(results) == len(requested) == count, "Incomplete recorded audit")
     for name, (full, items) in zip(requested, results):
         check(full in {name, BASE + "." + name}, f"Wrong audit entry {name}")
         check({s.strip() for s in items.split(",")} == AXIOMS, f"Unexpected axioms for {name}")
@@ -41,7 +42,10 @@ def comparator(data, expected):
     kernels = {key: info["judgement"] for key, info in report["kernel_reports"].items()}
     check("Lean default" in kernels, "Missing Lean kernel report")
     check(all(v == "success" for v in [*stages.values(), *kernels.values()]), "Comparator step failed")
+    text = report["build_solution"]["output"]["proc"]["stdout"]
+    rebuilt = sorted(set(re.findall(r"Built " + re.escape(BASE) + r"\.([A-Za-z0-9.]+) ", text)))
     return {"sha256": digest(data), "judgement": result["judgement"],
+            "new_local_modules_built_by_comparator": rebuilt,
             "sandboxed": result["sandboxed"], "config": expected, "steps": stages,
             "kernel_reports": kernels}
 
@@ -103,19 +107,25 @@ def inspect(replay, package):
           "Unexpected change to the audit")
     for key in ["one.json", "two.json"]:
         check((REPO / UNIT / VERIFY / key).read_bytes() == package[VERIFY + key], key)
+    saved = package[VERIFY + "build.log.json.gz"]
+    logs = json.loads(gzip.decompress(saved))
+    check(sorted(logs) == sorted(built), "Archived rebuild logs differ from successful module set")
+    for label, lines in logs.items():
+        check(lines.encode() == (record / (label + ".log")).read_bytes(), label)
     shorten = lambda rows: [m.removeprefix(BASE + ".") for m in rows]
     return {
-        "proof_commit": PROOF, "proof_tree": TREE,
+        "proof_commit": PROOF, "proof_tree": TREE, "evidence_commit": EVIDENCE,
         "toolchain": version, "challenge_sha256": digest(challenge.read_bytes()),
         "original_build_audit": audit_entries(package[VERIFY + "Audit.lean"], audit),
         "module_index": verify_index(package, files, built),
         "replay": {
             "matching_local_sources": len(files),
             "successful_individual_module_logs": len(built),
+            "archived_individual_builds_gzip_sha256": digest(saved),
             "modules_without_individual_success_log": shorten(sorted(set(files) - set(built))),
             "local_proof_oleans_observed": len(products),
             "modules_without_olean": shorten(sorted(set(files) - set(products))),
-            "full_build_log_success": (record / "build.log").is_file() and
+            "additional_project_wide_build_recorded": (record / "build.log").is_file() and
                 "Build completed successfully" in (record / "build.log").read_text(),
         }
     }, config
@@ -133,7 +143,23 @@ def main():
     if not args.inputs_only:
         report = args.report or args.replay / "record/two.report.json"
         check(report.is_file() and report.stat().st_size > 0, "No complete two-loop report yet")
-        facts["two_loop_comparator"] = comparator(report.read_bytes(), expected)
+        raw = report.read_bytes()
+        if report.suffix == ".gz":
+            raw = gzip.decompress(raw)
+        fixed = package[VERIFY + "two.report.json.gz"]
+        check(raw == gzip.decompress(fixed), "Live and archived reports differ")
+        checked = comparator(raw, expected)
+        check(checked["new_local_modules_built_by_comparator"] ==
+              facts["replay"]["modules_without_individual_success_log"],
+              "Not all missing local modules were built by Comparator")
+        check(not facts["replay"]["modules_without_olean"], "Missing local proof product")
+        checked["gzip_sha256"] = digest(fixed)
+        facts["two_loop_comparator"] = checked
+        for tag, source, log, count in [
+            ("target_audit", "Target.lean", "target.log", 4),
+            ("one_loop_and_scalar_audit", "ScalarAudit.lean", "scalar.log", 9),
+        ]:
+            facts[tag] = audit_entries(package[VERIFY + source], package[VERIFY + log], count)
     print(json.dumps(facts, ensure_ascii=False, indent=2))
 
 

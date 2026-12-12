@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import gzip
 import io
 from pathlib import Path
 import re
@@ -57,6 +58,8 @@ def build():
     for path, data in entries.items():
         check(not Path(path).is_absolute() and ".." not in Path(path).parts, path)
         if not path.endswith(".pdf"):
+            if path.endswith(".gz"):
+                data = gzip.decompress(data)
             check(not re.search(rb"/Users/|/home/|/private/|\.codex\d*|hc send|file:/{2,}|"
                                 rb"yurie-thm|\\input\{\.{2}/|\.synctex", data), path)
     entries["SHA256SUMS"] = "".join(f"{digest(entries[k])}  {k}\n" for k in sorted(entries)).encode()

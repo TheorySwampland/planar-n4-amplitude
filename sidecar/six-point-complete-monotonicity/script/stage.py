@@ -5,6 +5,7 @@ No network operation or Lean build is performed. By default nothing is written.
 from __future__ import annotations
 
 import argparse
+import gzip
 import hashlib
 import io
 import json
@@ -19,6 +20,7 @@ UNIT = "research/six-point-monotonicity-lean"
 PREFIX = "../../" + UNIT + "/"
 PROOF = "64544727dc22dbb39bee0905a28f69e04e2a22bc"
 TOOLS = "7521fcb3cc2d1e1267e2473b31ea569133d281d2"
+EVIDENCE = "8e54204359186c424ff05c1df4b54a7cea80c374"
 TREE = "8b8d2a9e292e9fad34623bdbd46e405dbd6fdf27"
 BASE = "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity"
 VERIFY = "work/verification/"
@@ -112,7 +114,7 @@ def check_sources(files):
 
 
 def assemble():
-    for rev in [PROOF, TOOLS]:
+    for rev in [PROOF, TOOLS, EVIDENCE]:
         tree = git("rev-parse", f"{rev}:{UNIT}/output/ResearchAtlas").decode().strip()
         check(tree == TREE, f"Unexpected proof tree at {rev}")
     files = archive(PROOF, ["output", "input/OneLoop.lean", "input/TwoLoop.lean"])
@@ -121,6 +123,22 @@ def assemble():
                             VERIFY + "size.py", VERIFY + "audit.log", VERIFY + "input.sha256"])
     check(files.keys().isdisjoint(tools), "The tooling layer would replace a proof input")
     files.update(tools)
+    names = ["ScalarAudit.lean", "scalar.log", "Target.lean", "target.log",
+             "module.tsv", "version.log", "run.log", "build.log.json.gz",
+             "two.report.json.gz", "two.summary.json", "evidence.py"]
+    logs = archive(EVIDENCE, [VERIFY + name for name in names])
+    check(files.keys().isdisjoint(logs) and len(logs) == len(names), "Unexpected evidence inventory")
+    files.update(logs)
+    check(files[VERIFY + "Target.lean"] == git("show", f"{PROOF}:{UNIT}/{VERIFY}Audit.lean"),
+          "The targeted checks differ from the original audit script")
+    summary = json.loads(files[VERIFY + "two.summary.json"])
+    raw = gzip.decompress(files[VERIFY + "two.report.json.gz"])
+    check(digest(raw) == summary["uncompressed_sha256"] ==
+          "28c68faf4f7539fa01344843c47cb1600c0eb637aa8190f4db2b0fe728258d07",
+          "Unexpected Comparator report")
+    check(summary["proof_commit"] == PROOF and summary["exit_code"] == 0 and
+          summary["judgement"] == "accepted" and summary["sandboxed"] is False,
+          "Unexpected verdict or verification context")
     # The replay validates ten code and lock inputs. Exclude private narrative sources.
     selected = []
     for row in files[VERIFY + "input.sha256"].decode().splitlines():
@@ -167,6 +185,8 @@ def assemble():
                   (file.endswith("/") and any(p.startswith(file) for p in files)),
                   f"Unresolved package link {link!r} in {name}")
     for name, data in files.items():
+        if name.endswith(".gz"):
+            data = gzip.decompress(data)
         check(not re.search(rb"/Users/|/home/|\.codex\d*|hc send|file:/{2,}", data),
               f"Non-portable path or local detail in {name}")
     files["SHA256SUMS"] = "".join(f"{digest(files[k])}  {k}\n" for k in sorted(files)).encode()
