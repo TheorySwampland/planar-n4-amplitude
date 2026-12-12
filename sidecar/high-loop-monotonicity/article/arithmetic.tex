@@ -1,0 +1,73 @@
+\section{\bi{Arithmetic conditions for the cut enclosures}{割密度包络的算术条件}}\label{sec:arithmetic}
+\bi{The analytic implications in \sect{sec:enclosure} hold for true upper and lower bounds. Here we record the error budgets of the supplied programs so that this premise is testable. The correspondence of the entire binary implementation with these estimates, including all leaf comparisons, remains a condition of the numerical conclusions.}
+{\sect{sec:enclosure} 的解析蕴涵针对真实的上、下界成立。这里列出所附程序的误差预算，使这一前提可以检验。下述估计明确了实际运算所须满足的条件。整个二进制实现与估计的逐项对应，包括全部叶盒的比较，仍是数值结论的条件。}
+
+\subsection{\bi{Five-loop change of basis}{五圈基变换}}
+\bi{To bound the concatenated matrices in \eqref{eq:system} use lower triangular dyadic $X_k$ and put}
+{需要控制字母矩阵拼接后的范数。在 \eqref{eq:system} 中取下三角二进制有理矩阵 $X_k$，置}
+\begin{equation}\label{eq:normalize}
+R_k=[M_{k1}X_{k-1}\ \cdots\ M_{kl}X_{k-1}\ \ v_k],\qquad
+A_k=X_k^{-1} R_k=[\mathcal{M}_k\ \ X_k^{-1}v_k] .
+\end{equation}
+\bi{Here $l$ takes the values $5,9$ respectively, $X_0=1$, and at weight zero only the constant column occurs. At the top $X_D$ is the positive scalar $\sigma_j$ of \eqref{eq:five-envelope}. To select the basis, use integer arithmetic with unit $U^{-1}=2^{-224}$, rounding down. For $b_n=n^{-p}$, $\Delta b_n=b_n-b_{n+1}$ and $p=2,3,5,7$, use}
+{此处 $l$ 分别为 $5,9$，$X_0=1$，权零只有常数列。顶层 $X_D$ 为 \eqref{eq:five-envelope} 的正标量 $\sigma_j$。选择基时使用以 $U^{-1}=2^{-224}$ 为单位、向下取整的整数算术。对 $b_n=n^{-p}$、$\Delta b_n=b_n-b_{n+1}$ 与 $p=2,3,5,7$，使用}
+\[
+(1-2^{1-p})\zeta_p=\sum_{r=0}^{\infty}2^{-r-1}\Delta^r b_1 .
+\]
+\bi{Indeed $b_n$ is the integral of $t^{n-1}(-\log t)^{p-1}/(p-1)!$ over $[0,1]$. Summing inside replaces the factor by $1/(1+t)$, and each difference is between zero and one. With 234 terms the error in $\zeta_p$ is at most $2^{-233}$. Each monomial has at most four factors less than two, its multiplier is less than $2^{15}$ in magnitude, and each level has fewer than 512 terms. With flooring, the error in any constant entry is less than $2^{-201}$. The rational matrices have entry errors at most $U^{-1}$.}
+{事实上，$b_n$ 为 $t^{n-1}(-\log t)^{p-1}/(p-1)!$ 在 $[0,1]$ 上的积分。将和移入积分，所得因子为 $1/(1+t)$，各差分都在零与一之间。取 234 项时 $\zeta_p$ 的误差至多 $2^{-233}$。每个单项式至多四个小于二的因子，乘数绝对值小于 $2^{15}$，每层少于 512 项。计入向下取整，常数列每个元素的误差小于 $2^{-201}$。有理矩阵逐元误差至多 $U^{-1}$。}
+
+\bi{For the fixed-point approximation $R$ to $R_k$ choose $X=X_k$ by a fixed-point Cholesky recurrence on $RR^{\mathsf{T}}$ and an approximate inverse $Y$ by triangular division. The actual certificate is a residual test with $A=\lfloor UYR\rfloor/U$ and entrywise maximum norm}
+{以 $R$ 近似 $R_k$，对 $RR^{\mathsf{T}}$ 作定点 Cholesky 递推选取 $X=X_k$，再用三角除法得到近似逆 $Y$。实际证书是残差检验。令 $A=\lfloor UYR\rfloor/U$，用最大元素绝对值范数检验}
+\begin{equation}\label{eq:residual}
+\max(\|X\|_{\max},\|Y\|_{\max})<2^{15},\qquad
+\|YX-I\|_{\max}\le2^{-140},\qquad \|AA^{\mathsf{T}}-I\|_{\max}<2^{-140}.
+\end{equation}
+\bi{There are at most $60$ rows and $541$ columns. Thus $\|YX-I\|_2\le60\cdot2^{-140}$ and $\|A\|_2\le\sqrt{1+60\cdot2^{-140}}$. The error in the nonconstant entries of $R$ is at most $(60\cdot2^{15}+1)/U$. Applying $Y$, allowing another rounding and bounding the operator norm by the Frobenius norm gives $\|YR_k-A\|_2<2^{-160}$. Since $A_k=(YX)^{-1}YR_k$, the geometric inverse bound gives}
+{矩阵至多有 $60$ 行、$541$ 列。故 $\|YX-I\|_2\le60\cdot2^{-140}$ 且 $\|A\|_2\le\sqrt{1+60\cdot2^{-140}}$。$R$ 非常数列的逐元误差至多 $(60\cdot2^{15}+1)/U$。作用 $Y$ 后再计一次取整，并用 Frobenius 范数控制算子范数，得 $\|YR_k-A\|_2<2^{-160}$。由 $A_k=(YX)^{-1}YR_k$ 及几何级数的逆矩阵界，}
+\[
+ \|A_k-A\|_2<2^{-133},\qquad \|\mathcal{M}_k\|_2\le 1+2^{-132}.
+\]
+\bi{This argument needs no stability assumption on Cholesky factorization. For each encoded binary64 entry compare its exact integer ratio to the fixed-point value, requiring error at most $2^{-52}$. Hence the constant column radius is $2^{-48}$ and the matrix error is at most $180\cdot2^{-52}+2^{-133}$. The rational exterior rows have components of magnitude below $2^{30}$. Multiplication by $X_k$ and division by $\sigma_j$ incur entry error below $2^{-200}$ in fixed point. Encoding costs at most $2^{-51}$ times the largest entry magnitude plus $U^{-1}$. A Euclidean radius $2^{-45}\|\widehat{q}_p\|_2+2^{-85}$ covers both errors.}
+{此论证无需假设 Cholesky 分解稳定。对每个 binary64 编码，用其精确整数比值与定点值比较，要求误差至多 $2^{-52}$。常数列半径可取 $2^{-48}$，矩阵误差至多 $180\cdot2^{-52}+2^{-133}$。有理外部行各分量绝对值小于 $2^{30}$。定点右乘 $X_k$ 再除以 $\sigma_j$ 的逐元误差小于 $2^{-200}$。编码另损失至多最大元素绝对值乘 $2^{-51}$ 再加 $U^{-1}$。欧氏半径 $2^{-45}\|\widehat{q}_p\|_2+2^{-85}$ 可覆盖两者。}
+
+\subsection{\bi{Scalar balls and the four-loop recurrence}{标量球与四圈递推}}
+\bi{Assume IEEE binary64 with nearest rounding, gradual underflow, no contraction or reassociation, finite witnesses and no overflow, invalid operation or division by zero. Assertions must remain active. Put $\epsilon=2^{-53}$ and $\gamma_m=m\epsilon/(1-m\epsilon)$. The scalar program stores $[c-r,c+r]$. For a rounded centre $v$ the one-operation error is bounded by $2\epsilon|v|+2^{-1074}$. For nonnegative bounds the basic inflation is $x(1+64\epsilon)+10^{-270}$, allowing exact zero to stay zero. The pre-inflation radii for addition, multiplication and division are, respectively,}
+{假设采用 IEEE binary64、最近舍入和渐进下溢，禁用乘加收缩与重排。所有见证区间均须有限，不得有溢出、无效运算或除零。断言须保持启用。置 $\epsilon=2^{-53}$、$\gamma_m=m\epsilon/(1-m\epsilon)$。标量程序存储 $[c-r,c+r]$。对已舍入的中心 $v$，单次运算误差不超过 $2\epsilon|v|+2^{-1074}$。非负上界的基本膨胀为 $x(1+64\epsilon)+10^{-270}$，允许精确零保持为零。加法、乘法及除法在膨胀前的半径分别为}
+\begin{equation}\label{eq:scalar}
+\begin{aligned}
+ & r_1+r_2+4\epsilon |v|+10^{-280},\\
+ & (|c_1|+r_1)r_2+r_1|c_2|+4\epsilon |v|+10^{-280},\\
+ & \frac{r_1+|v|r_2+10^{-280}}{|c_2|-r_2}+8\epsilon|v|+10^{-280}
+ \qquad(|c_2|>r_2).
+\end{aligned}
+\end{equation}
+\bi{For division the exact error is at most $(r_1+|v|r_2+|c_1-vc_2|)/(|c_2|-r_2)$. Split $|c_2|=(|c_2|-r_2)+r_2$ in the one-operation bound for the last numerator term. The first part is covered by the extra centre allowance and the second by inflation of $|v|r_2$. The stated budget uses $|c_2|<10^{30}$ and fewer than 16 nonnegative operations between inflations. For endpoint extraction increase the radius by $128\epsilon r+8\epsilon\,\mathrm{size}+10^{-275}$, where $\mathrm{size}$ bounds $|c|+r$. Underflow in a nonzero product is protected before a zero shortcut or by an additive guard at the end of the bounded sum.}
+{除法的真实误差至多 $(r_1+|v|r_2+|c_1-vc_2|)/(|c_2|-r_2)$。在分子末项的单次运算误差界中，作分解 $|c_2|=(|c_2|-r_2)+r_2$。前者由额外的中心余量覆盖，后者由 $|v|r_2$ 的膨胀覆盖。该预算使用 $|c_2|<10^{30}$ 且两次膨胀之间少于 16 个非负运算。取端点时再增加半径 $128\epsilon r+8\epsilon\,\mathrm{size}+10^{-275}$，其中 $\mathrm{size}$ 控制 $|c|+r$。非零乘积的下溢须在判断精确零之前加保护量，或在有界和的末端加保护量。}
+
+\bi{Four-loop numerators and denominators are smaller in magnitude than $2^{51}$, and the converted letter combinations below $2^{52}$. Residue sums use signed 64-bit integers. Exact conversion requires integer inputs below $2^{53}$ in absolute value. Take $\zeta_2\in1.6449340668482264\pm10^{-14}$, for example by the alternating arctangent series in Machin's formula for $\pi$. To evaluate $\log x$ use $z=(x-1)/(x+1)$ and $2\sum_{j=0}^{N-1}z^{2j+1}/(2j+1)$. For $x=2,3,7$ use $N=150$, with tail inside the factor two bounded by $3|z|^{301}$. For a positive dyadic number extract its power of two exactly, then use $1\le x<2$, $N=40$ and tail $2|z|^{81}$. The geometric tail gives both bounds.}
+{四圈表编码的分子、分母绝对值小于 $2^{51}$，转换后的字母组合小于 $2^{52}$。留数和采用有符号 64 位整数。为精确转换，输入整数的绝对值须小于 $2^{53}$。取 $\zeta_2\in1.6449340668482264\pm10^{-14}$，例如可由 Machin 的 $\pi$ 公式及反正切交错级数得到。计算 $\log x$ 时令 $z=(x-1)/(x+1)$，用 $2\sum_{j=0}^{N-1}z^{2j+1}/(2j+1)$。对 $x=2,3,7$ 取 $N=150$，因子二以内的尾界取 $3|z|^{301}$。对正二进制有理数精确提出二的幂，再用 $1\le x<2$、$N=40$ 和尾界 $2|z|^{81}$。两界均由几何级数给出。}
+
+\bi{At four loops, an ordinary edge sums at most nine magnitudes with at most ten further operations before inflation. Each unit contribution in \eqref{eq:bucket} uses at most ten nonnegative products followed by an integer division. The positive-power sum combines up to five groups, five products and 26 incoming edges. The proposed path bound is fewer than 64 operations before multiplication by $1+2^{-43}$ and addition of $10^{-270}$. The final sum of at most $4\cdot5$ terms uses another factor $1+2^{-45}$. These inflations dominate the corresponding $\gamma_m$ for normal operations. The underflow allowance assumes that unguarded products pass only through short sums and division by positive integers before the guard.}
+{四圈普通递推在一条边上至多累加九个模长，再经至多十次标量运算才膨胀。\eqref{eq:bucket} 中每个单位的贡献至多用十个非负乘积再除以整数。正幂内层和中，每个来源至多有五个次数组，至多合并五个乘积，至多累加 26 条入边。给出的运算路径界是少于 64 步，再乘 $1+2^{-43}$ 并加 $10^{-270}$。最终合并至多 $4\cdot5$ 项，另乘 $1+2^{-45}$。这些膨胀超过正常运算对应的 $\gamma_m$。下溢余量要求未保护的乘积在取得保护前只经过短加法链和正整数除法。}
+
+\subsection{\bi{Five-loop Euclidean radii}{五圈欧氏半径}}
+\bi{With stored centres denoted by hats and Euclidean radii by $r$, the argument errors in a sum of tensor products contribute at most}
+{对作用于张量积之和的分块乘法，以帽号表示存储的中心，$r$ 表示欧氏绝对半径。自变量造成的拼接输入误差至多为}
+\[
+ \sum_j\big((\|\widehat{a}_j\|_2+r_{a_j})r_{x_j}
+                  +r_{a_j}\|\widehat{x}_j\|_2\big).
+\]
+\bi{Each input coordinate sums at most 29 terms. A three-variable multi-index of degree at most four has at most $\prod_i(\nu_i+1)\le12$ decompositions. Thus $\gamma_{32}\sum_j\|\widehat{a}_j\|_2\|\widehat{x}_j\|_2$ covers the initial summation. For dot products of length at most $540$, Cauchy--Schwarz bounds the combined normal rounding error by $\gamma_{541}\|\widehat{\mathcal{M}}_k\|_{\mathrm{F}}$ times the input norm. The Frobenius norm is at most $\sqrt{60}+10^{-11}$. Including matrix encoding, concatenation rounding and a rounded reciprocal, the additional bound used is}
+{每个输入分量至多有 29 个加项。三个变量总次数至多四时，一个普通多指标的拆分数至多 $\prod_i(\nu_i+1)\le12$。因此初始求和误差可用 $\gamma_{32}\sum_j\|\widehat{a}_j\|_2\|\widehat{x}_j\|_2$ 控制。矩阵点积长度至多 $540$。由 Cauchy--Schwarz 不等式，正常舍入产生的合计误差至多为 $\gamma_{541}\|\widehat{\mathcal{M}}_k\|_{\mathrm{F}}$ 乘输入范数。Frobenius 范数至多 $\sqrt{60}+10^{-11}$。合并矩阵编码、拼接舍入和一次已舍入的倒数，所用额外上界为}
+\[
+ 2^{-39}\sum_j\|\widehat{a}_j\|_2\|\widehat{x}_j\|_2 .
+\]
+\bi{For example $\gamma_{541}(\sqrt{60}+10^{-11})+180\cdot 2^{-52}+\gamma_{32}+2^{-48}<2^{-39}$ with room for cross terms. The same factor covers row products of length at most $60$. Vector addition, subtraction and small integer scaling use $2^{-48}$ times the sum of the corresponding magnitudes.}
+{例如 $\gamma_{541}(\sqrt{60}+10^{-11})+180\cdot 2^{-52}+\gamma_{32}+2^{-48}<2^{-39}$，留有覆盖交叉项的余量。外部行点积长度至多 $60$，用同一因子。向量加减与小整数缩放采用相应模长和乘 $2^{-48}$。}
+
+\bi{Inflate delayed sums and Euclidean norms to $x(1+2^{-36})+10^{-130}$. Allow fewer than 2048 operations between inflations, including convolutions, grouped degrees, small integer factors and square roots. The margin covers $\gamma_{2048}$ and $\kappa-1$. The additive guard also exceeds the square root of $540\cdot2^{-1074}$. True subtractions require the earlier signed error bounds. In \eqref{eq:leaf} the lower bound on $W$ is replaced by its maximum with $1$. Two square roots and a product yield $W^{3/4}$ for that lower bound, reduced by a factor $1-2^{-44}$ before multiplication by $-\beta_j$.}
+{延迟取界的非负和与开方模长上调为 $x(1+2^{-36})+10^{-130}$。假设在这次膨胀前，卷积、次数合并、小整数因子及开方等运算路径长度小于 2048。余量覆盖 $\gamma_{2048}$ 和 $\kappa-1$。加法保护量也超过 $540\cdot2^{-1074}$ 的平方根。真正的减法须使用前述带符号误差界。在 \eqref{eq:leaf} 中，先把 $W$ 的下界与 $1$ 取大。用两次开方及一次乘法求 $W^{3/4}$ 的下界，再乘 $1-2^{-44}$ 向下调整，最后乘 $-\beta_j$。}
+
+\bi{Use exact dyadic endpoints and centres with gapless transport. At depths 45 and 47 respectively, an inconclusive test fails, regardless of how the axis was chosen.}
+{四圈与五圈的深度上限分别为 45 和 47。二进制端点及中心须精确，输运步之间须无缝衔接。到达上限而严格下界检验未通过即为失败。这些条件与选择分割方向的启发式规则无关。}

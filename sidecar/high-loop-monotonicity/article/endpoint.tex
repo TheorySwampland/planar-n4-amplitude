@@ -1,0 +1,144 @@
+\section{\bi{Determining both cuts from the Euclidean corner}{从欧氏角点确定两种割}}\label{sec:endpoint}
+
+\bi{A differential equation for a discontinuity loses constants. Here a single pair of paths suffices to recover them for both loop orders. We use $\const$ for the coefficient of degree zero in all powers and all logarithms in a convergent power--logarithm expansion. The operation is performed at the endpoint in question. It is multiplicative when there are no negative powers.}
+{不连续度的微分方程会丢失常数。这里用同一对路径即可在两个圈阶恢复这些常数。在指定端点的收敛幂对数展开中，记 $\const$ 为所有幂和所有对数的次数均为零的系数。没有负幂时，这一操作保持乘法。}
+
+\subsection{\bi{Restriction to a face}{面限制}}\label{sec:restriction}
+\bi{Use letters $u,v,w$ as matrix subscripts. The finite identities $B_rb=0$ and $Y_ub=Y_vb=Y_wb$ follow by multiplication in \eqref{eq:input}, retaining the periods formally. Along $u_r=1-zX_r$ at a generic direction the square root is $z$ times a unit. The radial residue is $B_\Sigma=\sum_r B_r$ and kills $b$. Thus successive integration has a regular solution $b+O(z)$. To see compatibility in the angular variables, use $\prod_r y_r=z_+/z_-\to1$. The sum of the angular logarithmic differentials of these letters is $O(z)$, so the angular connection applied to $b$ is $O(z)$. The defect of the angular equation tends to zero and, by integrability, obeys the homogeneous radial system. Induction in the weight makes it identically zero. This argument avoids substituting $0/0$ into a letter at the corner.}
+{用字母 $u,v,w$ 作矩阵下标。在 \eqref{eq:input} 中形式保留周期并作矩阵乘法，得到有限恒等式 $B_rb=0$ 与 $Y_ub=Y_vb=Y_wb$。在一般方向 $u_r=1-zX_r$，根式为 $z$ 乘一个单位，径向留数 $B_\Sigma=\sum_r B_r$ 湮灭 $b$。逐权积分于是给出正则解 $b+O(z)$。为说明角向相容性，利用 $\prod_r y_r=z_+/z_-\to1$。这些字母的角向对数微分之和为 $O(z)$，故角向联络作用于 $b$ 也是 $O(z)$。角向方程的残差趋于零，由可积性满足同一齐次径向系统。按权归纳知其恒为零。这样无需在角点把 $0/0$ 代入字母。}
+
+\bi{Approach $u=1$ first with $0<v<w<1$ and $\sqrt{\Delta}\to w-v$. For $\epsilon=1-u$ the product identity in \lem{lem:slit} gives}
+{先在 $0<v<w<1$ 下趋近 $u=1$，令 $\sqrt{\Delta}\to w-v$。写 $\epsilon=1-u$，由 \lem{lem:slit} 中的乘积恒等式有}
+\[
+ y_v\sim\frac{(v-w)^2}{v(1-w)\epsilon},\qquad
+ y_w\sim\frac{w(1-v)\epsilon}{(v-w)^2},\qquad
+ y_u\longrightarrow\frac{1-w}{1-v}.
+\]
+\bi{Denote the limiting column by $G$. Its tangential equation is}
+{记极限列为 $G$。其切向方程为}
+\begin{equation}\label{eq:face}
+\begin{aligned}
+\mathrm{d}G={}&\big(N_v\,\mathrm{d}\log v+N_w\,\mathrm{d}\log w+J_v\,\mathrm{d}\log(1-v)\\
+ &\hspace{13mm}+J_w\,\mathrm{d}\log(1-w)+R\,\mathrm{d}\log(v-w)\big)G,\\
+N_v={}&M_v-Y_v,\qquad N_w=M_w+Y_w,\qquad R=2(Y_v-Y_w),\\
+J_v={}&B_v+Y_w-Y_u,\qquad J_w=B_w-Y_v+Y_u .
+\end{aligned}
+\end{equation}
+\bi{Indeed, in the radial variable $z$ the odd letter contributes}
+{事实上，在径向变量 $z$ 中，奇字母给出}
+\[
+\frac{\mathrm{d}\log y_r}{\mathrm{d}z}
+=\frac{X_r(X_r-X_s-X_t)}
+{(1-zX_r)\sqrt{(X_r-X_s-X_t)^2-4X_sX_t(1-zX_r)}} .
+\]
+\bi{For directions $(\epsilon,X,Y)$ with $X>Y>0$ and $X,Y<1$, the regular coefficients are uniformly bounded as $\epsilon\to0$, also in a small complex neighbourhood of $X,Y$. Thus the limit commutes with tangential differentiation, and at $v=1-zX,w=1-zY$}
+{对方向 $(\epsilon,X,Y)$，其中 $X>Y>0$ 且 $X,Y<1$，正则系数在 $\epsilon\to0$ 时一致有界，在 $X,Y$ 的小复邻域亦然。极限因此可与切向微分交换。在 $v=1-zX,w=1-zY$ 处，}
+\begin{equation}\label{eq:radial}
+G'=\left(\frac{B_\Sigma}{z}-\frac{X N_v}{1-zX}-\frac{Y N_w}{1-zY}\right)G,\qquad G(0)=b .
+\end{equation}
+\bi{For $v,w\in\slit$ the segments from $1$ to $v,w$ do not meet zero. Equation \eqref{eq:radial} therefore defines a holomorphic column even across $v=w$. Its top projection is the face restriction by uniqueness. Equation \eqref{eq:face} then holds off the diagonal by continuation. On closed sectors $\int_0^1|X/(1-zX)|\dd z=O_\delta(1+|\log|v||)$, by comparing $|1-z+zv|$ with $1-z+z|v|$. For the $1/z$ term, rescale the initial segment $0\le z\le[2(1+|X|+|Y|)]^{-1}$, where regularity gives a uniform bound. On the rest its integral is logarithmic. This proves \eqref{eq:sector} on the face.}
+{若 $v,w\in\slit$，从 $1$ 到 $v,w$ 的线段都避开零，故 \eqref{eq:radial} 定义了穿过 $v=w$ 的全纯列。由唯一性，其顶行投影即面限制，\eqref{eq:face} 经延拓在对角线外成立。在闭角域内比较 $|1-z+zv|$ 与 $1-z+z|v|$，得 $\int_0^1|X/(1-zX)|\dd z=O_\delta(1+|\log|v||)$。对 $1/z$ 项，先将 $0\le z\le[2(1+|X|+|Y|)]^{-1}$ 缩放，正则性给出一致界。余段积分仅对数增长。故面上亦有 \eqref{eq:sector}。}
+
+\subsection{\bi{Why the diagonal fixes the face constant}{对角线何以确定面常数}}
+\bi{For $v=w=1-z$, solve}
+{在 $v=w=1-z$ 上先解}
+\begin{equation}\label{eq:diag}
+G_d'=\left(\frac{B_v+B_w}{z}-\frac{M_v+M_w}{1-z}\right)G_d,\qquad G_d(0)=b .
+\end{equation}
+\bi{One checks $B_uG_d=RG_d=0$ as word identities through the full target weight. Hence this also solves \eqref{eq:radial}. Write $D=\const_{z\to1}G_d$ and $M=M_v+M_w$. The zero-power polynomial there is $\exp(M\log(1-z))D$. A priori this only gives data on one ray.}
+{将 $B_uG_d=RG_d=0$ 作为词恒等式核对至完整目标权，故此解也满足 \eqref{eq:radial}。记 $D=\const_{z\to1}G_d$，$M=M_v+M_w$。此处零幂多项式为 $\exp(M\log(1-z))D$。这一步本身仅给出一条射线上的数据。}
+
+\begin{lemma}\label{lem:face}
+\bi{Suppose in addition that, through weight $2L$,}
+{另假设直到权 $2L$ 有}
+\begin{equation}\label{eq:transverse}
+R N_v^a M^b D=0\qquad(a,b\ge0,\quad a+b\le 2L-1).
+\end{equation}
+\bi{Then there is a joint expansion at $v=w=0$ in nonnegative powers and finitely many logarithms. Its zero-power part $P_0$ has constant $D$ and obeys $\partial_{T_v}P_0=-N_vP_0$, $\partial_{T_w}P_0=-N_wP_0$, $RP_0=0$.}
+{则 $v=w=0$ 处存在非负幂和有限次对数的联合展开。零幂部分 $P_0$ 的常数为 $D$，且满足 $\partial_{T_v}P_0=-N_vP_0$、$\partial_{T_w}P_0=-N_wP_0$、$RP_0=0$。}
+\end{lemma}
+\begin{proof}
+\bi{Put $v=rt,w=t$. In $t$ the residue is $N_v+N_w+R$, and the regular part has no pole at $r=1$. Successive integration with initial data at fixed $t>0$ gives a polynomial $P(r,\log t)$ at power zero, with coefficients holomorphic near $r=1$. The transverse equation reads}
+{令 $v=rt,w=t$。关于 $t$ 的留数为 $N_v+N_w+R$，正则部分在 $r=1$ 没有极点。从固定 $t>0$ 的初值逐权积分，得零幂多项式 $P(r,\log t)$，其系数在 $r=1$ 附近全纯。横向方程为}
+\[
+\partial_r P=\left(\frac{N_v}{r}+\frac{R}{r-1}\right)P,\qquad
+P(1,\log t)=\exp(M\log t)D .
+\]
+\bi{By \eqref{eq:transverse} the expression $\exp(N_v\log r)P(1,\log t)$ solves it with the apparent pole cancelled. The derivative of a difference at each weight uses only the previous weight, so uniqueness follows inductively. The radial and transverse equations give the asserted identities in $T_v,T_w$.}
+{由 \eqref{eq:transverse}，$\exp(N_v\log r)P(1,\log t)$ 消去表面极点并满足此方程。每一权的差的导数只用到前一权的差，逐权即得唯一性。合用径向与横向方程便得到关于 $T_v,T_w$ 的恒等式。}
+
+\bi{For total degree $m>0$ the radial equation now has operator $m+\partial_{\log v}+\partial_{\log w}-(N_v+N_w+R)$ on its logarithmic coefficients. Its inverse is a finite nilpotent series in $1/m$. The right side uses only positive powers of $v,w$ times already determined terms. Each degree thus has homogeneous polynomials in $v,w$ multiplying logarithmic monomials. Convergence follows weight by weight by integrating the geometric series of the regular kernels. The powers of $1/m$ are bounded, so the power series multiplying each logarithmic monomial converge absolutely on smaller closed bidiscs. The result agrees near $r=1$ and extends throughout the small product of slit discs by \eqref{eq:radial}.}
+{对总次数 $m>0$，径向方程作用于对数系数的算子为 $m+\partial_{\log v}+\partial_{\log w}-(N_v+N_w+R)$，其逆是关于 $1/m$ 的有限幂零级数。右端只有 $v,w$ 的正次幂乘已知项。故每个次数都得到 $v,w$ 的齐次多项式乘对数单项式。逐权积分正则核的几何级数即得收敛性。由于 $1/m$ 的各幂有界，各对数单项式的系数幂级数在较小闭双圆盘上绝对收敛。所得结果先在 $r=1$ 附近与原解相等，再由 \eqref{eq:radial} 延拓到小割圆盘的整个直积内。}
+\end{proof}
+
+\bi{In checking \eqref{eq:transverse} for $L=5$, $a\ge1$ needs $D$ only through weight eight. For $a=0$ the check uses $RG_d=0$ on the entire diagonal, including the as yet unevaluated weight-nine constant. Dropping this distinction would leave a missing highest-weight condition.}
+{对 $L=5$ 核对 \eqref{eq:transverse} 时，$a\ge1$ 只需要 $D$ 到权八。$a=0$ 则用整条对角线上的 $RG_d=0$，从而涵盖尚未求出的权九常数。忽略这一区别会漏掉最高权条件。}
+
+\anchortitle{\bi{The two banks at equal moduli.}{两模相等处的边值}}
+\bi{For two rays near their cuts shrink both moduli by the same factor until the larger is inside the small bidisc. The joint series gives a uniform logarithmic bound there. Transport back by common positive scaling. Along this path $\mathrm{d}\log(v-w)$ is just the differential of the logarithm of the scale, even in the limiting equation at equal moduli. The other coefficients in \eqref{eq:face} are uniformly bounded relative to it. The length in logarithmic scale is at most a constant plus $|\log s_1|+|\log s_2|$. The shifted initial polynomial is killed by $R$. Each bank therefore extends through equal moduli under common scaling, without a new logarithmic constant. This uniform bound justifies dominated convergence in \lem{lem:moment} and rules out a contribution concentrated on $s_1=s_2$.}
+{在接近割线的两条射线上，把两个模按同一比例缩小，直到较大者也进入小双圆盘。联合级数在那里给出一致对数界。再沿共同正缩放返回，$\mathrm{d}\log(v-w)$ 恰为尺度的对数微分，在等模处的极限方程中亦然。\eqref{eq:face} 的其余系数相对于这一微分一致有界。对数尺度的路径长度至多为常数加 $|\log s_1|+|\log s_2|$。移位后的初始多项式仍被 $R$ 湮灭。因此各岸均可沿共同缩放穿过等模处，不产生新的对数常数。这一一致界保证 \lem{lem:moment} 中的支配收敛，也排除了集中于 $s_1=s_2$ 的贡献。}
+
+\subsection{\bi{Matching to the three-variable origin}{与三变量原点的匹配}}
+\bi{Set $v=w=x$, $u=1-\eta$, $\tau=4x(1-x)$ and $\delta_x=\sqrt{\eta(\eta-\tau)}$, positive for $\eta>\tau$. From \eqref{eq:dlog} we get}
+{置 $v=w=x$、$u=1-\eta$、$\tau=4x(1-x)$，令 $\delta_x=\sqrt{\eta(\eta-\tau)}$ 在 $\eta>\tau$ 取正值。由 \eqref{eq:dlog} 得}
+\begin{equation}\label{eq:transition}
+\frac{\mathrm{d}\GG}{\mathrm{d}\eta}
+=\left(\frac{B_u}{\eta}-\frac{M_u}{1-\eta}
+-\frac{Y_v+Y_w}{\delta_x}
+-\frac{(\eta-2x)Y_u}{(1-\eta)\delta_x}\right)\GG .
+\end{equation}
+\bi{For fixed $x$, the starting column is $G_d(1-x)$. Indeed on the radial segment from the corner $\Delta/z^2=\eta(\eta-4(1-x)+4(1-x)^2z)$ and the three odd kernels are $O_x(\sqrt{\eta})$ as $\eta\to0$. The singularity at $\tau$ in \eqref{eq:transition} is integrable. Continue in the local parameter $\delta_x$ to the sheet with positive root. The target is analytic there and the intermediate path deforms continuously with small $x>0$.}
+{固定 $x$ 时，起始列为 $G_d(1-x)$。事实上，从角点出发的径向段上 $\Delta/z^2=\eta(\eta-4(1-x)+4(1-x)^2z)$，三个奇核在 $\eta\to0$ 时均为 $O_x(\sqrt{\eta})$。\eqref{eq:transition} 在 $\tau$ 的奇性可积。用局部参数 $\delta_x$ 继续到正根一侧。目标函数在那里解析，中间列的路径可随充分小的 $x>0$ 连续变动。}
+
+\begin{lemma}[\bi{Matching of constants}{常数匹配}]\label{lem:match}
+\bi{Work through weight seven and set $A(x)=\exp(M\log x)D$. Suppose $B_uA(x)=(Y_v+Y_w)A(x)=0$ as polynomial identities to that weight. Then $C=\const_{u,v,w\to0}\GG$ through weight seven equals $\const_{\eta\to1}G_*$, where}
+{只取至权七，置 $A(x)=\exp(M\log x)D$。假设到此权有多项式恒等式 $B_uA(x)=(Y_v+Y_w)A(x)=0$。则 $C=\const_{u,v,w\to0}\GG$ 至权七等于 $\const_{\eta\to1}G_*$，其中}
+\begin{equation}\label{eq:limiting}
+G_*'=\left(\frac{B_u-Y_v-Y_w}{\eta}-\frac{M_u+Y_u}{1-\eta}\right)G_*,
+\qquad G_*(0)=D .
+\end{equation}
+\end{lemma}
+\begin{proof}
+\bi{First solve the limiting equation with initial value $A(x)$ instead of $D$. Write $\Lambda=1+|\log x|$. In the next bounds a factor $\Lambda^m$ is allowed, where $m$ can increase at each of finitely many weights. The actual initial value differs from $A(x)$ by $O(x\Lambda^m)$ and is annihilated by $B_u$. For $0\le\eta\le x$ its change under \eqref{eq:transition} is $O(x\sqrt{\eta/x}\,\Lambda^m)$. Indeed $|\delta_x|^{-1}\le c/\sqrt{x\eta}$ and $Y_v+Y_w$ acting on the initial value is $O(x\Lambda^m)$. The induction for the residue term uses $\int_0^\eta\sqrt{r/x}\dd r/r=2\sqrt{\eta/x}$.}
+{先把极限方程的初值从 $D$ 改为 $A(x)$。记 $\Lambda=1+|\log x|$。以下允许乘因子 $\Lambda^m$，其中 $m$ 随有限个权层的递推而增加。实际起值与 $A(x)$ 相差 $O(x\Lambda^m)$，且被 $B_u$ 湮灭。在 $0\le\eta\le x$ 上，由 \eqref{eq:transition} 引起的改变量为 $O(x\sqrt{\eta/x}\,\Lambda^m)$。这是因为 $|\delta_x|^{-1}\le c/\sqrt{x\eta}$，而 $Y_v+Y_w$ 作用于起值为 $O(x\Lambda^m)$。对留数项作归纳时用 $\int_0^\eta\sqrt{r/x}\dd r/r=2\sqrt{\eta/x}$。}
+
+\bi{On $[x,\sqrt{x}]$ the integrals of $1/\eta$ and $1/|\delta_x|$ are $O(\Lambda)$, including both sides of $\tau$. The integral of $(\eta+2x)/|\delta_x|$ is $O(\sqrt{x}\,\Lambda)$. Subtract $A(x)$, use both annihilations, and integrate by weight. At $\sqrt{x}$ both solutions differ from $A(x)$ by $O(\sqrt{x}\,\Lambda^m)$. On $[\sqrt{x},\eta_0]$, with $\eta_0<1$ fixed, the difference of the connections is bounded by $c_{\eta_0}x/\eta^2$. Its integral is $O_{\eta_0}(\sqrt{x})$, while each connection has integral norm $O_{\eta_0}(\Lambda)$. Triangular induction gives an $o(1)$ difference at any fixed $\eta_0\in(0,1)$. In particular the moving branch point does not shift the constant.}
+{在 $[x,\sqrt{x}]$ 上，$1/\eta$ 与 $1/|\delta_x|$ 的积分均为 $O(\Lambda)$，其中包含 $\tau$ 两侧。$(\eta+2x)/|\delta_x|$ 的积分为 $O(\sqrt{x}\,\Lambda)$。扣掉 $A(x)$，用两条湮灭关系逐权积分。在 $\sqrt{x}$ 处两解都与 $A(x)$ 相差 $O(\sqrt{x}\,\Lambda^m)$。对固定的 $\eta_0<1$，在 $[\sqrt{x},\eta_0]$ 上两联络之差由 $c_{\eta_0}x/\eta^2$ 控制，其积分为 $O_{\eta_0}(\sqrt{x})$，而各自的积分范数为 $O_{\eta_0}(\Lambda)$。逐权归纳得任意固定 $\eta_0\in(0,1)$ 处两解之差为 $o(1)$。特别地，移动的分歧点没有改变常数项。}
+
+\bi{Near the triple origin, $y_r/u_r$ is an analytic unit equal to $1$ at the origin on the positive-root branch. Thus the only singular forms are $\mathrm{d}\log u_r$. Successive integration of the analytic forms and the simple logarithmic forms gives a convergent joint power--logarithm expansion. For example one may integrate successively in the three coordinates from a small base point. Primitive terms of positive degree have denominators that are positive integers, and degree zero adds at most one logarithm at each step. For fixed sufficiently small $u=1-\eta_0>0$, the resulting zero-power polynomial on $v=w=x$ agrees with the limiting solution since their difference tends to zero. Setting $\log x=0$ in that polynomial replaces $A(x)$ by $D$. Only now take the constant in $u$. This yields \eqref{eq:limiting}.}
+{在三变量原点附近，正根支上的 $y_r/u_r$ 是常数项为 $1$ 的解析单位，故奇异形式只有 $\mathrm{d}\log u_r$。逐次积分解析形式与简单对数形式即得收敛的联合幂对数展开。例如，可从小基点沿三个坐标依次积分，正次数项的原函数只引入正整数分母，零次数每步至多增加一次对数。先固定充分小的 $u=1-\eta_0>0$，所得 $v=w=x$ 上的零幂多项式与极限解相等，因为两个对数多项式之差趋于零。在该多项式中令 $\log x=0$，就把 $A(x)$ 换为 $D$。此后才取 $u$ 的常数项，得 \eqref{eq:limiting}。}
+\end{proof}
+
+\subsection{\bi{Regularized periods and the sine operator}{正则化周期与正弦算子}}\label{sec:period}
+\bi{Both \eqref{eq:diag} and \eqref{eq:limiting} use the binary kernels \cite{hpl} $0=\mathrm{d}t/t$, $1=\mathrm{d}t/(1-t)$. In this convention the leftmost letter is the outer integral. Let $I(w)$ be the constant at $1$ with regularized base point $0$. Then $I(\varnothing)=1$, $I(0)=I(1)=0$, and}
+{方程 \eqref{eq:diag} 与 \eqref{eq:limiting} 均用二字母核 \cite{hpl} $0=\mathrm{d}t/t$、$1=\mathrm{d}t/(1-t)$。此约定下，最左字母代表最外层积分。记以 $0$ 为正则化基点时在 $1$ 的常数为 $I(w)$。则 $I(\varnothing)=1$，$I(0)=I(1)=0$，且}
+\[
+I(0^{a_1-1}1\cdots0^{a_d-1}1)=\zeta(a_1,\ldots,a_d)
+=\sum_{n_1>\cdots>n_d\ge1}\prod_r n_r^{-a_r},\qquad a_1>1 .
+\]
+\bi{The equality follows by the geometric series for $1/(1-t)$. Here is a finite prescription for all periods needed. At weight $k\le8$ take all $2^k$ words as unknowns. Impose reversal with interchange $0\leftrightarrow1$ and the shuffle of each pair of shorter words with total weight $k$. These identities follow by substitution $t\mapsto1-t$ and partition of product simplices on $[\epsilon,1-\epsilon]$, followed by the constant term in $\log\epsilon$. Endpoint expansions justify simultaneous regularization. For convergent indices also impose the nested-sum product obtained by interleaving the indices and adding tied exponents.}
+{等式由 $1/(1-t)$ 的几何级数展开得到。所需全部周期可用以下有限方法确定。在权 $k\le8$，以所有 $2^k$ 个词为未知数，施加反序交换 $0\leftrightarrow1$ 的对偶关系，以及总权为 $k$ 的每对较短词的洗牌关系。它们源自 $[\epsilon,1-\epsilon]$ 上的代换 $t\mapsto1-t$ 和乘积单纯形的分割，再取 $\log\epsilon$ 的常数项。端点展开保证可同时正则化。对收敛指标再施加嵌套和乘积关系，即将两组指标交错排列，指标相等时指数相加。}
+
+\bi{The only divergent sum factor used is the single index $1$ multiplied by a convergent index vector $b'$. Let $H_N(b')$ denote its truncated sum and $H_N$ the harmonic number. The identity}
+{唯一用到的发散因子为单指标 $1$，其乘数是收敛指标组 $b'$。记后者的截断和为 $H_N(b')$，调和数为 $H_N$。恒等式}
+\[
+\Li_{1,b'}(t)-\zeta(b')\Li_1(t)=
+\sum_{n\ge1}\frac{t^n}{n}\big(H_{n-1}(b')-\zeta(b')\big)
+\]
+\bi{has an absolutely convergent right side at $1$, since the tail is $O((1+\log n)^d/n)$. Its limit is also the finite nested sum regularized by subtraction of $\zeta(b')H_N$, as $H_N(H_N(b')-\zeta(b'))\to0$. This proves the required regularized product. Include the single zeta values, using $\zeta_4=2\zeta_2^2/5$, $\zeta_6=8\zeta_2^3/35$, $\zeta_8=24\zeta_2^4/175$, and include $\zeta(5,3)$ at weight eight. The rational elimination test is full rank $2^k$ with zero residual at each weight $2,\ldots,8$. Only the resulting identities are needed, with no independence assumption on periods.}
+{的右端在 $1$ 绝对收敛，因为尾差为 $O((1+\log n)^d/n)$。由于 $H_N(H_N(b')-\zeta(b'))\to0$，其极限也等于有限嵌套和减去 $\zeta(b')H_N$ 的正则化极限。这就证明了所用的正则化乘积关系。加入单 zeta 值，使用 $\zeta_4=2\zeta_2^2/5$、$\zeta_6=8\zeta_2^3/35$、$\zeta_8=24\zeta_2^4/175$，权八再加入 $\zeta(5,3)$。有理消元的检验条件是每权 $2,\ldots,8$ 均达到满秩 $2^k$ 且余式为零。这里只用所得恒等式，无需假设周期线性无关。}
+
+\bi{Across a cut the logarithm $T_r$ shifts by $\pm\mathrm{i}\pi$. Consequently its divided difference on the zero-power polynomial is $\sin(\pi\partial_{T_r})/\pi$. Define}
+{跨越割线时，对数 $T_r$ 平移 $\pm\mathrm{i}\pi$。因而零幂多项式上的归一化差分为 $\sin(\pi\partial_{T_r})/\pi$。定义}
+\begin{equation}\label{eq:sine}
+\begin{aligned}
+\mathscr{S}(A)&=\sum_{m\ge0}\frac{(-6\zeta_2)^m A^{2m+1}}{(2m+1)!},\qquad D_r'=-M_r-Y_r,\\
+V_2&=\mathscr{S}(-N_w)\mathscr{S}(-N_v)D,\qquad
+V_3=\mathscr{S}(D_w')\mathscr{S}(D_v')\mathscr{S}(D_u')C .
+\end{aligned}
+\end{equation}
+\bi{These are finite sums. They give exactly the regularized constants of the cut columns, by \lem{lem:face} and $y_r/u_r\to1$. Commutation is needed only on the actual logarithmic polynomial. No matrix commutation on arbitrary inputs is assumed. On the banks the differential forms agree, so the columns with these constants determine the discontinuities by induction on weight. Columns of weight below $j$ vanish for a $j$-fold cut.}
+{这些和均有限。由 \lem{lem:face} 和 $y_r/u_r\to1$，它们恰给出割列的正则化常数。交换性只需在实际的对数多项式上成立，无需假设矩阵对任意输入交换。各岸的微分形式相同，故由这些常数逐权即可确定不连续度。$j$ 重割在权小于 $j$ 时恒为零。}
+
+\bi{For clarity, the finite tests give $231,301,151,207$ nonzero slots for $D,C,V_2,V_3$ respectively, at weight cutoffs $8,7,10,10$. The four-loop projection of $V_3$ at weight eight vanishes. At weight seven the three contractions by $\mathfrak{a}_{4}(M_r,B_r,Y_r)$ give $(101/160,-101/160,-31/32)\zeta_2^2$ for each $r$. A separate check on the vanishing constant follows from the fixed-order expansion of the remainder \cite[(4.10)--(4.12)]{origin}. Through four loops its power-zero part is a constant plus quadratic terms. The power-zero part of $Y$ is $3\zeta_2+\sum T_r^2/2$. Thus the four-loop exponential coefficient is even under simultaneous reversal of all $T_r$, and every triple sine term has odd total order. No all-order origin conjecture enters.}
+{具体的有限检验给出 $D,C,V_2,V_3$ 在分别截至权 $8,7,10,10$ 时的非零槽数 $231,301,151,207$。$V_3$ 的权八四圈投影为零。权七处，对每个 $r$ 用 $\mathfrak{a}_{4}(M_r,B_r,Y_r)$ 收缩得到 $(101/160,-101/160,-31/32)\zeta_2^2$。也可用余项的固定阶展开 \cite[(4.10)--(4.12)]{origin} 交叉核对零常数。直到四圈，余项的零幂部分是常数加二次齐次项，而 $Y$ 的零幂部分是 $3\zeta_2+\sum T_r^2/2$。故指数展开的四圈系数在所有 $T_r$ 同时反号时为偶，三重正弦算子各项总阶均为奇。此处不使用全圈原点猜想。}

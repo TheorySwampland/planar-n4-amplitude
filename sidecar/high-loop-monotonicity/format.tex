@@ -1,0 +1,146 @@
+% The two editions share displays, cross-references and bibliographic data.
+\ifdefined\ChineseEdition
+  \newcommand{\bi}[2]{#2}
+\else
+  \newcommand{\bi}[2]{#1}
+\fi
+\usepackage[a4paper,left=28mm,right=28mm,top=26mm,bottom=26mm,
+            headheight=15pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{LibertinusSerif}[
+  Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,
+  BoldFont=*-Bold,BoldItalicFont=*-BoldItalic,Ligatures=TeX]
+\setsansfont{LibertinusSans}[
+  Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic]
+\setmonofont{lmmono10-regular.otf}[Scale=0.88]
+\setmathfont{LibertinusMath-Regular.otf}
+\ifdefined\ChineseEdition
+  \usepackage{xeCJK}
+  \defaultCJKfontfeatures{}
+  \setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolSong-Bold.otf]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+  \setCJKmonofont{FandolFang-Regular.otf}
+  \renewcommand{\proofname}{证明}
+  \renewcommand{\refname}{参考文献}
+\fi
+\usepackage{xcolor,booktabs,array,needspace,fancyhdr,titlesec}
+\ifdefined\BriefEdition\else
+  \usepackage{tikz}
+  \usetikzlibrary{calc}
+\fi
+\definecolor{ink}{HTML}{1C2C44}
+\definecolor{accent}{HTML}{126060}
+\definecolor{quiet}{HTML}{425769}
+\definecolor{hair}{HTML}{9DAFAF}
+\usepackage[unicode,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+            bookmarksnumbered=true,pdfdisplaydoctitle=true]{hyperref}
+\usepackage{bookmark}
+% The local theorem style has a standard amsthm fallback for distribution.
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
+  \newtheoremstyle{TheoremStyle}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+  \newtheoremstyle{RemarkStyle}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+  \theoremstyle{TheoremStyle}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{RemarkStyle}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+}
+\ifdefined\ChineseEdition
+  \newtheoremstyle{ChineseTheorem}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{\enspace}{0pt}{}
+  \theoremstyle{ChineseTheorem}
+  \newtheorem{cnstatement}[definition]{物理陈述}
+  \let\statement\cnstatement
+  \let\endstatement\endcnstatement
+  \newtheorem{cnlemma}[definition]{引理}
+  \newtheorem{cntheorem}[definition]{定理}
+  \newtheorem*{cnremark}{注}
+  \newtheorem*{cnfact}{事实}
+  \let\lemma\cnlemma
+  \let\endlemma\endcnlemma
+  \let\theorem\cntheorem
+  \let\endtheorem\endcntheorem
+  \let\remark\cnremark
+  \let\endremark\endcnremark
+  \let\fact\cnfact
+  \let\endfact\endcnfact
+\fi
+\ifdefined\BriefEdition
+  \newcommand{\docname}{\bi{What the four- and five-loop derivative bounds would imply}{六点 MHV 振幅四、五圈导数界的意义}}
+  \newcommand{\shortname}{\bi{Six-point MHV amplitude}{六点 MHV 振幅}}
+  \newcommand{\doclabel}{\bi{Research significance}{成果重要性说明}}
+\else
+  \newcommand{\docname}{\bi{Complete monotonicity at four and five loops in the six-point MHV amplitude}{六点 MHV 振幅四圈与五圈系数的完全单调性}}
+  \newcommand{\shortname}{\bi{The six-point MHV amplitude at four and five loops}{六点 MHV 振幅的四圈与五圈系数}}
+  \newcommand{\doclabel}{\bi{Conditional result}{条件性结果}}
+\fi
+\hypersetup{pdftitle={\docname},pdfauthor={},pdfcreator={XeLaTeX},
+  pdfsubject={\bi{Planar N=4 super Yang--Mills theory, BDS-like normalization}{平面 N=4 超杨--米尔斯理论，BDS-like 归一化}},
+  pdfkeywords={\bi{MHV, complete monotonicity, dispersion, moments, BDS-like}{MHV，完全单调性，色散关系，矩，BDS-like}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{quiet}\shortname}
+\fancyhead[R]{\sffamily\small\color{quiet}\doclabel}
+\fancyfoot[C]{\small\color{ink}\thepage}
+\renewcommand{\headrule}{\color{hair}\hrule width\headwidth height 0.35pt}
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\color{ink}\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{0.78em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{0.72em}{}
+\titlespacing*{\section}{0pt}{2.1ex plus 0.4ex minus 0.3ex}{0.75ex}
+\titlespacing*{\subsection}{0pt}{1.5ex plus 0.2ex}{0.48ex}
+\renewcommand{\baselinestretch}{\bi{1.055}{1.20}}
+\setlength{\parskip}{\bi{3.8pt}{4pt} plus 0.9pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.4em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt}
+\raggedbottom
+\clubpenalty=6500
+\widowpenalty=6500
+\displaywidowpenalty=8000
+\allowdisplaybreaks[1]
+\newcommand{\heading}[1]{%
+  \thispagestyle{opening}%
+  \pdfbookmark[0]{\docname}{front}%
+  {\sffamily\bfseries\small\color{accent}\doclabel\par}%
+  \vspace{0.35em}%
+  {\fontsize{\bi{21}{\ifdefined\BriefEdition 17.5\else 20\fi}}{25}\selectfont\bfseries\color{ink}#1\par}%
+  \vspace{0.5em}{\color{accent}\hrule height 0.75pt}\vspace{0.65em}}
+\newcommand{\topic}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\sect}[1]{\bi{Section~}{第~}\ref{#1}\bi{}{~节}}
+\newcommand{\lem}[1]{\bi{Lemma~}{引理~}\ref{#1}}
+\newcommand{\thm}[1]{\bi{Theorem~}{定理~}\ref{#1}}
+\newcommand{\eqlabel}[1]{\label{eq:#1}}
+\newcommand{\ee}[1]{\eqref{eq:#1}}
+\newcommand{\arxivref}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern0.12em#1}}
+\newcommand{\journalref}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\dif}{\mathrm{d}}
+\newcommand{\eeu}{\mathrm{e}}
+\newcommand{\Amp}{\mathcal{E}}
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\cut}{\mathcal{D}}
+\newcommand{\slit}{\mathcal{U}}
+\newcommand{\GG}{\mathbf{G}}
+\newcommand{\const}{\operatorname{ct}}
+\newcommand{\hh}{\mathsf{H}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\chart}{\mathcal{C}}
+\newcommand{\dom}{\mathcal{R}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\QEDref}[1]{\bi{Appendix~}{附录~}\ref{#1}}
+\newcommand{\anchortitle}[1]{\par\smallskip\noindent\textbf{\color{accent}#1}\enspace}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{section}

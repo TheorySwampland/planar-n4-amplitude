@@ -1,0 +1,181 @@
+\section{\bi{From a finite partition to an inequality on every box}{从有限分割到逐盒不等式}}\label{sec:enclosure}
+\bi{We give the argument in exact arithmetic with outward bounds. This specifies the inequalities that a finite certificate must establish. In the four-loop system the majorants are componentwise. In the five-loop systems use the Euclidean norm at each weight after a dyadic change of basis $f_k=X_k g_k$ with $X_0=1$, $X_D=\sigma_j$. Denote the transformed differential by $\mathcal{M}_k$ acting on the concatenated input $a\otimes g_{k-1}$ for a direction $a$ in the primitives. The bound $\|\mathcal{M}_k\|_2\le\kappa=1+2^{-132}$ and the floating-point hypotheses are detailed in \QEDref{sec:arithmetic}. For four loops set $g=f$.}
+{本节在精确算术中给出向外取界的论证，确定有限证书必须证明的不等式。四圈系统逐分量作控制。五圈系统经过二进制有理基变换 $f_k=X_k g_k$，其中 $X_0=1$、$X_D=\sigma_j$，再在每权取欧氏范数。将变换后的微分写作 $\mathcal{M}_k$，它对原函数方向 $a$ 作用于拼接输入 $a\otimes g_{k-1}$。界 $\|\mathcal{M}_k\|_2\le\kappa=1+2^{-132}$ 及浮点假设详见 \QEDref{sec:arithmetic}。四圈取 $g=f$。}
+
+\subsection{\bi{Transport of the centre}{中心值的输运}}
+\bi{First reach a point common to every chart by increasing $z$ from $0$ to $1$ along $(s,t)=z(2,1/2)$ on the face, or $a=z(1,1/3,1/7)$ in the bulk. These give $\xi_i=1$ in \eqref{eq:chart}. Start with \eqref{eq:sine}. For an initial step of size $h$, the bulk logarithmic constants for the rescaled step are $-\log h+(0,\log3,\log7)$ componentwise. On the face only the two modulus logarithms translate, by $\log(2h)$ and $\log(h/2)$. The diagonal residue kills the polynomial. All translations are finite matrix exponentials because the system is graded.}
+{先沿面内 $(s,t)=z(2,1/2)$ 或体内 $a=z(1,1/3,1/7)$ 将 $z$ 从 $0$ 增至 $1$，到达所有图的公共点，此处 \eqref{eq:chart} 中的 $\xi_i=1$。起值取 \eqref{eq:sine}。若首步长为 $h$，则缩放后体内三个对数常数为逐分量的 $-\log h+(0,\log3,\log7)$。面上只平移两模长的对数，平移量为 $\log(2h)$ 和 $\log(h/2)$，对角留数湮灭该多项式。由于系统分权，所有平移均由有限矩阵指数给出。}
+
+\bi{From the common point travel backwards along the chart diagonal to its zero vertex. The last reverse segment $\xi_i=t z$ ends the inverse computation at the constant for $\log z=0$, which means $-\log\xi_i=-\log t$. To obtain the vertex constant with all logarithms zero one must subsequently apply $\exp((\log t)\sum_i Z_i)$ in the corresponding basis. The actual logarithm of $t$ is required even when all endpoints are dyadic.}
+{从公共点沿图的对角线逆行至零顶点。最后一段 $\xi_i=t z$ 的逆算给出 $\log z=0$ 的常数，即 $-\log\xi_i=-\log t$。为获得所有对数为零时的顶点常数，还须在相应基上作用 $\exp((\log t)\sum_i Z_i)$。即便所有端点都是二进制有理数，也必须使用 $t$ 的实际对数。}
+
+\bi{Represent an ordinary interval by $[c-h,c+h]$ with $0<h<c$, and an interval touching zero by $(0,h]$ with $c=0$. The centre of the latter means power zero and $\lambda=\log(h/\xi)=0$, a tangential value. For its lower half apply $\exp(Z_i\log2)$. For its upper half reach the centre $3h/4$ by a first segment of length $\delta$ with translation $\exp(Z_i\log(h/\delta))$ and subsequent ordinary segments. For ordinary halves transport from the old centre. Other zero axes always use their current tangential values.}
+{普通区间写作 $[c-h,c+h]$，其中 $0<h<c$。触零区间写作 $(0,h]$，记 $c=0$，其中心意指取零幂及 $\lambda=\log(h/\xi)=0$ 的切向值。进入下半区间时作用 $\exp(Z_i\log2)$。进入上半区间时，先走长度为 $\delta$ 的首段并按 $\exp(Z_i\log(h/\delta))$ 平移，再经普通段到达中心 $3h/4$。普通区间的两个子区间从原中心输运。其余触零轴始终取当前切向值。}
+
+\bi{For one straight segment rescale its parameter to $0<z\le1$. Write $zL'(z)=\sum_{n\ge0}d_nz^n$ and $g_k=\sum_{n,p}g^k_{n,p}z^n\log^p z$. At weight $k$ write $M_k(a)x=\mathcal{M}_k(a\otimes x)$ with the analogous unscaled action at four loops. Coefficient comparison gives}
+{将每条直线段的参数缩放到 $0<z\le1$。写 $zL'(z)=\sum_{n\ge0}d_nz^n$、$g_k=\sum_{n,p}g^k_{n,p}z^n\log^p z$。在权 $k$ 写 $M_k(a)x=\mathcal{M}_k(a\otimes x)$，四圈用相应的未缩放作用。比较系数得}
+\begin{equation}\label{eq:step}
+\begin{aligned}
+(p+1)g^k_{0,p+1}&=M_k(d_0)g^{k-1}_{0,p},\\
+n g^k_{n,p}&=\sum_{h=0}^n M_k(d_{n-h})g^{k-1}_{h,p}-(p+1)g^k_{n,p+1}\quad(n>0).
+\end{aligned}
+\end{equation}
+\bi{Increase weight and, for positive powers, decrease logarithmic degree. At $z=1$ only $p=0$ survives. For inverse transport subtract the sum of the positive powers from the known endpoint at each weight. These powers use only the starting data of lower weights.}
+{先升权，对正幂部分再降对数次数。在 $z=1$ 只有 $p=0$ 留下。逆向输运时，在每一权从已知末值扣去正幂之和即可。这些正幂只需低权的起始数据。}
+
+\anchortitle{\bi{Five-loop transport.}{五圈输运}}
+\bi{After extracting a power of $z$, each remaining polynomial $P(z)$ has degree at most six and $P_0>0$. For $b=zP'/P$ compute through $N=28$ using}
+{提出 $z$ 的幂后，各剩余多项式 $P(z)$ 次数至多六且 $P_0>0$。对 $b=zP'/P$ 用下式计算至 $N=28$，}
+\begin{equation}\label{eq:polylog}
+P_0 b_n=n P_n-\sum_{h=1}^n P_h b_{n-h},\qquad
+\sum_{n>N}|b_n|\le
+\frac{\sum_{h\ge1}|P_h|\sum_{m=N+1-h}^N|b_m|}
+{P_0-\sum_{h\ge1}|P_h|}.
+\end{equation}
+\bi{Here $b_0=0$. The denominator must have a positive lower bound, or the step is shortened. The estimate follows by summing the recurrence beyond $N$ and moving the unknown tail to the left. Combining directions gives $B_i\ge\sum_{n\ge i}\|d_n\|_2$. By \eqref{eq:step} a bound on $\sum_{n>N}\|g^k_{n,p}\|_2$ is}
+{此处 $b_0=0$。分母须有正下界，否则缩短步长。将超过 $N$ 的递推求和，再把未知尾和移到左端，就得到此界。合并各方向得 $B_i\ge\sum_{n\ge i}\|d_n\|_2$。由 \eqref{eq:step}，$\sum_{n>N}\|g^k_{n,p}\|_2$ 的上界可取}
+\begin{equation}\label{eq:step-tail}
+R^k_p=\frac{\kappa\left(B_0 R^{k-1}_p+
+\sum_{h=0}^N B_{N+1-h}\|g^{k-1}_{h,p}\|_2\right)+(p+1)R^k_{p+1}}{N+1}.
+\end{equation}
+\bi{Indeed, the previous weight contributes its full tail multiplied by $B_0$ and each known term multiplied by the complementary tail. The denominator uses $n\ge N+1$. All absent degrees have bound zero.}
+{这是因为前一权的完整尾部乘 $B_0$，每个已知项乘相应的互补尾部。分母使用 $n\ge N+1$。不存在的次数取界零。}
+
+\anchortitle{\bi{Four-loop transport.}{四圈输运}}
+\bi{Write $P_l=z^{d_l}g_l(z)$ on the segment and $\mathcal{R}=\sum_l d_l C_l$. At radius $r=4$ require all denominators below to be positive and put}
+{在段上写 $P_l=z^{d_l}g_l(z)$、$\mathcal{R}=\sum_l d_l C_l$。取半径 $r=4$，要求下式各分母为正，并置}
+\[
+b_l=\frac{\sum_{i\ge1}i|g_{li}|r^i}{g_{l0}-\sum_{i\ge1}|g_{li}|r^i}.
+\]
+\bi{The geometric series bounds the absolute coefficient sum of $zg_l'/g_l$ at $r$ by $b_l$. For $N_p\ge\sum_{n\ge1}|f_{n,p}|r^n$ the componentwise triangular majorant is defined by}
+{由几何级数，$b_l$ 控制 $zg_l'/g_l$ 在 $r$ 处的绝对系数和。取逐分量三角控制量 $N_p\ge\sum_{n\ge1}|f_{n,p}|r^n$，递推定义为}
+\[
+N_p=|\mathcal{R}|N_p+\sum_l |C_l|b_l\big(N_p+|f_{0,p}|\big)+(p+1)N_{p+1}.
+\]
+\bi{The matrices on the right act only on lower weights. The bound follows from $1/n\le1$ in \eqref{eq:step}. Keeping $n\le44$ leaves at most $4^{-45}N_0$ at $z=1$. The short convolution for $v=(zg_l'/g_l)f_p$ is $g_{l0}v_n=\sum_{i\ge1}g_{li}(i f_{n-i,p}-v_{n-i})$ with negative indices zero.}
+{右端矩阵只作用于较低权。此界来自 \eqref{eq:step} 的 $1/n\le1$。保留 $n\le44$ 时，$z=1$ 的余项至多 $4^{-45}N_0$。对 $v=(zg_l'/g_l)f_p$ 用短卷积 $g_{l0}v_n=\sum_{i\ge1}g_{li}(i f_{n-i,p}-v_{n-i})$，负下标取零。}
+
+\subsection{\bi{Variation in ordinary coordinates}{普通坐标上的变化量}}
+\bi{Fix all zero axes at their tangential centres. For the ordinary coordinates set $\xi_i=c_i+h_i y_i$, $|y_i|\le1$. Write $\mathscr{E}=\sum y_i\partial_{y_i}$, and $P^{[n]}$ for the sum of absolute coefficients of total degree $n$. Since the expanded units have nonnegative coefficients, their sums are obtained by setting all $y_i$ equal.}
+{暂将所有触零轴固定在切向中心。普通坐标写为 $\xi_i=c_i+h_i y_i$、$|y_i|\le1$。记 $\mathscr{E}=\sum y_i\partial_{y_i}$，以 $P^{[n]}$ 表示总次数 $n$ 的系数绝对值之和。由于单位多项式展开后系数非负，将所有 $y_i$ 置为同一变量即可求得这些和。}
+
+\bi{At five loops keep degrees through $K=4$. For $b=\mathscr{E} P/P$ the analogue of \eqref{eq:polylog} is}
+{五圈保留至 $K=4$ 次。对 $b=\mathscr{E} P/P$，\eqref{eq:polylog} 的对应式为}
+\begin{equation}\label{eq:ordinary}
+\begin{aligned}
+P_0b_\nu&=|\nu|P_\nu-\sum_{0<|\mu|,\ \mu\le\nu}P_\mu b_{\nu-\mu},\\
+\sum_{i>K} b^{[i]}&\le
+\frac{\sum_{j>K}jP^{[j]}+\sum_{j\ge1}P^{[j]}
+\sum_{h=\max(1,K+1-j)}^K b^{[h]}}
+{P_0-\sum_{j\ge1}P^{[j]}} .
+\end{aligned}
+\end{equation}
+\bi{For an extracted monomial the corresponding scalar tail is $(h_i/c_i)^{K+1}/(1-h_i/c_i)$ times its exponent. Combine using the norms of the directions. The ordinary Taylor recurrence is \eqref{eq:step} with multi-index convolution, divisor $|\nu|$ and no logarithms or constant connection term. In \eqref{eq:step-tail} replace $N$ by $K$, $B_0$ by $B_1$, and the finite sum by its multi-index version. The sum of the nonconstant norms and this remainder enlarge the centre radius to a ball $v_k$ valid on the entire ordinary face. Retain the signed polynomial for the last projection. An odd exponent in any coordinate costs the absolute coefficient bound. A monomial with all exponents even contributes at least the minimum of zero and its coefficient lower endpoint. This is a one-sided estimate.}
+{提出的单项式贡献标量尾界 $(h_i/c_i)^{K+1}/(1-h_i/c_i)$ 乘相应指数。按方向范数合并。普通 Taylor 递推为 \eqref{eq:step} 的多指标卷积形式，除以 $|\nu|$，无对数及常联络项。在 \eqref{eq:step-tail} 中将 $N$ 换成 $K$、$B_0$ 换成 $B_1$，有限和换成多指标形式。把非常数项的范数和及此余项加到中心半径，得对整个普通面有效的球 $v_k$。最终投影另保留带符号多项式。任一坐标有奇次幂时扣去系数的绝对值界。全偶次单项式的贡献至少为零与系数下端中的较小者。这是单侧估计。}
+
+\bi{At four loops retain degrees one and two. For a normalized unit $1+V$ set $v_n=V^{[n]}$, $\beta=\sum_{n\ge1}v_n<0.95$. The first two homogeneous parts of $\mathscr{E}\log(1+V)$ are $V_1,2V_2-V_1^2$. Majorizing its geometric expansion and removing the first two degrees gives the tail}
+{四圈保留一、二次项。对归一化单位 $1+V$ 置 $v_n=V^{[n]}$，要求 $\beta=\sum_{n\ge1}v_n<0.95$。$\mathscr{E}\log(1+V)$ 的前两次齐次部分为 $V_1,2V_2-V_1^2$。控制几何级数展开再扣去前两次，得尾界}
+\[
+\frac{\sum n v_n}{1-\beta}-v_1-2v_2-v_1^2 .
+\]
+\bi{Add the extracted monomial tails as above. If $\mathscr{E} f=A f$, the homogeneous pieces are $f_1=A_1 f_0$, $2f_2=A_2 f_0+A_1 f_1$. For an edge of the triangular system let $a_1,a_2,a_*$ majorize the two degrees and the remaining tail of its connection, and $R$ the tail bound of its source component. Its contribution to the target tail is at most}
+{另按上法加上提出单项式的尾界。若 $\mathscr{E} f=A f$，齐次部分满足 $f_1=A_1 f_0$、$2f_2=A_2 f_0+A_1 f_1$。对三角系统的一条边，以 $a_1,a_2,a_*$ 控制该边联络的一、二次项及其余尾和，$R$ 为源分量尾界。它对目标尾部的贡献至多为}
+\[
+\frac{a_*|f_0|+(a_2+a_*)f^{[1]}+(a_1+a_2+a_*)(f^{[2]}+R)}{3}.
+\]
+\bi{This uses $1/n\le1/3$ and gives the componentwise enclosure $v$. In both systems a failed convergence condition calls for subdivision, never a successful leaf.}
+{这里用 $1/n\le1/3$，得到逐分量包络 $v$。在两种系统中，收敛条件未满足的盒子必须继续细分，不能作为成功叶。}
+
+\subsection{\bi{Intervals touching a singular face}{触及奇异面的区间}}
+\bi{Let $S_0$ be the set of axes touching zero. For these set $y_i=\xi_i/h_i$, $\lambda_i=-\log y_i\ge0$. An expansion term has positive-power support $I=\supp\nu\subseteq S_0$ and exterior logarithmic exponent $p$ on $S_0\setminus I$, extended by zero on $I$. By \lem{lem:residue}, the coefficient of $\lambda^p$ in the power-zero part along the exterior axes uses the row}
+{设 $S_0$ 为触零轴集。对这些轴置 $y_i=\xi_i/h_i$、$\lambda_i=-\log y_i\ge0$。每个展开项有正幂支集 $I=\supp\nu\subseteq S_0$，以及定义在 $S_0\setminus I$ 上的外部对数指数 $p$，在 $I$ 上将它补零。由 \lem{lem:residue}，沿外部各轴取零幂后，$\lambda^p$ 的系数对应行}
+\begin{equation}\label{eq:rows}
+q_p=e_{\mathrm{top}}^{\mathsf{T}}\prod_{i\in S_0}\frac{Z_i^{p_i}}{p_i!}.
+\end{equation}
+\bi{Compute these rows first over the rationals. At five loops replace the row by $q_p X_{D-|p|}/\sigma_j$. This tests the normalized density. The tangential constant in all other axes incorporates the current scales $h_i$. We need a uniform bound for the part with support exactly $I\ne\varnothing$, at any ordinary point in the box.}
+{先用有理数计算这些行。五圈再将行换成 $q_p X_{D-|p|}/\sigma_j$，以检验归一化密度。其他轴的切向常数已包含当前尺度 $h_i$。现在要在盒内任意普通点，一致控制支集恰为 $I\ne\varnothing$ 的部分。}
+
+\bi{Expand each unit polynomial in the $I$ variables, putting all other zero axes at their tangential centres. Divide its positive-degree coefficient sums by a positive lower bound on its constant and call the bounds $v_n$. Nonnegative polynomial coefficients allow us to use upper endpoints for the ordinary variables in the numerator. Require $\beta=\sum_{n\ge1}v_n<0.94$. For the absolute degree sums of the Euler logarithmic derivative use}
+{对每个单位多项式按 $I$ 中的变量展开，其他触零轴均固定在切向中心。将正次系数绝对和除以常数项的正下界，记所得上界为 $v_n$。多项式系数非负，故分子中普通变量可取上端。要求 $\beta=\sum_{n\ge1}v_n<0.94$。Euler 对数导数的各次绝对和由下式控制，}
+\begin{equation}\label{eq:bucket}
+ b_n=n v_n+\sum_{h=1}^{n-1} v_h b_{n-h}\quad(1\le n<J),\qquad
+ b_{\ge J}=\frac{\sum_{n\ge1} n v_n}{1-\beta}-\sum_{n=1}^{J-1}b_n ,
+\end{equation}
+\bi{where $J=4$ at four loops and $J=5$ at five loops. The subtraction uses the same majorant coefficients in both terms, so it gives the tail of a nonnegative formal series.}
+{其中四圈取 $J=4$，五圈取 $J=5$。减法的两项使用同一组控制级数系数，故得到的是非负形式级数的尾和。}
+
+\begin{lemma}[\bi{Uniform bound for a positive-power support}{固定正幂支集的一致界}]\label{lem:tail}
+\bi{At five loops let $z_i$ denote the direction of $Z_i$ in the primitive basis. Set $B_0=\|\sum_{i\in I} z_i\|_2$, $Z=\sum_{i\in I}\|z_i\|_2$ and obtain $B_n$ for $n>0$ by summing \eqref{eq:bucket} times the direction norms. Define bounds $Y^k_{n,m}$ by}
+{在五圈，以 $z_i$ 表示 $Z_i$ 在原函数基中的方向。置 $B_0=\|\sum_{i\in I} z_i\|_2$、$Z=\sum_{i\in I}\|z_i\|_2$，对 $n>0$ 将 \eqref{eq:bucket} 乘相应方向范数再相加得到 $B_n$。递推定义控制量 $Y^k_{n,m}$，}
+\begin{equation}\label{eq:Y}
+\begin{aligned}
+ Y^k_{0,0}&=\sup_{x\in v_k}\|x\|_2,\qquad
+ Y^k_{0,m+1}=\kappa Z Y^{k-1}_{0,m},\\
+ n Y^k_{n,m}&=Y^k_{n,m+1}+\kappa\sum_{j=0}^{n}B_jY^{k-1}_{n-j,m}
+ \qquad(n>0).
+\end{aligned}
+\end{equation}
+\bi{All degrees at least $J$ are combined at index $J$ by convolution with the rule $(i,j)\mapsto\min(J,i+j)$ and divisor $J$. Then a bound for the norm at weight $k$ on support exactly $I$ is}
+{将所有至少 $J$ 次的项合并在下标 $J$，卷积按 $(i,j)\mapsto\min(J,i+j)$ 归类，除数用 $J$。则在恰为 $I$ 的支集上，权 $k$ 的范数上界为}
+\begin{equation}\label{eq:T}
+ T_I^k=\sum_{n=|I|}^{J}\sum_{m\ge0}
+ \frac{Y^k_{n,m}}{m!}\left(\frac{3m}{8d}\right)^m,\qquad
+ d=\begin{cases}n& |I|=1,\\1& |I|>1,\end{cases}
+\end{equation}
+\bi{where the power factor is $1$ at $m=0$. At four loops use componentwise absolute values, $B_0=|\sum_{i\in I}Z_i|$, $Z=\sum_{i\in I}|Z_i|$, $B_n=\sum_l|C_l|b_{l,n}$, $\kappa=1$ and $T_I=\sum_{n\ge|I|,m}Y_{n,m}$ with the same grouping of degrees.}
+{约定 $m=0$ 时幂因子为 $1$。在四圈，改用逐分量绝对值，取 $B_0=|\sum_{i\in I}Z_i|$、$Z=\sum_{i\in I}|Z_i|$、$B_n=\sum_l|C_l|b_{l,n}$、$\kappa=1$ 及 $T_I=\sum_{n\ge|I|,m}Y_{n,m}$，次数仍按上述方式合并。}
+\end{lemma}
+\begin{proof}
+\bi{For the expansion on the selected axes $Y^k_{n,m}$ majorizes $m!$ times the sum of coefficient norms at total power degree $n$ and internal logarithmic degree $m$. For power zero this follows by expanding the commuting residue exponentials. For positive powers compare the Euler derivative in \eqref{eq:regular}. The derivative lowering the logarithmic degree has total multiplier $m+1$ after summing over all ways to reduce a monomial of degree $m+1$. This is absorbed by $(m+1)!$. The constant connection uses the norm of the sum, while power-zero logarithms use a sum of norms. For the last group include every product of degrees with sum at least $J$, even when one degree is already in that group. Replacing the true divisor by $J$ increases the bound. Induct on weight and descend in $m$. The estimates apply to every finite partial sum and hence prove absolute convergence of the coefficient majorants.}
+{在所选轴的展开中，$Y^k_{n,m}$ 控制总幂次 $n$、内部对数总次数 $m$ 的系数范数和乘 $m!$。零幂时由交换留数的指数展开得到。正幂时比较 \eqref{eq:regular} 的 Euler 导数。将一个 $m+1$ 次对数单项式降一次的所有方式相加，乘数之和为 $m+1$，恰被 $(m+1)!$ 吸收。常联络使用和的范数，零幂对数使用范数之和。最后一组包括所有次数和至少 $J$ 的乘积，即使其中一项已经属于末组。将真实除数换成 $J$ 只会增大上界。先升权再降 $m$ 归纳。各界对任意有限部分和均成立，故控制系数的级数绝对收敛。}
+
+\bi{Only for terms with support exactly $I$ do we now use}
+{现在仅对支集恰为 $I$ 的项使用}
+\[
+ y^\nu\lambda^\alpha\le
+ \prod_{\alpha_i>0}\left(\frac{\alpha_i}{\mathrm{e}\nu_i}\right)^{\alpha_i}
+ \le \left(\frac{3m}{8d}\right)^m
+ \qquad(|\alpha|=m),
+\]
+\bi{by maximizing each exponential times a power and using $\mathrm{e}>8/3$. On one axis the last group uses $d=J$. The simpler four-loop estimate is $y^\nu\lambda^\alpha\le\prod_i\alpha_i!\le m!$. After bounding these monomials we may enlarge the sum of coefficient norms to include smaller supports. This order avoids a false uniform bound for a logarithm with no accompanying positive power.}
+{这由分别极大化指数乘幂并用 $\mathrm{e}>8/3$ 得出。单轴的末组取 $d=J$。四圈采用较简的 $y^\nu\lambda^\alpha\le\prod_i\alpha_i!\le m!$。对这些单项式取界之后，才将系数范数和放宽到含较小支集的和。这样便不会误将缺少相应正幂的对数一致有界化。}
+\end{proof}
+
+\subsection{\bi{The lower test and its exceptions}{下界检验与例外}}\label{sec:exception}
+\bi{Write $\underline{q_pv}$ for the ordinary lower estimate, including transport error. Put $k=D-|p|$. At five loops test}
+{用 $\underline{q_pv}$ 表示含输运误差的普通部分下界。置 $k=D-|p|$。在五圈检验}
+\begin{equation}\label{eq:leaf}
+ \underline{q_pv}-\|q_p\|_2
+ \sum_{\varnothing\ne I\subseteq S_0\setminus\supp p}T_I^k
+ >
+ \begin{cases}
+ \sup_{\mathrm{box}}(\alpha_j-\beta_j W^{3/4})& p=0,\\
+ 0 & p\ne0 .
+ \end{cases}
+\end{equation}
+\bi{For four loops replace the subtracted quantity by $\sum_I |q_p|T_I$ and use the right side of \eqref{eq:four-envelope} for $p=0$. A certified upper bound for the supremum suffices. For $b=3$ in \eqref{eq:four-envelope} take the upper endpoint of $\xi_1$. For five loops, \eqref{eq:charts3} and \eqref{eq:charts2} give $W=D_*^3/(r_1r_2r_3)^2$ and $W=S_t^2/(t_0(t_0+t_1))$, respectively. After cancellation, the remaining monomial powers are all in the denominator. Evaluate numerator units at lower endpoints and denominator units and powers at upper endpoints to bound $W$ from below. The coefficient of $W^{3/4}$ is negative.}
+{在四圈，将减项换为 $\sum_I |q_p|T_I$，$p=0$ 时取 \eqref{eq:four-envelope} 的右端。用上确界的可靠上界即可。对 \eqref{eq:four-envelope} 中的 $b=3$，取 $\xi_1$ 上端。五圈时，由 \eqref{eq:charts3}、\eqref{eq:charts2} 分别有 $W=D_*^3/(r_1r_2r_3)^2$ 与 $W=S_t^2/(t_0(t_0+t_1))$。约去单项式幂后，剩余幂全部在分母。分子单位取下端，分母单位与幂取上端，便得 $W$ 的下界。$W^{3/4}$ 的系数为负。}
+
+\bi{Only nonzero rows with $\supp p\subseteq S_0$ enter. Three additional simplifications require justification.}
+{只需考虑 $\supp p\subseteq S_0$ 的非零行。另有三处简化需要说明。}
+
+\begin{enumerate}
+\item
+\bi{In the bulk a row representing a nonnegative combination of $A_i$ of \eqref{eq:letters} and satisfying $q_pZ_j=0$ on every current zero axis may be assigned the lower bound zero for its whole group. Indeed first take power zero and extract $\lambda^p$ on $\supp p$. The row applied to the remaining column is the limit of a nonnegative function because it has no power-zero logarithms on those axes. The same annihilation on the other zero axes excludes any further exterior logarithm. This counts the entire group exactly once.}
+{在体内，若一行在原基上为 \eqref{eq:letters} 中 $A_i$ 的非负组合，且在当前每个触零轴上都满足 $q_pZ_j=0$，则该行整组贡献的下界可取零。先在 $\supp p$ 上取零幂并提取 $\lambda^p$。该行作用于余下列是非负函数的极限，因为在这些轴上没有零幂对数。其他触零轴上同样的湮灭关系排除了继续出现外部对数。这样每项只归入一组。}
+\item
+\bi{On a face chart with $\pi(2)=1$, the axis $\xi_2=0$ means equal moduli. The common scaling proof after \lem{lem:face} gives regularity of the entire column there. There are no logarithms in this axis, including at the intersection with another zero axis by uniqueness of the joint expansion. Omit its exterior rows and its contribution to $Z$ in \eqref{eq:Y} only. It remains in $B_0$ for positive powers.}
+{面图上若 $\pi(2)=1$，则 $\xi_2=0$ 意味着两模相等。\lem{lem:face} 后的共同缩放论证说明整列在那里正则。因此该轴没有对数，由联合展开的唯一性，在与另一零轴的交界也如此。仅省去该轴的外部对数行及其在 \eqref{eq:Y} 的 $Z$ 中的贡献。正幂递推的 $B_0$ 仍须保留该轴。}
+\item
+\bi{On face chart $102$ the row $p=(0,7)$ is a positive multiple of $\log(1+s)-\log s-\log(1+t)$ and annihilates both residues, as checked in the original basis. On the power-zero face $\xi_2=0$ one has $t=0$, so this group is a positive multiple of $\log(1+1/s)$, with nonnegative limit also as $s\to\infty$. Its lower bound may again be zero.}
+{在面图 $102$ 上，原基检验给出 $p=(0,7)$ 的行是 $\log(1+s)-\log s-\log(1+t)$ 的正倍数，并湮灭两轴留数。零幂面 $\xi_2=0$ 上有 $t=0$，故整组为 $\log(1+1/s)$ 的正倍数，在 $s\to\infty$ 时也有非负极限。其下界同样可取零。}
+\end{enumerate}
+
+\begin{theorem}[\bi{Sufficiency of the box tests}{逐盒检验的充分性}]\label{th:box}
+\bi{Suppose the reductions and initial values above are exact, every chart is covered by the leaves of a finite binary partition, and the transport, tail, rounding and lower bounds just specified are valid at each leaf. Then the corresponding density satisfies \eqref{eq:four-envelope} or \eqref{eq:five-envelope} throughout the open sectors, with boundary sets of measure zero immaterial to \eqref{eq:dispersion}.}
+{若上述降维和初值正确，每张图由一棵有限二分树的叶盒覆盖，且每个叶盒上的输运、余项、舍入及下界估计均有效，则相应密度在各开扇区上满足 \eqref{eq:four-envelope} 或 \eqref{eq:five-envelope}。测度为零的边界不影响 \eqref{eq:dispersion}。}
+\end{theorem}
+\begin{proof}
+\bi{Partition the convergent series of \lem{lem:residue} by $(I,p)$. The case $I=\varnothing$ gives the ordinary lower estimate. All nonempty supports at that $p$ are charged in \eqref{eq:leaf} by \lem{lem:tail}. The three exceptions just proved discard only nonnegative groups or absent logarithms. Since $\lambda_i\ge0$ and the top row $p=0$ is always tested strictly, summing gives the claimed inequality on each leaf. The two children of any internal node cover the parent. Induction to the chart root and then permutation symmetry finish the proof.}
+{将 \lem{lem:residue} 中的收敛级数按 $(I,p)$ 分组。$I=\varnothing$ 给出普通部分下界。固定 $p$ 后，所有非空支集都由 \lem{lem:tail} 计入 \eqref{eq:leaf} 的减项。刚证明的三条例外仅舍去非负整组或不存在的对数。因 $\lambda_i\ge0$ 且顶行 $p=0$ 始终严格检验，求和即得每个叶盒上的不等式。每个内点的两个子盒覆盖父盒，归纳至图根后再用置换对称性即得结论。}
+\end{proof}

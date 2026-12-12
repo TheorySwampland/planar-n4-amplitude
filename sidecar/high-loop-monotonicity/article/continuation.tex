@@ -1,0 +1,94 @@
+\section{\bi{Continuation and the moment formula}{解析延拓与矩公式}}\label{sec:continuation}
+
+\bi{Set $x_r=1-u_r$. Write $H_L(x)=F_L(1-x)$ with the subtraction understood componentwise, and $c^{(L)}_n=[x^n]H_L$. We shall use the power series everywhere in the open unit polydisc. The square root in \eqref{eq:input} makes this assertion worth proving.}
+{令 $x_r=1-u_r$，逐分量作差得到 $H_L(x)=F_L(1-x)$，记 $c^{(L)}_n=[x^n]H_L$。下文将在整个开单位多圆盘内使用幂级数。由于 \eqref{eq:input} 中含有平方根，有必要先证明这一步。}
+
+\begin{lemma}[\bi{Product of slit planes}{割平面的直积}]\label{lem:slit}
+\bi{Let $F$ be real analytic along $(0,1]^3$ and be given generically by a finite-weight integrable recursion as in \eqref{eq:input}. Then $F$ has a unique single-valued holomorphic continuation to $\slit^3$, where $\slit=\mathbb{C}\setminus(-\infty,0]$. The hypothesis of real analyticity concerns the target only.}
+{设 $F$ 在 $(0,1]^3$ 的各点实解析，在一般点由 \eqref{eq:input} 型有限权可积递推给出。则 $F$ 唯一地延拓为 $\slit^3$ 上的单值全纯函数，其中 $\slit=\mathbb{C}\setminus(-\infty,0]$。实解析假设只对目标函数提出。}
+\end{lemma}
+\begin{proof}
+\bi{Use $u_r=\cos^2\theta_r$ on the product of strips $|\Re\theta_r|<\pi/2$. This maps onto $\slit^3$. Indeed $\sqrt{u_r}$ lies in the right half-plane, and the solutions of $\cos\theta_r=\sqrt{u_r}$ in the strip differ only by sign. The only ramification is at $\theta_r=0$. As a polynomial in $w$, $\Delta$ has roots $\cos^2(\theta_1\pm\theta_2)$. Also $(u_r-z_+)(u_r-z_-)=u_r(1-u_s)(1-u_t)$ for distinct $r,s,t$. Thus every possible obstruction in the strip lies on one of finitely many real affine complex hyperplanes}
+{在带域 $|\Re\theta_r|<\pi/2$ 的直积上令 $u_r=\cos^2\theta_r$。该映射满射到 $\slit^3$。事实上 $\sqrt{u_r}$ 位于右半平面，$\cos\theta_r=\sqrt{u_r}$ 在带内的解仅相差符号，唯一分歧在 $\theta_r=0$。把 $\Delta$ 视作 $w$ 的多项式，其根为 $\cos^2(\theta_1\pm\theta_2)$。对互异的 $r,s,t$ 还有 $(u_r-z_+)(u_r-z_-)=u_r(1-u_s)(1-u_t)$。因此带内障碍均落在有限个实系数仿射复超平面上，}
+\begin{equation}\label{eq:arrangement}
+\theta_r=0,\qquad
+\theta_1\pm\theta_2\pm\theta_3=m\pi,\qquad m\in\{-1,0,1\}.
+\end{equation}
+
+\bi{For a point $\theta=b'+\mathrm{i} c'$ of the complement, start at the real germ at $b'$ and continue along $b'+\mathrm{i} t c'$. For $0<t\le1$ a real affine equation vanishing on this segment would vanish at its endpoint. Even if the initial point is exceptional, a holomorphic germ there agrees with continuation from a nearby regular real point in a ball with the hyperplanes removed. This punctured ball is path connected. A short initial segment in that germ and a finite chain of overlapping continuation balls work for all sufficiently close endpoints. Their nearby real starting germs agree with the same initial holomorphic function. Hence this prescription is holomorphic and single valued on the complement.}
+{对补集中的点 $\theta=b'+\mathrm{i} c'$，从实点 $b'$ 的函数芽出发，沿 $b'+\mathrm{i} t c'$ 继续。实仿射方程若在 $0<t\le1$ 的某点为零，则必在终点为零。即使起点特殊，那里也有全纯芽。在小球内删去各超平面后仍道路连通，从邻近一般实点继续得到的正是此芽。对充分接近的终点，可共用覆盖初段的同一全纯芽和覆盖余段的有限个相交延拓球。邻近的实起点也取自同一初始全纯函数。因此这个选支在补集上单值全纯。}
+
+\bi{Each hyperplane section with all other hyperplanes removed is connected and contains regular real points of that section. For connectivity one can detour around finitely many intersections in a complex line. In a transverse annulus the negative Laurent coefficients are holomorphic along the section. They vanish near its regular real points and hence vanish identically by continuation in overlapping cylinders. After removal of these divisors only an analytic set of complex codimension at least two remains. Hartogs extension removes it. Equivalently, integrate on small parallel circles transverse to every hyperplane. Generic parallel discs miss the pairwise intersections, so their Cauchy integrals give the required extension.}
+{每个超平面截面删去其他超平面后仍连通，且含有该截面的一般实点。连通性可在复直线上绕开有限个交点看出。在横截圆环中，负次 Laurent 系数沿截面全纯。它们在一般实点邻域内为零，沿重叠圆柱继续后恒为零。除去这些表面奇性后，只剩复余维至少二的解析集，由 Hartogs 延拓定理可去。等价地，可沿与每个超平面都横截的小平行圆作 Cauchy 积分。一般平行圆盘避开两两交集，故积分给出所需的延拓。}
+
+\bi{On the real slice the function is even in each coordinate, hence so is its continuation. It descends through the quotient since $1-\cos^2\theta=\theta^2+O(\theta^4)$ at zero. Agreement on an open real set implies uniqueness.}
+{函数在实截面上对每个坐标分别为偶，延拓后亦然。由 $1-\cos^2\theta=\theta^2+O(\theta^4)$，在零点也可下降到商空间。实开集上的一致性给出唯一性。}
+\end{proof}
+
+\subsection{\bi{Bounds needed for contour deformation}{轮廓变形所需的估计}}
+\begin{lemma}\label{lem:growth}
+\bi{If the weight is at most $d$, then for $|\arg u_r|\le\pi-\delta$ one has}
+{当权至多为 $d$ 时，在 $|\arg u_r|\le\pi-\delta$ 内有}
+\begin{equation}\label{eq:sector}
+|F(u)|\le C_\delta\left(1+\sum_r\big|\log|u_r|\big|\right)^d .
+\end{equation}
+\bi{For $u_r=-s_r\exp(\mathrm{i}\beta_r)$, $s_r>0$, $|\beta_r|\le\pi/12$ on any of the eight banks, the bound holds uniformly up to the cuts, with finite boundary values at each positive triple of moduli.}
+{若 $u_r=-s_r\exp(\mathrm{i}\beta_r)$，$s_r>0$ 且 $|\beta_r|\le\pi/12$，则在八种岸的任意组合上，估计一致成立直到割线。各个正模长三元组处均有有限边值。}
+\end{lemma}
+\begin{proof}
+\bi{Put $X_r=\sqrt{u_r}$, $R=2+\max_r\{|X_r|,|X_r|^{-1}\}$. Call a lower bound polynomial if it is $c_\delta R^{-A}$ for a fixed $A$. First arrange polynomial lower bounds at the endpoint for $X_r,1-X_r^2,\Delta(X^2)$. For a general endpoint translate all $X_r$ by the same $z$. A disc of radius $2c_\delta/R$ stays in the right half-planes. In $[c_\delta/R,2c_\delta/R]$ choose a radius separated by at least $c'_\delta/R$ from all root moduli of those polynomials in $z$. Their leading coefficients are $1,-1,-4$, respectively. This proves the desired lower bounds on the circle. Cauchy's formula and \lem{lem:slit} transfer the estimate for $F$ back to the centre.}
+{置 $X_r=\sqrt{u_r}$，$R=2+\max_r\{|X_r|,|X_r|^{-1}\}$。把固定 $A$ 的 $c_\delta R^{-A}$ 称为多项式下界。先使终点处的 $X_r,1-X_r^2,\Delta(X^2)$ 都有多项式下界。对一般终点，同时平移各 $X_r$ 一个 $z$。半径 $2c_\delta/R$ 的圆盘留在右半平面直积内。在 $[c_\delta/R,2c_\delta/R]$ 中选一半径，使其与这些关于 $z$ 的多项式的所有根模相距至少 $c'_\delta/R$。它们的最高次系数分别为 $1,-1,-4$，故圆上具有所需下界。由 Cauchy 公式及 \lem{lem:slit} 可将 $F$ 的估计传回圆心。}
+
+\bi{Join $X^0=(1/4,1/4,1/4)$ to the separated endpoint by $X^0+t(X-X^0)$ with}
+{用 $X^0+t(X-X^0)$ 将 $X^0=(1/4,1/4,1/4)$ 连到具有上述下界的终点，其中}
+\[
+t=\sigma+\mathrm{i} b'\min(\sigma,1-\sigma),\qquad
+0\le\sigma\le1,\qquad |b'|\le c_\delta/R^2 .
+\]
+\bi{This stays in the right half-planes. The polynomials in $t$ have bounded degree, polynomial upper bounds on a fixed neighbourhood of $[0,1]$, and lower bounds at both endpoints. Every root therefore has distance at least $\eta=cR^{-A}$ from both endpoints, by a derivative bound. If a root lies within $\epsilon=c'\eta/R^2$ of the path, its real part fixes $\sigma$ to within $\epsilon$ and $\min(\sigma,1-\sigma)\ge\eta/4$. It excludes an interval of $b'$ of length $O(\epsilon/\eta)$. A sufficiently small $c'$ leaves a path avoiding all roots by $\epsilon$. Factoring at $t=0$ gives polynomial lower bounds along it, since distant roots have $|1-t/t_{\mathrm{root}}|\ge1/2$.}
+{此路留在右半平面内。关于 $t$ 的多项式次数有界，在 $[0,1]$ 的固定邻域中有多项式上界，在两端有下界。对导数取界得每个根距两端至少 $\eta=cR^{-A}$。若某根距路径小于 $\epsilon=c'\eta/R^2$，则其实部在误差 $\epsilon$ 内确定 $\sigma$，且 $\min(\sigma,1-\sigma)\ge\eta/4$。该根排除的 $b'$ 区间长为 $O(\epsilon/\eta)$。取 $c'$ 充分小，即得与全部根至少相距 $\epsilon$ 的路径。在 $t=0$ 处分解各多项式，远根满足 $|1-t/t_{\mathrm{root}}|\ge1/2$，故沿途均有多项式下界。}
+
+\bi{Each letter $g$ and its inverse now have polynomial upper bounds, using the product identity in the preceding proof. To control variation, on each straight segment write $h=g'/g$. Then $h^2$ is rational of bounded degree. Split at the zeros of $\Im(h^2)$ and of $h$ to make the real and imaginary parts of $h$ of constant sign. If $\Im(h^2)$ vanishes identically, $h$ is real or purely imaginary between zeros. Thus $\log|g|$ and a continuous argument are piecewise monotone on a bounded number of intervals. The former varies by $O_\delta(\log R)$. For the latter, split polynomial letters at real-axis crossings. For $y_r=(D_r-\sqrt{\Delta})/(D_r+\sqrt{\Delta})$ with $D_r=1-\Sigma+2u_r$, split at zeros of $D_r$ and of $\Im(\Delta/D_r^2)$. In the identically real case $y_r$ is real or on the unit circle avoiding $-1$ where $D_r\ne0$. If $D_r\equiv0$, $y_r=-1$. Thus the argument varies by $O(1)$ per piece. This proves $\int|\mathrm{d}\log g|=O_\delta(\log R)$. Integration by weight proves \eqref{eq:sector}, with intermediate states continued only along the chosen path.}
+{利用上一证明中的乘积恒等式，字母 $g$ 及其倒数均有多项式上界。为控制变差，在每段直线上写 $h=g'/g$，则 $h^2$ 为次数有界的有理式。按 $\Im(h^2)$ 与 $h$ 的零点分段，可使 $h$ 的实部与虚部分别定号。若 $\Im(h^2)$ 恒为零，$h$ 在相邻零点之间恒实或恒纯虚。因此 $\log|g|$ 和连续辐角都在有界个数的子段上单调。前者变化量为 $O_\delta(\log R)$。对后者，将多项式字母按穿过实轴的点分段。对于 $y_r=(D_r-\sqrt{\Delta})/(D_r+\sqrt{\Delta})$，$D_r=1-\Sigma+2u_r$，按 $D_r$ 及 $\Im(\Delta/D_r^2)$ 的零点分段。若该比值恒实，则在 $D_r\ne0$ 处 $y_r$ 为实数或落在避开 $-1$ 的单位圆上。若 $D_r\equiv0$，则 $y_r=-1$。故每段辐角变化量为 $O(1)$，从而 $\int|\mathrm{d}\log g|=O_\delta(\log R)$。逐权积分得到 \eqref{eq:sector}，中间状态只沿选定路径继续。}
+
+\bi{Near the three cuts, all terms of $\Delta$ have phases bounded by $\pi/4$ after expansion in the moduli. Hence}
+{在三条割线附近，把 $\Delta$ 按模长展开，各项辐角的绝对值均不超过 $\pi/4$，故}
+\[
+|\Delta|\ge 2^{-1/2}\big((1+\textstyle\sum s_r)^2+4s_1s_2s_3\big).
+\]
+\bi{Here $|1-u_r|\asymp 1+s_r$. Direct differentiation for distinct $r,s,t$ gives}
+{此时 $|1-u_r|\asymp1+s_r$。对互异的 $r,s,t$，直接求导得}
+\begin{equation}\label{eq:dlog}
+\partial_{u_r}\log y_r=\frac{1-\Sigma}{u_r\sqrt{\Delta}},
+\qquad
+\partial_{u_r}\log y_s=\frac{1-\Sigma+2u_t}{(1-u_r)\sqrt{\Delta}}.
+\end{equation}
+\bi{All connection coefficients relative to $\mathrm{d}\log s_r$ are uniformly bounded. At fixed small moduli continue from the origin neighbourhood through the prescribed half-planes, with $\sqrt{\Delta}\to+1$ at the origin. The initial values are bounded up to each bank. Integration along a straight segment in $\log s$ proves the uniform assertion. All eight banks use the same positive root and the same forms at negative real arguments.}
+{相对于 $\mathrm{d}\log s_r$ 的联络系数一致有界。在固定的小模长处从原点邻域经指定半平面继续，选原点处 $\sqrt{\Delta}\to+1$ 的支。直到各岸，起值都有界。沿 $\log s$ 中的线段逐权积分即得一致估计。在负实自变量处，八种岸共用同一正根和相同的微分形式。}
+\end{proof}
+
+\subsection{\bi{An identity for every positive multi-index}{适用于每个正多指标的恒等式}}
+
+\bi{For $j=3$ set $G=F_L$. For $j=2$ set $G=F_5(1,v,w)$. For each active variable take the lower bank minus the upper bank, divided by $2\pi\mathrm{i}$, and form the simultaneous alternating sum}
+{当 $j=3$ 时令 $G=F_L$，当 $j=2$ 时令 $G=F_5(1,v,w)$。在各活动变量中取下岸减上岸并除以 $2\pi\mathrm{i}$，用同时取边值得到交错和}
+\begin{equation}\label{eq:cut}
+\rho_{L,j}(s)=\prod_{r=1}^j\cut_r\,G,\qquad
+\cut_rG=\frac{G(\ldots,-s_r-\mathrm{i}0,\ldots)-G(\ldots,-s_r+\mathrm{i}0,\ldots)}{2\pi\mathrm{i}}.
+\end{equation}
+\bi{We relabel active coordinates locally. Conjugation makes the density real. In the face case the inactive coordinate stays equal to $1$.}
+{这里将活动坐标重新编号。由共轭性，密度为实值。取面时未参与的坐标始终固定为 $1$。}
+
+\begin{lemma}[\bi{Moment formula}{矩公式}]\label{lem:moment}
+\bi{For positive real centres $u_r$ and all $n_r\ge1$,}
+{对正实中心 $u_r$ 与所有 $n_r\ge1$，有}
+\begin{equation}\label{eq:dispersion}
+\frac{(-1)^{|n|}\partial^n G(u)}{\prod_r n_r!}
+=\int_{(0,\infty)^j}\rho_{L,j}(s)\prod_{r=1}^j\frac{\dd s_r}{(u_r+s_r)^{n_r+1}} .
+\end{equation}
+\bi{The integral converges absolutely. The face formula uses the endpoint identities proved under $\mathsf{E}_5$ in \sect{sec:endpoint}.}
+{积分绝对收敛。面的公式用到 \sect{sec:endpoint} 在 $\mathsf{E}_5$ 下证明的端点恒等式。}
+\end{lemma}
+\begin{proof}
+\bi{Apply Cauchy's formula to $G(u-x)$, on the product of the images under $z_r\mapsto u_r-z_r$ of sectors $r_0\le |z_r|\le R_0$, $|\arg z_r|\le\pi-\delta$. Fix $\delta>0$ first. By \eqref{eq:sector} the inner and outer arcs cost respectively $O(r_0)$ and $O(R_0^{-n_r})$ up to powers of logarithms, and the remaining radial integrals converge with these powers. After removing the arcs, let $\delta$ tend to zero on all rays together. The uniform bank estimate gives dominated convergence. The outward upper bank in $x$ corresponds to the lower bank in $z$, giving \eqref{eq:cut}. The two estimates for the face are supplied below independently of this identity. An exponent zero would invalidate the outer-arc estimate. Thus a triple discontinuity alone cannot fix a face, an edge or the value at the corner.}
+{对 $G(u-x)$ 用 Cauchy 公式，轮廓取扇环 $r_0\le |z_r|\le R_0$、$|\arg z_r|\le\pi-\delta$ 经 $z_r\mapsto u_r-z_r$ 的像的直积。先固定 $\delta>0$。由 \eqref{eq:sector}，除去对数幂因子，内弧与外弧分别贡献 $O(r_0)$ 和 $O(R_0^{-n_r})$，其余径向积分带这些对数幂仍然收敛。去掉圆弧后，同时令各射线的 $\delta$ 趋于零。割线附近的一致估计给出支配收敛。沿 $x$ 上岸向外对应于 $z$ 的下岸，故取 \eqref{eq:cut} 的符号。下节将独立证明面的两种估计。有任一指数为零时，外弧估计即失效。因此仅凭三重割不能确定面、棱或角点值。}
+\end{proof}

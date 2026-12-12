@@ -1,0 +1,95 @@
+\section{\bi{The sign problem}{导数符号问题}}\label{sec:result}
+
+\bi{Infrared subtraction makes positivity of an integrated amplitude a delicate question. Even if two functions decrease, their difference can increase. For the finite six-point ratio considered here a more specific difficulty occurs. Near $(1,1,1)$ the second derivative in a single cross ratio has the wrong sign at four and five loops. How can every derivative have the required sign in the physical region? The answer will use the dependence on the other two cross ratios twice, first through a dispersion formula and then through a finite polynomial.}
+{红外减除使积分后振幅的正性成为一个微妙的问题。即便两个函数都递减，它们的差仍可能递增。这里研究的有限六点比值还有一个具体障碍。在 $(1,1,1)$ 附近，四圈和五圈对单一交比的二阶导数都出现反号。那么在物理区域，所有导数如何同时具有所需的符号？证明将两次利用另两个交比的依赖关系，先建立色散公式，再构造有限多项式。}
+
+\subsection{\bi{Normalization and domain}{归一化与区域}}
+\bi{Write $(u_1,u_2,u_3)=(u,v,w)$ for the three independent dual conformal cross ratios. For example, in cyclic dual coordinates $p_i=X_i-X_{i+1}$, take $u=X_{13}^2 X_{46}^2/(X_{14}^2 X_{36}^2)$ and its two cyclic shifts. In planar four-dimensional $\mathcal{N}=4$ super Yang--Mills theory we use the six-gluon maximally helicity violating (MHV) ratio on the real Euclidean sheet. In the BDS-like convention of \cite[(6.7)--(6.8)]{positive} it is}
+{记三个独立的对偶共形交比为 $(u_1,u_2,u_3)=(u,v,w)$。例如，在循环对偶坐标 $p_i=X_i-X_{i+1}$ 下取 $u=X_{13}^2 X_{46}^2/(X_{14}^2 X_{36}^2)$ 及其两次循环移位。考虑四维平面 $\mathcal{N}=4$ 超杨--米尔斯理论的六胶子最大螺旋度破坏（MHV）振幅比值，取实欧氏支。按文献 \cite[(6.7)--(6.8)]{positive} 的 BDS-like 约定，}
+\begin{equation}\label{eq:physical}
+\begin{aligned}
+\Amp(u,v,w;a)
+ &=\exp\!\left(R_6-\frac{\gamma_K(a)}{8}Y\right)
+ =1+\sum_{L\ge1}a^L \Amp^{(L)}(u,v,w),\\
+Y&=\sum_{r=1}^{3}\left(\Li_2(1-u_r)+\frac{1}{2}\log^2 u_r\right),\\
+a&=\frac{g_{\mathrm{YM}}^2 N_c}{8\pi^2}=2g^2,\qquad
+\gamma_K(a)=4a-4\zeta_2a^2+\cdots .
+\end{aligned}
+\end{equation}
+\bi{The BDS remainder $R_6=O(a^2)$ vanishes in the adjacent collinear limit \cite{BDS,DDH}. The sum defining $Y$ counts repeated arguments. There is no further finite factor, in particular no cosmic normalization. The series is formal. Set}
+{BDS 余项 $R_6=O(a^2)$ 在相邻共线极限消失 \cite{BDS,DDH}。$Y$ 中相同的自变量按重数计入。不再乘任何有限因子，尤其不作 cosmic 归一化。级数按形式幂级数理解。令}
+\begin{equation}\label{eq:region}
+\begin{aligned}
+F_L&=(-1)^L\Amp^{(L)}, & Q&=(0,1)^3, & \Sigma&=u+v+w,\\
+\Delta&=(1-\Sigma)^2-4uvw, &
+S&=\{u\in Q:\Sigma<1\},& P&=S\cap\{\Delta>0\}.
+\end{aligned}
+\end{equation}
+\bi{Here and below a triple may be denoted by its first letter. Write $\dom_b=Q\cap\{\Sigma\le b\}$. On any of these sets, strict complete monotonicity means}
+{下文有时以首字母表示整个三元组。记 $\dom_b=Q\cap\{\Sigma\le b\}$。在这些集合上，严格完全单调指}
+\begin{equation}\label{eq:cm}
+(-1)^{|n|}\partial^n F_L>0,\qquad
+n=(i,j,k)\in\mathbb{Z}_{\ge0}^3,\quad |n|=i+j+k,\quad
+\partial^n=\partial_u^i\partial_v^j\partial_w^k .
+\end{equation}
+\bi{The derivatives are ambient derivatives of a smooth function, also on the plane $\Sigma=b$. Order zero is part of the assertion. The region $P$ is the positive-twistor region of \cite[(2.9)]{positive} used in Problem 38 of \cite{atlas}. The domain printed in \cite[(26)]{HR} and \cite[(131)]{lecture} instead has $\Delta<0$. Along the stated diagonal $0<x<1/4$, one has $\Delta(x,x,x)=(1-x)^2(1-4x)>0$. Both conventions lie within $S$, which excludes vanishing coordinates. In either convention the cross ratios vary independently.}
+{所用导数是光滑函数在环境空间内的导数，平面 $\Sigma=b$ 上亦如此。结论包含零阶。$P$ 是文献 \cite[(2.9)]{positive} 的正扭量区，也是文献 \cite{atlas} 第 38 题所取区域。文献 \cite[(26)]{HR} 和 \cite[(131)]{lecture} 中印出的条件为 $\Delta<0$，而其所述对角区间 $0<x<1/4$ 满足 $\Delta(x,x,x)=(1-x)^2(1-4x)>0$。两种区域均包含在 $S$ 中，均排除坐标为零的情形。三个求导变量始终相互独立。}
+
+\subsection{\bi{Input and main theorem}{输入与主定理}}
+\begin{statement}[\bi{Euclidean function input}{欧氏函数输入} $\mathsf{P}$]\label{st:input}
+\bi{We use the published integrable hexagon functions and their boundary data \cite{stein,table}. The target is symmetric and real analytic on the positive octant. With $\GG$ the graded column starting at $G_0=1$, $b$ its prescribed corner column at $(1,1,1)$, the differential and the signed row $\mathfrak{a}_{L}$ are}
+{采用已发表的可积六边形函数及其边界数据 \cite{stein,table}。目标函数对称，在正卦限实解析。以 $\GG$ 表示从 $G_0=1$ 开始的分权列，$b$ 为 $(1,1,1)$ 处指定的角点列。其微分与带符号行 $\mathfrak{a}_{L}$ 为}
+\begin{equation}\label{eq:input}
+\begin{aligned}
+\mathrm{d}\GG&=\sum_r\big(M_r\,\mathrm{d}\log u_r+B_r\,\mathrm{d}\log(1-u_r)
+       +Y_r\,\mathrm{d}\log y_r\big)\GG,\\
+y_r&=\frac{u_r-z_+}{u_r-z_-},\qquad z_\pm=\frac{\Sigma-1\pm\sqrt{\Delta}}{2},\\
+F_L&=\mathfrak{a}_{L}\GG,\qquad \mathfrak{a}_{L}=(-1/2)^L\,\mathtt{euvw}[L].
+\end{aligned}
+\end{equation}
+\bi{The matrices have rational entries from weight $k-1$ to weight $k$, ending at $2L$. The lowercase row denotes the coefficients of the basis functions. We take the regular Euclidean solution with the given corner values, including the multiple zeta values.}
+{矩阵元为有理数，从权 $k-1$ 映至权 $k$，终止于权 $2L$。小写行表示基函数的系数。取具有给定角点值的正则欧氏解，保留多重 zeta 值。}
+\end{statement}
+
+\bi{The letters are (2)--(3) of \cite{stein}. The differential is (7) of v2. The data header still points to (6), an asymptotic constraint in that version. Equations (12)--(15) give the normalization and the one-loop check $F_1=Y/2$. The required rows are thus $\mathtt{euvw}[4]/16$ and $-\mathtt{euvw}[5]/32$. The uppercase row is for a different helicity sector. We use the full functions, since the highest symbol alone loses constants even in lower-weight derivatives. We assume this physical identification and do not derive the bootstrap from a field integral.}
+{字母见文献 \cite{stein} 的式 (2)--(3)，微分见 v2 的式 (7)。数据文件头仍指向式 (6)，该式在此版本中为渐近约束。式 (12)--(15) 给出归一化，一圈可核得 $F_1=Y/2$。所需的两行因此为 $\mathtt{euvw}[4]/16$ 与 $-\mathtt{euvw}[5]/32$。大写行属于另一螺旋度扇区。最高权符号会丢失常数，影响后续低权导数，故取完整函数。本文接受这一物理识别，不从场论积分重建自举解。}
+
+\bi{We distinguish three certificate conditions. The finite rational identities and comparisons for the boundary, endpoint and change of basis at order $L$ are denoted by $\mathsf{E}_L$. The condition $\mathsf{I}_L$ is the validity of the interval enclosures and lower tests over a full dyadic cover of the cut charts in \sect{sec:chart} and \sect{sec:enclosure}. Only at four loops we also require $\mathsf{B}_4$, the finite comparisons for the two normal families and the unbounded index ranges together with the ball inclusions in \QEDref{sec:face}. The tests and their observed scope are specified in \sect{sec:audit}.}
+{证书条件分三类。以 $\mathsf{E}_L$ 表示圈阶 $L$ 的边界、端点与基变换的有限有理恒等式和不等式。$\mathsf{I}_L$ 要求 \sect{sec:chart}、\sect{sec:enclosure} 中割密度各图的二分覆盖完整，区间包络和下界检验有效。四圈另需 $\mathsf{B}_4$，即 \QEDref{sec:face} 中两族法向系数与无界指标范围所用的有限比较，以及有限补集上的球包含关系。各项检验及实际复核范围列于 \sect{sec:audit}。}
+
+\begin{theorem}[\bi{Conditional derivative bounds}{条件导数界}]\label{th:main}
+\bi{Assume $\mathsf{P},\mathsf{E}_L,\mathsf{I}_L$ for the row in question and, for $L=4$ only, $\mathsf{B}_4$. Then $F_L$ satisfies \eqref{eq:cm} on $\dom_b$ with the following strict bounds.}
+{对所选圈阶假设 $\mathsf{P},\mathsf{E}_L,\mathsf{I}_L$，仅在 $L=4$ 时再假设 $\mathsf{B}_4$。则 $F_L$ 在 $\dom_b$ 上满足 \eqref{eq:cm}，且有下列严格下界。}
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$L$ & $b$ & \bi{On $\dom_b$}{在 $\dom_b$ 上} & \bi{On $S$}{在 $S$ 上} &
+\bi{Pure $u$ derivative on $Q$}{在 $Q$ 中对 $u$ 求纯导数}\\
+\midrule
+$4$ & $4/3$ & $F_4>1$ & $F_4>82$ & $v+w\le17/9$\\
+$5$ & $9/8$ & $F_5>12$ & $F_5>166$ & $v+w\le8/5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\bi{With $\supp n=\{r:n_r>0\}$, for $|\supp n|\ge2$ the strict sign holds throughout $Q$. For $n=(i,0,0)$ with $i>0$ the last column suffices, with the other cases obtained by permutation. In addition, put $T_r=-\log u_r$ and}
+{记 $\supp n=\{r:n_r>0\}$。当 $|\supp n|\ge2$ 时，严格符号在整个 $Q$ 成立。对 $n=(i,0,0)$ 且 $i>0$，末列条件已充分，其他纯导数循置换得到。再令 $T_r=-\log u_r$，}
+\begin{equation}\label{eq:K}
+K=7\sum_{r<s}T_r T_s+T_1T_2T_3 .
+\end{equation}
+\bi{Then $F_5-145-K$ on $S$ and $F_5-22-K$ on $\dom_{11/10}$ are strictly completely monotone.}
+{则 $F_5-145-K$ 在 $S$ 上、$F_5-22-K$ 在 $\dom_{11/10}$ 上严格完全单调。}
+\end{theorem}
+
+\bi{The proof below gives an analytic implication from explicit cut bounds, together with finite procedures and candidate certificates for those bounds. The five-loop proof uses neither the four-loop signs nor the four-loop face estimates. The status of the two-loop problem has no bearing on either certificate.}
+{下文从显式割密度界证明解析蕴涵，同时给出检验这些界的有限程序和候选证书。五圈证明不依赖四圈符号或四圈面估计。二圈问题的核验状况与两组证书均无关。}
+
+\subsection{\bi{Relation to previous work}{与前人工作的关系}}
+\bi{Dixon et al.\ \cite{positive} examined positivity of the integrated ratio through four loops and monotonicity in limits. Henn and Raman \cite[Sec.~4]{HR} proposed complete monotonicity, reported analytic arguments at one and two loops and evaluated values and derivatives through order two at $10^4$ rational points at three and four loops. Their precision checks resolve the apparent sign violations in that test. Raman \cite[Sec.~3.6]{lecture} describes the higher-loop case as conjectural. We do not use the two-loop integral argument. In particular, the sign in \cite[(32)]{HR} differs from \cite[(4.1)--(4.2)]{DDH}.}
+{Dixon 等 \cite{positive} 研究了至四圈的积分后比值正性和某些极限的单调性。Henn 与 Raman \cite[第 4 节]{HR} 提出完全单调性猜想，报告了一、二圈解析论证，并在三、四圈对 $10^4$ 个有理点检验函数值及一、二阶导数。提高精度后，那次检验中表观的反号消失。Raman \cite[第 3.6 节]{lecture} 仍将高圈情形列为猜想。本文不使用二圈积分论证。特别地，文献 \cite[(32)]{HR} 中的符号与 \cite[(4.1)--(4.2)]{DDH} 有出入。}
+
+\bi{Sign and Stieltjes properties of individual scalar integrals \cite{DHR,Stieltjes}, dispersion in the coupling \cite{coupling} and Wilson loops with a Lagrangian insertion \cite{insertion} concern different variables or observables. Here we keep the loop order fixed and allow all three derivative orders to vary independently. Neither a global positive Laplace measure nor convergence at finite coupling follows from the bounded-domain statement.}
+{单个标量积分的保号性与 Stieltjes 性质 \cite{DHR,Stieltjes}、耦合方向的色散关系 \cite{coupling} 和带拉格朗日量插入的 Wilson 圈 \cite{insertion} 涉及不同变量或观测量。本文固定圈阶，允许三个求导阶数相互独立地变化。有界域上的结论不能推出全局正 Laplace 测度或有限耦合下的收敛性。}
+
+\anchortitle{\bi{Route through the proof.}{证明路线}}
+\bi{The common analytic steps are \lem{lem:slit}, \lem{lem:moment} and the endpoint matching in \sect{sec:endpoint}. Readers interested in the sign mechanism can start with \sect{sec:moment}, taking the two density bounds \eqref{eq:five-envelope} and \eqref{eq:four-envelope} as hypotheses. The edge and value arguments then finish in \sect{sec:compensation}. The remaining sections specify how finite calculations can discharge those hypotheses. The two appendices treat the separate four-loop face calculation and the arithmetic error budget.}
+{共用的解析步骤是 \lem{lem:slit}、\lem{lem:moment} 及 \sect{sec:endpoint} 的端点匹配。若关注保号机制，可从 \sect{sec:moment} 开始，暂取密度界 \eqref{eq:five-envelope} 与 \eqref{eq:four-envelope} 为前提。棱与函数值的论证于 \sect{sec:compensation} 完成。后文说明如何通过有限计算验证这些前提。两篇附录分别处理四圈面计算与算术误差预算。}

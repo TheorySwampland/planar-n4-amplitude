@@ -1,0 +1,115 @@
+\section{\bi{The finite defect on an edge}{棱上的有限负系数段}}\label{sec:line}
+\bi{For a fixed $L$ abbreviate $c_n=c^{(L)}_{n00}$ and $d_n=c^{(L)}_{n10}$. A moment estimate with three positive exponents says nothing about $c_n$. The edge calculation identifies the exact obstruction and tells us how much of the first normal family is needed.}
+{固定 $L$，简记 $c_n=c^{(L)}_{n00}$、$d_n=c^{(L)}_{n10}$。三个指数均正的矩估计不能给出 $c_n$ 的信息。棱上的计算既确定了准确障碍，也给出补偿所需的一阶法向系数。}
+
+\begin{lemma}[\bi{Edge signs}{棱上符号}]\label{lem:edge}
+\bi{Under $\mathsf{P}$ and the indicated exact tests $\mathsf{E}_L$, the degrees $n>0$ with $c_n<0$ are precisely those listed below.}
+{在 $\mathsf{P}$ 和下述精确检验 $\mathsf{E}_L$ 下，满足 $c_n<0$ 的次数 $n>0$ 恰在下表所列范围内。}
+\[
+\begin{array}{c|cc}
+ L & \{n\ge1:c_n<0\} & \bi{\text{compensation on this set}}{\text{此范围内的补偿}}\\ \hline
+ 4 & 2\le n\le8  &9c_n+d_n>0\\
+ 5 & 2\le n\le41 &5c_n+2d_n>0 .
+\end{array}
+\]
+\bi{Every other $c_n$ with $n\ge1$ is positive. In the five-loop case $d_n>0$ for all $n\ge0$.}
+{其余所有 $n\ge1$ 的 $c_n$ 均为正。五圈时还有 $d_n>0$ 对全部 $n\ge0$ 成立。}
+\end{lemma}
+
+\subsection{\bi{Two one-variable recursions}{两个单变量递推}}
+\bi{Permute \eqref{eq:face} so that $w=1$, $u=1-x$, $v=1-y$ and $x>y$. The three radial kernels are $\mathrm{d}t/t$, $x\dd t/(1-tx)$, $y\dd t/(1-ty)$, with matrices}
+{将 \eqref{eq:face} 的变量置换到 $w=1$、$u=1-x$、$v=1-y$ 且 $x>y$。三个径向核为 $\mathrm{d}t/t$、$x\dd t/(1-tx)$、$y\dd t/(1-ty)$，其矩阵为}
+\begin{equation}\label{eq:operators}
+A_0=B_u+B_v+Y_u-Y_v,\qquad A_1=-M_u+Y_u,\qquad A_2=-M_v-Y_v .
+\end{equation}
+\bi{Here $A_0$ is the sum of the two $J$ matrices and the diagonal residue of \eqref{eq:face} after permutation. It acts like $B_\Sigma$ on the radial solution by \eqref{eq:radial}. Expand that solution at $t=1$ and write $C(x)=[y^0]G$, $D(x)=x[y]G$ locally in this section. Homogeneity in $(tx,ty)$ gives}
+{这里 $A_0$ 是置换后 \eqref{eq:face} 中两个 $J$ 矩阵与对角留数之和。由 \eqref{eq:radial}，在径向解上其作用与 $B_\Sigma$ 一致。本节局部记 $t=1$ 处该解的展开为 $C(x)=[y^0]G$、$D(x)=x[y]G$。由 $(tx,ty)$ 的齐次缩放得}
+\begin{equation}\label{eq:line}
+\begin{aligned}
+C'&=\left(\frac{A_0}{x}+\frac{A_1}{1-x}\right)C, & C(0)&=b,\\
+D'&=\left(\frac{A_0}{x}+\frac{A_1}{1-x}\right)D+A_2 C, &D(0)&=0 .
+\end{aligned}
+\end{equation}
+\bi{The projections are $\sum c_n x^n$ and $x\sum d_n x^n$. With $H_\varnothing=1$, let $H_{0w}$ and $H_{1w}$ be the iterated integrals of $H_w$ from $0$ with the binary kernels of \sect{sec:period}. All nonempty words occurring here end in $1$. Ordinary integrals $J_w(x)=\int_0^x H_w(t)\dd t$ reduce by parts to}
+{投影分别为 $\sum c_n x^n$ 与 $x\sum d_n x^n$。置 $H_\varnothing=1$，以 \sect{sec:period} 的二字母核从 $0$ 对 $H_w$ 积分得到 $H_{0w}$ 与 $H_{1w}$。此处出现的非空词均以 $1$ 结尾。普通积分 $J_w(x)=\int_0^x H_w(t)\dd t$ 由分部积分化为}
+\[
+J_\varnothing=x,\qquad
+J_{0w}=xH_{0w}-J_w,\qquad J_{1w}=(x-1)H_{1w}+J_w .
+\]
+\bi{The solution for $C$ uses only $H_w$, and $D$ uses $(a_w+b_wx)H_w$. The four-loop pure line has 172 words including the empty one. At five loops there are 732 and 827 nonzero combinations of power, word and period monomial. These are identities of full functions. For $n>0$,}
+{解 $C$ 只含 $H_w$，解 $D$ 只需 $(a_w+b_wx)H_w$。四圈纯线共有 172 个词，计入空词。五圈两列分别含 732 与 827 个非零的幂、词、周期单项式组合。这些是完整函数的恒等式。对 $n>0$ 有}
+\begin{equation}\label{eq:hpl}
+n[x^n]H_{0w}=[x^n]H_w,\qquad n[x^n]H_{1w}=\sum_{r=0}^{n-1}[x^r]H_w .
+\end{equation}
+
+\subsection{\bi{Four loops. A polynomial in the harmonic number}{四圈的调和数多项式}}
+\begin{proof}[\bi{Proof of \lem{lem:edge} at four loops}{\lem{lem:edge} 的四圈证明}]
+\bi{Write $q=\zeta_2$, $s=\zeta_3$, $z=\zeta_5$ and $h=H_{n-1}=\sum_{r<n}1/r$, with integer subscripts on $H$ denoting harmonic numbers when indicated. The five negative nonconstant word multipliers in the edge projection and corresponding upper bounds for $n[x^n]H_w$ are}
+{令 $q=\zeta_2$、$s=\zeta_3$、$z=\zeta_5$，以 $H$ 的整数下标表示调和数，记 $h=H_{n-1}=\sum_{r<n}1/r$。棱上投影中，非空词的负乘数只有五个。它们及 $n[x^n]H_w$ 的对应上界为}
+\[
+\begin{array}{c|c|c}
+w &[H_w]\,\mathfrak{a}_{4} C & \bi{\text{upper bound}}{\text{上界}} \\ \hline
+11 &-1139q^3/210-s^2/2 & h\\
+111&qs-5z/2 & h^2/2\\
+011&3qs/2-15z/4 & 1\\
+1111&-51q^2/20 & h^3/6\\
+0101&-11q^2/10 & q
+\end{array}
+\]
+\bi{For strings of the letter $1$, \eqref{eq:hpl} gives elementary symmetric sums of the reciprocals. The other two bounds follow from $h/n\le1$ and $\sum_{r<n}r^{-2}/n\le q$. For a positive contribution keep the words $1^{m+1}0^r1$ of lengths $4,6,8$ with $r\ge1$. Restrict the innermost positive index to $1$. Then $n[x^n]H_w$ is at least $e_m(1/2,\ldots,1/(n-1))$. Removing all tuples with a repeated pair by the union bound gives the lower polynomials}
+{对全为 $1$ 的词，\eqref{eq:hpl} 给出倒数的初等对称和。另外两界由 $h/n\le1$ 和 $\sum_{r<n}r^{-2}/n\le q$ 得出。为保留正贡献，取长度为 $4,6,8$ 且 $r\ge1$ 的词 $1^{m+1}0^r1$。令最内层正指标等于 $1$，便有 $n[x^n]H_w$ 至少为 $e_m(1/2,\ldots,1/(n-1))$。对含重复指标对的元组用并集上界扣除，得下界多项式}
+\[
+ B_0=1,\qquad B_1=h-1,\qquad
+ B_m=\frac{(h-1)^m-\binom{m}{2}(q-1)(h-1)^{m-2}}{m!}\quad(m\ge2).
+\]
+\bi{The twelve words give the multipliers}
+{十二个词合并为下列乘数，}
+\[
+(v_0,\ldots,v_5)=
+\left(\frac{15}{2}+q+q^2,\ \frac{27}{4}+q+\frac{3}{2} q^2,\
+\frac{23}{4}+\frac{3}{2} q,\ \frac{43}{8}+\frac{15}{8}q,\ \frac{45}{8},\ \frac{105}{16}\right).
+\]
+\bi{Let $P(h)$ be $\sum v_mB_m$ plus the sum of the products of the last two columns of the table. All omitted nonconstant multipliers are nonnegative by the scalar test, so $nc_n\ge P(h)$. The six coefficients of $P(6+t)$, in ascending order, exceed $172,256,101,18,1.60,0.0546$. As $H_{255}>6$, this proves positivity from $256$ on.}
+{令 $P(h)$ 为 $\sum v_m B_m$ 加上表中末两列逐行乘积之和。由标量检验，未保留的非空词乘数都非负，故 $nc_n\ge P(h)$。$P(6+t)$ 的六个系数按升幂依次大于 $172,256,101,18,1.60,0.0546$。因 $H_{255}>6$，从 $256$ 起全为正。}
+
+\bi{For $1\le n\le255$ propagate \eqref{eq:hpl} with integer endpoints divided by $10^{60}$, taking floor and ceiling at every division. Enclose the zeta multipliers by the integral test described below. The upper endpoints for $2,\ldots,8$ are negative, and all other lower endpoints are positive. For instance $-0.5100<c_2<-0.5099$. The first normal coefficients needed here come from \eqref{eq:line} and \eqref{eq:hpl}. The rounded table in \sect{sec:compensation} gives $9c_n+d_n\ge33/10000$ throughout the defect.}
+{对 $1\le n\le255$，用公分母 $10^{60}$ 的整数端点递推 \eqref{eq:hpl}，每次除法分别向下、向上取整。zeta 乘数由下述积分判别界包围。$2,\ldots,8$ 的上端均为负，其余下端均为正。例如 $-0.5100<c_2<-0.5099$。这里需要的一阶法向系数由 \eqref{eq:line} 与 \eqref{eq:hpl} 得到。\sect{sec:compensation} 的向下取整表给出整个负系数段上 $9c_n+d_n\ge33/10000$。}
+\end{proof}
+
+\subsection{\bi{Five loops. A moving symmetric basis}{五圈的变上限对称基}}
+\begin{proof}[\bi{Proof of \lem{lem:edge} at five loops}{\lem{lem:edge} 的五圈证明}]
+\bi{Set $m=128$. For $n\ge m$ write $E_j(n)=e_j(1/m,\ldots,1/(n-1))$, $E_0(n)=1$ and $b_w(n)=n[x^n]H_w$ for nonempty words. Then $b_1=1$ and for nonempty $w$}
+{取 $m=128$。对 $n\ge m$ 写 $E_j(n)=e_j(1/m,\ldots,1/(n-1))$、$E_0(n)=1$。对非空词记 $b_w(n)=n[x^n]H_w$。则 $b_1=1$，且对非空 $w$ 有}
+\begin{equation}\label{eq:elementary}
+b_{0w}(n)=b_w(n)/n,\qquad
+b_{1w}(n)=b_{1w}(m)+\sum_{r=m}^{n-1}b_w(r)/r .
+\end{equation}
+\bi{Enclose $b_w$ between two nonnegative linear combinations of the $E_j$. For a suffix beginning in $1$, the sum in \eqref{eq:elementary} replaces $E_j$ by $E_{j+1}$ exactly. For $w=0^a v$ with $a\ge1$ and $v$ beginning in $1$, suppose $b_v\le\sum B_j E_j$. Then $b_w\le m^{-a}\sum B_j$, since $\sum_j E_j(n)=n/m$. In the sum for $b_{1w}$ use the bound $(1+1/m)m^{-a}\sum B_j$. Indeed}
+{用 $E_j$ 的两个非负线性组合夹住 $b_w$。对以 $1$ 开头的后缀，\eqref{eq:elementary} 的求和恰将 $E_j$ 换成 $E_{j+1}$。当 $w=0^a v$、$a\ge1$ 且 $v$ 以 $1$ 开头，若 $b_v\le\sum B_j E_j$，则因 $\sum_j E_j(n)=n/m$，有 $b_w\le m^{-a}\sum B_j$。求 $b_{1w}$ 时，求和部分采用上界 $(1+1/m)m^{-a}\sum B_j$。事实上，}
+\begin{equation}\label{eq:telescoping}
+\sum_{r=m}^\infty \frac{E_j(r)}{r(r+1)}=\frac{1}{m},\qquad
+\frac{1}{r^2}\le\frac{1+1/m}{r(r+1)} .
+\end{equation}
+\bi{For $j=0$ telescope. For $j>0$ substitute $E_j(r)=\sum_{k=m}^{r-1}E_{j-1}(k)/k$ and exchange the nonnegative sums to lower $j$ by one. In both zero-prefix estimates use zero as the lower bound of the omitted part. For $nd_n$ the degree-zero polynomial block in $D$ contributes $n b_w(n+1)/(n+1)$. Use $E_j(n+1)=E_j(n)+E_{j-1}(n)/n$ with $E_{-1}=0$, and use $n/(n+1)\in[m/(m+1),1]$.}
+{在 $j=0$ 时用望远镜求和。对 $j>0$ 代入 $E_j(r)=\sum_{k=m}^{r-1}E_{j-1}(k)/k$ 并交换非负求和即可将 $j$ 降一阶。两个零前缀估计中，舍弃部分的下界均取零。求 $nd_n$ 时，$D$ 中的零次幂块贡献 $n b_w(n+1)/(n+1)$。使用 $E_j(n+1)=E_j(n)+E_{j-1}(n)/n$，其中 $E_{-1}=0$，且 $n/(n+1)\in[m/(m+1),1]$。}
+
+\bi{Combining the scalar intervals with their signs, the lower coefficients in order of increasing $j$, multiplied by $1000$ and rounded down, are}
+{按标量区间的符号合并，所得下界系数按 $j$ 递增，乘 $1000$ 向下取整后为}
+\begin{equation}\label{eq:tail5}
+\begin{aligned}
+nc_n:\quad &1114594,\ 1889929,\ 2226308,\ 2216338,\ 1931536,\\
+           &1457492,\ 921231,\ 458787,\ 160216,\ 29531,\\
+nd_n:\quad &2741979,\ 1660160,\ 961812,\ 509173,\\
+           &234520,\ 87274,\ 23199,\ 3281 .
+\end{aligned}
+\end{equation}
+\bi{All higher coefficients of these lower polynomials vanish. Thus $E_0=1$ proves both tail signs. For $1\le n<m$ the same recurrence from $1$ uses denominator $10^{35}$ and outward rounding, with scalar intervals rounded outwards to multiples of $10^{-24}$. It gives precisely the finite signs in the lemma, in particular $c_{41}<-0.229$ and $c_{42}>0.0169$. Symmetry gives $d_0=c_1$. The lower bounds used in \sect{sec:compensation} give $5c_n+2d_n\ge6392/1000$ on $2\le n\le41$.}
+{下界多项式中更高次系数均为零。由 $E_0=1$ 即得两个尾部的正性。对 $1\le n<m$，从 $1$ 起作相同递推，公分母取 $10^{35}$ 并向外取整，标量区间另向外取到 $10^{-24}$ 的倍数。结果正是引理中的有限符号，特别有 $c_{41}<-0.229$、$c_{42}>0.0169$。对称性给出 $d_0=c_1$。由 \sect{sec:compensation} 中所用下界，$2\le n\le41$ 时 $5c_n+2d_n\ge6392/1000$。}
+\end{proof}
+
+\anchortitle{\bi{Scalar intervals.}{标量区间}}
+\bi{For $\zeta_p$, add the first $N$ terms and enclose the remainder between $(N+1)^{1-p}/(p-1)$ and $N^{1-p}/(p-1)$. The four-loop edge uses $N=10000$ with each summand rounded down to a multiple of $10^{-30}$ and $N10^{-30}$ added to the upper endpoint. At five loops use $N=1000$ with rational arithmetic. For $\zeta(p,3)$, $p=5,7$, take the outer sum through $100$ and bound its positive tail by $\zeta_3\,100^{1-p}/(p-1)$. In particular the genuine corner periods have not been set to zero.}
+{对 $\zeta_p$，取前 $N$ 项，余项夹在 $(N+1)^{1-p}/(p-1)$ 与 $N^{1-p}/(p-1)$ 之间。四圈棱取 $N=10000$，各项向下取整到 $10^{-30}$ 的倍数，在上端加 $N10^{-30}$。五圈取 $N=1000$ 用有理数计算。对 $\zeta(p,3)$，$p=5,7$，外层取前 $100$ 项，正尾部以 $\zeta_3\,100^{1-p}/(p-1)$ 为上界。角点真正的多重周期由此保留。}
+
+\bi{At either loop order $2c_2$ is the pure second derivative at the corner. Continuity gives an open set in $Q$ where its sign is negative. This obstruction is outside $P$ and excludes extending every conclusion of \thm{th:main} to all of $Q$.}
+{两个圈阶的角点纯二阶导数都为 $2c_2$。由连续性，$Q$ 中存在开集使该导数为负。这个障碍位于 $P$ 外，排除了将 \thm{th:main} 的全部结论扩张到整个 $Q$ 的可能。}

@@ -1,0 +1,210 @@
+\section{\bi{The four-loop face certificate}{四圈面证书}}\label{sec:face}
+
+\bi{This appendix supplies exactly the additional boundary input $\mathsf{B}_4$. The five-loop double cut does not imply this input. Denote $F(x,y)=F_4(1-x,1-y,1)$ and $c_{ij}=[x^iy^j]F$. We give the infinite-index argument and specify the finite comparisons it uses.}
+{本附录专门给出额外边界条件 $\mathsf{B}_4$。五圈二重割不能推出这一条件。记 $F(x,y)=F_4(1-x,1-y,1)$ 与 $c_{ij}=[x^iy^j]F$。下面给出处理无界指标的论证，并列明所需的有限比较。}
+
+\begin{theorem}[\bi{Conditional face bound}{条件面界}]\label{th:face}
+\bi{For the projected solution \eqref{eq:operators}, assume the scalar, word and polynomial comparisons of this appendix and the stated Arb inclusions on the finite complement. Then $c_{ij}>0$ for all $i,j\ge1$. In fact $ijc_{ij}>27$ if $i,j\ge90$.}
+{对 \eqref{eq:operators} 的投影解，假设本附录所列标量、词及多项式比较成立，且有限补集的 Arb 包含关系有效。则对所有 $i,j\ge1$ 有 $c_{ij}>0$。在 $i,j\ge90$ 时更有 $ijc_{ij}>27$。}
+\end{theorem}
+
+\subsection{\bi{Radial words and the first two normal families}{径向词与前两族法向系数}}
+\bi{Use the radial kernels of \sect{sec:line}, in order $0,1,2$, and denote their iterated integrals from $0$ to $1$ by $G_w(x,y)$, outermost letter first. For each component at a new weight, start with its constant in $b$, apply $A_l$ to the preceding components and prepend letter $l$. The zero-letter constant cancels. Projecting to $\mathfrak{a}_{4}$ gives $3527$ words including the empty word, with $3184$ involving both colours. Each nonempty word ends in a colour. Its Taylor coefficients are nonnegative by the kernel expansions. Only the multipliers can have either sign. Write $\succeq$ for coefficientwise domination.}
+{采用 \sect{sec:line} 中按 $0,1,2$ 编号的径向核，记从 $0$ 到 $1$ 的迭代积分为 $G_w(x,y)$，最外层字母在左。对新一权的各分量，从 $b$ 中的常数出发，将 $A_l$ 作用于前一权分量，再在词首添加字母 $l$。零字母所作用的常数抵消。投影到 $\mathfrak{a}_{4}$ 后含空词共 $3527$ 个词，其中 $3184$ 个同时含两种颜色。非空词均以颜色字母结尾。由核的展开，每个词的 Taylor 系数非负，正负号来自乘数。以下 $\succeq$ 表示逐系数控制。}
+
+\bi{Put $g_j=[y^j]F$, $h_{j,w}=x^j[y^j]G_w$. For $j=0$ use $H_w(x)$ for words without colour $2$ and zero otherwise. For $j\ge1$ expand the kernels and substitute $t\mapsto t/x$ to get}
+{置 $g_j=[y^j]F$、$h_{j,w}=x^j[y^j]G_w$。在 $j=0$ 时，对不含颜色 $2$ 的词取 $H_w(x)$，否则取零。对 $j\ge1$，展开各核并代换 $t\mapsto t/x$ 得}
+\begin{equation}\label{eq:normal}
+\begin{aligned}
+h_{j,0w}&=\int_0^x h_{j,w}(t)\frac{\dd t}{t},\qquad
+h_{j,1w}=\int_0^x h_{j,w}(t)\frac{\dd t}{1-t},\\
+h_{j,2w}&=\sum_{k=0}^{j-1}\int_0^x t^{j-k-1}h_{k,w}(t)\dd t .
+\end{aligned}
+\end{equation}
+\bi{Integration by parts reduces the result to $\sum_{p=0}^j x^p A_p(x)$ with $A_p$ linear combinations of binary harmonic polylogarithms. In each $A_p$ keep positive multiples of $H_{1^b}$ and drop other nonnegative terms. For negative multipliers use}
+{分部积分将结果化为 $\sum_{p=0}^j x^p A_p(x)$，其中 $A_p$ 是二字母调和多对数的线性组合。对每个 $A_p$，保留 $H_{1^b}$ 的正倍数，舍去其他非负项。对负乘数使用}
+\begin{equation}\label{eq:delete}
+ H_{0w}\preceq H_w,\qquad
+ H_{1^bw}\preceq H_w(1)H_{1^b}\quad(b\ge1,\ H_w(1)<\infty).
+\end{equation}
+\bi{These follow from \eqref{eq:hpl}, first for a single leading $1$, then by positive integration. Thus strip leading zeros, count the following run of letters $1$ and bound the admissible suffix of weight $m$ by $\zeta_m$ using the multiple zeta sum formula \cite[(2)]{sum}. For the empty suffix use $1$, and for $0011,0101$ use $\zeta_4/4,3\zeta_4/4$. Alternatively all suffixes of weights through six can be evaluated by \sect{sec:period}.}
+{这些关系由 \eqref{eq:hpl} 得到，先证一个首字母 $1$ 的情形，再作正积分。因此可删去前导零，数出随后连续的 $1$，再用多重 zeta 和公式 \cite[(2)]{sum} 将权 $m$ 的收敛后缀上界取为 $\zeta_m$。空后缀取 $1$，$0011,0101$ 分别取 $\zeta_4/4,3\zeta_4/4$。亦可由 \sect{sec:period} 逐个计算至权六的后缀。}
+
+\anchortitle{\bi{First normal family.}{第一法向族}}
+\bi{Write $xg_1=C+xB$ and put $q=\zeta_2$, $s=\zeta_3$, $z=\zeta_5$, $r=\zeta_4$. Applying \eqref{eq:delete}, the lower multipliers of $H_1,H_{11},H_{111}$ in $C$ are respectively}
+{写 $xg_1=C+xB$，置 $q=\zeta_2$、$s=\zeta_3$、$z=\zeta_5$、$r=\zeta_4$。由 \eqref{eq:delete}，$C$ 中 $H_1,H_{11},H_{111}$ 的下界乘数依次为}
+\[
+-\frac{13q^3}{140}+\frac{17q^2}{20}+q,\qquad
+-\frac{9qs}{8}-\frac{s}{4}+\frac{5z}{2},\qquad
+\frac{q^2}{8}+\frac{5q}{16}.
+\]
+\bi{All three are positive by the scalar bounds in \sect{sec:line}. Thus $C/x\succeq0$. For $B\succeq\sum_{b=0}^6K_bH_{1^b}$ the multipliers are}
+{由 \sect{sec:line} 的标量界，三者均为正，故 $C/x\succeq0$。若写 $B\succeq\sum_{b=0}^6K_bH_{1^b}$，其乘数为}
+\begin{equation}\label{eq:n1}
+\begin{aligned}
+K_0&=577q^3/210-q^2/20-s^2/2+15/2,\\
+K_1&=397q^3/140-247q^2/160-5q/8-3s/2-3z/2-5/4,\\
+K_2&=243q^2/160-qs/4-7q/16+s/4-51z/8-5/4,\\
+K_3&=79q^2/40-q/4-9/16,\quad K_4=9q/8-3s/2-3/8,\\
+K_5&=15q/16,\qquad K_6=15/16 .
+\end{aligned}
+\end{equation}
+\bi{Only $K_2,K_4$ are negative. Write $E_d(n)=e_d(1,1/2,\ldots,1/(n-1))$ in this appendix and $h=H_{n-1}$. Then $n[x^n]H_{1^b}=E_{b-1}(n)$. By Newton's identities $E_2\ge(h^2-q)/2$, $E_3\le h^3/6$, $E_4\ge h^4/24-qh^2/4-r/4$, the last bound dropping the positive terms in $24E_4$. Using $E_5\ge0$ gives}
+{只有 $K_2,K_4$ 为负。本附录记 $E_d(n)=e_d(1,1/2,\ldots,1/(n-1))$、$h=H_{n-1}$。则 $n[x^n]H_{1^b}=E_{b-1}(n)$。由 Newton 恒等式，$E_2\ge(h^2-q)/2$、$E_3\le h^3/6$、$E_4\ge h^4/24-qh^2/4-r/4$，末式只舍去 $24E_4$ 中的正项。再用 $E_5\ge0$ 得}
+\[
+n[x^n]B\ge K_1+K_2h+K_3(h^2-q)/2+K_4h^3/6+
+K_5(h^4/24-qh^2/4-r/4).
+\]
+\bi{After $h=3+X$ every coefficient is positive, with constant above $2.49$. Since $H_{11}>3$, this covers $n\ge12$. The twelve degrees $0,\ldots,11$ of $g_1$ from \eqref{eq:hpl} have rational lower endpoints above $7.80$.}
+{代入 $h=3+X$ 后各系数均正，常数大于 $2.49$。因 $H_{11}>3$，这覆盖 $n\ge12$。由 \eqref{eq:hpl} 计算 $g_1$ 的 $0,\ldots,11$ 次，十二个有理下端均大于 $7.80$。}
+
+\anchortitle{\bi{Second normal family.}{第二法向族}}
+\bi{For $x^2g_2=\sum_{p=0}^2 x^p A_p$ the reduction \eqref{eq:normal} gives 204 terms. Let $K_{p,b}$ be the multipliers from \eqref{eq:delete} for each block, ignoring constants. For $N=1536$, $s_p=2-p$, $d=b-1$, define}
+{对 $x^2g_2=\sum_{p=0}^2 x^p A_p$，\eqref{eq:normal} 给出 204 项。对各块忽略常数，按 \eqref{eq:delete} 取乘数 $K_{p,b}$。令 $N=1536$、$s_p=2-p$、$d=b-1$，定义}
+\[
+ U_0=1,\quad U_1=h,\quad U_d(h)=
+ \frac{h^d-\binom{d}{2}qh^{d-2}}{d!}\quad(d\ge2).
+\]
+\bi{The repeated-index bound gives $E_d(n)\ge U_d(h)$. For $n\ge N$, $H_{n+s_p-1}\le h+s_p/N$ and $h\ge H_{1535}>39/5$. All required $U_d$ are then nonnegative. Taking account of the sign of each multiplier gives}
+{由重复指标界，$E_d(n)\ge U_d(h)$。当 $n\ge N$，有 $H_{n+s_p-1}\le h+s_p/N$ 且 $h\ge H_{1535}>39/5$，故所需各 $U_d$ 非负。按各乘数符号分别取界得}
+\begin{equation}\label{eq:n2}
+\begin{aligned}
+n[x^n]g_2&\ge
+\sum_{K_{p,b}>0} K_{p,b}\frac{N}{N+s_p}U_d(h)
++\sum_{K_{p,b}<0} K_{p,b}\frac{(h+s_p/N)^d}{d!}\\
+&\ge \frac{3}{512}X^5+\frac{6}{25}X^4+\frac{363}{100}X^3+
+\frac{2493}{100}X^2+\frac{334}{5}X+\frac{15}{4},\qquad X=h-39/5.
+\end{aligned}
+\end{equation}
+\bi{The second comparison is coefficientwise in $X$ using the stored $K_{p,b}$. On $1\le n<1536$ the integer recurrence \eqref{eq:hpl} with denominator $10^{70}$, rounded outwards and with scalar signs respected, gives lower endpoints above $0.265$. The degree zero of $g_2$ is a negative pure coefficient and is excluded.}
+{第二个比较使用所存 $K_{p,b}$ 对 $X$ 逐系数进行。在 $1\le n<1536$，以公分母 $10^{70}$ 作 \eqref{eq:hpl} 的整数递推，向外取整并计入标量符号，所得下端均大于 $0.265$。$g_2$ 的零次是负的纯系数，须排除。}
+
+\subsection{\bi{A tensor that retains the growth of both indices}{保留双指标增长的张量}}
+\bi{A uniform positive constant for the leading terms would be too small to absorb the negative remainder for large indices. Instead keep a bivariate polynomial in the harmonic numbers. To construct it, in the polynomial-times-HPL expression for $h_{j,w}$ take the coefficient $A_{j,w}$ of the formal polynomial factor $x^j$, holding the harmonic polylogarithms fixed. For $j\ge1$ let}
+{仅用主要项的统一正常数下界，不足以在大指标时补偿负余项。因此需要保留关于两个调和数的二元多项式。为构造它，在 $h_{j,w}$ 的多项式乘调和多对数表达式中固定调和多对数因子，取形式多项式因子 $x^j$ 的系数 $A_{j,w}$。对 $j\ge1$ 令}
+\[
+\mathcal{T}_j H_w=\sum_{r=0}^{|w|}
+   \frac{(-1)^{\#\{i\le r:w_i=0\}}}{j^{r+1}}H_{w_{r+1}\cdots w_{|w|}} .
+\]
+\bi{This is the top polynomial coefficient of $\int_0^x t^{j-1}H_w(t)\dd t$. Integration by parts first contributes $H_w/j$ and then deletes the first letter with multiplier $-1/j$ for $0$ and $1/j$ for $1$. Lower powers stay below the target degree. Hence \eqref{eq:normal} yields}
+{这是 $\int_0^x t^{j-1}H_w(t)\dd t$ 的最高多项式系数。分部积分先给出 $H_w/j$，再删去首字母，对 $0$ 乘 $-1/j$，对 $1$ 乘 $1/j$。较低幂不会升至目标次数。由 \eqref{eq:normal} 得}
+\[
+A_{j,0w}=\mathcal{T}_j A_{j,w},\qquad
+A_{j,1w}=-\mathcal{T}_j A_{j,w},\qquad
+A_{j,2w}=\mathcal{T}_j\sum_{k=0}^{j-1} A_{k,w}.
+\]
+\bi{Use $A_{0,w}=h_{0,w}$ and $A_{j,\varnothing}=0$ for $j>0$. With strict finite sums $H_N(\mathbf{m})=\sum_{N\ge n_1>\cdots>n_d\ge1}\prod n_l^{-m_l}$, this produces terms $c j^{-p}H_{j-1}(\mathbf{m})H_w(x)$. Define $w(\mathbf{m})=0^{m_1-1}1\cdots0^{m_d-1}1$. Then}
+{初值为 $A_{0,w}=h_{0,w}$，$j>0$ 时 $A_{j,\varnothing}=0$。采用严格有限和 $H_N(\mathbf{m})=\sum_{N\ge n_1>\cdots>n_d\ge1}\prod n_l^{-m_l}$，上述递推产生 $c j^{-p}H_{j-1}(\mathbf{m})H_w(x)$ 型项。记 $w(\mathbf{m})=0^{m_1-1}1\cdots0^{m_d-1}1$，则}
+\begin{equation}\label{eq:tensor}
+\sum_{j\ge1} y^j j^{-p} H_{j-1}(\mathbf{m})=H_{0^{p-1}1w(\mathbf{m})}(y).
+\end{equation}
+\bi{Write $A_j$ for the resulting projection. Discarding just the constant in $x$ gives the principal tensor $S_4=\sum_{j\ge1}(A_j(x)-A_j(0))y^j$ of $422$ products. This tensor is a chosen part of the series. Its use is justified below by exact subtraction.}
+{记投影为 $A_j$。只去掉关于 $x$ 的常数，得到由 $422$ 个乘积组成的主张量 $S_4=\sum_{j\ge1}(A_j(x)-A_j(0))y^j$。这是从级数中选出的一部分，下文将通过精确相减说明其作用。}
+
+\bi{For the normalized tensor coefficients use}
+{对归一化的张量系数使用}
+\[
+ i[x^i]H_{w(\mathbf{m})}(x)
+ =i^{1-m_1}H_{i-1}(m_2,\ldots,m_d).
+\]
+\bi{In the finite sums remove leading indices $1$ by multiplying the suffix sum by $H_{i-1}(1)$ and splitting the product according to ordered and tied indices. The terms reinserting a $1$ in the leading run give the desired sum times the number of consecutive initial indices $1$. Every other term has fewer leading indices $1$. Repeat with the second coordinate. This gives a polynomial in $h=H_{i-1}$, $k=H_{j-1}$, $1/i,1/j$ and convergent finite sums. For admissible indices substitute}
+{将后缀和乘以 $H_{i-1}(1)$，按指标大小及相等关系拆开乘积，就能消去有限和中的首部连续 $1$。在首部重新插入一个 $1$ 的项给出所求和乘连续 $1$ 的个数。其他项首部的 $1$ 更少。对第二坐标重复这一过程，得到关于 $h=H_{i-1}$、$k=H_{j-1}$、$1/i,1/j$ 和收敛型有限和的多项式。对收敛指标代入}
+\[
+ H_{i-1}(\mathbf{m})=\zeta(\mathbf{m})-t_{i,\mathbf{m}},\qquad
+ 0\le t_{i,\mathbf{m}}\le\zeta(\mathbf{m})-H_7(\mathbf{m})\quad(i\ge8).
+\]
+\bi{Make this substitution before enclosing scalar terms. For example $2\zeta_2-H_{i-1}(2)-H_{j-1}(2)$ becomes the sum of two nonnegative tails. Endpoint weights are at most six, so \sect{sec:period} suffices. The expanded polynomial has 487 terms. For $i,j\ge8$ shift both harmonic numbers by $h_0=H_7=363/140$, and bound each remaining coefficient on $[0,1/8]^2$ for the inverse indices and the indicated tail intervals. After collecting terms, use lower endpoints in positive monomials and upper endpoints in negative ones.}
+{这一步须在标量取界前完成。例如 $2\zeta_2-H_{i-1}(2)-H_{j-1}(2)$ 化为两个非负尾部之和。端点权至多六，故 \sect{sec:period} 已足够。展开后多项式有 487 项。对 $i,j\ge8$，将两个调和数各平移 $h_0=H_7=363/140$，对剩余各系数在逆指标的 $[0,1/8]^2$ 和上述尾区间上取界。合并同类项后，正单项式取下端，负单项式取上端。}
+
+\bi{Denote the resulting rational lower polynomial by $B(X,Y)$, $X=h-h_0$, $Y=k-h_0$. The comparisons are $24$ nonnegative coefficients, constant $>34.47$, and leading form $(X^5Y+XY^5)/128+X^3Y^3/64$. For an index $r<8$ fix its sums exactly before enclosing the free index. Both orientations then have degree at most five, with nonnegative coefficients in the shifted variable and constants $>27.06$. Let $B_r$ be their average. The remaining $49$ tensor entries at $i,j\le7$ have lower bound $10691/500$ after multiplication by $ij$. The proof of the face bound uses the stronger polynomials, not just this constant.}
+{记所得有理下界多项式为 $B(X,Y)$，其中 $X=h-h_0$、$Y=k-h_0$。应核对 $24$ 个系数非负、常数 $>34.47$，最高次部分为 $(X^5Y+XY^5)/128+X^3Y^3/64$。若一指标 $r<8$，先精确代入它的有限和，再对自由指标取界。两个方向所得平移后多项式次数至多五，系数非负且常数 $>27.06$。记两者平均为 $B_r$。余下 $i,j\le7$ 的 $49$ 个张量系数乘 $ij$ 后下界为 $10691/500$。面界证明需要保留更强的多项式信息。}
+
+\subsection{\bi{The signed residual}{带符号余项}}
+\bi{Set $\bar{S}=(S_4(x,y)+S_4(y,x))/2$ and $R=F_{\mathrm{mix}}-\bar{S}$, where $F_{\mathrm{mix}}$ retains terms involving both variables. Shuffle the two binary words, replacing the second word's $1$ by $2$ and retaining shuffle multiplicities for zeros. Exact subtraction from the radial series gives $3724$ residual words. We give the domination rule because a pointwise bound on a tail would not by itself compare Taylor coefficients.}
+{置 $\bar{S}=(S_4(x,y)+S_4(y,x))/2$、$R=F_{\mathrm{mix}}-\bar{S}$，其中 $F_{\mathrm{mix}}$ 只取同时含两个变量的项。将两条二字母词洗牌，把第二条词的 $1$ 换为 $2$，并保留零字母的洗牌重数。从径向级数精确相减得到 $3724$ 个余项词。这里给出逐系数控制的理由，因为尾部的逐点界本身不足以比较 Taylor 系数。}
+
+\begin{lemma}\label{lem:prefix}
+\bi{If a prefix $p$ ends in a nonzero colour and contains both colours, and $G_w(1,1)<\infty$, then $G_{pw}\preceq G_w(1,1)G_p$. Zeros inside $p$ are allowed.}
+{若前缀 $p$ 以非零颜色结尾并含两种颜色，且 $G_w(1,1)<\infty$，则 $G_{pw}\preceq G_w(1,1)G_p$。允许 $p$ 内部含零。}
+\end{lemma}
+\begin{proof}
+\bi{For a fixed monomial $x^r y^s$ of the tail assign a positive increment $n_a$ to every colour in $p$ and zero to each zero. The denominator of its integrated contribution is $\prod_{a=1}^{|p|}(r+s+\sum_{b=a}^{|p|}n_b)$. Transfer $r,s$ to the innermost occurrences of their respective colours in $p$. This preserves bidegree and is injective for the fixed monomial. Each nested denominator can only decrease, including those at zero letters, and stays positive since the prefix ends in a colour. The resulting contribution of $G_p$ is therefore at least as large. Sum the nonnegative tail coefficients.}
+{对尾部固定单项式 $x^r y^s$，给 $p$ 的每个颜色字母赋正增量 $n_a$，给零字母赋零。积分贡献的分母为 $\prod_{a=1}^{|p|}(r+s+\sum_{b=a}^{|p|}n_b)$。把 $r,s$ 分别移到 $p$ 中各自颜色最内层的出现位置。此映射保持双次数，且对固定单项式为单射。每个嵌套分母只会减小或不变，包括零字母位置的分母。由于前缀以颜色结尾，分母始终为正。因此 $G_p$ 中对应贡献至少同样大。将非负尾系数求和即得。}
+\end{proof}
+
+\bi{For $i,j\ge N$ keep every zero-free word of $R$ and discard only nonnegative terms among words containing zero. For a negative term split before the first zero immediately following a colour when the prefix already contains both colours, if such a position exists. Apply \lem{lem:prefix} with the exact endpoint, of weight at most six, found by identifying the colours. Otherwise keep the entire word as prefix. Remove each remaining zero using the reciprocal of a lower bound on its suffix degree. This degree is at least the number of nonzero suffix letters. It is also at least $2N$ if neither colour has occurred before the zero, or $N$ if only one has. Take the maximum of the applicable bounds.}
+{对 $i,j\ge N$，保留 $R$ 的所有无零词，在含零词中只舍弃非负项。对负项，在前缀已含两色且末字母为颜色时，选首个符合条件的零并在其前切开。合并两种颜色即可得到权至多六的精确端点值，应用 \lem{lem:prefix}。若无可切位置，就取全词为前缀。每删一个剩余的零，使用其后缀次数下界的倒数。该次数至少为后缀非零字母数。若该零之前尚无颜色，则次数还至少为 $2N$，若仅有一种颜色，则至少为 $N$。取适用下界的最大值。}
+
+\bi{For each pair of colour counts $(a,b)$ take the least resulting multiplier over all binary arrangements, including missing words with multiplier zero. Verify every difference from this minimum by rational intervals. The complete shuffle sum is $H_{1^a}(x)H_{1^b}(y)$. Thus on the specified indices}
+{固定颜色计数 $(a,b)$，取所有二色排列中所得最小乘数，未出现的词取乘数零。用有理区间逐项核对与最小值之差。完整洗牌和为 $H_{1^a}(x)H_{1^b}(y)$。因此在指定指标上，}
+\begin{equation}\label{eq:resid4}
+ R\succeq\sum_{a,b}\rho_{ab}^{(N)} H_{1^a}(x)H_{1^b}(y),\qquad
+ \rho_{ab}^{(N)}<0 .
+\end{equation}
+\bi{For $N=3,8,64$ the retained lists have seventeen nonzero entries each. Let $\bar{B}$ denote the symmetrization of $B$. For $i,j\ge64$, \eqref{eq:resid4} and the elementary upper bound for $E_d$ imply}
+{对 $N=3,8,64$，三个表各有十七个非零项。记 $\bar{B}$ 为 $B$ 的对称化。对 $i,j\ge64$，由 \eqref{eq:resid4} 和 $E_d$ 的初等上界得}
+\begin{equation}\label{eq:bulk4}
+ ij c_{ij}\ge\bar{B}(h-h_0,k-h_0)+\sum_{a,b}\rho_{ab}^{(64)}
+ \frac{h^{a-1}k^{b-1}}{(a-1)!(b-1)!}.
+\end{equation}
+\bi{On replacing $(h,k)$ by $(81/16+X,81/16+Y)$, the $24$ nonzero coefficients have lower endpoints at least $1/128$, with constant greater than $27.4523$. As $H_{88}<81/16<H_{89}$, this proves the asserted strengthening when both indices are at least $90$.}
+{将 $(h,k)$ 换为 $(81/16+X,81/16+Y)$ 后，$24$ 个非零系数的下端均不小于 $1/128$，常数大于 $27.4523$。由于 $H_{88}<81/16<H_{89}$，这就证明了两个指标均至少为 $90$ 时的加强界。}
+
+\subsection{\bi{The infinite strips and their finite complement}{无穷带及其有限补集}}
+\bi{By symmetry take $i\ge j$. For $8\le l\le j\le u$ and $i\ge8$, nonnegative coefficients of $\bar{B}$ and monotonicity of $E_d$ give}
+{由对称性取 $i\ge j$。若 $8\le l\le j\le u$ 且 $i\ge8$，由 $\bar{B}$ 的系数非负及 $E_d$ 的单调性有}
+\begin{equation}\label{eq:band}
+ ij c_{ij}\ge
+ \bar{B}(h-h_0,H_{l-1}-h_0)+
+ \sum_{a,b}\rho_{ab}^{(8)}
+ \frac{h^{a-1}}{(a-1)!}E_{b-1}(u) .
+\end{equation}
+\bi{For this bound the tabulated rational coefficients of $B$ may be rounded down to multiples of $10^{-6}$ when their denominators exceed $10^6$. The positive principal term uses the lower index $l$. The negative residual requires the upper index $u$. For $j=r=3,\ldots,7$ use $B_r(h-h_0)$, $\rho^{(3)}$ and $u=r$. On each strip, expand the resulting degree-at-most-five polynomial in $h-a$ for the threshold $a$ below. Each coefficient has a nonnegative rational lower bound and the constant is positive. The last strip uses the upper endpoint $95$ in \eqref{eq:band}, although \eqref{eq:bulk4} already takes over at $90$.}
+{此界允许将 $B$ 的表列有理系数中分母大于 $10^6$ 者向下取整到 $10^{-6}$ 的倍数。正的主要部分使用下指标 $l$，负余项必须使用上指标 $u$。对 $j=r=3,\ldots,7$，改用 $B_r(h-h_0)$、$\rho^{(3)}$ 和 $u=r$。在各条带上，按下表阈值 $a$，将所得次数至多五的多项式按 $h-a$ 展开。每个系数的有理下界非负，且常数为正。末带在 \eqref{eq:band} 中使用上端 $95$，尽管从 $90$ 起已有 \eqref{eq:bulk4}。}
+\begin{center}
+\begingroup\small
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$j$ & $a$ & \bi{Least $i$ with $H_{i-1}\ge a$}{满足 $H_{i-1}\ge a$ 的最小 $i$} &
+\bi{Pairs left}{剩余指标对数}\\
+\midrule
+$3$ & $67/8$ & $2436$ & $2433$\\
+$4,5$ & $33/4$ & $2150$ & $4291$\\
+$6$ & $65/8$ & $1898$ & $1892$\\
+$7$ & $8$ & $1675$ & $1668$\\
+$8$--$11$ & $31/4$ & $1304$ & $5178$\\
+$12$--$15$ & $59/8$ & $897$ & $3534$\\
+$16$--$23$ & $57/8$ & $699$ & $5436$\\
+$24$--$31$ & $27/4$ & $481$ & $3628$\\
+$32$--$47$ & $53/8$ & $424$ & $6152$\\
+$48$--$63$ & $49/8$ & $258$ & $3240$\\
+$64$--$89$ & $6$ & $228$ & $3939$\\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{center}
+\bi{Let $I_j$ denote the third column. The thresholds follow by comparing the exact adjacent harmonic sums, or their outward rational bounds, with $a$. The missing pairs are exactly $3\le j\le89$, $j\le i<I_j$. There are $\sum_j(I_j-j)=41391$ such pairs. This partition of the indices is the reason a finite ball calculation can complete an assertion with no derivative cutoff.}
+{记第三列为 $I_j$。将相邻两个调和数的精确值或向外有理界与 $a$ 比较，即可确定阈值。余下指标对恰为 $3\le j\le89$、$j\le i<I_j$，共有 $\sum_j(I_j-j)=41391$ 对。正是这种指标分割使有限球算术计算能完成没有求导阶数上限的命题。}
+
+\begin{proof}[\bi{Completion of \thm{th:face}}{\thm{th:face} 的证明收尾}]
+\bi{In the projected system discard states that are not ancestors of the target. This leaves 429 states including the target and 18747 sparse terms. If $g_{r;i,j}$ is the coefficient at state $r$, the positive-degree part of the Euler equation gives}
+{在已投影系统中删去与目标无依赖关系的状态。连同目标余下 429 个状态、18747 个稀疏项。若 $g_{r;i,j}$ 为状态 $r$ 的系数，则 Euler 方程的正次部分给出}
+\begin{equation}\label{eq:arb}
+\begin{aligned}
+(i+j)g_{r;i,j}={}&\sum_s(A_0)_{rs}g_{s;i,j}
+ +\sum_s(A_1)_{rs}\sum_{p=0}^{i-1}g_{s;p,j}\\
+ &+\sum_s(A_2)_{rs}\sum_{q=0}^{j-1}g_{s;i,q}\qquad(i+j>0).
+\end{aligned}
+\end{equation}
+\bi{The same-cell parents have lower weight. The other parents use earlier cells, so increasing $i$, then $j$, then weight is sufficient. Include all dependencies below the target set, with $0\le i<2436$ for each of $j=0,1,2$ and $0\le i<I_j$ otherwise. These $52701$ cells form a downward closed set because $I_j$ is nonincreasing. Start with the exact zeta polynomials through weight seven, using outward enclosures for the individual zeta values. The top constant is never a parent, so it can be omitted in \eqref{eq:arb} for positive degrees, while \eqref{eq:four-constant} remains necessary for the value bound.}
+{同格的父状态权较低，其他父状态来自先前格子，故依次按 $i$、$j$、权数递增即可。补全目标集以下的依赖，对 $j=0,1,2$ 各取 $0\le i<2436$，其余取 $0\le i<I_j$。因 $I_j$ 不增，所得 $52701$ 个格子构成向下封闭集。从权七以内的精确 zeta 多项式出发，对各 zeta 值用向外包络。顶层常数从不充当父状态，在 \eqref{eq:arb} 的正次计算中可以省略，函数值界仍须使用 \eqref{eq:four-constant}。}
+
+\bi{The saved run used Arb in FLINT 3.6.0 at 128 bits, with integer multipliers, prefix sums and positive integer denominators. Its enclosure for $(3,3)$ overlaps the separate radial evaluation of}
+{现存计算使用 FLINT 3.6.0 中的 128 位 Arb，以整数乘数、前缀和及正整数分母递推。$(3,3)$ 的球与下列径向独立求值的包络相交，}
+\[
+ \frac{286}{315}\zeta_2^3-\frac{25}{96}\zeta_2^2-\frac{1}{54}\zeta_2\zeta_3+
+ \frac{11563}{103680}\zeta_2+\frac{5}{108}\zeta_5+\frac{7997}{124416}.
+\]
+\bi{This is a check on normalization and indexing. The proof condition is containment in the reported balls on the entire complement. Under that condition the recorded strictly positive lower endpoints conclude the argument, since the preceding ranges and exchange symmetry cover everything else. The smallest reported ball is at $(227,89)$, with centre $0.07216969772783654144547644$ and radius $3.36\cdot10^{-27}$.}
+{这核对了归一化与下标。证明条件是整个补集上各真实系数都落在所报球内。若此条件成立，记录中的严格正下端即完成证明，因为其余情形都已由前面的区间与交换对称性覆盖。所报最小球位于 $(227,89)$，中心为 $0.07216969772783654144547644$，半径为 $3.36\cdot10^{-27}$。}
+\end{proof}

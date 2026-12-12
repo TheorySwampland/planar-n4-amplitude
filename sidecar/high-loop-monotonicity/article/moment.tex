@@ -1,0 +1,119 @@
+\section{\bi{Two ways to control signed moments}{带符号矩的两种估计}}\label{sec:moment}
+
+\bi{At centre $(1,\ldots,1)$ the left side of \eqref{eq:dispersion} is a Taylor coefficient. Its sign can be certified by an integrable lower envelope for the density. We give the two implications here before describing how the envelopes were obtained.}
+{在中心 $(1,\ldots,1)$，\eqref{eq:dispersion} 的左端为 Taylor 系数。只需给密度找到可积的下包络，就能判定该系数的符号。本节先证明两种蕴涵，后文再说明包络的构造。}
+
+\subsection{\bi{Five loops. A product weight}{五圈的乘积权}}
+\bi{For $j=2,3$ let $W=\prod_{r=1}^j(1+s_r)$. The two lower tests for $\mathsf{I}_5$ are designed to imply}
+{对 $j=2,3$，令 $W=\prod_{r=1}^j(1+s_r)$。$\mathsf{I}_5$ 的两项下界检验要推出}
+\begin{equation}\label{eq:five-envelope}
+\begin{aligned}
+\rho_{5,j}/\sigma_j &> \alpha_j-\beta_j W^{3/4},\\
+(\alpha_2,\beta_2)&=(2^{-5},2^{-10}), &464&\le\sigma_2<465,\\
+(\alpha_3,\beta_3)&=(5\cdot2^{-12},2^{-16}),&5350&\le\sigma_3<5351 .
+\end{aligned}
+\end{equation}
+\bi{The positive scalar $\sigma_j$ is fixed by the last change of basis in \QEDref{sec:arithmetic}. It scales the entire right side when bounding $\rho_{5,j}$.}
+{正标量 $\sigma_j$ 由 \QEDref{sec:arithmetic} 的最终基变换固定。估计 $\rho_{5,j}$ 时，它乘在整个右端。}
+
+\begin{lemma}\label{lem:five}
+\bi{Whenever \eqref{eq:dispersion} and \eqref{eq:five-envelope} hold, for every $n_r\ge1$ and $u_r>0$ one has}
+{若 \eqref{eq:dispersion} 与 \eqref{eq:five-envelope} 成立，则对每个 $n_r\ge1$ 与 $u_r>0$ 有}
+\begin{equation}\label{eq:positive-center}
+\frac{(-1)^{|n|}\partial^nG(u)}{\prod_r (n_r-1)!\,u_r^{-n_r}}
+>\sigma_j\left(\alpha_j-\beta_j\prod_r
+\left[\max(1,u_r)^{3/4}\frac{n_r}{n_r-3/4}\right]\right).
+\end{equation}
+\bi{In particular, for positive displayed indices and all permutations,}
+{特别地，对所列正指标及其各个置换，}
+\begin{equation}\label{eq:five-coeff}
+c^{(5)}_{ij0}>\frac{7}{ij},\qquad
+c^{(5)}_{ijk}>\frac{1}{ijk}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\bi{Substitute $s_r=u_r z_r$. The quotient is the expectation of $\rho_{5,j}(u_1z_1,\ldots,u_j z_j)$ for the product probability measure with marginal $n(1+z)^{-n-1}\dd z$. Since $1+uz\le\max(1,u)(1+z)$, the only cost per coordinate is}
+{代入 $s_r=u_r z_r$。左端的商即 $\rho_{5,j}(u_1z_1,\ldots,u_j z_j)$ 在乘积概率测度下的期望，边缘测度为 $n(1+z)^{-n-1}\dd z$。利用 $1+uz\le\max(1,u)(1+z)$，每个坐标只需付出因子}
+\[
+\int_0^\infty n(1+z)^{-n-1+3/4}\dd z=\frac{n}{n-3/4}\le4.
+\]
+\bi{At unit centre the remaining factors are at least $464/64=29/4>7$ and $5350/4096=2675/2048>1$. Division by $\prod n_r$ gives \eqref{eq:five-coeff}. No comparison of the relative sizes of the $n_r$ was made.}
+{在单位中心，余下因子分别至少为 $464/64=29/4>7$ 与 $5350/4096=2675/2048>1$。除以 $\prod n_r$ 即得 \eqref{eq:five-coeff}。证明不对各 $n_r$ 的相对大小作任何限制。}
+\end{proof}
+
+\bi{Since $-\log(1-x)=\sum_{n\ge1}x^n/n$, \eqref{eq:five-coeff} says that every coefficient involving at least two variables stays strictly positive after subtracting $K$ of \eqref{eq:K}. Differentiating the resulting series on $Q$, for $i,j,k\ge1$ we obtain}
+{由 $-\log(1-x)=\sum_{n\ge1}x^n/n$，\eqref{eq:five-coeff} 表明扣除 \eqref{eq:K} 的 $K$ 后，涉及至少两个变量的系数仍严格为正。在 $Q$ 上逐项求导，对 $i,j,k\ge1$ 得}
+\begin{equation}\label{eq:derivative}
+\begin{aligned}
+(-1)^{i+j}\partial_u^i\partial_v^j F_5
+&>(7+T_3)\frac{(i-1)!(j-1)!}{u^iv^j},\\
+(-1)^{i+j+k}\partial_u^i\partial_v^j\partial_w^k F_5
+&>\frac{(i-1)!(j-1)!(k-1)!}{u^iv^jw^k}.
+\end{aligned}
+\end{equation}
+\bi{The first inequality uses both the face coefficients and the three-variable coefficients. The double cut by itself has $w=1$. Beyond $Q$, \eqref{eq:positive-center} still gives the strict sign for three positive indices if $\prod_r\max(1,u_r)<(5/4)^{4/3}$. This extension does not apply to two-index derivatives at a freely varying third coordinate.}
+{第一条不等式同时用了面系数和三变量系数。仅用二重割时 $w=1$。在 $Q$ 之外，若 $\prod_r\max(1,u_r)<(5/4)^{4/3}$，\eqref{eq:positive-center} 对三个指标均正的导数仍给出严格符号。这个扩张不适用于第三坐标自由变化的两指标导数。}
+
+\begin{remark}
+\bi{A consequence involving only function evaluations follows by integrating the first line of \eqref{eq:derivative} at $i=j=1$. For $f(u,v)=F_5(u,v,w)$, $0<w<1$, $0<u<u'<1$ and $0<v<v'<1$,}
+{在 $i=j=1$ 时对 \eqref{eq:derivative} 的第一行积分，就有一个只涉及函数值的推论。记 $f(u,v)=F_5(u,v,w)$。若 $0<w<1$、$0<u<u'<1$ 且 $0<v<v'<1$，则}
+\begin{equation}\label{eq:rectangle}
+ f(u,v)-f(u',v)-f(u,v')+f(u',v')
+ >(7-\log w)\log\frac{u'}{u}\log\frac{v'}{v}.
+\end{equation}
+\bi{Indeed the left side is the integral of $\partial_u\partial_v f$ over the rectangle. The right side integrates $(7-\log w)/(uv)$.}
+{左端正是 $\partial_u\partial_v f$ 在矩形上的积分，右端为 $(7-\log w)/(uv)$ 在同一矩形上的积分。}
+\end{remark}
+
+\subsection{\bi{Four loops. Separating the positive and negative regions}{四圈的正负区域分离}}
+\bi{For a triple cut write $d=1+\sum s_i$, $h=(\sqrt{d^2+4s_1s_2s_3}+d)/2$, $e=h-d$ and}
+{在三重割上写 $d=1+\sum s_i$、$h=(\sqrt{d^2+4s_1s_2s_3}+d)/2$、$e=h-d$，并置}
+\begin{equation}\label{eq:negative}
+a_i=-y_i=\frac{s_i+e}{h-s_i},\qquad U_i=\frac{a_i}{1+a_i}.
+\end{equation}
+\bi{The scalar $a_i$ here is a cut coordinate, distinct from a coupling or a projection row. Since $he=s_1s_2s_3$, we have $a_1a_2a_3=e/h$ and $1-a_i a_j=(h+e)(1+s_k)/((h-s_i)(h-s_j))>0$. The inverse change is}
+{此处标量 $a_i$ 表示割上的坐标，与耦合及投影行区分。由 $he=s_1s_2s_3$，有 $a_1a_2a_3=e/h$ 且 $1-a_i a_j=(h+e)(1+s_k)/((h-s_i)(h-s_j))>0$。逆变换为}
+\begin{equation}\label{eq:inverse}
+s_i=\frac{a_i(1+a_j)(1+a_k)}{(1-a_i a_j)(1-a_i a_k)}
+=\frac{U_i(1-U_i)}{(1-U_i-U_j)(1-U_i-U_k)}\ge\frac{U_i}{1-U_i}.
+\end{equation}
+\bi{Indeed, setting $h=\prod_i(1+a_i)/\prod_{i<j}(1-a_i a_j)$ recovers $h(1-a_1a_2a_3)=d$ and $h^2a_1a_2a_3=\prod_i s_i$. Thus the range is exactly $U_i>0$, $U_i+U_j<1$. By symmetry sort $U_1\ge U_2\ge U_3$ and introduce barycentric coordinates}
+{事实上，取 $h=\prod_i(1+a_i)/\prod_{i<j}(1-a_i a_j)$ 可还原 $h(1-a_1a_2a_3)=d$ 与 $h^2a_1a_2a_3=\prod_i s_i$。故像恰为 $U_i>0$、$U_i+U_j<1$。由对称性可排列为 $U_1\ge U_2\ge U_3$，引入重心坐标}
+\begin{equation}\label{eq:simplex}
+(t_0,t_1,t_2,t_3)=(1-U_1-U_2,\ U_1-U_2,\ 2(U_2-U_3),\ 2U_3).
+\end{equation}
+\bi{Let $b$ be the index of the largest $t$, and let $\xi_1$ be the second largest divided by the largest. Ties may be assigned either way for integration. The four-loop chart conditions are}
+{以 $b$ 表示最大 $t$ 的下标，$\xi_1$ 为次大者与最大者之比。积分时并列者可任选次序。四圈图上的条件为}
+\begin{equation}\label{eq:four-envelope}
+\rho_{4,3}>
+\begin{cases}
+1/16 & b=0,\\
+0 & b=1,2,\\
+-2^{-23}\xi_1^{-4} & b=3 .
+\end{cases}
+\end{equation}
+
+\begin{lemma}\label{lem:four}
+\bi{Under \eqref{eq:dispersion} and \eqref{eq:four-envelope},}
+{在 \eqref{eq:dispersion} 与 \eqref{eq:four-envelope} 下，}
+\begin{equation}\label{eq:four-coeff}
+c^{(4)}_{ijk}>2^{-15}(7/8)^{i+j+k-3},\qquad i,j,k\ge1 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+\bi{In the box $0<s_i<1/7$ all $U_i<1/8$, whence $t_0>3/4$ and $b=0$. If $b=3$, then $U_3\ge1/8$, so all $s_i\ge1/7$. In this last chart rescale the $t$'s to $t_3=1$, let $S_t=\sum t_i$, $p_i=2S_tU_i$, $q_i=2S_t(1-U_i)$, $r_i=2S_t(1-U_j-U_k)$. Then $p_i,q_i\ge1$ and}
+{在 $0<s_i<1/7$ 的盒内，各 $U_i<1/8$，故 $t_0>3/4$，从而 $b=0$。若 $b=3$，则 $U_3\ge1/8$，故全部 $s_i\ge1/7$。在后一图中把 $t$ 统一缩放到 $t_3=1$，令 $S_t=\sum t_i$、$p_i=2S_tU_i$、$q_i=2S_t(1-U_i)$、$r_i=2S_t(1-U_j-U_k)$。于是 $p_i,q_i\ge1$，且}
+\[
+r_1=2t_0+2t_1+t_2,\qquad r_2=2t_0+t_2,\qquad r_3=2t_0 .
+\]
+\bi{Thus $s_i=p_iq_i/(r_jr_k)\ge1/(15\xi_1^2)$. With $m=\min_i s_i$, the negative part is bounded by $225\cdot2^{-23}m^2<(1+m)^2/32768$. Under $\dd\mu=\prod_i(1+s_i)^{-2}\dd s_i$, the small box contributes more than $(1/8)^3/16=4/32768$. Since $\mu(m>z)=(1+z)^{-3}$, the expectation of $(1+m)^2$ is $3$, and the full negative contribution costs less than $3/32768$. For larger indices the extra factor $\prod(1+s_i)^{1-n_i}$ is bounded below by $(7/8)^{|n|-3}$ on the small box and above by that same number wherever the density may be negative. Subtraction proves \eqref{eq:four-coeff}.}
+{所以 $s_i=p_iq_i/(r_jr_k)\ge1/(15\xi_1^2)$。令 $m=\min_i s_i$，则负部不超过 $225\cdot2^{-23}m^2<(1+m)^2/32768$。在测度 $\dd\mu=\prod_i(1+s_i)^{-2}\dd s_i$ 下，小盒贡献大于 $(1/8)^3/16=4/32768$。因 $\mu(m>z)=(1+z)^{-3}$，$(1+m)^2$ 的期望为 $3$，全部负贡献的绝对值小于 $3/32768$。增大指标后，额外因子 $\prod(1+s_i)^{1-n_i}$ 在小盒内至少为 $(7/8)^{|n|-3}$，在可能取负值之处至多为同一数。相减即得 \eqref{eq:four-coeff}。}
+\end{proof}
+
+\bi{Thus the triple-index assertion at four loops uses no four-loop face test. For two positive indices it remains to control the face coefficients $c^{(4)}_{ij0}$. Their proof has a different structure and is given with its own conditions in \QEDref{sec:face}.}
+{因此四圈的三正指标结论不需要四圈面检验。对两个正指标，还须控制面系数 $c^{(4)}_{ij0}$。该证明结构有所不同，连同其独立条件列在 \QEDref{sec:face}。}
+
+\begin{remark}
+\bi{There is also a small extension of the four-loop three-index sign. For $0<u_i\le B$ with $B\ge1$, compare \eqref{eq:dispersion} with the same baseline measure $\mu$. Each factor $(u_i+s_i)^{1-n_i}$ is decreasing or constant. For $u_i\le1$ so is $((1+s_i)/(u_i+s_i))^2$. Compare these factors at $s_i=1/7$ on the two separated regions. The remaining factors for $u_i>1$ lie between $B^{-2}$ and $1$. The positive mass thus retains a factor at least $B^{-6}$ relative to the possible loss. The strict sign survives for $B^6\le4/3$, still requiring all three indices positive.}
+{四圈三正指标的符号也可略微扩张。对 $0<u_i\le B$ 且 $B\ge1$，把 \eqref{eq:dispersion} 与同一基准测度 $\mu$ 比较。每个因子 $(u_i+s_i)^{1-n_i}$ 递减或为常数。若 $u_i\le1$，则 $((1+s_i)/(u_i+s_i))^2$ 亦然。在两个分离区域上用这些因子在 $s_i=1/7$ 的值比较。对 $u_i>1$ 的剩余因子均在 $B^{-2}$ 和 $1$ 之间。故相对于可能的损失，正质量至少保留因子 $B^{-6}$。当 $B^6\le4/3$ 时严格符号仍成立，这里仍要求三个指标均为正。}
+\end{remark}

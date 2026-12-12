@@ -1,0 +1,78 @@
+\heading{\bi{What the four- and five-loop derivative\\bounds would imply}{六点 MHV 振幅四、五圈导数界的意义}}
+
+\topic{\bi{The question}{问题}}
+\bi{A scattering amplitude gives a function of several kinematic variables. After infrared subtraction even the sign of a finite coefficient can depend on the normalization. For the six-gluon maximally helicity violating amplitude in planar $\mathcal{N}=4$ super Yang--Mills theory, Henn and Raman asked whether a particular finite ratio obeys an infinite family of inequalities. Increasing any one cross ratio should never raise a signed loop coefficient. Increasing a second cross ratio should never make the first decrease steeper. The pattern would continue at every order, with the three variables varied independently.}
+{散射振幅是多个运动学变量的函数。红外减除之后，有限系数的符号也可能随归一化方式改变。对于平面 $\mathcal{N}=4$ 超杨--米尔斯理论中的六胶子最大螺旋度破坏振幅，Henn 与 Raman 提出了一个涉及无限多条不等式的问题。对一个特定的有限比值，增大任一交比时，带符号的圈阶系数不应上升。再增大第二个交比，先前的下降不应变陡。三个变量独立变化时，这一规律应延续到任意阶。}
+
+\bi{Use the BDS-like ratio $\Amp=\exp(R_6-\gamma_KY/8)=1+\sum_{L\ge1}a^L\Amp^{(L)}$, with vanishing adjacent-collinear BDS remainder, $a=g_{\mathrm{YM}}^2N_c/(8\pi^2)$, $\gamma_K=4a-4\zeta_2a^2+\cdots$ and $Y=\sum_{r=1}^3(\Li_2(1-u_r)+\tfrac{1}{2}\log^2u_r)$ for $(u_1,u_2,u_3)=(u,v,w)$. No additional cosmic factor is used. The two functions of interest are}
+{采用 BDS-like 比值 $\Amp=\exp(R_6-\gamma_KY/8)=1+\sum_{L\ge1}a^L\Amp^{(L)}$。BDS 余项在相邻共线极限消失，$a=g_{\mathrm{YM}}^2N_c/(8\pi^2)$，$\gamma_K=4a-4\zeta_2a^2+\cdots$。对 $(u_1,u_2,u_3)=(u,v,w)$，取 $Y=\sum_{r=1}^3(\Li_2(1-u_r)+\tfrac{1}{2}\log^2u_r)$。不另乘 cosmic 因子。本文考察的两个函数为}
+\[
+ F_4=\Amp^{(4)},\qquad F_5=-\Amp^{(5)} .
+\]
+
+\anchortitle{\bi{A conditional answer at two fixed orders.}{两个固定圈阶的条件性结论}}
+\bi{For the published Euclidean functions, subject to the certificate checks on the next page, the paper derives}
+{对已发表的欧氏函数解，在下页列出的证书条件下，论文推出}
+\[
+ (-1)^{i+j+k}\partial_u^i\partial_v^j\partial_w^k F_L>0
+ \qquad (i,j,k\ge0).
+\]
+\bi{Write $Q=(0,1)^3$, $\Sigma=u+v+w$, $S=Q\cap\{\Sigma<1\}$. In the table, the section planes belong to the indicated domains.}
+{记 $Q=(0,1)^3$、$\Sigma=u+v+w$、$S=Q\cap\{\Sigma<1\}$。下表中的截面等号均包含在结论内。}
+\begin{center}
+\begingroup\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$L$ & \bi{All orders in $Q$}{在 $Q$ 内的全阶条件} & \bi{Value there}{该处函数值} &
+\bi{Value on $S$}{在 $S$ 上} &\bi{Pure $u$ orders in $Q$}{在 $Q$ 内对 $u$ 求纯导数}\\
+\midrule
+$4$ & $\Sigma\le4/3$ & $F_4>1$ & $F_4>82$ & $v+w\le17/9$\\
+$5$ & $\Sigma\le9/8$ & $F_5>12$ & $F_5>166$ & $v+w\le8/5$\\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{center}
+
+\bi{The positive-twistor region of Problem~38 is $P=S\cap\{(1-\Sigma)^2>4uvw\}$. The reversed discriminant inequality printed in the later conjecture also defines a subset of $S$. Both lie in the stated domains. Derivatives involving at least two coordinates have the strict sign everywhere in $Q$. The last column concerns positive orders only and permits permutations.}
+{第 38 题取正扭量区 $P=S\cap\{(1-\Sigma)^2>4uvw\}$。后来猜想中印出的反向判别式条件也给出 $S$ 的子集。两者都在上述区域内。涉及至少两个坐标的导数在整个 $Q$ 上具有严格符号。末列只指正阶纯导数，允许置换坐标。}
+
+\anchortitle{\bi{A constraint on four amplitude values.}{四个振幅值之间的约束}}
+\bi{At fixed $w$, take $0<u<u'<1$, $0<v<v'<1$. Write $f(u,v)=F_5(u,v,w)$. Integrating the mixed derivative bound over this rectangle gives}
+{固定 $w$，取 $0<u<u'<1$、$0<v<v'<1$，记 $f(u,v)=F_5(u,v,w)$。在此矩形上积分混合导数界，得到}
+\[
+ f(u,v)-f(u',v)-f(u,v')+f(u',v')
+ >(7-\log w)\log\frac{u'}{u}\log\frac{v'}{v}.
+\]
+\bi{This provides a quantitative consistency test for evaluations at separated points. Even a complete plot on $u=v=w$ cannot isolate the mixed derivative that controls the rectangle.}
+{这给出了不同点之间的定量一致性检验。即便知道 $u=v=w$ 上的完整曲线，也无法单独确定控制该矩形的混合导数。}
+
+\clearpage
+\section*{\bi{How infinitely many orders enter the argument}{证明如何涵盖无限多个导数阶数}}
+\bi{The starting point is a known amplitude. The proposed contribution is a proof of inequalities for that function, conditional on specific finite calculations. The argument separates three obstacles.}
+{起点是已有的振幅解。本文的贡献在于给出一条证明该函数满足不等式的路径，条件是若干明确的有限计算有效。证明分别处理三个障碍。}
+
+\anchortitle{\bi{Subtraction and signed densities.}{减除与带符号密度}}
+\bi{The two- and three-variable coefficients at the Euclidean corner can be written as moments of discontinuities across negative real axes. The densities may change sign. At four loops the possibly negative region is separated from a box that supplies enough positive mass. At five loops the permitted loss grows as $\prod_r(1+s_r)^{3/4}$ in the cut moduli $s_r$. With the moment kernel, the loss factor per coordinate is $n/(n-3/4)\le4$ for every integer $n\ge1$. Thus highly unequal derivative orders cost no extra argument.}
+{欧氏角点附近的二元、三元系数可以表示为负实轴不连续度的矩。密度允许变号。四圈将可能取负的区域与一个提供足够正质量的小盒分离。五圈允许损失按割线模长 $s_r$ 的 $\prod_r(1+s_r)^{3/4}$ 增长。乘上矩核后，每个坐标的损失因子为 $n/(n-3/4)\le4$，对所有整数 $n\ge1$ 一致成立。因此各坐标的求导阶数即便极不均衡，也由同一估计控制。}
+
+\anchortitle{\bi{Pure derivatives.}{纯导数}}
+\bi{The pure coefficients of $F_L(1-x,1,1)$ are negative in degrees $2$ through $8$ at four loops and $2$ through $41$ at five loops, and positive at all other positive degrees. In particular the curvature is wrong near $(1,1,1)$. Mixed coefficients supply enough positive terms to compensate each defect in the domains on page one. The value itself requires a separate lower polynomial. At five loops, for $T_r=-\log u_r$, even}
+{在 $F_L(1-x,1,1)$ 的正次系数中，四圈第 $2$ 至 $8$ 次为负，五圈第 $2$ 至 $41$ 次为负，其他正次均为正。因此在 $(1,1,1)$ 附近二阶导数确实反号。在第一页所列区域，混合系数提供充足的正项，能逐次补偿这些负项。函数值还需另作多项式下界。五圈时记 $T_r=-\log u_r$，即便扣除下列常数与对数项，}
+\[
+ F_5-145-7(T_1T_2+T_2T_3+T_3T_1)-T_1T_2T_3
+\]
+\bi{would be strictly completely monotone on $S$. Replacing $145$ by $22$ extends this conclusion to $\Sigma\le11/10$ in $Q$.}{所得函数在 $S$ 上仍将严格完全单调。将 $145$ 换成 $22$ 后，结论扩至 $Q$ 中 $\Sigma\le11/10$ 的区域。}
+
+\anchortitle{\bi{What remains to be checked.}{尚待核验的内容}}
+\bi{The four-loop face relies on earlier harmonic estimates for two normal families and every infinite strip, plus a 128-bit Arb calculation on 41,391 remaining pairs. The stored intervals and coverage were inspected. The complete tail argument and the interval arithmetic were not independently rerun. Four-loop bulk logs summarize 29,498 leaves without a saved tree. At five loops the 1,219 face leaves and 48,474 bulk leaves have full trees and a recorded replay, using the same arithmetic kernel as construction. The coverage checks do not certify the rounding radii or each sign. There is no Lean or Comparator verification of these two results. The all-loop problem remains open.}
+{四圈面依赖既有的两族法向估计、全部无穷带的调和估计，以及对余下 41,391 对指标的 128 位 Arb 计算。已检查所存区间与覆盖，未独立重算完整尾部论证及区间算术。四圈体记录汇总了 29,498 个叶盒，未保存树。五圈的 1,219 个面叶盒与 48,474 个体叶盒有完整分割树和既有重放记录，重放与建树共用同一算术内核。覆盖检查尚不能核定舍入半径或逐叶符号。这两个结果均无 Lean 或 Comparator 核验。全圈问题仍然开放。}
+
+\anchortitle{\bi{Prior work.}{已有工作}}
+\bi{Dixon et al.\ studied positivity through four loops. Henn and Raman reported analytic arguments at one and two loops and numerical checks through second derivatives at three and four loops. Scalar-integral positivity alone does not control the subtracted ratio.}
+{Dixon 等研究了至四圈的正性。Henn 与 Raman 报告了一、二圈解析论证及三、四圈至二阶导数的数值检验。单个标量积分的正性本身无法控制减除后的比值。}
+
+{\small
+\bi{Normalization and amplitude}{归一化与振幅}\enspace
+\arxivref{1611.08325v2}, \arxivref{1609.00669v2}.\par
+\bi{Conjecture and evidence}{猜想与证据}\enspace
+\arxivref{2407.05755v3}, \arxivref{2603.28454v1}.\par}

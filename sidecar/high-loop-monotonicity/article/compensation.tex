@@ -1,0 +1,163 @@
+\section{\bi{From the edge to the full sign theorem}{从棱到完整符号定理}}\label{sec:compensation}
+\bi{Now suppose that the mixed coefficients satisfy \eqref{eq:four-coeff} with the face conclusion of \QEDref{sec:face}, or \eqref{eq:five-coeff}, respectively. We finish the proof from these hypotheses and \lem{lem:edge}. In particular the following argument can be checked independently of the cut calculation. Write $t=x_1+x_2+x_3=3-\Sigma$.}
+{现分别假设混合系数满足 \eqref{eq:four-coeff} 及 \QEDref{sec:face} 的面结论，或满足 \eqref{eq:five-coeff}。以下从这些条件与 \lem{lem:edge} 完成证明。这一段推理可以脱离割密度计算单独核对。记 $t=x_1+x_2+x_3=3-\Sigma$。}
+
+\begin{lemma}[\bi{Allocation of the first normal coefficients}{一阶法向系数的分配}]\label{lem:allocation}
+\bi{Suppose a symmetric analytic series $H$ on the unit polydisc has strictly positive coefficients on supports of size two and three. Outside a finite set $D\subset\{2,3,\ldots\}$ all positive-degree pure coefficients are nonnegative. If $c_n+\lambda d_n\ge0$ on $D$, every positive-order pure $x_1$ derivative is positive in the open unit cube wherever $x_2+x_3\ge\lambda$. Every derivative using two or three coordinates is positive throughout the cube.}
+{设单位多圆盘上的对称解析级数 $H$ 对支集大小为二、三的单项式都有严格正系数，正次数的纯系数在有限集 $D\subset\{2,3,\ldots\}$ 之外均非负。若在 $D$ 上有 $c_n+\lambda d_n\ge0$，则开单位立方体内只要 $x_2+x_3\ge\lambda$，每个正阶的 $x_1$ 纯导数都为正。涉及两个或三个坐标的导数在全立方体内为正。}
+\end{lemma}
+\begin{proof}
+\bi{For the pure derivative collect $x_1^n(c_n+d_n(x_2+x_3))$ for each $n\in D$. Their derivatives in $x_1$ are nonnegative. The remaining negative terms are independent of $x_1$. For a mixed derivative all pure terms disappear. In either case choose a monomial with all three exponents positive and larger than the requested orders to obtain strictness. Termwise differentiation is valid on compact subpolydiscs.}
+{对纯导数，逐个 $n\in D$ 收集 $x_1^n(c_n+d_n(x_2+x_3))$。它们的 $x_1$ 导数非负，剩余负项均与 $x_1$ 无关。对混合导数，纯项全部消失。两种情形都可取三个指数均为正且大于相应导数阶数的单项式得到严格性。紧子多圆盘上可逐项求导。}
+\end{proof}
+
+\bi{For $L=4,5$ take $\lambda=1/9,2/5$, respectively. Then $x_2+x_3\ge\lambda$ is the last column of \thm{th:main}. To bound $H$ from below when $t\ge T$ and $T-1\ge\lambda$, shrink $x$ along its ray to $Tx/t$. Throughout this segment each other pair sums to at least $T-1$. Thus $H$ cannot increase on shrinking. On $t=T$ it suffices to choose a polynomial $B$ such that $H-B$ has nonnegative Taylor coefficients and then bound $B$ from below.}
+{对 $L=4,5$ 分别取 $\lambda=1/9,2/5$，则 $x_2+x_3\ge\lambda$ 正是 \thm{th:main} 的末列条件。若 $t\ge T$ 且 $T-1\ge\lambda$，为估计 $H$ 的下界，可将 $x$ 沿射线缩至 $Tx/t$。该段上任意另两个坐标之和至少为 $T-1$，故缩小时 $H$ 不增。在 $t=T$ 上只需找多项式 $B$，使 $H-B$ 的 Taylor 系数均非负，再估计 $B$ 的下界。}
+
+\subsection{\bi{A degree-ten bound at four loops}{四圈的十次多项式界}}
+\bi{Let $M_{ijk}$ be the sum over distinct permutations of the exponents of $x_1^ix_2^jx_3^k$. Use the polynomial $B_4=\sum b_{ijk}M_{ijk}$ defined by the following rows, each divided by $10000$, in increasing order of $n$.}
+{令 $M_{ijk}$ 为 $x_1^ix_2^jx_3^k$ 对指数的不同排列之和。取 $B_4=\sum b_{ijk}M_{ijk}$，下表各行按 $n$ 递增列出分子，公分母为 $10000$。}
+\begin{center}
+\begingroup\small
+\begin{tabular}{@{}cl@{}}
+\toprule
+\bi{Orbit}{轨道}&$10000\, b_{ijk}$\\
+\midrule
+$M_{n00},\ 0\le n\le8$ & $-1212525,233574,-5101,-15941,-13977,$\\
+ & $-10277,-6596,-3271,-337$\\
+$M_{n10},\ 1\le n\le8$ & $366772,184101,145767,125826,112854,103474,96250,90449$\\
+$M_{n20},\ 2\le n\le8$ & $67624,49829,41842,37050,33755,31304,29383$\\
+$M_{n11},\ 1\le n\le8$ & $240681,136011,108236,92804,82512,74993,69181,64512$\\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{center}
+\bi{The corner is}
+{角点值为}
+\begin{equation}\label{eq:four-constant}
+c^{(4)}_{000}=-\frac{5477}{350}\zeta_2^4-\frac{3}{2}\zeta_2\zeta_3^2
+-\frac{5}{2}\zeta_3\zeta_5+\frac{3}{2}\zeta(5,3).
+\end{equation}
+\bi{In this table it suffices to use $\zeta(5,3)>0$ and lower endpoints $1.64493,1.20205,1.03692$ for $\zeta_2,\zeta_3,\zeta_5$ with widths $10^{-5}$, certified by $1000$ terms and the integral test. Take each monomial with the appropriate endpoint and round the result down. The first three rows use \eqref{eq:hpl} and the normal recurrence of \QEDref{sec:face}. In particular $\min_{2\le n\le8}(9b_{n00}+b_{n10})=33/10000$.}
+{表中只需使用 $\zeta(5,3)>0$ 以及 $\zeta_2,\zeta_3,\zeta_5$ 的下端 $1.64493,1.20205,1.03692$，区间宽为 $10^{-5}$，均由前 $1000$ 项与积分判别界保证。对每个周期单项式按符号取端点，合并后向下取整。前三行用 \eqref{eq:hpl} 和 \QEDref{sec:face} 的法向递推。特别有 $\min_{2\le n\le8}(9b_{n00}+b_{n10})=33/10000$。}
+
+\bi{To reproduce the last row use $(u,v,w)=(1-\alpha z,1-\beta z,1-z)$ modulo $\alpha^2=\beta^2=0$. Contract the radial logarithmic derivatives before setting these squares to zero. The square root divided by $z$ is $\sqrt{(1-\alpha-\beta)^2-4\alpha\beta(1-z)}$ with constant $1$. Thus the three odd logarithmic derivatives in order are $-\alpha-2\alpha\beta$, $-\beta-2\alpha\beta$, $1/(1-z)+2\alpha\beta$. Put}
+{为复现末行，在 $\alpha^2=\beta^2=0$ 的商环中取 $(u,v,w)=(1-\alpha z,1-\beta z,1-z)$。先收缩径向对数微分，再将两个平方置零。根式除以 $z$ 为 $\sqrt{(1-\alpha-\beta)^2-4\alpha\beta(1-z)}$，常数项为 $1$。故三个奇字母的对数导数依次为 $-\alpha-2\alpha\beta$、$-\beta-2\alpha\beta$、$1/(1-z)+2\alpha\beta$。置}
+\[
+L(z)=B_\Sigma/z+(-M_w+Y_w)/(1-z),\quad
+P_r=-M_r-Y_r,\quad P_{uv}=2(Y_w-Y_u-Y_v).
+\]
+\bi{For $\GG=\GG_{00}+\alpha\GG_{10}+\beta\GG_{01}+\alpha\beta\GG_{11}$ the equation becomes}
+{对 $\GG=\GG_{00}+\alpha\GG_{10}+\beta\GG_{01}+\alpha\beta\GG_{11}$，方程变为}
+\begin{equation}\label{eq:n11}
+\left(\frac{\mathrm{d}}{\mathrm{d}z}-L(z)\right)
+\begin{pmatrix}\GG_{00}\\\GG_{10}\\\GG_{01}\\\GG_{11}\end{pmatrix}
+=\begin{pmatrix}0\\P_u\GG_{00}\\P_v\GG_{00}\\
+P_u\GG_{01}+P_v\GG_{10}+P_{uv}\GG_{00}\end{pmatrix}.
+\end{equation}
+\bi{Only $\GG_{00}$ has nonzero initial column $b$. Integrating by weight gives $\mathfrak{a}_{4}\GG_{11}=z^2\sum_n c^{(4)}_{n11}z^n$ with 193 polynomial-times-word terms. For a term $z^p H_w$ take $[z^{n+2-p}]H_w$. This uses only eight positive coefficients of this family. No asymptotic assumption on this line is made.}
+{只有 $\GG_{00}$ 的初始列 $b$ 非零。逐权积分得 $\mathfrak{a}_{4}\GG_{11}=z^2\sum_n c^{(4)}_{n11}z^n$，展开为 193 个幂乘词项。对 $z^p H_w$ 取 $[z^{n+2-p}]H_w$。此处仅用该族的八个正次系数，不需要关于这条线的渐近假设。}
+
+\bi{All negative terms are included in the table. Hence $H_4-B_4$ is coefficientwise nonnegative. By symmetry order $1\ge x_1\ge x_2\ge x_3\ge0$. For $T=5/3$ or $2$ the four boundary lines $x_1=1$, $x_2=x_3$, $x_1=x_2$, $x_3=0$ give the vertices}
+{所有负项均已列入表中，故 $H_4-B_4$ 逐系数非负。由对称性可取 $1\ge x_1\ge x_2\ge x_3\ge0$。对 $T=5/3$ 或 $2$，边界直线 $x_1=1$、$x_2=x_3$、$x_1=x_2$、$x_3=0$ 给出顶点}
+\begin{equation}\label{eq:vertex}
+\begin{aligned}
+V_0&=(1,T-1,0),& V_1&=(1,(T-1)/2,(T-1)/2),\\
+V_2&=(T/3,T/3,T/3),& V_3&=(T/2,T/2,0).
+\end{aligned}
+\end{equation}
+\begin{center}
+\begin{tikzpicture}[x=0.86cm,y=0.55cm,font=\small]
+  \foreach \shift/\T/\m in {0/{5/3}/2.5,7/{2}/3}{
+    \begin{scope}[xshift=\shift cm]
+      \ifnum\shift=0
+        \coordinate (v0) at (4,0);\coordinate (v1) at (4,3);
+        \coordinate (v2) at (0,5);\coordinate (v3) at (2.5,0);
+        \fill[ink!9] (v0)--(v2)--(v3)--cycle;
+        \draw[ink] (v0)--(v3)--(v2);
+        \node[below] at (v3) {$V_3$};
+        \node[below] at (v0) {$V_0$};
+      \else
+        \coordinate (v0) at (3,0);\coordinate (v1) at (3,4.5);
+        \coordinate (v2) at (0,6);
+        \node[below] at (v0) {$V_0=V_3$};
+      \fi
+      \fill[accent!12] (v0)--(v1)--(v2)--cycle;
+      \draw[ink] (v0)--(v1)--(v2);
+      \draw[accent,thick] (v0)--(v2);
+      \node[right] at (v1) {$V_1$};
+      \node[left] at (v2) {$V_2$};
+      \node[ink] at (1.85,-1.45) {$t=\T$};
+    \end{scope}
+  }
+\end{tikzpicture}
+\par\small\bi{The ordered sections in $(x_1,x_3)$ coordinates, translated for display.}{按 $(x_1,x_3)$ 坐标绘制的有序截面，图中作了平移。}
+\end{center}
+\bi{Split along $V_0V_2$ and set $\ell=a+b+c$. For $j=1,3$ compare the coefficients of $\ell^{10} B_4((aV_0+bV_j+cV_2)/\ell)$ with those of $\ell^{10}$. These are $66$ ratios for each nondegenerate triangle. To compute them, expand each monomial by multiplying ten linear forms, padding degree $d$ with $\ell^{10-d}$. All coordinates times $18$ are integral. The minimum in each case occurs at $c^{10}$, and the two section minima are}
+{沿 $V_0V_2$ 分割，令 $\ell=a+b+c$。对 $j=1,3$，比较 $\ell^{10} B_4((aV_0+bV_j+cV_2)/\ell)$ 与 $\ell^{10}$ 各项系数。每个非退化三角形共有 $66$ 个比值。将次数 $d$ 的项补上 $\ell^{10-d}$，乘开十个线性式即可计算。所有坐标乘 $18$ 都是整数。每个三角形的最小比值均在 $c^{10}$ 处取得，两个截面的最小值为}
+\[
+T=5/3:\quad\frac{2414333765731}{2324522934000}>1,\qquad
+T=2:\quad\frac{3233386213}{39366000}>82 .
+\]
+\bi{Nonnegative barycentric coordinates turn coefficient comparison into a pointwise bound. At $T=2$ only the first triangle is needed. The closed section is used for the polynomial only.}
+{重心坐标非负，故逐系数比较给出逐点下界。$T=2$ 时只需第一个三角形。闭截面仅用于估计多项式。}
+
+\subsection{\bi{A convex section at five loops}{五圈的凸截面}}
+\bi{Let $a_n\le c_n$, $b_n\le d_n$ be the five-loop bounds of \sect{sec:line}, rounded down to multiples of $1/1000$. The constant before rounding is the signed projection $\mathfrak{a}_{5}\GG(1,1,1)$ from \eqref{eq:input}, namely}
+{取 \sect{sec:line} 给出的五圈下界 $a_n\le c_n$、$b_n\le d_n$，向下取整到 $1/1000$ 的倍数。取整前的常数为 \eqref{eq:input} 的带符号投影 $\mathfrak{a}_{5}\GG(1,1,1)$，即}
+\begin{equation}\label{eq:five-constant}
+\begin{aligned}
+c^{(5)}_{000}={}&-\frac{379957}{5775}\zeta_2^5-\frac{29}{5}\zeta_2^2\zeta_3^2
+-12\zeta_2\zeta_3\zeta_5+\frac{111}{8}\zeta_5^2\\
+&+\frac{63}{2}\zeta_3\zeta_7+\frac{3}{2}\zeta_2\zeta(5,3)+6\zeta(7,3).
+\end{aligned}
+\end{equation}
+\bi{Define the lower polynomial by}{定义下界多项式}
+\input{article/line-table}
+\begin{equation}\label{eq:B5}
+B_5=a_0+a_1t+b_1\sum_{r<s}x_rx_s+
+\sum_{r=1}^3\sum_{n=2}^{41}x_r^n\big(a_n+b_n(t-x_r)\big).
+\end{equation}
+\begin{center}
+\begingroup
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}rrr@{\hspace{1.6em}}rrr@{\hspace{1.6em}}rrr@{}}
+\toprule
+$n$ & $10^3a_n$ & $10^3 b_n$ & $n$ & $10^3 a_n$ & $10^3 b_n$ & $n$ & $10^3a_n$ & $10^3b_n$\\
+\midrule
+\LineRows
+\bottomrule
+\end{tabular}
+\endgroup
+\end{center}
+\bi{By \eqref{eq:five-coeff} and \lem{lem:edge}, $H_5-B_5$ has nonnegative coefficients. The $n=1$ pair is counted once. To treat $F_5-K$ replace $b_n$ throughout by $b_n-7/n$, including $b_1$. The remaining three-variable coefficients are strictly positive by \eqref{eq:five-coeff}. With the original and modified rows respectively the minima of $5a_n+2b_n$ for $2\le n\le41$ are $6392/1000$ and $3592/1000$, both at $n=5$. Thus the same pure derivative argument applies after the subtraction.}
+{由 \eqref{eq:five-coeff} 与 \lem{lem:edge}，$H_5-B_5$ 的系数均非负。$n=1$ 的二元项只计一次。对 $F_5-K$，将每个 $b_n$ 换成 $b_n-7/n$，包括 $b_1$。由 \eqref{eq:five-coeff}，余下三变量系数仍严格为正。原表与修改后的表在 $2\le n\le41$ 上的 $5a_n+2b_n$ 最小值分别为 $6392/1000$ 和 $3592/1000$，均在 $n=5$ 取得。故扣除对数模型后，同一纯导数论证仍适用。}
+
+\bi{At fixed $t=T$ rewrite \eqref{eq:B5} as $B_5=a_0+a_1T+b_1T^2/2+\sum_r g_T(x_r)$ with}
+{在固定截面 $t=T$ 上，将 \eqref{eq:B5} 改写为 $B_5=a_0+a_1T+b_1T^2/2+\sum_r g_T(x_r)$，其中}
+\[
+ g_T(X)=\sum_{n=2}^{41}p_n X^n-b_{41}X^{42},\qquad
+ p_n=a_n+Tb_n-
+ \begin{cases}b_1/2 & n=2,\\ b_{n-1}& n>2.\end{cases}
+\]
+\bi{Define $D_T=\sum_{n=2}^{41} n(n-1)p_n-42\cdot41 b_{41}$. For $0\le X\le1$ and $p_n>0$, the inequality $X^{n-2}\ge X^{40}$ yields $g_T''(X)\ge D_T X^{40}$. The following strict lower bounds use only the table and rational substitution. In the last column the argument of $B_5$ is $(T/3,T/3,T/3)$ and the indicated row change is understood.}
+{令 $D_T=\sum_{n=2}^{41} n(n-1)p_n-42\cdot41 b_{41}$。若 $0\le X\le1$ 且 $p_n>0$，则由 $X^{n-2}\ge X^{40}$ 得 $g_T''(X)\ge D_T X^{40}$。下表严格下界只需由前表代入有理数计算。末列在 $(T/3,T/3,T/3)$ 计算 $B_5$，按首列采用相应的系数。}
+\begin{center}
+\begin{tabular}{@{}ccrrr@{}}
+\toprule
+\bi{Function}{函数} & $T$ & $\min p_n$ & $D_T$ & $B_5$\\
+\midrule
+$F_5$ & $15/8$ & $>27$ & $>606000$ & $>12.328$\\
+$F_5$ & $2$ & $>32$ & $>716000$ & $>166.676$\\
+$F_5-K$ & $19/10$ & $>28$ & $>623000$ & $>22.535$\\
+$F_5-K$ & $2$ & $>32$ & $>710000$ & $>145.248$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\bi{Thus $g_T$ is convex, and Jensen's inequality makes the tabulated evaluation a lower bound over the entire section.}
+{故 $g_T$ 为凸函数，由 Jensen 不等式，表中重心处的估值给出整个截面的下界。}
+
+\begin{proof}[\bi{Conclusion of the proof of \thm{th:main}}{\thm{th:main} 的证明收尾}]
+\bi{The certificates in the next sections imply the cut inequalities \eqref{eq:four-envelope} and \eqref{eq:five-envelope}. Apply \lem{lem:four} together with \QEDref{sec:face}, or \lem{lem:five}. With \lem{lem:edge} and \lem{lem:allocation} this proves all positive orders. For order zero, shrink to the sections just computed. Since $t=3-\Sigma$, $T=5/3,15/8,19/10,2$ correspond to $\Sigma=4/3,9/8,11/10,1$ in that order. The substitution $x_r=1-u_r$ supplies the derivative signs. Analyticity from \lem{lem:slit} gives smoothness also through $\Delta=0$.}
+{下几节的证书条件给出割密度不等式 \eqref{eq:four-envelope}、\eqref{eq:five-envelope}。四圈合用 \lem{lem:four} 与 \QEDref{sec:face}，五圈用 \lem{lem:five}。再由 \lem{lem:edge} 与 \lem{lem:allocation} 得所有正阶结论。零阶沿射线缩到刚计算的截面。由 $t=3-\Sigma$，$T=5/3,15/8,19/10,2$ 依次对应 $\Sigma=4/3,9/8,11/10,1$。代换 $x_r=1-u_r$ 给出导数符号。由 \lem{lem:slit} 的解析性，在 $\Delta=0$ 处亦光滑。}
+\end{proof}

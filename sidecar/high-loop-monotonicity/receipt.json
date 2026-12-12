@@ -1,0 +1,43 @@
+{
+  "source": {
+    "paired_selections": 354,
+    "paired_inline_expressions": 1196,
+    "five_loop_rows": 42
+  },
+  "pdf": {
+    "paper-en": {
+      "pages": 31,
+      "title": "Complete monotonicity at four and five loops in the six-point MHV amplitude",
+      "sha256": "156b369ee27d406a584fdb56b2d48115cb3ed3df8e1b130e773a289a9dd08de2",
+      "fonts_embedded": 7,
+      "external_links": 24
+    },
+    "paper-zh": {
+      "pages": 28,
+      "title": "六点 MHV 振幅四圈与五圈系数的完全单调性",
+      "sha256": "ae808f25cc723a94b01d20fd6ae1e6ec1c3997aee56150f022594bad5f8c2713",
+      "fonts_embedded": 11,
+      "external_links": 24
+    },
+    "significance-en": {
+      "pages": 2,
+      "title": "What the four- and five-loop derivative bounds would imply",
+      "sha256": "4608a8a290d6668ca7ae55306de4a4826869ef8a62db51b13f90ecd2602ed597",
+      "fonts_embedded": 5,
+      "external_links": 4
+    },
+    "significance-zh": {
+      "pages": 2,
+      "title": "六点 MHV 振幅四、五圈导数界的意义",
+      "sha256": "e4eeb43823f696e7f9a1772182c22f41d39c87a227ad17bb04e73f4d86f77e04",
+      "fonts_embedded": 8,
+      "external_links": 4
+    }
+  },
+  "build": {
+    "labels": 96,
+    "equations": 66,
+    "references": 16,
+    "log_issues": 0
+  }
+}

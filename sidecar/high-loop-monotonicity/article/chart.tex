@@ -1,0 +1,98 @@
+\section{\bi{Finite systems on compact charts}{紧图上的有限系统}}\label{sec:chart}
+
+\bi{It remains to specify how to obtain \eqref{eq:four-envelope} and \eqref{eq:five-envelope}. The density lives on an unbounded region and has logarithmic growth on some boundary strata. We separate all nondecaying logarithms before bounding the analytic parts. This section describes the exact changes of variables.}
+{还需说明如何得到 \eqref{eq:four-envelope} 与 \eqref{eq:five-envelope}。密度定义在无界区域上，某些边界层有对数增长。先分离所有不衰减的对数，再估计解析部分。本节给出精确的变量变换。}
+
+\subsection{\bi{Real primitives and reduction by weight}{实原函数与分权降维}}
+\bi{On the three cuts use \eqref{eq:negative} and define}
+{在三重割上用 \eqref{eq:negative}，定义}
+\begin{equation}\label{eq:letters}
+\ell_i=-\log a_i,\qquad A_i=\log\frac{1+a_i}{1+a_1a_2a_3},\qquad
+E_i=\log\frac{1+a_1a_2a_3}{1-a_ja_k}.
+\end{equation}
+\bi{These symbols are local to the cut calculation. Both $A_i$ and $E_i$ are positive, since $a_ja_k<1$. Substitution gives}
+{这些记号限于割密度计算。由 $a_ja_k<1$，$A_i$ 和 $E_i$ 均为正。代入得}
+\[
+\log s_i=-\ell_i+A_j+A_k+E_j+E_k,\qquad
+\log(1+s_i)=A_i+E_j+E_k,\qquad
+\log|y_i|=-\ell_i .
+\]
+\bi{The factors $s_i/a_i$ are units with constant $1$ at $a=0$, so the regularized constants of \eqref{eq:sine} are unchanged. On the face put $v=-s,w=-t$. The real primitives are $\log s,\log t,\log(1+s),\log(1+t),\log|s-t|$. We may order $s>t$ by symmetry of the target, using continuation at equality.}
+{在 $a=0$ 处，$s_i/a_i$ 是常数为 $1$ 的单位，故 \eqref{eq:sine} 的正则化常数不变。在面上令 $v=-s,w=-t$，实原函数为 $\log s,\log t,\log(1+s),\log(1+t),\log|s-t|$。由目标函数对称性可取 $s>t$，在相等处用延拓。}
+
+\bi{Let $L_a$ denote these real primitives. Write $D=2L-j$ for the effective weight after $j$ cuts. We use reduced systems}
+{以 $L_a$ 表示上述实原函数。$j$ 重割之后的有效权为 $D=2L-j$。采用降维系统}
+\begin{equation}\label{eq:system}
+\mathrm{d}f_k=\sum_a M_{ka} f_{k-1}\,\mathrm{d}L_a,\qquad
+\const f_k=v_k,\quad f_0=1,\quad f_D=\rho_{L,j}.
+\end{equation}
+\begin{center}
+\begin{tabular}{@{}cclc@{}}
+\toprule
+$(L,j)$ & $D$ & \bi{Dimensions from weight zero}{从权零开始的维数} & \bi{Number of charts}{图数}\\
+\midrule
+$(4,3)$&5&$1,9,26,20,6,1$&24\\
+$(5,2)$&8&$1,4,10,21,44,29,12,4,1$&6\\
+$(5,3)$&7&$1,9,27,59,51,21,6,1$&24\\
+\bottomrule
+\end{tabular}
+\end{center}
+\bi{For four loops, a word $\lambda_1\cdots\lambda_{8-d}$ denotes successive integration with the rightmost letter differentiated first, a convention confined to this reduction. Its coefficient is the contraction of $\mathfrak{a}_{4} M_{\lambda_{8-d}}\cdots M_{\lambda_1}$ with the weight-$d$ part of $V_3$, where the matrices have been expressed in the new forms. Nonempty primitives have regularized constant zero. Thus equality of all these contractions suffices by induction on weight. At $d=3,5$ the nonzero columns, with indices starting at $1$ within each weight, are}
+{四圈降维时，词 $\lambda_1\cdots\lambda_{8-d}$ 表示逐次积分，约定求导先去掉最右字母，此约定只用于本次降维。其系数是 $\mathfrak{a}_{4} M_{\lambda_{8-d}}\cdots M_{\lambda_1}$ 与 $V_3$ 权 $d$ 分量的收缩，矩阵已换到新微分形式。非空迭代原函数的正则化常数取零。按权归纳知，核对这些收缩相等已经充分。当 $d=3,5$ 时，在每权内部从 $1$ 编号，两列为}
+\begin{equation}\label{eq:short}
+-e_1-e_5-e_9+e_{13},\qquad
+\zeta_2(e_4+e_{16}+e_{28}-4e_{49}-4e_{50}-4e_{51}).
+\end{equation}
+\bi{The weight-four column is zero. The weight-six column has zero projection under all $9^2$ two-letter rows. Weight seven needs only the nine projections in \sect{sec:period}, and weight eight only the zero top projection. The latter two even-weight cancellations concern projections. The complete columns at weights six and eight need not vanish. In total $18513+243+6=18762$ words remain, with the shorter lengths carrying $\zeta_2$ and $\zeta_2^2$. Repeatedly strip the last letter, choose a rational row basis and check exact reconstruction of every predecessor. At weight one use the nine primitives themselves.}
+{权四列为零。权六列被全部 $9^2$ 个双字母行投影为零。权七只用 \sect{sec:period} 的九个投影，权八只用顶行的零投影。权六与权八的消去只针对投影，整列可以非零。最后余下 $18513+243+6=18762$ 个词，其中较短的两种长度分别带 $\zeta_2$ 和 $\zeta_2^2$。逐次去掉末字母，选择有理行基并精确核对每一原行的还原。权一直接使用九个原函数。}
+
+\bi{At five loops first take row spaces backwards from the target under each possible last differentiation. Then compress forwards. In each row concatenate the coefficients of all differential forms on the already reduced previous weight and the regularized constant, with a column for each period monomial. Select a rational basis and reconstruct every original row. Equality of the differential and the constant proves equality of functions. The reduced constants contain only ordinary zeta monomials. This cancellation is tested after starting with all periods. The last row retains the signed normalization.}
+{五圈先从目标行沿每种末次微分反向取行空间，再正向压缩。对每一行，将所有微分形式在前一权已降维列上的系数与正则化常数拼接，每个周期单项式各占一列。选有理基并还原每个原行。微分与常数均相等即得函数相等。降维后常数中只剩普通 zeta 单项式，这项消去以保留全部周期为起点再作检验。最后一行保持带符号的归一化。}
+
+\subsection{\bi{Sector coordinates}{扇区坐标}}
+\bi{For the triple cut use \eqref{eq:simplex}. For the double cut introduce $U_1=s/(1+s)$, $U_2=t/(1+t)$ and $(t_0,t_1,t_2)=(1-U_1,U_1-U_2,U_2)$. In either case sort the $j+1$ barycentric coordinates in decreasing order according to a permutation $\pi$. Use homogeneity to rescale them to}
+{三重割采用 \eqref{eq:simplex}。二重割引入 $U_1=s/(1+s)$、$U_2=t/(1+t)$ 及 $(t_0,t_1,t_2)=(1-U_1,U_1-U_2,U_2)$。两种情形均将 $j+1$ 个重心坐标按排列 $\pi$ 降序排列，借齐次性缩放为}
+\begin{equation}\label{eq:chart}
+t_{\pi(0)}=1,\qquad t_{\pi(k)}=\xi_1\cdots\xi_k,\qquad
+0<\xi_i\le1,\qquad S_t=\sum_i t_i .
+\end{equation}
+\bi{Boundary coincidences follow by continuity. These $(j+1)!$ charts cover the ordered region up to its boundary. For three variables put}
+{边界重合情形由连续性得到。这 $(j+1)!$ 张图覆盖有序区域的内部，边界由极限给出。三变量时令}
+\begin{equation}\label{eq:charts3}
+\begin{aligned}
+p&=(2t_1+t_2+t_3,\ t_2+t_3,\ t_3),\quad q_i=2S_t-p_i,\quad r_i=2S_t-p_j-p_k,\\
+D_*&=q_3 r_3+p_1p_2,\qquad
+a_i=p_i/q_i,\qquad 1+s_i=D_* /(r_jr_k),\\
+\ell_i&=\log(q_i/p_i),\quad A_i=\log(q_jq_k/D_*),\quad E_i=\log(D_* /(q_ir_i)).
+\end{aligned}
+\end{equation}
+\bi{These identities follow from $\prod q_i+\prod p_i=2S_tD_*$. For two variables one has}
+{这些恒等式可由 $\prod q_i+\prod p_i=2S_tD_*$ 得出。二变量时有}
+\begin{equation}\label{eq:charts2}
+s=\frac{t_1+t_2}{t_0},\qquad t=\frac{t_2}{t_0+t_1},\qquad
+1+s=\frac{S_t}{t_0},\qquad 1+t=\frac{S_t}{t_0+t_1},\qquad
+s-t=\frac{t_1 S_t}{t_0(t_0+t_1)} .
+\end{equation}
+\bi{In each chart extract the componentwise minimum exponent $\nu_l$ from each of the ten or six polynomials $P_l$ appearing in the logarithms. For every ordering the remaining $P_l^*$ in $P_l=\xi^{\nu_l}P_l^*$ has nonnegative coefficients and strictly positive constant term. This is a finite monomial check, including the quadratic $D_*$. Thus the full graded differential takes the form}
+{对每张图，对数中的十个或六个多项式 $P_l$ 各自提出逐坐标最小指数 $\nu_l$。每个排列下，$P_l=\xi^{\nu_l}P_l^*$ 中余下的 $P_l^*$ 系数非负且常数项严格为正。这只需有限单项式检验，二次式 $D_*$ 也在其中。于是完整分权微分化为}
+\begin{equation}\label{eq:regular}
+\mathrm{d}f=\left(\sum_i Z_i\,\mathrm{d}(-\log\xi_i)
++\sum_l C_l\,\mathrm{d}\log P_l^*\right)f,\qquad
+Z_i=-\sum_l \nu_{li}C_l .
+\end{equation}
+\bi{Here $C_l$ are the constant matrices for $\mathrm{d}\log P_l$. We check commutation of intersecting residues. At five loops this is rational multiplication on the six distinct pairs of directions on the face and the twenty-five in the bulk, before the basis change. At four loops one can check the whole curvature. In $\mathrm{d}\log a_i$ coordinates multiply the commutator two-form by}
+{这里 $C_l$ 是 $\mathrm{d}\log P_l$ 对应的常矩阵。相交留数的交换性需单独核对。五圈在基变换前，对面上六对与体内二十五对不同方向作有理乘法。四圈还可核对整个曲率。在 $\mathrm{d}\log a_i$ 坐标中，将交换子二形式乘以}
+\[
+\prod_i(1+a_i)\prod_{i<j}(1-a_ia_j)(1+a_1a_2a_3).
+\]
+\bi{A factor wedged with itself vanishes, so this clears the denominators. The degrees are at most four in each variable and evaluation on $\{2,3,4,5,6\}^3$ proves vanishing by interpolation. In \eqref{eq:regular} take residues to obtain commutation.}
+{一个因子的对数微分与自身作外积为零，所以上式足以清除分母。各变量次数至多四，在 $\{2,3,4,5,6\}^3$ 上的代入即可通过插值证明恒为零。对 \eqref{eq:regular} 取留数就得到交换性。}
+
+\begin{lemma}[\bi{Logarithms on coordinate faces}{坐标面上的对数}]\label{lem:residue}
+\bi{Near any intersection of zero axes, the weight-$k$ solution has a convergent expansion in nonnegative powers and logarithms of total degree at most $k$. Each term with a positive power has logarithmic degree at most $k-1$. On taking power zero in an axis, differentiation in its negative logarithm acts by $Z_i$.}
+{在零轴的任意交界附近，权 $k$ 解有非负幂及总次数至多 $k$ 的对数的收敛展开。带正幂的项对数次数至多 $k-1$。在一条轴上取零幂后，对该轴负对数求导等于作用 $Z_i$。}
+\end{lemma}
+\begin{proof}
+\bi{At such a face the $P_l^*$ are holomorphic units. Integrate the system in one coordinate at a time, as at the end of \lem{lem:match}. At each weight a singular primitive can add one logarithm, whereas creating a positive power requires a regular primitive. The Euler derivative of each unit logarithm has positive power in the differentiated axis. Its power-zero coefficient vanishes. Taking power zero and then logarithmic constant in a subset of axes leaves the restricted differential in all remaining variables. The absolute estimates below extend these local series over the boxes on which they are used.}
+{在这种面上 $P_l^*$ 都是全纯单位。按 \lem{lem:match} 末尾的方法逐个坐标积分。每一权中奇异原函数可增加一次对数，而产生正幂至少需要一次正则积分。单位对数的 Euler 导数在相应坐标上带正幂，故其零幂系数为零。在部分轴上先取零幂再取对数常数，剩余变量仍满足限制微分方程。下文的绝对估计将这些局部级数延至所用的整个盒子。}
+\end{proof}
