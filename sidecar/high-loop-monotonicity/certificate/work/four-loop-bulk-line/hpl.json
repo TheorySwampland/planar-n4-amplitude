@@ -1,0 +1,1068 @@
+{
+  "function": "B(t)=[a*b] E4(1-a*t,1-b*t,1-t)=t^2 sum_n c_(1,1,n) t^n",
+  "physical_target": "H4(1,1,1-t)=d_t(B(t)/t^2)",
+  "coupling": "E4=euvw[4]/16 in the task coupling a; radial parameters named a,b are unrelated",
+  "branch": "sqrtDelta=t*sqrt((1-a-b)^2-4*a*b*(1-t)), positive near a=b=0,t>0",
+  "kernel_matrix": {
+    "dt/t": {
+      "1-u": 1,
+      "1-v": 1,
+      "1-w": 1
+    },
+    "dt/(1-t)": {
+      "w": -1,
+      "yw": 1
+    },
+    "a*dt": {
+      "u": -1,
+      "yu": -1
+    },
+    "b*dt": {
+      "v": -1,
+      "yv": -1
+    },
+    "a*b*dt": {
+      "yu": -2,
+      "yv": -2,
+      "yw": 2
+    }
+  },
+  "source_sha256": {
+    "four-loop-scan/system.json": "80bed8fc2d9a938892069cb580bcf77783e70b71a5e5eb4dc1d602ab6232592c",
+    "four-loop-scan/system-exact.json": "d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff",
+    "four-loop-line/hpl.json": "251e7e061f41f2d64eb5caa198691fbb203fac1f6d912cf319dd85e26c91c8f6",
+    "four-loop-face/initial.json": "f59b971af4c51d8246d14fcc6ccedc9b66cbc66fb1eab681c55bc69b1e940334"
+  },
+  "checks": {
+    "zeroth_sector_exact_line_identity": true,
+    "u_v_symmetry": true,
+    "constant_and_linear_transverse_zero": true,
+    "face_c110_match": true
+  },
+  "weight_stat": [
+    {
+      "weight": 0,
+      "state_count": 1,
+      "terms": 1,
+      "seconds": 0.05043616611510515
+    },
+    {
+      "weight": 1,
+      "state_count": 3,
+      "terms": 3,
+      "seconds": 0.051332166185602546
+    },
+    {
+      "weight": 2,
+      "state_count": 6,
+      "terms": 13,
+      "seconds": 0.0530434160027653
+    },
+    {
+      "weight": 3,
+      "state_count": 13,
+      "terms": 38,
+      "seconds": 0.05610558297485113
+    },
+    {
+      "weight": 4,
+      "state_count": 27,
+      "terms": 160,
+      "seconds": 0.06319475010968745
+    },
+    {
+      "weight": 5,
+      "state_count": 54,
+      "terms": 802,
+      "seconds": 0.15207220800220966
+    },
+    {
+      "weight": 6,
+      "state_count": 112,
+      "terms": 3769,
+      "seconds": 0.19622795819304883
+    },
+    {
+      "weight": 7,
+      "state_count": 225,
+      "terms": 21956,
+      "seconds": 0.4030467909760773
+    },
+    {
+      "weight": 8,
+      "state_count": 1,
+      "terms": 752,
+      "seconds": 0.41803229111246765
+    }
+  ],
+  "expression": [
+    {
+      "power": 0,
+      "word": "1",
+      "coefficient": "21*z2**2/10 + 2*z2"
+    },
+    {
+      "power": 0,
+      "word": "1000001",
+      "coefficient": "3/2"
+    },
+    {
+      "power": 0,
+      "word": "1000011",
+      "coefficient": "3/2"
+    },
+    {
+      "power": 0,
+      "word": "10001",
+      "coefficient": "z2/4 - 1/2"
+    },
+    {
+      "power": 0,
+      "word": "1000101",
+      "coefficient": "1"
+    },
+    {
+      "power": 0,
+      "word": "1000111",
+      "coefficient": "9/8"
+    },
+    {
+      "power": 0,
+      "word": "1001001",
+      "coefficient": "1"
+    },
+    {
+      "power": 0,
+      "word": "1001011",
+      "coefficient": "1"
+    },
+    {
+      "power": 0,
+      "word": "10011",
+      "coefficient": "z2/4 - 1/2"
+    },
+    {
+      "power": 0,
+      "word": "1001101",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 0,
+      "word": "1001111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 0,
+      "word": "101",
+      "coefficient": "21*z2**2/10 - z2/4 - 1"
+    },
+    {
+      "power": 0,
+      "word": "1010001",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 0,
+      "word": "1010011",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 0,
+      "word": "10101",
+      "coefficient": "-3*z2/4 - 1/2"
+    },
+    {
+      "power": 0,
+      "word": "1010101",
+      "coefficient": "3/8"
+    },
+    {
+      "power": 0,
+      "word": "1011001",
+      "coefficient": "1/8"
+    },
+    {
+      "power": 0,
+      "word": "1011011",
+      "coefficient": "1/8"
+    },
+    {
+      "power": 0,
+      "word": "10111",
+      "coefficient": "3*z2/4 - 5/8"
+    },
+    {
+      "power": 0,
+      "word": "1011101",
+      "coefficient": "-3/8"
+    },
+    {
+      "power": 0,
+      "word": "11",
+      "coefficient": "-2*z2*z3 + 5*z5"
+    },
+    {
+      "power": 0,
+      "word": "1100001",
+      "coefficient": "7/4"
+    },
+    {
+      "power": 0,
+      "word": "1100011",
+      "coefficient": "7/4"
+    },
+    {
+      "power": 0,
+      "word": "11001",
+      "coefficient": "-z2/4 - 1/2"
+    },
+    {
+      "power": 0,
+      "word": "1100101",
+      "coefficient": "3/2"
+    },
+    {
+      "power": 0,
+      "word": "1100111",
+      "coefficient": "11/8"
+    },
+    {
+      "power": 0,
+      "word": "1101001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 0,
+      "word": "1101011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 0,
+      "word": "11011",
+      "coefficient": "3*z2/4 - 1/2"
+    },
+    {
+      "power": 0,
+      "word": "1101101",
+      "coefficient": "3/8"
+    },
+    {
+      "power": 0,
+      "word": "1101111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 0,
+      "word": "111",
+      "coefficient": "5*z2/4"
+    },
+    {
+      "power": 0,
+      "word": "1110001",
+      "coefficient": "11/8"
+    },
+    {
+      "power": 0,
+      "word": "1110011",
+      "coefficient": "11/8"
+    },
+    {
+      "power": 0,
+      "word": "11101",
+      "coefficient": "z2/4 - 5/8"
+    },
+    {
+      "power": 0,
+      "word": "1110101",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 0,
+      "word": "1110111",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 0,
+      "word": "1111001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 0,
+      "word": "1111011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 1,
+      "word": "",
+      "coefficient": "-21*z2**2/10 - 2*z2"
+    },
+    {
+      "power": 1,
+      "word": "000001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "00001",
+      "coefficient": "3/2"
+    },
+    {
+      "power": 1,
+      "word": "000011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "0001",
+      "coefficient": "-z2/4 - 1"
+    },
+    {
+      "power": 1,
+      "word": "000101",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "00011",
+      "coefficient": "3/2"
+    },
+    {
+      "power": 1,
+      "word": "000111",
+      "coefficient": "-9/8"
+    },
+    {
+      "power": 1,
+      "word": "001",
+      "coefficient": "z2/4 + 1"
+    },
+    {
+      "power": 1,
+      "word": "001001",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "00101",
+      "coefficient": "1"
+    },
+    {
+      "power": 1,
+      "word": "001011",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "0011",
+      "coefficient": "-z2/4 - 1"
+    },
+    {
+      "power": 1,
+      "word": "001101",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 1,
+      "word": "00111",
+      "coefficient": "9/8"
+    },
+    {
+      "power": 1,
+      "word": "001111",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 1,
+      "word": "01",
+      "coefficient": "-21*z2**2/10"
+    },
+    {
+      "power": 1,
+      "word": "010001",
+      "coefficient": "-1/2"
+    },
+    {
+      "power": 1,
+      "word": "01001",
+      "coefficient": "1"
+    },
+    {
+      "power": 1,
+      "word": "010011",
+      "coefficient": "-1/2"
+    },
+    {
+      "power": 1,
+      "word": "0101",
+      "coefficient": "3*z2/4 - 1/2"
+    },
+    {
+      "power": 1,
+      "word": "010101",
+      "coefficient": "-3/8"
+    },
+    {
+      "power": 1,
+      "word": "01011",
+      "coefficient": "1"
+    },
+    {
+      "power": 1,
+      "word": "011",
+      "coefficient": "z2/4 + 1"
+    },
+    {
+      "power": 1,
+      "word": "011001",
+      "coefficient": "-1/8"
+    },
+    {
+      "power": 1,
+      "word": "01101",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 1,
+      "word": "011011",
+      "coefficient": "-1/8"
+    },
+    {
+      "power": 1,
+      "word": "0111",
+      "coefficient": "-3*z2/4 - 1/2"
+    },
+    {
+      "power": 1,
+      "word": "011101",
+      "coefficient": "3/8"
+    },
+    {
+      "power": 1,
+      "word": "01111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 1,
+      "word": "1",
+      "coefficient": "572*z2**3/35 + z2*z3/2 - 2*z2 - 5*z5/4"
+    },
+    {
+      "power": 1,
+      "word": "1000001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "100001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "1000011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "10001",
+      "coefficient": "5/4 - z2/2"
+    },
+    {
+      "power": 1,
+      "word": "1000101",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 1,
+      "word": "100011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "1000111",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "1001",
+      "coefficient": "-z2/4 - 1/2"
+    },
+    {
+      "power": 1,
+      "word": "1001001",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 1,
+      "word": "100101",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "1001011",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 1,
+      "word": "10011",
+      "coefficient": "5/4 - z2/2"
+    },
+    {
+      "power": 1,
+      "word": "1001101",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 1,
+      "word": "100111",
+      "coefficient": "-9/8"
+    },
+    {
+      "power": 1,
+      "word": "1001111",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "101",
+      "coefficient": "-26*z2**2/5 - z2 + 3/2"
+    },
+    {
+      "power": 1,
+      "word": "1010001",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "101001",
+      "coefficient": "-7/8"
+    },
+    {
+      "power": 1,
+      "word": "1010011",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "10101",
+      "coefficient": "2*z2 + 11/8"
+    },
+    {
+      "power": 1,
+      "word": "1010101",
+      "coefficient": "-2"
+    },
+    {
+      "power": 1,
+      "word": "101011",
+      "coefficient": "-7/8"
+    },
+    {
+      "power": 1,
+      "word": "1010111",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "1011",
+      "coefficient": "-z2/2 - 1/2"
+    },
+    {
+      "power": 1,
+      "word": "1011001",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "101101",
+      "coefficient": "-1/2"
+    },
+    {
+      "power": 1,
+      "word": "1011011",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "10111",
+      "coefficient": "7/8 - 7*z2/4"
+    },
+    {
+      "power": 1,
+      "word": "1011101",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "101111",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 1,
+      "word": "1011111",
+      "coefficient": "-15/8"
+    },
+    {
+      "power": 1,
+      "word": "11",
+      "coefficient": "3*z2**2/10 + z2*z3 - 3*z2/2 - 5*z5/2 - 1"
+    },
+    {
+      "power": 1,
+      "word": "1100001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "110001",
+      "coefficient": "-7/8"
+    },
+    {
+      "power": 1,
+      "word": "1100011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "11001",
+      "coefficient": "7/8 - z2/2"
+    },
+    {
+      "power": 1,
+      "word": "1100101",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 1,
+      "word": "110011",
+      "coefficient": "-7/8"
+    },
+    {
+      "power": 1,
+      "word": "1100111",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "1101",
+      "coefficient": "-z2/2"
+    },
+    {
+      "power": 1,
+      "word": "1101001",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "110101",
+      "coefficient": "-1/8"
+    },
+    {
+      "power": 1,
+      "word": "1101011",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "11011",
+      "coefficient": "7/8 - z2"
+    },
+    {
+      "power": 1,
+      "word": "1101101",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "110111",
+      "coefficient": "-3/8"
+    },
+    {
+      "power": 1,
+      "word": "1101111",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "111",
+      "coefficient": "15*z2**2/2 - z2 + 1/2"
+    },
+    {
+      "power": 1,
+      "word": "1110001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "111001",
+      "coefficient": "-1/2"
+    },
+    {
+      "power": 1,
+      "word": "1110011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "11101",
+      "coefficient": "1/2 - 7*z2/4"
+    },
+    {
+      "power": 1,
+      "word": "1110101",
+      "coefficient": "-1"
+    },
+    {
+      "power": 1,
+      "word": "111011",
+      "coefficient": "-1/2"
+    },
+    {
+      "power": 1,
+      "word": "1110111",
+      "coefficient": "-15/8"
+    },
+    {
+      "power": 1,
+      "word": "1111",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 1,
+      "word": "1111001",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "1111011",
+      "coefficient": "-3/2"
+    },
+    {
+      "power": 1,
+      "word": "11111",
+      "coefficient": "15*z2/4"
+    },
+    {
+      "power": 1,
+      "word": "1111101",
+      "coefficient": "-15/8"
+    },
+    {
+      "power": 2,
+      "word": "",
+      "coefficient": "-286*z2**3/35 + z2"
+    },
+    {
+      "power": 2,
+      "word": "000001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "00001",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 2,
+      "word": "000011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "0001",
+      "coefficient": "z2/4 + 1/2"
+    },
+    {
+      "power": 2,
+      "word": "000101",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 2,
+      "word": "00011",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 2,
+      "word": "000111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "001",
+      "coefficient": "-z2/4 - 1/2"
+    },
+    {
+      "power": 2,
+      "word": "001001",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 2,
+      "word": "00101",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "001011",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 2,
+      "word": "0011",
+      "coefficient": "z2/4 + 1/2"
+    },
+    {
+      "power": 2,
+      "word": "001101",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 2,
+      "word": "00111",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 2,
+      "word": "001111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "01",
+      "coefficient": "13*z2**2/5 + 3*z2/4"
+    },
+    {
+      "power": 2,
+      "word": "010001",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "01001",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "010011",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "0101",
+      "coefficient": "1/8 - z2"
+    },
+    {
+      "power": 2,
+      "word": "010101",
+      "coefficient": "1"
+    },
+    {
+      "power": 2,
+      "word": "01011",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "010111",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "011",
+      "coefficient": "-z2/4 - 1/2"
+    },
+    {
+      "power": 2,
+      "word": "011001",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "01101",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "011011",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "0111",
+      "coefficient": "7*z2/8 + 1/2"
+    },
+    {
+      "power": 2,
+      "word": "011101",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "01111",
+      "coefficient": "-3/4"
+    },
+    {
+      "power": 2,
+      "word": "011111",
+      "coefficient": "15/16"
+    },
+    {
+      "power": 2,
+      "word": "1",
+      "coefficient": "-26*z2**2/5 - z2*z3/2 + 5*z5/4"
+    },
+    {
+      "power": 2,
+      "word": "100001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "10001",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "100011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "1001",
+      "coefficient": "z2/4 + 3/8"
+    },
+    {
+      "power": 2,
+      "word": "100101",
+      "coefficient": "5/8"
+    },
+    {
+      "power": 2,
+      "word": "10011",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "100111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "101",
+      "coefficient": "5*z2/4 - 1/2"
+    },
+    {
+      "power": 2,
+      "word": "101001",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "10101",
+      "coefficient": "-5/4"
+    },
+    {
+      "power": 2,
+      "word": "101011",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "1011",
+      "coefficient": "z2/2 + 3/8"
+    },
+    {
+      "power": 2,
+      "word": "101101",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "10111",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "101111",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "11",
+      "coefficient": "-15*z2**2/4 + 3*z2/4 + 1/2"
+    },
+    {
+      "power": 2,
+      "word": "110001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "11001",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "110011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "1101",
+      "coefficient": "7*z2/8 + 3/8"
+    },
+    {
+      "power": 2,
+      "word": "110101",
+      "coefficient": "1/2"
+    },
+    {
+      "power": 2,
+      "word": "11011",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "110111",
+      "coefficient": "15/16"
+    },
+    {
+      "power": 2,
+      "word": "111",
+      "coefficient": "-5*z2/2 - 1/2"
+    },
+    {
+      "power": 2,
+      "word": "111001",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "11101",
+      "coefficient": "-5/8"
+    },
+    {
+      "power": 2,
+      "word": "111011",
+      "coefficient": "3/4"
+    },
+    {
+      "power": 2,
+      "word": "1111",
+      "coefficient": "3/4 - 15*z2/8"
+    },
+    {
+      "power": 2,
+      "word": "111101",
+      "coefficient": "15/16"
+    },
+    {
+      "power": 2,
+      "word": "11111",
+      "coefficient": "-15/8"
+    }
+  ],
+  "normalization_coefficient_c110": "286*z2**3/35 - z2*z3/2 + 5*z5/4",
+  "first_bulk_coefficient_c111": "286*z2**3/35 - 4*z2**2 - 3*z2*z3/4 - 7*z2/8 + 15*z5/8 - 1/2",
+  "seconds": 0.49021658301353455
+}

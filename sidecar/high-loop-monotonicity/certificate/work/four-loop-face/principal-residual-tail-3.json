@@ -1,0 +1,91 @@
+{
+  "minimum_index": 3,
+  "negative_tail_words": 2866,
+  "product_lower": [
+    {
+      "x_depth": 1,
+      "y_depth": 1,
+      "coefficient": "-943*z2**3/240 - 2513*z2**2/5760 - 5*z2*z3/4 - 227*z2/10368 - 31*z3**2/64 - 109*z3/576 - 115*z5/64 - 7/23328"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 2,
+      "coefficient": "-2423*z2**2/1920 - 63*z2*z3/32 - 455*z2/6912 - 7*z3/16 - 575*z5/64 - 731/41472"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 1,
+      "coefficient": "-2423*z2**2/1920 - 63*z2*z3/32 - 455*z2/6912 - 7*z3/16 - 575*z5/64 - 731/41472"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 3,
+      "coefficient": "-359*z2**2/320 - 13*z2/48 - 121*z3/96 - 721/10368"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 2,
+      "coefficient": "-393*z2**2/320 - 7*z2/36 - 31*z3/24 - 581/20736"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 1,
+      "coefficient": "-359*z2**2/320 - 13*z2/48 - 121*z3/96 - 721/10368"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 4,
+      "coefficient": "-113*z2/384 - 9*z3/8 - 289/2048"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 3,
+      "coefficient": "-107*z2/192 - 35*z3/16 - 167/2304"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 2,
+      "coefficient": "-107*z2/192 - 35*z3/16 - 167/2304"
+    },
+    {
+      "x_depth": 4,
+      "y_depth": 1,
+      "coefficient": "-113*z2/384 - 9*z3/8 - 289/2048"
+    },
+    {
+      "x_depth": 1,
+      "y_depth": 5,
+      "coefficient": "-z2/4 - 13/1280"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 4,
+      "coefficient": "-659/2400"
+    },
+    {
+      "x_depth": 3,
+      "y_depth": 3,
+      "coefficient": "-11/480"
+    },
+    {
+      "x_depth": 4,
+      "y_depth": 2,
+      "coefficient": "-659/2400"
+    },
+    {
+      "x_depth": 5,
+      "y_depth": 1,
+      "coefficient": "-z2/4 - 13/1280"
+    },
+    {
+      "x_depth": 2,
+      "y_depth": 5,
+      "coefficient": "-9/160"
+    },
+    {
+      "x_depth": 5,
+      "y_depth": 2,
+      "coefficient": "-9/160"
+    }
+  ]
+}

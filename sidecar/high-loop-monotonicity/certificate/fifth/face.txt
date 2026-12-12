@@ -1,0 +1,6 @@
+012 ok 182 depth 18 steps 291 mask 163 7 11 1 ratio 0.98339367 return 4.16236056e-05
+021 ok 127 depth 18 steps 198 mask 101 6 19 1 ratio 0.99978146 return 5.0838175e-05
+102 ok 122 depth 13 steps 186 mask 101 0 20 1 ratio 0.976872515 return 4.52280718e-05
+120 ok 165 depth 15 steps 246 mask 150 0 14 1 ratio 0.998531714 return 0.000220706366
+201 ok 245 depth 21 steps 365 mask 214 6 24 1 ratio 0.984587649 return 3.33404187e-05
+210 ok 378 depth 27 steps 607 mask 329 5 43 1 ratio 0.994099898 return 0.000261726455

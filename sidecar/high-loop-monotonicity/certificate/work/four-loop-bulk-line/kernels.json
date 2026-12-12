@@ -1,0 +1,275 @@
+{
+  "scope": "Exact radial dlog kernels modulo (a^2,b^2); no amplitude transport or jet scan.",
+  "source": "research/six-point-complete-monotonicity/work/four-loop-kernel/ordinary.wl",
+  "source_sha256": "be4bcf0a4743617424e33f52540abf7d7ee23a96d0dcada75c13a27a94ae2464",
+  "curve": [
+    "1-a*t",
+    "1-b*t",
+    "1-t"
+  ],
+  "truncation_ring": "Q(t)[a,b]/(a^2,b^2)",
+  "root_squared": "(1-a-b)^2-4*a*b*(1-t)",
+  "sqrt_Delta": "t*R",
+  "branch": "0<t<1 and R=1 at a=b=0",
+  "R_truncated": "a*b*(2*t - 2) - a - b + 1",
+  "inverse_R_truncated": "-2*a*b*t + 4*a*b + a + b + 1",
+  "letter_order": [
+    "u",
+    "v",
+    "w",
+    "1-u",
+    "1-v",
+    "1-w",
+    "yu",
+    "yv",
+    "yw"
+  ],
+  "kernel": [
+    {
+      "letter": "u",
+      "exact_radial_kernel": "a/(a*t - 1)",
+      "truncated_kernel": "-a",
+      "sector": {
+        "1": "0",
+        "a": "-1",
+        "b": "0",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "v",
+      "exact_radial_kernel": "b/(b*t - 1)",
+      "truncated_kernel": "-b",
+      "sector": {
+        "1": "0",
+        "a": "0",
+        "b": "-1",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "w",
+      "exact_radial_kernel": "1/(t - 1)",
+      "truncated_kernel": "1/(t - 1)",
+      "sector": {
+        "1": "1/(t - 1)",
+        "a": "0",
+        "b": "0",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "1-u",
+      "exact_radial_kernel": "1/t",
+      "truncated_kernel": "1/t",
+      "sector": {
+        "1": "1/t",
+        "a": "0",
+        "b": "0",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "1-v",
+      "exact_radial_kernel": "1/t",
+      "truncated_kernel": "1/t",
+      "sector": {
+        "1": "1/t",
+        "a": "0",
+        "b": "0",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "1-w",
+      "exact_radial_kernel": "1/t",
+      "truncated_kernel": "1/t",
+      "sector": {
+        "1": "1/t",
+        "a": "0",
+        "b": "0",
+        "ab": "0"
+      }
+    },
+    {
+      "letter": "yu",
+      "exact_radial_kernel": "-a*(a - b - 1)/(R*(a*t - 1))",
+      "truncated_kernel": "-a*(2*b + 1)",
+      "sector": {
+        "1": "0",
+        "a": "-1",
+        "b": "0",
+        "ab": "-2"
+      }
+    },
+    {
+      "letter": "yv",
+      "exact_radial_kernel": "b*(a - b + 1)/(R*(b*t - 1))",
+      "truncated_kernel": "-b*(2*a + 1)",
+      "sector": {
+        "1": "0",
+        "a": "0",
+        "b": "-1",
+        "ab": "-2"
+      }
+    },
+    {
+      "letter": "yw",
+      "exact_radial_kernel": "(a + b - 1)/(R*(t - 1))",
+      "truncated_kernel": "(2*a*b*t - 2*a*b - 1)/(t - 1)",
+      "sector": {
+        "1": "-1/(t - 1)",
+        "a": "0",
+        "b": "0",
+        "ab": "2"
+      }
+    }
+  ],
+  "sector_kernel_matrix": {
+    "1": {
+      "constant": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "one_over_t": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "one_over_one_minus_t": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "a": {
+      "constant": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "one_over_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "one_over_one_minus_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "b": {
+      "constant": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "one_over_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "one_over_one_minus_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "ab": {
+      "constant": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        -2,
+        2
+      ],
+      "one_over_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "one_over_one_minus_t": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "sector_matrix_convention": "For each sector 1,a,b,ab, combine constant + one_over_t/t + one_over_one_minus_t/(1-t), in letter_order.",
+  "root_square_residual_mod_a2_b2": "0",
+  "rational_kernel_decomposition_residuals": "All zero exactly.",
+  "boundary_caveat": "Contract the ordinary differential at nonzero a,b and cancel removable a,b factors before truncating. Constants log(a), log(b) have zero t derivative; boundary logarithms of individual y letters must not be assigned naive values. Function integration constants remain the source Euclidean boundary data.",
+  "sympy_version": "1.14.0"
+}

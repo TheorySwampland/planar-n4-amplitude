@@ -1,0 +1,10 @@
+/.aux/
+/tmp/
+/certificate/work/*-loop-scan/
+/certificate/work/*.m
+/certificate/fifth/*.dat
+/certificate/fifth/bulk.json
+/certificate/fifth/face.json
+/certificate/**/__pycache__/
+/certificate/**/verify
+/output/review.zip
