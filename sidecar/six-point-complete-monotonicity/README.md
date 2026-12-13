@@ -14,8 +14,8 @@
 | 成果重要性说明 | [PDF](output/pdf/significance-zh.pdf) · [TeX](significance-zh.tex) | [PDF](output/pdf/significance-en.pdf) · [TeX](significance-en.tex) |
 
 * [优先权与前期推导](priority.md)区分已发表的低圈论证、较早的双五边形方案、实变量证明和形式化。该说明供本地追溯，不随匿名审阅包导出。
-* [论文与 Lean 对照](source-map.md)覆盖 48 个证明与定义模块的 120 个定位，另有[中文原稿对照](../../research/six-point-monotonicity-lean/work/proof.md)和[英文原稿对照](../../research/six-point-monotonicity-lean/work/proof.en.md)。早期直接证明的式 (1) 至 (8) 依次对应论文式 (17)、(18)、(26)、(32)、(33)、(37)、(43)、(45)。
-* [核验记录](verification.md)与[机器可读摘要](receipt.json)区分原声明与严格加强、增量编译与独立重建。证据固定在 `8e54204359186c424ff05c1df4b54a7cea80c374`，包括[二圈判定摘要](../../research/six-point-monotonicity-lean/work/verification/two.summary.json)与[原始压缩报告](../../research/six-point-monotonicity-lean/work/verification/two.report.json.gz)。可回查[原始公理输出](../../research/six-point-monotonicity-lean/work/verification/audit.log)和[模块摘要](../../research/six-point-monotonicity-lean/work/verification/module.tsv)。工具的使用方法见[双语复现说明](reproduction.md)。
+* [论文与 Lean 对照](source-map.md)覆盖 48 个证明与定义模块的 120 个定位，另有[中文原稿对照](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/proof.md)和[英文原稿对照](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/proof.en.md)。早期直接证明的式 (1) 至 (8) 依次对应论文式 (17)、(18)、(26)、(32)、(33)、(37)、(43)、(45)。
+* [核验记录](verification.md)与[机器可读摘要](receipt.json)区分原声明与严格加强、增量编译与独立重建。证据固定在 `8e54204359186c424ff05c1df4b54a7cea80c374`，包括[二圈判定摘要](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/verification/two.summary.json)与[原始压缩报告](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/verification/two.report.json.gz)。可回查[原始公理输出](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/verification/audit.log)和[模块摘要](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/verification/module.tsv)。工具的使用方法见[双语复现说明](reproduction.md)。
 * [双语正文](article/main.tex)由同一组公式、标签及[参考文献](article/reference.tex)生成。每段文字在 `\bi{英文}{中文}` 中分别撰写。[重要性说明](significance.tex)有自己的定义、推论与文献，可以单读。
 
 ## 阅读顺序
@@ -23,7 +23,7 @@
 1. 若关心成果意义，先读两页说明。四个函数值之差把二元和三元导数的严格符号联系起来。
 2. 若核对数学，先看定理 1.1 和式 (11)。式 (17) 保留加法常数。式 (26)、(27) 的两项通量与式 (33) 的端值识别是证明关键。式 (41)、(43)、(45) 分别处理一、二、三个求导坐标。
 3. 若核对文献输入，见第 1 节的判别式、积分符号与耦合换算，以及附录的六边形变量变换。附录的文献等式没有作为 Lean 假设。
-4. 若核对形式化，先看式 (46) 的定义和[二圈解答](../../research/six-point-monotonicity-lean/output/ResearchAtlas/Atlas0038SixPointCompleteMonotonicity/TwoLoop/Solution.lean)。区别原题的非严格谓词与 `strict_mixed`、`coefficient_gt` 两个加强定理。
+4. 若核对形式化，先看式 (46) 的定义和[二圈解答](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/output/ResearchAtlas/Atlas0038SixPointCompleteMonotonicity/TwoLoop/Solution.lean)。区别原题的非严格谓词与 `strict_mixed`、`coefficient_gt` 两个加强定理。
 
 ## 离线核对与恢复
 

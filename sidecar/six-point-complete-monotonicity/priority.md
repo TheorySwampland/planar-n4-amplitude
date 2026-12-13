@@ -20,9 +20,9 @@ Henn 与 Raman 早已提出六点振幅的完全单调性猜想，并报告一�
 
 ## 证明沿革
 
-* 早期两圈稿 `affdcbf66813ae772b4474650983a6cde3fa4d64`（2026-11-15）用双五边形分解和齐次方程获得两坐标的正核，借助边界线处理纯导数。在接受其文献输入的前提下，早期稿在更大的开单纯形 $u,v,w>0,\ u+v+w<1$ 上给出 $E>13/8+7\zeta_2/6-5\zeta_4/2$，并在开立方体上论证非零阶的非严格符号。立方体上的零阶结论不能由此推出。对数系数另有论证。现存副本为 [早期稿](../../research/six-point-monotonicity-lean/input/two-loop.md)。
-* [实根式直接证明](../../research/six-point-monotonicity-lean/input/direct/two-loop.md) 初稿 `211111f8df315e9e6a9d0682f674b0b58e1d233c`（2026-12-12 UTC）由根比不变的流、角点通量和端值识别六边形。它直接在 $P$ 上给出 $E>\pi^4/72$ 以及正总阶的严格符号。对更大区域的解析延拓不在本定理内。[函数识别](../../research/six-point-monotonicity-lean/input/direct/identification.md) 与 [Wilson 圈补稿](../../research/six-point-monotonicity-lean/input/direct/wilson.md) 见 `8d420ebe105a0e58d70441a50da9502f5dcb2b13`。采用 `8ccffb30d42cb30cffa8e324f3ebff86285e751d` 的可去商修订。三项版本号均属于证明笔记所在的独立 Git 历史。
-* 形式化的 [固定源树](../../research/six-point-monotonicity-lean/output/) 来自 `64544727dc22dbb39bee0905a28f69e04e2a22bc`。它在开正方形减去两个散度为零的场，并用端点差商代替原稿的幂级数步骤。论文保留这两处选择，另给截角通量的直接核对。可读性所需的文献变量代换与理论物理解释不扩大 Lean 定理范围。
+* 早期两圈稿 `affdcbf66813ae772b4474650983a6cde3fa4d64`（2026-11-15）用双五边形分解和齐次方程获得两坐标的正核，借助边界线处理纯导数。在接受其文献输入的前提下，早期稿在更大的开单纯形 $u,v,w>0,\ u+v+w<1$ 上给出 $E>13/8+7\zeta_2/6-5\zeta_4/2$，并在开立方体上论证非零阶的非严格符号。立方体上的零阶结论不能由此推出。对数系数另有论证。现存副本为 [早期稿](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/input/two-loop.md)。
+* [实根式直接证明](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/input/direct/two-loop.md) 初稿 `211111f8df315e9e6a9d0682f674b0b58e1d233c`（2026-12-12 UTC）由根比不变的流、角点通量和端值识别六边形。它直接在 $P$ 上给出 $E>\pi^4/72$ 以及正总阶的严格符号。对更大区域的解析延拓不在本定理内。[函数识别](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/input/direct/identification.md) 与 [Wilson 圈补稿](https://github.com/ACACIA0047/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/input/direct/wilson.md) 见 `8d420ebe105a0e58d70441a50da9502f5dcb2b13`。采用 `8ccffb30d42cb30cffa8e324f3ebff86285e751d` 的可去商修订。三项版本号均属于证明笔记所在的独立 Git 历史。
+* 形式化的 [固定源树](https://github.com/ACACIA0047/planar-n4-amplitude--lean/tree/main/research/six-point-monotonicity-lean/output) 来自 `64544727dc22dbb39bee0905a28f69e04e2a22bc`。它在开正方形减去两个散度为零的场，并用端点差商代替原稿的幂级数步骤。论文保留这两处选择，另给截角通量的直接核对。可读性所需的文献变量代换与理论物理解释不扩大 Lean 定理范围。
 * 上述版本说明的是材料之间的依赖和写成次序。私有 Git 时间、形式化日期和检索阴性均不足以证明公开优先权。
 
 ## 公开检索
@@ -38,4 +38,4 @@ Henn 与 Raman 早已提出六点振幅的完全单调性猜想，并报告一�
 
 另查了 [AlphaProof Nexus 的公开结果目录](https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88)。上述 Formal Papers 索引快照的 SHA-256 为 `9f8288bb507473d32736367b105bdf1bc7916148b3a0947ced42a9aaeee74cec`。按六篇核心预印本编号及六点振幅、标量六边形、完全单调性等英文词组筛查，相关词命中涉及一般的散射振幅或其他函数族。近题还包括[六点树级有效理论正性界](https://arxiv.org/abs/2609.17861)和[二圈六胶子 QCD 的最高权符号](https://arxiv.org/abs/2606.27801)，均与本文固定的有限比值有别。
 
-已逐一比对四个上游 Lean 源文件的 SHA-256 与 [上游记录](../../research/six-point-monotonicity-lean/output/vendor/) 中的数值。公开树接口在若干大型项目上会截断，已按有关子树、入口文件和具体声明补查。检索没有发现完全覆盖此处严格结论的公开证明，仍可能漏掉未索引、未公开或使用不同术语的工作。
+已逐一比对四个上游 Lean 源文件的 SHA-256 与 [上游记录](https://github.com/ACACIA0047/planar-n4-amplitude--lean/tree/main/research/six-point-monotonicity-lean/output/vendor) 中的数值。公开树接口在若干大型项目上会截断，已按有关子树、入口文件和具体声明补查。检索没有发现完全覆盖此处严格结论的公开证明，仍可能漏掉未索引、未公开或使用不同术语的工作。
