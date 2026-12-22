@@ -103,10 +103,10 @@ def inspect(replay, package):
     check("4.37.0-rc1" in version and "0b77e12952ad39077d80d8bd6b66d601f225c321" in version,
           "Lean toolchain mismatch")
     audit = package[VERIFY + "audit.log"]
-    check((REPO / UNIT / VERIFY / "Audit.lean").read_bytes() == package[VERIFY + "Audit.lean"],
+    check(git("show", f"{EVIDENCE}:{UNIT}/{VERIFY}Audit.lean") == package[VERIFY + "Audit.lean"],
           "Unexpected change to the audit")
     for key in ["one.json", "two.json"]:
-        check((REPO / UNIT / VERIFY / key).read_bytes() == package[VERIFY + key], key)
+        check(git("show", f"{EVIDENCE}:{UNIT}/{VERIFY}{key}") == package[VERIFY + key], key)
     saved = package[VERIFY + "build.log.json.gz"]
     logs = json.loads(gzip.decompress(saved))
     check(sorted(logs) == sorted(built), "Archived rebuild logs differ from successful module set")

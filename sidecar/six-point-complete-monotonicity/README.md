@@ -31,8 +31,10 @@
 
 ```sh
 uv run --offline --no-project python -B script/stage.py
-uv run --offline --no-project python -B ../../research/six-point-monotonicity-lean/work/verification/evidence.py
+uv run --offline --no-project python -B ../../../../Lean/planar-n4-amplitude--lean/research/six-point-monotonicity-lean/work/verification/evidence.py
 ```
+
+第二条命令的脚本随形式化单元迁到了 [planar-n4-amplitude--lean](https://github.com/TheorySwampland/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/verification/evidence.py)，路径按两个仓库在同一工作区的位置给出。
 
 保留独立构建目录时，还可用 `uv run --offline --no-project python -B script/receipt.py <独立构建目录>` 将原始单模块日志、实际编译产物清单及比较报告与归档交叉核对。要输出机器可读数据，取标准输出。目录应含 `project/` 和 `record/`。首次核对得到 37 个独立构建成功的日志，其余 11 个模块由二圈报告中的解答构建直接列出，未额外执行整套默认构建。
 

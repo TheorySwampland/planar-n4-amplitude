@@ -21,6 +21,7 @@ PREFIX = "../../" + UNIT + "/"
 PROOF = "64544727dc22dbb39bee0905a28f69e04e2a22bc"
 TOOLS = "7521fcb3cc2d1e1267e2473b31ea569133d281d2"
 EVIDENCE = "8e54204359186c424ff05c1df4b54a7cea80c374"
+PINNED = f"https://github.com/TheorySwampland/planar-n4-amplitude/blob/{PROOF}/{UNIT}/"
 TREE = "8b8d2a9e292e9fad34623bdbd46e405dbd6fdf27"
 BASE = "ResearchAtlas.Atlas0038SixPointCompleteMonotonicity"
 VERIFY = "work/verification/"
@@ -162,7 +163,7 @@ def assemble():
     check(not pins, "Unrecorded dependencies")
     for name in ["source-map.md", "reproduction.md"]:
         text = (HERE / name).read_text().replace("(" + PREFIX + ")", "(./)")
-        files[name] = text.replace(PREFIX, "").encode()
+        files[name] = text.replace(PREFIX, "").replace(PINNED, "").encode()
     files["README.md"] = (
         "# The two-loop six-point MHV coefficient\n\n"
         "See the [bilingual proof map](source-map.md) and [reproduction guide](reproduction.md). "
