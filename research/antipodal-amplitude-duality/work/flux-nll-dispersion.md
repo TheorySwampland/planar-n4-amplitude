@@ -4,7 +4,7 @@ This note supplies the one-loop momentum and two-loop energy needed for the firs
 
 ## Source and normalization
 
-The primary source is B. Basso, [Exciting the GKP string at any coupling, arXiv:1010.5237v2](https://arxiv.org/html/1010.5237v2), §4.1–4.2, especially equations (4.16), (4.19), (4.21), (4.22), and (4.24). The downloaded TeX source is [gkpRev.tex](source/arxiv-1010.5237v2/gkpRev.tex), with labels `GLOa`, `WCH`, `WCGF`, `WCLF`, and `WCSF`. The coupling is exactly the convention used here:
+The primary source is B. Basso, [Exciting the GKP string at any coupling, arXiv:1010.5237v2](https://arxiv.org/html/1010.5237v2), §4.1–4.2, especially equations (4.16), (4.19), (4.21), (4.22), and (4.24). The downloaded TeX source is [gkpRev.tex](source/arxiv-1010.5237v2/README.md), with labels `GLOa`, `WCH`, `WCGF`, `WCLF`, and `WCSF`. The coupling is exactly the convention used here:
 
 \[
 g^2=\frac{\lambda}{16\pi^2}.

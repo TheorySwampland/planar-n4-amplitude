@@ -6,7 +6,7 @@ Status: exploratory derivation, 2026-11-15. The elementary deductions below have
 
 ## Correlated OPE limit
 
-The [original duality paper](../input/arxiv-2112.06243v2/source/letter.tex), in the paragraph containing its OPE parametrization, gives
+The [original duality paper](../input/arxiv-2112.06243v2/README.md), in the paragraph containing its OPE parametrization, gives
 
 \[
 u=\frac1{1+S^2+T^2},\qquad

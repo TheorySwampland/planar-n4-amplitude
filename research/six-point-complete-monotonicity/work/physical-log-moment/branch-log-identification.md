@@ -44,7 +44,7 @@ Since $\sqrt\Delta=1+O(u+v+w)$, this is also the leading-power polynomial of $\s
 
 ## Full source definition of F1
 
-The author source [R63.tex, Appendix B](source/1308.2276v2/R63.tex), from arXiv:1308.2276v2, defines $F_1(u,v,w)$ with its full $\{3,1\}$ coproduct. It is symmetric in $v,w$ and has
+The author source [R63.tex, Appendix B](source/1308.2276v2/README.md), from arXiv:1308.2276v2, defines $F_1(u,v,w)$ with its full $\{3,1\}$ coproduct. It is symmetric in $v,w$ and has
 
 \[
 F_1^{1-u}=\widetilde\Phi_6,

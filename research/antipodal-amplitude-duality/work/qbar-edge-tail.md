@@ -116,7 +116,7 @@ The [relative cut construction](cut-relative-lift.md#compact-tail-correspondence
 
 At the computed two-loop input, every odd leading symbol vanishes and \(T_1=-E_2-E_3\). Equation (10) then becomes \(G_d=J_4-J_1+I(E_2)+I(E_3)\). The derivation of (9)–(10) does not require either special simplification.
 
-The [NMHV primary source](source/arxiv-2605.28955v2/main.tex), in its leading-singularity section, explicitly conjectures that the displayed rational and triangle prefactor classes suffice at arbitrary loop order. This is a physical assumption to establish before applying (9) universally. The geometric kernel calculation itself is independent of perturbative weight.
+The [NMHV primary source](source/arxiv-2605.28955v2/README.md), in its leading-singularity section, explicitly conjectures that the displayed rational and triangle prefactor classes suffice at arbitrary loop order. This is a physical assumption to establish before applying (9) universally. The geometric kernel calculation itself is independent of perturbative weight.
 
 ## Amplitude-cut target
 

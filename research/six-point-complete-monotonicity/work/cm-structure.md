@@ -136,7 +136,7 @@ For one such kernel, an \(\alpha\)-derivative is
 =(p)_{|\alpha|}B_u^{\alpha_u}B_v^{\alpha_v}B_w^{\alpha_w}Q^{-p-|\alpha|}\ge0.
 \]
 
-This makes the integral approach constructive, but its hard step is obtaining the representation for the fixed infrared-finite normalized amplitude. The supplied [Henn–Raman paper](../input/arxiv-2407.05755v3/source/main_v6.tex), section on Feynman parametrization, supplies this mechanism for appropriate convergent scalar integrals in independent Euclidean invariants. It does not transfer automatically through rational cross-ratio changes, numerator factors, infrared subtraction, or division by a reference amplitude.
+This makes the integral approach constructive, but its hard step is obtaining the representation for the fixed infrared-finite normalized amplitude. The supplied [Henn–Raman paper](../input/arxiv-2407.05755v3/README.md), section on Feynman parametrization, supplies this mechanism for appropriate convergent scalar integrals in independent Euclidean invariants. It does not transfer automatically through rational cross-ratio changes, numerator factors, infrared subtraction, or division by a reference amplitude.
 
 ## Next direction
 

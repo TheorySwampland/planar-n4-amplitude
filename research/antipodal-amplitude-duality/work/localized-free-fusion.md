@@ -16,7 +16,7 @@ The physical inputs are the same-sheet delta terminal ansatz and the creation pe
 
 ## Primary convention
 
-The scalar sources below use equations (28)–(29) of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), stored in [paperIII.tex](source/arxiv-2112.10569v2/paperIII.tex):
+The scalar sources below use equations (28)–(29) of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), stored in [paperIII.tex](source/arxiv-2112.10569v2/README.md):
 
 \[
 K_n(r)=-\int_0^\infty\frac{dt}{t}J_n(2gt)
@@ -29,7 +29,7 @@ T_n(r)=-\int_0^\infty\frac{dt}{t}J_n(2gt)
 \tag{2}
 \]
 
-Write \(Q_{nn}=(-1)^{n+1}n\) and \(\Pi_{nn}=(-1)^n\). The localized sources and transition prefactors use appendix C of [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), source labels FandExponent, muSummary, and FCPs in [2pt.tex](source/arxiv-1402.3307v1/2pt.tex). Its scalar/gluon source convention differs in signs from (2). The explicit parity maps below retain that difference; no sign is inferred from a generic species label.
+Write \(Q_{nn}=(-1)^{n+1}n\) and \(\Pi_{nn}=(-1)^n\). The localized sources and transition prefactors use appendix C of [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), source labels FandExponent, muSummary, and FCPs in [2pt.tex](source/arxiv-1402.3307v1/README.md). Its scalar/gluon source convention differs in signs from (2). The explicit parity maps below retain that difference; no sign is inferred from a generic species label.
 
 Define the elementary scalar measure exponent
 

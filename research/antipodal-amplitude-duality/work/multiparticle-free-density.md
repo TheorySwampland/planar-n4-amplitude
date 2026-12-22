@@ -30,9 +30,9 @@ The contour is the inherited perturbative scalar contour. The rational denominat
 
 ## Primary input
 
-The four-scalar FF ansatz, its matrix part, and the fully contracted creation matrix part are given in section 4.1 and appendix E of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2). The local source is [paperIII.tex](source/arxiv-2112.10569v2/paperIII.tex), with labels fourscalars2, 4scalarM, W4scalar, and the contraction following the paragraph “For four scalars”.
+The four-scalar FF ansatz, its matrix part, and the fully contracted creation matrix part are given in section 4.1 and appendix E of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2). The local source is [paperIII.tex](source/arxiv-2112.10569v2/README.md), with labels fourscalars2, 4scalarM, W4scalar, and the contraction following the paragraph “For four scalars”.
 
-The coupling normalization of a general creation pentagon follows from [arXiv:1508.02987v2](https://arxiv.org/abs/1508.02987v2), equations labelled Pfactorization and the comparison following Psf in [Second-paper-v4.tex](source/arxiv-1508.02987v2/Second-paper-v4.tex). The scalar pentagon and Born measure in the older normalization are those of [arXiv:1306.2058v2](https://arxiv.org/abs/1306.2058v2).
+The coupling normalization of a general creation pentagon follows from [arXiv:1508.02987v2](https://arxiv.org/abs/1508.02987v2), equations labelled Pfactorization and the comparison following Psf in [Second-paper-v4.tex](source/arxiv-1508.02987v2/README.md). The scalar pentagon and Born measure in the older normalization are those of [arXiv:1306.2058v2](https://arxiv.org/abs/1306.2058v2).
 
 These are inputs of the published factorized multiparticle representation. The derivation below does not turn that representation into an independently established physical transition.
 

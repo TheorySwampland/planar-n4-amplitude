@@ -224,6 +224,6 @@ uv run research/antipodal-amplitude-duality/work/cut-tail-coordinate.py
 
 [cut-specialization.json](cut-specialization.json) records the exact invariant/quotient model, the coalescing-cut matrices and residue identity, and the residue-order signs. The script proves only these algebraic diagnostics. The physical tree sewing has its own executable calculation in the linked note.
 
-[cut-tail-coordinate.py](cut-tail-coordinate.py) proves the rational kernel substitution, reciprocal involution, parity-divisor factorization, and finite-prefactor residue/root identities exactly, recording them in [cut-tail-coordinate.json](cut-tail-coordinate.json). The spurious coefficient and parity assignments used above are explicit in the local [primary NMHV source](source/arxiv-2605.28955v2/main.tex).
+[cut-tail-coordinate.py](cut-tail-coordinate.py) proves the rational kernel substitution, reciprocal involution, parity-divisor factorization, and finite-prefactor residue/root identities exactly, recording them in [cut-tail-coordinate.json](cut-tail-coordinate.json). The spurious coefficient and parity assignments used above are explicit in the local [primary NMHV source](source/arxiv-2605.28955v2/README.md).
 
 No actual map \(\mathcal T\) satisfying the full physical requirements has been constructed. The progress is an explicit cut target and a sharper account of why an integrated transpose pairing, a root identification, or reversal of cut order alone is insufficient. The all-loop MPL and coefficient requirements remain open.

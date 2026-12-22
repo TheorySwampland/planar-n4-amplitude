@@ -13,7 +13,7 @@ Here \(A=e^{2\sigma}\), and \(P_2(1)=1/12\) by continuity. Every finite one-loop
 
 ## Physical input
 
-The independent bound-state measure, energy, and pentagon input comes from Appendix A.3 of [Basso–Sever–Vieira, arXiv:1407.1736v1](https://arxiv.org/abs/1407.1736v1), pinned in [the local source](source/arxiv-1407.1736v1/GluonPaper.tex). For a positive integer charge \(a\),
+The independent bound-state measure, energy, and pentagon input comes from Appendix A.3 of [Basso–Sever–Vieira, arXiv:1407.1736v1](https://arxiv.org/abs/1407.1736v1), pinned in [the local source](source/arxiv-1407.1736v1/README.md). For a positive integer charge \(a\),
 
 \[
 \begin{aligned}

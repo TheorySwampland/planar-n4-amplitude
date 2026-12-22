@@ -6,10 +6,10 @@ The complete next-to-leading-logarithmic insertion for the three Born pair chann
 
 The primary formulae used here are:
 
-* [1306.2058v2](https://arxiv.org/abs/1306.2058v2), scalar pentagon and measure expansions, source labels `Ppert`, `alpha`, and `measure-NLO` in [DataPaperv2.tex](source/arxiv-1306.2058v2/DataPaperv2.tex).
-* [1402.3307v1](https://arxiv.org/abs/1402.3307v1), creation amplitudes and finite-coupling source prefactors, source labels `scalarCase`, `fermionCase`, `FandExponent`, `muSummary`, and `FCPs` in [2pt.tex](source/arxiv-1402.3307v1/2pt.tex).
-* [2105.13367v2](https://arxiv.org/abs/2105.13367v2), the directly calculated Born FF transitions and their normalization, source labels `FFBorn`, `W3-2pt`, and `creation-amplitudes` in [paperII.tex](source/arxiv-2105.13367v2/paperII.tex).
-* [2112.10569v2](https://arxiv.org/abs/2112.10569v2), equations (8), (25), and (26), giving the proposed localized terminals, scalar terminal in terms of its CDD factor, and the perturbatively fitted first coefficient of that factor. See [paperIII.tex](source/arxiv-2112.10569v2/paperIII.tex).
+* [1306.2058v2](https://arxiv.org/abs/1306.2058v2), scalar pentagon and measure expansions, source labels `Ppert`, `alpha`, and `measure-NLO` in [DataPaperv2.tex](source/arxiv-1306.2058v2/README.md).
+* [1402.3307v1](https://arxiv.org/abs/1402.3307v1), creation amplitudes and finite-coupling source prefactors, source labels `scalarCase`, `fermionCase`, `FandExponent`, `muSummary`, and `FCPs` in [2pt.tex](source/arxiv-1402.3307v1/README.md).
+* [2105.13367v2](https://arxiv.org/abs/2105.13367v2), the directly calculated Born FF transitions and their normalization, source labels `FFBorn`, `W3-2pt`, and `creation-amplitudes` in [paperII.tex](source/arxiv-2105.13367v2/README.md).
+* [2112.10569v2](https://arxiv.org/abs/2112.10569v2), equations (8), (25), and (26), giving the proposed localized terminals, scalar terminal in terms of its CDD factor, and the perturbatively fitted first coefficient of that factor. See [paperIII.tex](source/arxiv-2112.10569v2/README.md).
 * [1010.5237v2](https://arxiv.org/abs/1010.5237v2), the dispersion input derived in [flux-nll-dispersion.md](flux-nll-dispersion.md).
 
 The source-measure expansions below are algebraic consequences of these inputs. Their simplifications are checked exactly by [ff-nll-input.py](ff-nll-input.py), with output [ff-nll-input.json](ff-nll-input.json). This algebra check is not an independent verification of a terminal-transition conjecture.

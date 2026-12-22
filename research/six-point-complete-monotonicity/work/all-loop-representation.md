@@ -4,8 +4,8 @@ Status: exact normalization and kinematic deductions; an explicit obstruction to
 
 ## Primary source
 
-* [Basso–Sever–Vieira, arXiv:1508.03045v1](https://arxiv.org/abs/1508.03045v1), [retained author source](all-loop-representation/1508.03045v1/Short-hexagon.tex), gives the complete hexagon pentagon OPE, including the dynamical and matrix factors.
-* [Drummond–Papathanasiou, arXiv:1507.08982v1](https://arxiv.org/abs/1507.08982v1), [retained author source](all-loop-representation/1507.08982v1/BSVMRKv22.tex), equations (2.3), (2.5)–(2.9), and (A.14)–(A.17), fixes the coordinate map, finite Wilson-loop ratio, and leading gluon measure used here.
+* [Basso–Sever–Vieira, arXiv:1508.03045v1](https://arxiv.org/abs/1508.03045v1), [retained author source](all-loop-representation/1508.03045v1/README.md), gives the complete hexagon pentagon OPE, including the dynamical and matrix factors.
+* [Drummond–Papathanasiou, arXiv:1507.08982v1](https://arxiv.org/abs/1507.08982v1), [retained author source](all-loop-representation/1507.08982v1/README.md), equations (2.3), (2.5)–(2.9), and (A.14)–(A.17), fixes the coordinate map, finite Wilson-loop ratio, and leading gluon measure used here.
 
 The version-locked `.tex` and `.bbl` files were obtained from the corresponding arXiv source endpoints on 2026-11-15. The source conventions are translated explicitly below. The separate [insertion route](all-loop-representation/insertion.md) records the Lagrangian-insertion and negative-geometry alternative.
 

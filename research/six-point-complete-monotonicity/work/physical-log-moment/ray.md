@@ -4,7 +4,7 @@ Research date: 2026-11-15. The ray $\sqrt\Delta\,\mathcal J_W(0,t)$ must not be 
 
 ## What the author recursion fixes
 
-The primary source is arXiv:1806.01361v2, retained as [omega.tex](../two-loop/source/1806.01361v2/omega.tex), especially labels `disc_expand`, `matrix abc`, `Omega space`, `Omega space remaining`, `limits11w`, and `IntegralsInBasis`.
+The primary source is arXiv:1806.01361v2, retained as [omega.tex](../two-loop/source/1806.01361v2/README.md), especially labels `disc_expand`, `matrix abc`, `Omega space`, `Omega space remaining`, `limits11w`, and `IntegralsInBasis`.
 
 The indexed functions are defined by expansion in the source spectral variable and coupling, followed by the complete coproduct recursion and boundary values. The spectral functions depend on $j=2\sqrt{s^2-g^2}$, and their differential matrix includes both $s\log(m_v/m_u)$ and $2s^2\log(m_um_v)$. Thus the source index is not defined as multiplication of an undeformed physical rung weight by the final parameter ratio.
 

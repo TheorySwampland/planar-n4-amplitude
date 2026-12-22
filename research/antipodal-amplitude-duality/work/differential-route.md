@@ -8,7 +8,7 @@ The [periodic equation paper, arXiv:2610.30633v1](https://arxiv.org/html/2610.30
 
 The amplitude [equation of Caron-Huot and He, arXiv:1112.1060v2](https://arxiv.org/abs/1112.1060v2), similarly relates an amplitude derivative to a higher-multiplicity, higher-helicity source. In particular, the six-point MHV amplitude uses seven-point NMHV data. Equality in form of the two differential equations does not identify their sources.
 
-The alphabet map is given in equations (15)–(21) of the [supplied original paper](../input/arxiv-2112.06243v2/source/letter.tex). The standard amplitude normalization is also displayed in equation (2.26) of [Dixon–Liu, arXiv:2308.08199v1](https://arxiv.org/html/2308.08199v1#S2): the logarithm of the BDS-like ratio is a remainder plus the cusp anomalous dimension times its one-loop BDS-like function. Cosmic constants can be removed for the maximal symbol as specified in the problem.
+The alphabet map is given in equations (15)–(21) of the [supplied original paper](../input/arxiv-2112.06243v2/README.md). The standard amplitude normalization is also displayed in equation (2.26) of [Dixon–Liu, arXiv:2308.08199v1](https://arxiv.org/html/2308.08199v1#S2): the logarithm of the BDS-like ratio is a remainder plus the cusp anomalous dimension times its one-loop BDS-like function. Cosmic constants can be removed for the maximal symbol as specified in the problem.
 
 ## Algebraic reduction
 

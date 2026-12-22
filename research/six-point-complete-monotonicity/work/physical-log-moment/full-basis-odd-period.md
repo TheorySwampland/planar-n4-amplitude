@@ -4,7 +4,7 @@ Research date: 2026-11-15. A targeted check prompted by the new weight-six integ
 
 ## Primary formula
 
-In [arXiv:1308.2276v2, appendix B](https://arxiv.org/html/1308.2276v2), retained as [R63.tex](source/1308.2276v2/R63.tex), equation B.24 contains the explicit term
+In [arXiv:1308.2276v2, appendix B](https://arxiv.org/html/1308.2276v2), retained as [R63.tex](source/1308.2276v2/README.md), equation B.24 contains the explicit term
 
 \[
 G_{\rm app}^{y_u}=\text{displayed HPL and log terms}-4\zeta_4.
@@ -36,7 +36,7 @@ The [arXiv history for 1308.2276](https://arxiv.org/abs/1308.2276) identifies v2
 
 ## Independent soft-limit condition
 
-The 2015 source [NMHV4L.tex](source/1509.08127v1/NMHV4L.tex), in the paragraph and equation labelled `Fyuvanish`, imposes for an odd hexagon function
+The 2015 source [NMHV4L.tex](source/1509.08127v1/README.md), in the paragraph and equation labelled `Fyuvanish`, imposes for an odd hexagon function
 
 \[
 F^{y_j}(y_i=1,y_j,y_k)=0,\qquad i\ne j.

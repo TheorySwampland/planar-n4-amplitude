@@ -45,7 +45,7 @@ The notation \(a\) for this alphabet letter is confined to the displayed alphabe
 
 ## First obstruction to the ladder space
 
-The general odd-pentaladder constraints in [arXiv:1806.01361v2, Appendix C](../two-loop/source/1806.01361v2/omega.tex) state that every odd function in one orientation has
+The general odd-pentaladder constraints in [arXiv:1806.01361v2, Appendix C](../two-loop/source/1806.01361v2/README.md) state that every odd function in one orientation has
 
 \[
 C_aO=C_bO=C_cO=0,

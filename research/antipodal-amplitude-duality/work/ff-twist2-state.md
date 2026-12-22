@@ -4,10 +4,10 @@ The three Born channels are complete for the first-power NLL calculation **condi
 
 ## Source
 
-* Sever, Tumanov and Wilhelm, [arXiv:2009.11297v2](https://arxiv.org/abs/2009.11297v2), section III, local [source](source/arxiv-2009.11297v2/main.tex). The paragraph beginning at source line 407 evaluates the effective-singlet terminal at Born level.
-* Sever, Tumanov and Wilhelm, [arXiv:2105.13367v2](https://arxiv.org/abs/2105.13367v2), section 1, local [source](source/arxiv-2105.13367v2/paperII.tex), source lines 406–407. This distinguishes the three two-particle singlets from the two effective one-particle singlets.
-* Sever, Tumanov and Wilhelm, [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), section 3.1, equations (7)–(8), local [source](source/arxiv-2112.10569v2/paperIII.tex), source lines 449–478. The step from the square-limit singularity to a terminal supported solely on that limit is explicitly an assumption, supported by Born data and a factorized ansatz.
-* Basso, Sever and Vieira, [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), section 7 and appendix C, local [source](source/arxiv-1402.3307v1/2pt.tex). The effective-state residue, sheet geometry, and small-fermion analytic properties are given at source lines 714–825 and 1733–1778, 1944–1949.
+* Sever, Tumanov and Wilhelm, [arXiv:2009.11297v2](https://arxiv.org/abs/2009.11297v2), section III, local [source](source/arxiv-2009.11297v2/README.md). The paragraph beginning at source line 407 evaluates the effective-singlet terminal at Born level.
+* Sever, Tumanov and Wilhelm, [arXiv:2105.13367v2](https://arxiv.org/abs/2105.13367v2), section 1, local [source](source/arxiv-2105.13367v2/README.md), source lines 406–407. This distinguishes the three two-particle singlets from the two effective one-particle singlets.
+* Sever, Tumanov and Wilhelm, [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), section 3.1, equations (7)–(8), local [source](source/arxiv-2112.10569v2/README.md), source lines 449–478. The step from the square-limit singularity to a terminal supported solely on that limit is explicitly an assumption, supported by Born data and a factorized ansatz.
+* Basso, Sever and Vieira, [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), section 7 and appendix C, local [source](source/arxiv-1402.3307v1/README.md). The effective-state residue, sheet geometry, and small-fermion analytic properties are given at source lines 714–825 and 1733–1778, 1944–1949.
 
 ## Classification
 

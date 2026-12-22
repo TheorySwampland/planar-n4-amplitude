@@ -2,7 +2,7 @@
 
 Status: exact kinematic deductions for the $\bar Q$ route. These establish both local positive-twistor compatibility and an explicit obstruction to a general CM-preserving pullback. They do not prove or refute the amplitude conjecture.
 
-The primary source is [Caron-Huot–He, arXiv:1112.1060v2](https://arxiv.org/abs/1112.1060v2), equations (14)–(20), (45), and (69). The retained author source is [anomaly_submit.tex](1112.1060v2/anomaly_submit.tex). The original v1 source was also retained before version alignment. Both version-locked sources were obtained from arXiv on 2026-11-15. The formulas below were derived directly from determinants by [map.py](map.py), using `uv run --with sympy <path>`.
+The primary source is [Caron-Huot–He, arXiv:1112.1060v2](https://arxiv.org/abs/1112.1060v2), equations (14)–(20), (45), and (69). The retained author source is [anomaly_submit.tex](1112.1060v2/README.md). The original v1 source was also retained before version alignment. Both version-locked sources were obtained from arXiv on 2026-11-15. The formulas below were derived directly from determinants by [map.py](map.py), using `uv run --with sympy <path>`.
 
 ## Positive-twistor insertion
 

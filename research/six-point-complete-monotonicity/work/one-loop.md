@@ -1,6 +1,6 @@
 # One-loop result
 
-The normalization throughout is the authoritative [problem statement](../input/38-six-point-complete-monotonicity.md), with coupling $a=g_{\mathrm{YM}}^2N_c/(8\pi^2)$. This note gives a complete elementary proof at $L=1$, including all derivative orders. It is a baseline result already reported in [Henn–Raman, §4](../input/arxiv-2407.05755v3/source/main_v6.tex); the formulas below include the coupling conversion explicitly.
+The normalization throughout is the authoritative [problem statement](../input/38-six-point-complete-monotonicity.md), with coupling $a=g_{\mathrm{YM}}^2N_c/(8\pi^2)$. This note gives a complete elementary proof at $L=1$, including all derivative orders. It is a baseline result already reported in [Henn–Raman, §4](../input/arxiv-2407.05755v3/README.md); the formulas below include the coupling conversion explicitly.
 
 ## Formula
 

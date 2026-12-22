@@ -28,7 +28,7 @@ X_i'=-X_{4-i},\qquad \Theta_i'=-\Theta_{4-i},
 
 up to irrelevant common translations. Hence \(p_i'=p_{3-i}\), while both periods remain \((I,\Gamma)\). In particular (2) reverses the ordering without changing the sign of the physical operator momentum. The determinant of \(M\) is one, and the overall minus on every fermionic variable drops out of the degree-four numerator.
 
-The [primary prefactor definitions](source/arxiv-2605.28955v2/supplement.tex) use an ordinary five-bracket \(\mathcal O_i\) and a rationally dressed boundary representative \(\mathcal B_i\). In the source convention, \(R_i=\mathcal O_i\) and \(\bar R_i=-\mathcal B_i\). Direct substitution in those definitions gives
+The [primary prefactor definitions](source/arxiv-2605.28955v2/README.md) use an ordinary five-bracket \(\mathcal O_i\) and a rationally dressed boundary representative \(\mathcal B_i\). In the source convention, \(R_i=\mathcal O_i\) and \(\bar R_i=-\mathcal B_i\). Direct substitution in those definitions gives
 
 \[
 \mathscr D\mathcal O_i=\mathcal O_{5-i},\qquad

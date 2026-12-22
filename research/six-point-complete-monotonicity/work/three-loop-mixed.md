@@ -29,7 +29,7 @@ R_6(u,v\to0,w\to0;a)
 r_{n,k}^{(L)}(u)\log^n(1/v)\log^k(1/w),
 \]
 
-up to terms with positive powers of \(v\) or \(w\), and \(r_{n,k}^{(L)}=0\) unless \(n+k\le L\). The unchanged local [author source](higher-loop/1611.08325v2/Positivity.tex) labels this expansion `R6u00expansion`. At three loops the only coefficients involving positive powers of both displayed logarithms are
+up to terms with positive powers of \(v\) or \(w\), and \(r_{n,k}^{(L)}=0\) unless \(n+k\le L\). The unchanged local [author source](higher-loop/1611.08325v2/README.md) labels this expansion `R6u00expansion`. At three loops the only coefficients involving positive powers of both displayed logarithms are
 
 \[
 r_{2,1}^{(3)}=r_{1,2}^{(3)}

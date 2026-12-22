@@ -6,7 +6,7 @@ This directory preserves the exact structural extraction for [four-loop-kernel.m
 
 * Original primary input: [hexagon_coproducts_5loops.m](../three-loop/hexagon_coproducts_5loops.m), supplied through the [official Steinmann repository](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html), ancillary to [arXiv:1609.00669](https://arxiv.org/abs/1609.00669). SHA-256: `337fa11cb69400d82eafcd3318086198e6da4b151fdfcf7eb90e6aa6e1454b72`.
 * Exact sparse export: [system-exact.json](../four-loop-scan/system-exact.json), produced by [extract.wl](../four-loop-scan/extract.wl). SHA-256: `d054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff`. This export retains the full weight-eight source basis.
-* Ladder recursion: the retained primary source [omega.tex](../two-loop/source/1806.01361v2/omega.tex), from [arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361).
+* Ladder recursion: the retained primary source [omega.tex](../two-loop/source/1806.01361v2/README.md), from [arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361).
 
 The original inputs are reused in place. No numerical amplitude jet or fitted function identity enters the extraction.
 

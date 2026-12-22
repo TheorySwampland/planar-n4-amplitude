@@ -6,13 +6,13 @@ The check was prompted by the difference between the exact [norm-projected match
 
 ## Imported object
 
-The primary [NMHV paper](source/arxiv-2605.28955v2/main.tex), in its section on the ratio function, defines
+The primary [NMHV paper](source/arxiv-2605.28955v2/README.md), in its section on the ratio function, defines
 
 \[
 \mathcal F_{4,1}=\mathcal F_{4,0}\,\mathcal R_4.
 \]
 
-It states that its two-loop bootstrap is directly for \(\mathcal R_4^{(2)}\). The [ancillary README](source/arxiv-2605.28955v2/anc/README.md) and the data section of the [supplement](source/arxiv-2605.28955v2/supplement.tex) distinguish `NMHVFF4pt2LRatioFunction.wxf` from `NMHVFF4pt2LHardFunction.wxf`. Both store the five components in the order
+It states that its two-loop bootstrap is directly for \(\mathcal R_4^{(2)}\). The [ancillary README](source/arxiv-2605.28955v2/anc/README.md) and the data section of the [supplement](source/arxiv-2605.28955v2/README.md) distinguish `NMHVFF4pt2LRatioFunction.wxf` from `NMHVFF4pt2LHardFunction.wxf`. Both store the five components in the order
 
 \[
 \{f_+,f_{\mathrm{odd},1},f_{\mathrm{odd},2},f_{\mathrm{odd},3},f_s\}.

@@ -4,7 +4,7 @@ There is a concrete charge that could explain why the FF terminal localizes ferm
 
 ## Primary input
 
-The relevant flux-tube transfer matrices are constructed in [arXiv:2105.13367v2](https://arxiv.org/abs/2105.13367v2), section 2, source labels `T1`, `T1b`, `Tstates`, `DMi`, and `Fulleq` in [paperII.tex](source/arxiv-2105.13367v2/paperII.tex). Their two-particle singlet eigenvalues are
+The relevant flux-tube transfer matrices are constructed in [arXiv:2105.13367v2](https://arxiv.org/abs/2105.13367v2), section 2, source labels `T1`, `T1b`, `Tstates`, `DMi`, and `Fulleq` in [paperII.tex](source/arxiv-2105.13367v2/README.md). Their two-particle singlet eigenvalues are
 
 \[
 \mathcal T_2(z)\Psi_{a\bar a}(r,s)
@@ -21,7 +21,7 @@ where \(\xi_F=1\), \(\xi_\psi=1/2\), and \(\xi_\phi=0\). The two transfer famili
 
 The physical FF paper [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), section 3.1, proposes the fully localized fermion/gluon terminal from its Born value and consistency with multiparticle factorization. Its concluding discussion mentions the trivial higher integrability charges of the protected operator and suggests twisting the crossing equation for operators with nontrivial charges. Neither statement is a derivation of the Ward identity below.
 
-For comparison, [Frassek–Meidinger–Nandan–Wilhelm, arXiv:1506.08192v2](https://arxiv.org/abs/1506.08192v2), section 4.2, proves a transfer-matrix annihilation equation for tree-level on-shell form factors of the chiral stress-tensor multiplet. The versioned source [form_factors_onshell.tex](source/arxiv-1506.08192v2/form_factors_onshell.tex), labels `eq: trans two hom` and `eq: transfer matrix invariance undeformed`, makes the scope explicit. It also explains that full Yangian invariance is broken. Its on-shell monodromy is not identified there with the flux-tube charge difference in (1), and the result does not give an anomaly-free integrated finite-coupling terminal Ward identity.
+For comparison, [Frassek–Meidinger–Nandan–Wilhelm, arXiv:1506.08192v2](https://arxiv.org/abs/1506.08192v2), section 4.2, proves a transfer-matrix annihilation equation for tree-level on-shell form factors of the chiral stress-tensor multiplet. The versioned source [form_factors_onshell.tex](source/arxiv-1506.08192v2/README.md), labels `eq: trans two hom` and `eq: transfer matrix invariance undeformed`, makes the scope explicit. It also explains that full Yangian invariance is broken. Its on-shell monodromy is not identified there with the flux-tube charge difference in (1), and the result does not give an anomaly-free integrated finite-coupling terminal Ward identity.
 
 ## Species-selective Ward identity
 

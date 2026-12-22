@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15. The cyclic odd ladder space at weight seven has dimension nine. Its exact full-function vectors in the supplied \(G[7,n]\) basis are now constructed, together with an explicit complementary representative of the four-loop first odd coproduct. That representative is a bookkeeping choice, not a positive or sign-preferred decomposition. The new derivation has not been independently reviewed.
 
-The primary source is [Caron-Huot, Dixon, von Hippel, McLeod, and Papathanasiou, arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361), retained locally as [omega.tex](../two-loop/source/1806.01361v2/omega.tex). Its section on the coproduct definition of the \(\Omega\) space gives the recursive indexed basis, its full boundary normalization, and the Catalan combination for physical integrals. Table `OmcycvsH` gives nine cyclic odd functions at weight seven, compared with thirty odd hexagon functions. These are full-function counts; no symbol quotient is taken below.
+The primary source is [Caron-Huot, Dixon, von Hippel, McLeod, and Papathanasiou, arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361), retained locally as [omega.tex](../two-loop/source/1806.01361v2/README.md). Its section on the coproduct definition of the \(\Omega\) space gives the recursive indexed basis, its full boundary normalization, and the Catalan combination for physical integrals. Table `OmcycvsH` gives nine cyclic odd functions at weight seven, compared with thirty odd hexagon functions. These are full-function counts; no symbol quotient is taken below.
 
 ## Finite construction
 

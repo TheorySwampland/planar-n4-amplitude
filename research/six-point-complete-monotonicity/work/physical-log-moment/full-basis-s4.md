@@ -10,7 +10,7 @@ gives a necessary differential system with 241 rows and 81 columns. Its coeffici
 
 ## Source normalization
 
-The [exact lower-weight bridge](full-basis-normalization.md) identifies all differences of the three source \(F_1\) orientations with the old odd weight-four functions and logarithmic products. Their symmetric sum is the one new primitive direction. Appendix B of [the retained arXiv:1308.2276v2 source](source/1308.2276v2/R63.tex) gives
+The [exact lower-weight bridge](full-basis-normalization.md) identifies all differences of the three source \(F_1\) orientations with the old odd weight-four functions and logarithmic products. Their symmetric sum is the one new primitive direction. Appendix B of [the retained arXiv:1308.2276v2 source](source/1308.2276v2/README.md) gives
 
 \[
 C_{1-u}S_4=C_{1-v}S_4=C_{1-w}S_4=\widetilde\Phi_6,

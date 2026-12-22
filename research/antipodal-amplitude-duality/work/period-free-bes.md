@@ -6,7 +6,7 @@ The statement concerns the maximal length \(2L-1-k\) of \([v(\log v)^k]\mathcal 
 
 ## Filtration
 
-The primary scalar kernel and source definitions are equations (27)–(33) of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), pinned locally in [paperIII.tex](source/arxiv-2112.10569v2/paperIII.tex). With \(i,j\ge1\),
+The primary scalar kernel and source definitions are equations (27)–(33) of [arXiv:2112.10569v2](https://arxiv.org/abs/2112.10569v2), pinned locally in [paperIII.tex](source/arxiv-2112.10569v2/README.md). With \(i,j\ge1\),
 
 \[
 K_{ij}=2j(-1)^{ij+j}\int_0^\infty
@@ -111,7 +111,7 @@ The full elementary exponent differs from (6) only by its rapidity-independent p
 
 ## Scalar density assembly
 
-The scalar direct pentagon and measure are given in appendix E of [arXiv:1306.2058v2](https://arxiv.org/abs/1306.2058v2), in [DataPaperv2.tex](source/arxiv-1306.2058v2/DataPaperv2.tex); the creation factor is fixed in [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), label scalarCase in [2pt.tex](source/arxiv-1402.3307v1/2pt.tex). The terminal is the ansatz with label eq: scalar two-particle at finite coupling in arXiv:2112.10569.
+The scalar direct pentagon and measure are given in appendix E of [arXiv:1306.2058v2](https://arxiv.org/abs/1306.2058v2), in [DataPaperv2.tex](source/arxiv-1306.2058v2/README.md); the creation factor is fixed in [arXiv:1402.3307v1](https://arxiv.org/abs/1402.3307v1), label scalarCase in [2pt.tex](source/arxiv-1402.3307v1/README.md). The terminal is the ansatz with label eq: scalar two-particle at finite coupling in arXiv:2112.10569.
 
 Use Watson's relation to replace the creation-pentagon/terminal product by its symmetric density before comparing source conventions. The relative logarithm is one half the sum of the two measure logarithms, minus the symmetric direct-pentagon logarithm, plus \(\log G\). Its elementary terms combine to the sum of the two elementary measure exponents. The rapidity-difference Gamma factors cancel as well. After (2), the source bilinear is
 

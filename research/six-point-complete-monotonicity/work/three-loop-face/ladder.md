@@ -4,7 +4,7 @@ Status: exact component reduction derived 2026-11-15, pending independent review
 
 ## Source and alphabet
 
-The source is the already retained author file [omega.tex](../two-loop/source/1806.01361v2/omega.tex) for arXiv:1806.01361v2, specifically the coproduct recursion in equations labeled `Omega space`, `Omega space remaining`, and the Catalan reconstruction `IntegralsInBasis`.
+The source is the already retained author file [omega.tex](../two-loop/source/1806.01361v2/README.md) for arXiv:1806.01361v2, specifically the coproduct recursion in equations labeled `Omega space`, `Omega space remaining`, and the Catalan reconstruction `IntegralsInBasis`.
 
 On $w=1$, choose the smooth parity branch $\sqrt\Delta=u-v$. The singular $y$ letters satisfy, at the level of tangential logarithmic differentials,
 

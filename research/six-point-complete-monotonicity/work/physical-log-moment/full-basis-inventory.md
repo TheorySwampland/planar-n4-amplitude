@@ -6,7 +6,7 @@ The word “irreducible” matters: these are generators modulo products of lowe
 
 ## Primary input
 
-The unchanged primary files are [OddHexagonBasisWeight6.m](source/1509.08127v1/OddHexagonBasisWeight6.m), [EvenHexagonBasisWeight6.m](source/1509.08127v1/EvenHexagonBasisWeight6.m), [OddHexagonBasisWeight7.m](source/1509.08127v1/OddHexagonBasisWeight7.m), [IntegrabilityRelations.m](source/1509.08127v1/IntegrabilityRelations.m), and [NMHV4L.tex](source/1509.08127v1/NMHV4L.tex). Their download provenance is in [ancillary-provenance.json](source/1509.08127v1/ancillary-provenance.json). The lower named definitions and normalizations come from Appendix B of [R63.tex](source/1308.2276v2/R63.tex).
+The unchanged primary files are [OddHexagonBasisWeight6.m](source/1509.08127v1/OddHexagonBasisWeight6.m), [EvenHexagonBasisWeight6.m](source/1509.08127v1/EvenHexagonBasisWeight6.m), [OddHexagonBasisWeight7.m](source/1509.08127v1/OddHexagonBasisWeight7.m), [IntegrabilityRelations.m](source/1509.08127v1/IntegrabilityRelations.m), and [NMHV4L.tex](source/1509.08127v1/README.md). Their download provenance is in [ancillary-provenance.json](source/1509.08127v1/ancillary-provenance.json). The lower named definitions and normalizations come from Appendix B of [R63.tex](source/1308.2276v2/README.md).
 
 The inventory script strips comments, records every named three-variable function call and its arguments, records each HPL word, and extracts the nine coproduct assignments. Source hashes and the full per-entry dependency lists are retained in [full-basis-inventory.json](full-basis-inventory.json). No primary file was edited.
 

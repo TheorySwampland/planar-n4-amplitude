@@ -6,7 +6,7 @@ The filtration step is part of the [period-free BES reduction](period-free-bes.m
 
 ## Primary normalization
 
-The flux-tube input is [Basso, arXiv:1010.5237v2](https://arxiv.org/abs/1010.5237v2), with source labels SGg, STBES, DRH, DRGF, DRLF, and DRSF in [gkpRev.tex](source/arxiv-1010.5237v2/gkpRev.tex). The [NLL dispersion note](flux-nll-dispersion.md) records the same normalization. The vacuum source is \(2g\,\delta_{n1}\); setting its resolvent to the identity gives
+The flux-tube input is [Basso, arXiv:1010.5237v2](https://arxiv.org/abs/1010.5237v2), with source labels SGg, STBES, DRH, DRGF, DRLF, and DRSF in [gkpRev.tex](source/arxiv-1010.5237v2/README.md). The [NLL dispersion note](flux-nll-dispersion.md) records the same normalization. The vacuum source is \(2g\,\delta_{n1}\); setting its resolvent to the identity gives
 
 \[
 \gamma_1^\varnothing=2g,\qquad \gamma_{n>1}^\varnothing=0,\qquad

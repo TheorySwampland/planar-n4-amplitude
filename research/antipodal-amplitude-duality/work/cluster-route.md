@@ -6,9 +6,9 @@ The algebraic statements below have complete derivations. The small-weight dimen
 
 ## Source boundary
 
-The supplied [original duality paper](../input/arxiv-2112.06243v2/source/letter.tex), in the equation labels `eq:amplitude_letters`, `abcuvw`, `eq: letter identification`, `eq:amp_two_loop`, `eq:ff_two_loop` and the section `Implications`, specifies the letter map, the two-loop symbols and the adjacency rules used here.
+The supplied [original duality paper](../input/arxiv-2112.06243v2/README.md), in the equation labels `eq:amplitude_letters`, `abcuvw`, `eq: letter identification`, `eq:amp_two_loop`, `eq:ff_two_loop` and the section `Implications`, specifies the letter map, the two-loop symbols and the adjacency rules used here.
 
-The supplied [cluster paper](../input/arxiv-2609.04839v1/source/manuscript.tex), sections 2, 4.1, 4.2 and 5, establishes the cluster realization of the map. Its four-point parity-folded map is two commuting mutations followed by node relabelling. It exchanges the double-collinear three-point form-factor boundary and the parity-folded triple-collinear six-point amplitude boundary. The paper's conclusion distinguishes candidate alphabets from the observable- and loop-dependent letters that actually occur. A symmetry of this cluster geometry is not an asserted Ward identity for the integrated observable.
+The supplied [cluster paper](../input/arxiv-2609.04839v1/README.md), sections 2, 4.1, 4.2 and 5, establishes the cluster realization of the map. Its four-point parity-folded map is two commuting mutations followed by node relabelling. It exchanges the double-collinear three-point form-factor boundary and the parity-folded triple-collinear six-point amplitude boundary. The paper's conclusion distinguishes candidate alphabets from the observable- and loop-dependent letters that actually occur. A symmetry of this cluster geometry is not an asserted Ward identity for the integrated observable.
 
 ## Positive chamber
 

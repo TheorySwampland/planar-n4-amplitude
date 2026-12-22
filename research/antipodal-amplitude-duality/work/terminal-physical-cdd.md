@@ -14,11 +14,11 @@ G(-s,-r)=G(r,s),\qquad G(r^{2\gamma},s)=-G(r,s).
 \tag{1}
 \]
 
-The square of the last equation is the bootstrap constraint; its sign follows for the published finite-coupling solution. The source is pinned locally as [paperIII.tex](source/arxiv-2112.10569v2/paperIII.tex), with the CDD constraints near lines 556–570 and the explicit crossing continuation in appendix C near line 1265.
+The square of the last equation is the bootstrap constraint; its sign follows for the published finite-coupling solution. The source is pinned locally as [paperIII.tex](source/arxiv-2112.10569v2/README.md), with the CDD constraints near lines 556–570 and the explicit crossing continuation in appendix C near line 1265.
 
 That appendix emphasizes a necessary distinction: scalar mirror continuation ends at the coordinate \(r^\gamma=r+i\), but crosses the finite-coupling cuts. It cannot be implemented by merely shifting a perturbative coefficient of a general source. The factor constructed below is an **exact single-valued function of the projected coordinate**, so its continuation has no such extra branch monodromy; the argument is made at finite coupling before expansion.
 
-The cut geometry is independently described in [Basso, arXiv:1010.5237v2](https://arxiv.org/abs/1010.5237v2), section 4.3, local [gkpRev.tex](source/arxiv-1010.5237v2/gkpRev.tex), source lines 1060–1083. For scalar dispersion the cuts have endpoints
+The cut geometry is independently described in [Basso, arXiv:1010.5237v2](https://arxiv.org/abs/1010.5237v2), section 4.3, local [gkpRev.tex](source/arxiv-1010.5237v2/README.md), source lines 1060–1083. For scalar dispersion the cuts have endpoints
 
 \[
 r=\pm2g+i(n+\tfrac12),\qquad n\in\mathbb Z.

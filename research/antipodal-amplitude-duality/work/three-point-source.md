@@ -13,7 +13,7 @@ E_2=2\operatorname{Orb}_{D_3}(a^{\otimes3}\otimes e)
 +4\operatorname{Orb}_{D_3}(a\otimes e^{\otimes3}).
 \]
 
-The first input is [arXiv:2204.11901v2, equation (57)](https://arxiv.org/html/2204.11901v2#S5.E57); the second is the form-factor equation labelled `eq:ff_two_loop` in the [supplied original letter](../input/arxiv-2112.06243v2/source/letter.tex). The orbit sum uses six simultaneous permutations of \((a,b,c)\) and \((d,e,f)\).
+The first input is [arXiv:2204.11901v2, equation (57)](https://arxiv.org/html/2204.11901v2#S5.E57); the second is the form-factor equation labelled `eq:ff_two_loop` in the [supplied original letter](../input/arxiv-2112.06243v2/README.md). The orbit sum uses six simultaneous permutations of \((a,b,c)\) and \((d,e,f)\).
 
 The logarithmic relation and the vanishing of positive-weight constants in the maximal symbol give
 

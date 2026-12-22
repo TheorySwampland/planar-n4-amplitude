@@ -88,7 +88,7 @@ r_k(S_F)=r_{n-k}(S_{\phi^*A}).
 
 The ranks also give the minimal state dimensions by grade in a linear representation of this finite homogeneous word series. Indeed, after a prefix is read, the remaining suffix series span a vector space of dimension \(r_k\). Every representation needs that many distinct residual states, and using these residual spaces attains the bound. The total minimal graded dimension is therefore \(\sum_{k=0}^{n}r_k\). This is a statement about the symbol module, not the dimension of a physical master-integral family or a finite all-loop system.
 
-The supplied two-loop symbols in [the original letter](../input/arxiv-2112.06243v2/source/letter.tex), equations labelled `eq:amp_two_loop` and `eq:ff_two_loop`, give
+The supplied two-loop symbols in [the original letter](../input/arxiv-2112.06243v2/README.md), equations labelled `eq:amp_two_loop` and `eq:ff_two_loop`, give
 
 \[
 (r_0,r_1,r_2,r_3,r_4)=(1,3,6,3,1)

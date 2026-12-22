@@ -4,7 +4,7 @@ Research date: 2026-11-15. [full-basis-odd.py](full-basis-odd.py) imports the re
 
 ## Source and convention
 
-The primary definition is appendix B of [arXiv:1308.2276v2](https://arxiv.org/abs/1308.2276), retained as [R63.tex](source/1308.2276v2/R63.tex). The established [normalization bridge](full-basis-normalization.md) is reused without modification.
+The primary definition is appendix B of [arXiv:1308.2276v2](https://arxiv.org/abs/1308.2276), retained as [R63.tex](source/1308.2276v2/README.md). The established [normalization bridge](full-basis-normalization.md) is reused without modification.
 
 Both imported families have weight five and odd parity. Their values at \((1,1,1)\) are zero. The appendix \(G_{\rm app}\) is fully symmetric; \(K_1(u,v,w)=K_1(w,v,u)\), so its three cyclic orientations suffice. The symbol \(G_{\rm app}\) is distinct from the supplied basis notation \(G[w,n]\).
 

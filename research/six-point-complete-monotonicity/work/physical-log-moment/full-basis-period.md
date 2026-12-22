@@ -22,7 +22,7 @@ Q_{\rm ep}^{v}
 +\text{HPL and logarithmic terms},
 \]
 
-and contains no standalone \(\zeta_4\) term. See the \(Q_{\rm ep}\) subsection of [R63.tex](source/1308.2276v2/R63.tex:6510). Every remaining displayed term vanishes at \((1,1,1)\), whereas \(\Omega^{(2)}(1,1,1)=-6\zeta_4\). Hence the literal value is
+and contains no standalone \(\zeta_4\) term. See the \(Q_{\rm ep}\) subsection of [R63.tex](source/1308.2276v2/README.md). Every remaining displayed term vanishes at \((1,1,1)\), whereas \(\Omega^{(2)}(1,1,1)=-6\zeta_4\). Hence the literal value is
 
 \[
 Q_{\rm ep}^{v}(1,1,1)=-\frac9{16}\zeta_4,

@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15. The appendix conventions of [arXiv:1308.2276v2](https://arxiv.org/abs/1308.2276) are now matched exactly to the current supplied \(G[w,n]\) functions through the needed odd weights three, four, and five. The bridge includes the period correction \(J_1=G[5,n]-8\zeta_2\widetilde\Phi_6\). Relative to the old generated algebra, the minimal new primitives are one symmetric odd weight-four function and four odd weight-five functions. No full-basis weight-six fit is performed here. The new derivation awaits independent review.
 
-The retained primary source is [R63.tex](source/1308.2276v2/R63.tex), appendix B. The comparison uses the existing [exact coproduct export](../four-loop-scan/system-exact.json), whose original ancillary header explicitly identifies \(G[3,13]\) and \(G[4,23],G[4,24],G[4,25]\) with the functions in that paper. No ancillary archive is downloaded by this calculation.
+The retained primary source is [R63.tex](source/1308.2276v2/README.md), appendix B. The comparison uses the existing [exact coproduct export](../four-loop-scan/system-exact.json), whose original ancillary header explicitly identifies \(G[3,13]\) and \(G[4,23],G[4,24],G[4,25]\) with the functions in that paper. No ancillary archive is downloaded by this calculation.
 
 ## Convention and boundary
 

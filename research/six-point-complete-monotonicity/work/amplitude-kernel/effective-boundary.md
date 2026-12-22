@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. This note studies the exact \(-C_{\rm eff}\) defined in [the common-kernel note](../amplitude-kernel.md). It gives analytic necessary-sign tests in one- and two-variable small limits. Both tests pass, including every fixed derivative order in their stated asymptotic regimes. It does not prove complete monotonicity on an open neighborhood uniformly in derivative order, or on the full simplex.
 
-The only source input beyond the established kernel identities is the explicit two-loop pentaladder formula and its differential equation in [arXiv:1010.3679v2](../two-loop/source/1010.3679v2/diffeqsrev1v5.tex), equations labelled `twolooppl`, `H0`, `Hu`, `Hv`, and `g`. No numerical calculation is used.
+The only source input beyond the established kernel identities is the explicit two-loop pentaladder formula and its differential equation in [arXiv:1010.3679v2](../two-loop/source/1010.3679v2/README.md), equations labelled `twolooppl`, `H0`, `Hu`, `Hv`, and `g`. No numerical calculation is used.
 
 ## Pentaladder boundary
 

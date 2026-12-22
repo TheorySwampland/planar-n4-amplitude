@@ -24,7 +24,7 @@ They multiply the two scalar triangle coefficient functions \(f_{s,1}^{(L)}\) an
 
 ## Normalization
 
-The [NMHV supplement](source/arxiv-2605.28955v2/supplement.tex), equation labelled `eq:supp-R1234`, defines \(S_1=R_{12,34}\) by the mean of two cut solutions, multiplied by \(\sqrt{u_1u_3}/r_2\). This is the same expression for the reduced-triangle coefficient \(c^{3\mathrm m}\) in Bianchi–Brandhuber–Panerai–Travaglini, [arXiv:1812.10468v2, section 4.2.2](https://arxiv.org/html/1812.10468v2#S4.SS2.SSS2), equations labelled `c3mnew` and `c3msol` in its source. The latter is the spinor expression used in [arXiv:2610.30633v1, equation (B.9)](https://arxiv.org/html/2610.30633v1#A2.SS1).
+The [NMHV supplement](source/arxiv-2605.28955v2/README.md), equation labelled `eq:supp-R1234`, defines \(S_1=R_{12,34}\) by the mean of two cut solutions, multiplied by \(\sqrt{u_1u_3}/r_2\). This is the same expression for the reduced-triangle coefficient \(c^{3\mathrm m}\) in Bianchi–Brandhuber–Panerai–Travaglini, [arXiv:1812.10468v2, section 4.2.2](https://arxiv.org/html/1812.10468v2#S4.SS2.SSS2), equations labelled `c3mnew` and `c3msol` in its source. The latter is the spinor expression used in [arXiv:2610.30633v1, equation (B.9)](https://arxiv.org/html/2610.30633v1#A2.SS1).
 
 Thus \(S_1=c_1^{3\mathrm m}\), and \(S_2=c_2^{3\mathrm m}\), on a common square-root branch and supertwistor convention. The bare leading singularities have no coupling normalization. Matching perturbative coefficient functions still requires the coupling and prefactor conventions used by the data. The separate rational-boundary sign issue recorded in the parent source note is not resolved by this triangle identification.
 

@@ -80,7 +80,7 @@ The 28 highest-weight odd functions have indices \(196,\ldots,223\). This is an 
 
 ## First ladder obstruction
 
-The ladder comparison uses the \(a,b,c\) alphabet of [Caron-Huot, Dixon, von Hippel, McLeod and Papathanasiou, arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361), whose source is retained in [omega.tex](two-loop/source/1806.01361v2/omega.tex). Its cyclic odd double-pentaladder space at weight seven has dimension nine. Here \(a=u/(vw)\), \(b=v/(uw)\), \(c=w/(uv)\), and \(m_u=(1-u)/u\), with cyclic analogues. In particular,
+The ladder comparison uses the \(a,b,c\) alphabet of [Caron-Huot, Dixon, von Hippel, McLeod and Papathanasiou, arXiv:1806.01361v2](https://arxiv.org/abs/1806.01361), whose source is retained in [omega.tex](two-loop/source/1806.01361v2/README.md). Its cyclic odd double-pentaladder space at weight seven has dimension nine. Here \(a=u/(vw)\), \(b=v/(uw)\), \(c=w/(uv)\), and \(m_u=(1-u)/u\), with cyclic analogues. In particular,
 
 \[
 C_b=-\frac12(C_u+C_{1-u}+C_w+C_{1-w}).

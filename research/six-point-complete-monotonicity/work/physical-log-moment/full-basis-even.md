@@ -4,7 +4,7 @@ Research date: 2026-11-15. [full-basis-even.py](full-basis-even.py) implements t
 
 This module and its JSON intentionally retain the **literal primary transcription**. The later [period correction certificate](full-basis-period.md) shows that the higher-weight ancillary import requires adding $9\zeta_4/16$ to $Q_{\mathrm{ep}}^v$ and subtracting it from $Q_{\mathrm{ep}}^{1-v}$, with the corresponding argument permutations. That correction is implemented in the new full adapter, not in these literal exports. Internal weight-five integrability alone does not distinguish the two conventions; consumers importing the $A/B$ basis should use the corrected adapter described in that certificate.
 
-The import is transcribed from the four corresponding subsections of Appendix B in [R63.tex](source/1308.2276v2/R63.tex), arXiv:1308.2276v2. It uses the existing [lower normalization API](full-basis-normalization.py) and does not change that file, the primary source, the earlier 80-function system, or any fit result. No weight-six words or differential fit are constructed.
+The import is transcribed from the four corresponding subsections of Appendix B in [R63.tex](source/1308.2276v2/README.md), arXiv:1308.2276v2. It uses the existing [lower normalization API](full-basis-normalization.py) and does not change that file, the primary source, the earlier 80-function system, or any fit result. No weight-six words or differential fit are constructed.
 
 ## API and convention
 

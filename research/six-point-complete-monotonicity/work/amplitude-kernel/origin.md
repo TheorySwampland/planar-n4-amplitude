@@ -11,7 +11,7 @@ defined in [the common-kernel note](../amplitude-kernel.md). The full amplitude 
 
 ## Complete leading-power cancellation
 
-Write \(t=-\log u\), \(s=-\log v\), with \(t_w=-\log w\). The exact formulas `H0`, `Hu`, `Hv`, and `g` in [arXiv:1010.3679v2](../two-loop/source/1010.3679v2/diffeqsrev1v5.tex) give
+Write \(t=-\log u\), \(s=-\log v\), with \(t_w=-\log w\). The exact formulas `H0`, `Hu`, `Hv`, and `g` in [arXiv:1010.3679v2](../two-loop/source/1010.3679v2/README.md) give
 
 \[
 \Psi^{(2)}(u,v)\big|_{\rm LP}

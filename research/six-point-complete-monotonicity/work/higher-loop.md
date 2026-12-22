@@ -11,7 +11,7 @@ Let \(t_v=\log(1/v)\), \(t_w=\log(1/w)\). The leading-power approximation as \(v
 Q_L=\sum_{n,k\ge0}\widetilde e^{(L)}_{n,k}(u)t_v^nt_w^k.
 \]
 
-The ordinary BDS-like normalization and coupling \(a\) match the task. The coefficient functions through five loops are given in the author ancillary file [eTilde_u_HPL_expressions.dat](higher-loop/1611.08325v2/eTilde_u_HPL_expressions.dat) to [Dixon–von Hippel–McLeod–Trnka, arXiv:1611.08325v2, section 6.4](https://arxiv.org/html/1611.08325v2). The retained [author source](higher-loop/1611.08325v2/Positivity.tex) identifies the expansion by the label `EMHVu00expansion`.
+The ordinary BDS-like normalization and coupling \(a\) match the task. The coefficient functions through five loops are given in the author ancillary file [eTilde_u_HPL_expressions.dat](higher-loop/1611.08325v2/eTilde_u_HPL_expressions.dat) to [Dixon–von Hippel–McLeod–Trnka, arXiv:1611.08325v2, section 6.4](https://arxiv.org/html/1611.08325v2). The retained [author source](higher-loop/1611.08325v2/README.md) identifies the expansion by the label `EMHVu00expansion`.
 
 **Derived result.** Every coefficient \(\widetilde e^{(L)}_{n,k}(u)\) for \(1\le L\le3\) is completely monotone on \(0<u<1\). Consequently each leading-power model \(Q_L\), \(1\le L\le3\), is completely monotone in the three independent variables on \((0,1)^3\). The proof below covers every derivative order; it is not an inference from a numerical scan. This new derivation has not been independently reviewed.
 
