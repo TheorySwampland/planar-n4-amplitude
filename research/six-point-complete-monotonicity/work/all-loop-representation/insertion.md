@@ -137,7 +137,7 @@ Canonical forms are not indicator densities, so the first displayed indicator si
 
 The following version-locked author sources were downloaded from `https://arxiv.org/src/<id>` on 2026-11-15, retaining only the main TeX file:
 
-* [2410.11456v1 source](source/insertion-2410.11456v1.tex).
-* [2505.01245v1 source](source/insertion-2505.01245v1.tex).
+* [2410.11456v1 source](source/README.md).
+* [2505.01245v1 source](source/README.md).
 
 No new numerical scan was performed. The useful next concrete calculation is the three-loop mixed-sign tree-cell canonical form with one insertion line frozen, followed by a search for a subtraction-compatible positive parameter representation. The six-point symbol-only insertion result cannot itself provide that certificate.

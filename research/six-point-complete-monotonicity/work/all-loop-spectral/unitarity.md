@@ -151,4 +151,4 @@ The concrete unresolved condition is therefore a positive representation of the 
 
 [forward-gram.py](forward-gram.py) checks the finite matching count, the cleared polynomial identity in (6), the cut discriminant (7), and the exact two-state unitary example. It was run once with `uv run --with sympy python research/six-point-complete-monotonicity/work/all-loop-spectral/forward-gram.py`; [forward-gram.json](forward-gram.json) preserves its exact results and code hash. This is a bounded symbolic check, not a physical-amplitude scan.
 
-The original author TeX for [hep-ph/9409265v1](source/hep-ph-9409265v1-9409265.tex) was downloaded from the version-locked source endpoint on 2026-11-15. [unitarity-source.json](source/unitarity-source.json) records its original archive name, URL, byte count, and SHA-256. The author source is unedited reference material.
+The original author TeX for [hep-ph/9409265v1](source/README.md) was downloaded from the version-locked source endpoint on 2026-11-15. [unitarity-source.json](source/unitarity-source.json) records its original archive name, URL, byte count, and SHA-256. The author source is unedited reference material.
