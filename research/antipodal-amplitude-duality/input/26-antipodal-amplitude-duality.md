@@ -1,8 +1,8 @@
 # 26. All-loop antipodal amplitude–form-factor duality at symbol level
 
-[Main comparison table](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/hep-th-open-problems-significance-2026-09-28.md#problem-26) · [Review record](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/hep-th-open-problems-significance-2026-09-28.md#problem-26) · [Review record](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/full-current-significance-review-2026-10-08.md#problem-26).
+Current significance reviewed 2026-10-08; [full review](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/full-current-significance-review-2026-10-08.md#problem-26).
 
 Stable problem ID: 26. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -38,4 +38,4 @@ The map sends the simplex to the parity-preserving discriminant surface. Source 
 
 **Status: supported-open, checked 2026-09-29.** Fresh searches used the conjecture's exact name with “proof,” “all-loop,” “counterexample,” and 2026; the original paper's final discussion, the 2023 eight-loop treatment, He–Liu's September 2026 cluster paper, and the 2025 square-fishnet theorem were inspected. The last proves a different all-order relation; the cluster paper proves structure of the map. Neither establishes this amplitude/form-factor identity. No complete resolution was located. This is a documented literature search, not certification against unpublished or unindexed work.
 
-**Current assessment.** The current significance assessment is recorded in the [2026-10-08 full review](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/full-current-significance-review-2026-10-08.md#problem-26). The clarification neither promotes the result to full functional duality nor broadens helicity, multiplicity, or the kinematic domain. It exposes the limited MPL existence content already needed by the proposed symbol statement.
+**Current assessment.** The current significance assessment is recorded in the [2026-10-08 full review](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/full-current-significance-review-2026-10-08.md#problem-26). The clarification neither promotes the result to full functional duality nor broadens helicity, multiplicity, or the kinematic domain. It exposes the limited MPL existence content already needed by the proposed symbol statement.

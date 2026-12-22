@@ -18,7 +18,7 @@
 
 ## 固定版本
 
-* 控制登记 `research-task/problem/six-point-monotonicity-38/status.toml` 在 `063f64aef832494a4da23541ce842b4fe9bf62ee` 仍是历史 Partial 摘要。没有改写登记。实际公开题面为 `yuriever/theoretical-physics-research-atlas` 在 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` 的第 38 题，Git blob `5902f6ecf8178349c10d0f7ebd1054036e2d03c1`，与缓存 `24f1092a125a9e933aeaad91a675bada59158d70` 字节相同。
+* 控制登记 `research-task/problem/six-point-monotonicity-38/status.toml` 在 `063f64aef832494a4da23541ce842b4fe9bf62ee` 仍是历史 Partial 摘要。没有改写登记。实际公开题面为 `ACACIA0047/theoretical-physics--problem-atlas--chimingchang` 在 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` 的第 38 题，Git blob `5902f6ecf8178349c10d0f7ebd1054036e2d03c1`，与缓存 `24f1092a125a9e933aeaad91a675bada59158d70` 字节相同。
 * 本仓早期研究单元 `research/six-point-complete-monotonicity` 使用 `f0025b4e1f427ea012444cb6f6b25a3431650585`，该子树为 `c8dd7632b5f369c4b507857ba3d0cb0ac41cff49`，与旧单元最后提交 `29f7c543278db6c61f53fb9bf131c427549a294c` 对应。早期关于未完成部分的局部笔记不覆盖整合稿 `four-loop-face/face-uniform.md`。
 * 数学入口为 `research-atlas-cache/problem/0038-six-point-complete-monotonicity/attempt/20261211-two-loop-identification/ATTEMPT.md`。独立评估针对 `d8bf8eafefe4d948075a183efe49fc9274cdefa9`。采用 `6d23fd365527cd4708c02bb88431f47cbe5d4241` 的公开输入和参考式号勘误，微分递推在 1609.00669v2 的式 (7)，并参照 `db984ab82a4965a720f9dd155721c08f36b02c17` 的五圈展示公式修订。已读至 `9475ffd5852c2deb9094d7d4b129f71b83c1e1a4`，后续高圈渐近不纳入这篇。
 * 独立评估 `research-task/task/research-swarm/lean/review/high-loop.md` 的 SHA-256 为 `7468fae3d9b1be2defcd4d27fc346cdcc68708c9d2d26f8a9536ec051a770eaa`。评估建议优先读五圈面图 `012`，但实际日志最大诊断比值在 `021`，本文据日志更正。体图仍为 `0132`。此差异不改变证明条件。
