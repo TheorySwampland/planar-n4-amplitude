@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #26](26-antipodal-amplitude-duality.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/26-antipodal-amplitude-duality.md)，提交 `8de03b0` | 本次研究目标的依据 |
+| [Physics Atlas #26](26-antipodal-amplitude-duality.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/26-antipodal-amplitude-duality.md)，提交 `8de03b0` | 本次研究目标的依据 |
 | [*Folding Amplitudes into Form Factors: An Antipodal Duality*](arxiv-2112.06243v2/source/letter.tex) | [arXiv:2112.06243v2](https://arxiv.org/abs/2112.06243v2) | 参考；题面所引文献 |
 | [*Form Factor Alphabets and Antipodal Duality from Cluster Algebras*](arxiv-2609.04839v1/source/manuscript.tex) | [arXiv:2609.04839v1](https://arxiv.org/abs/2609.04839v1) | 参考；题面所引文献 |
 | [*Eight loop form factors, amplitudes and patterns in planar $\mathcal{N}=4$ super-Yang-Mills theory*](arxiv-2606.22380v1/source/main.tex) | [arXiv:2606.22380v1](https://arxiv.org/abs/2606.22380v1) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
