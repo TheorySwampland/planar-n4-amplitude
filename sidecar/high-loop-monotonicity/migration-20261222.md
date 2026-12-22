@@ -4,6 +4,8 @@ On 2026-12-22 the reference copies under `yuriever` were rebuilt as private repo
 
 3 files in this unit still record the old addresses, under `README.md`, `article/` and `priority.md`. They are pinned by hashes in other records, so they keep their original bytes.
 
+The links inside `output/pdf/paper-en.pdf` and `output/pdf/paper-zh.pdf`, compiled from `article/reference.tex`, record the old address too.
+
 Commit hashes and the paths inside the repositories are unchanged. Read the old addresses as follows:
 
 * `https://github.com/yuriever/theoretical-physics-research-atlas` as `https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang`
